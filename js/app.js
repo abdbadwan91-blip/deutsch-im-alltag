@@ -116,6 +116,11 @@
   $("#brand").onclick = () => (location.hash = "#/");
   $("#nav-words").onclick = () => (location.hash = "#/words");
   $("#nav-help").onclick = () => (location.hash = "#/help");
+  if (window.AndroidApp) { // nur im Android-Gehäuse: native Einstellungen (Sperrkarte, Wecker)
+    const b = document.createElement("button"); b.className = "hbtn"; b.id = "nav-phone"; b.title = "إعدادات الهاتف";
+    b.innerHTML = `${ic("settings")}<span class="lbl">الهاتف</span>`; b.onclick = () => window.AndroidApp.openSettings();
+    $("#nav-help").after(b); document.documentElement.classList.add("in-android");
+  }
 
   // ---------- Startseite ----------
   let filter = { topic: "", q: "" };
@@ -129,10 +134,11 @@
     <section class="hero">
       <div>
         <h1>أهلاً بك! لنتدرّب على المحادثة الألمانية ${ic("sparkles")}</h1>
-        <p>${total} حواراً واقعياً في ثلاثة مستويات (B1.1 – B1+)، مع قائمتين خاصتين: تعليم السياقة (${listCount("fahrschule")} جملة وكلمة) ولغة الشارع (${listCount("umgang")} عبارة). انقر على أي كلمة لترى ترجمتها، وظلّل عبارة لترجمتها كاملة.</p>
+        <p>${total} حواراً واقعياً: ${DA.dialogues.filter((d) => !d.col).length} حواراً أساسياً في ثلاثة مستويات (B1.1 – B1+) و${DA.dialogues.filter((d) => d.col).length} حواراً في ${(DA.collections || []).length} أقسام، مع قائمتين خاصتين: تعليم السياقة (${listCount("fahrschule")} جملة وكلمة) ولغة الشارع (${listCount("umgang")} عبارة). انقر على أي كلمة لترى ترجمتها، وظلّل عبارة لترجمتها كاملة.</p>
         <div class="actions">
           ${last ? `<a class="btn primary" href="#/d/${last.id}">${ic("play")} تابع: ${esc(last.title_ar)}</a>` : `<a class="btn primary" href="#/d/${DA.dialogues[0].id}">${ic("play")} ابدأ بأول حوار</a>`}
           <a class="btn" href="#/help">${ic("info")} طريقة الاستخدام</a>
+          ${window.AndroidApp ? `<button class="btn" id="hero-phone-set">${ic("settings")} إعدادات الهاتف: بطاقة القفل والمنبّه</button>` : `<a class="btn app-dl" href="app/deutsch-im-alltag.apk" download="deutsch-im-alltag.apk" title="APK للأندرويد، 1.3 ميغابايت">${ic("download")} حمّل تطبيق الهاتف (أندرويد)</a>`}
         </div>
       </div>
       <div>
@@ -148,13 +154,14 @@
       <label class="search">${ic("search")}<input id="q" placeholder="ابحث في كل الحوارات والقوائم… (مثلاً: Rücken، Kohle، Vorfahrt، طبيب)" value="${esc(filter.q)}"></label>
     </div>
     <div class="pickrow">
-      <button class="picker" id="pk-topics" aria-haspopup="dialog">${ic("layout-grid")}<span class="pv"><b>المواضيع والأقسام</b><small>${topicsUsed.length} موضوعاً · 3 أقسام · قائمتان</small></span>${ic("chevron-down", "chev")}</button>
+      <button class="picker" id="pk-topics" aria-haspopup="dialog">${ic("layout-grid")}<span class="pv"><b>المواضيع والأقسام</b><small>${topicsUsed.length} موضوعاً · ${(DA.collections || []).length} أقسام · قائمتان</small></span>${ic("chevron-down", "chev")}</button>
     </div>
     <div id="levels"></div>`;
     $("#q").oninput = (e) => { filter.q = e.target.value; drawLevels(); };
     filter.topic = "";
     if (filter.q) setTimeout(() => { const q = $("#q"); if (q && filter.q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }, 0);
     $("#pk-topics").onclick = openTopicMenu;
+    const hps = $("#hero-phone-set"); if (hps) hps.onclick = () => window.AndroidApp.openSettings();
     drawLevels();
   }
   function matches(d) {
@@ -274,7 +281,7 @@
         <div class="top"><div class="tico" style="background:${l.color}">${ic(l.icon)}</div><div><h3>${esc(l.ar)}</h3><div class="de-t" lang="de">${esc(l.de)}</div></div></div>
         <p class="tsub">${esc(l.sub)}</p>
         <div class="meta"><span class="tag">${ic("book-open")} ${listCount(l.id)} عبارة وكلمة</span><span class="tag">${ic("layers")} ${DA.lists[l.id].length} قسماً</span></div></article>`).join("");
-    return `<h2 class="grp-h">${ic("layout-grid")} الأقسام <small>${DA.dialogues.filter((d) => d.col).length} حواراً + قائمتان</small></h2>
+    return `<h2 class="grp-h">${ic("layout-grid")} الأقسام <small>${DA.dialogues.filter((d) => d.col).length} حواراً في ${(DA.collections || []).length} أقسام + قائمتان</small></h2>
       <div class="grid tiles">${tiles}</div><div class="grid tiles two">${lists}</div>`;
   }
   function searchResultsHTML() {
@@ -711,7 +718,8 @@
         <div class="pitem">${ic("volume-2")}<div class="txt"><b>الاستماع</b><div class="a">كل جملة مسجّلة بصوت ألماني مدمج (يعمل دون إنترنت). يمكنك تغيير السرعة. نطق الكلمات المفردة يستخدم صوت المتصفح الألماني إن وُجد.</div></div></div>
         <div class="pitem">${ic("eye")}<div class="txt"><b>الترجمة الكاملة</b><div class="a">زر «الترجمة الكاملة» يُظهر الترجمة العربية لكل الجمل. حاول أولاً أن تفهم دون ترجمة!</div></div></div>
         <div class="pitem">${ic("printer")}<div class="txt"><b>الطباعة</b><div class="a">اطبع أي حوار مع المفردات والأسئلة (ومفتاح الإجابات اختيارياً)، أو احفظه PDF.</div></div></div>
-        <div class="pitem">${ic("layout-grid")}<div class="txt"><b>الأقسام</b><div class="a">في الصفحة الرئيسية خمسة أقسام: عند الطبيب (50)، الجوب سنتر والمساعدات والدوائر (50)، المقابلات والمراجعات الرسمية (50)، وقائمتا «تعليم السياقة» و«لغة الشارع». البحث يشمل كل الحوارات والقوائم.</div></div></div>
+        <div class="pitem">${ic("layout-grid")}<div class="txt"><b>الأقسام</b><div class="a">في الصفحة الرئيسية أربعة أقسام: عند الطبيب (50)، الجوب سنتر والمساعدات والدوائر (50)، المقابلات والمراجعات الرسمية (50)، أكثر المحادثات طلباً (50)، وقائمتا «تعليم السياقة» و«لغة الشارع». البحث يشمل كل الحوارات والقوائم.</div></div></div>
+        <div class="pitem">${ic("smartphone")}<div class="txt"><b>تطبيق الهاتف (أندرويد)</b><div class="a">${window.AndroidApp ? "أنت تستخدم تطبيق الهاتف الآن." : `<a href="app/deutsch-im-alltag.apk" download>حمّل تطبيق الهاتف</a> (APK، نحو 1.3 ميغابايت، ثم اسمح بالتثبيت من مصادر غير معروفة).`} يعمل دون إنترنت، وفيه منبّه دراسة يومي وبطاقة اختيارية فوق شاشة القفل: جملة ألمانية والمعنى العربي عند اللمس، زر أخضر يخفيها فقط (رمز القفل يبقى كما هو)، وزر «التالي»، وزر إعدادات صغير لاختيار الجمل أو الأسئلة والقوائم والمواضيع.</div></div></div>
         <div class="pitem">${ic("list-checks")}<div class="txt"><b>الأسئلة</b><div class="a">بعد كل حوار أسئلة اختيار من متعدد وإجابات قصيرة مع شرح. تقدّمك يُحفظ على هذا الجهاز.</div></div></div>
       </div>
       <h1 style="margin-top:24px">${ic("phone")} أرقام مهمة في ألمانيا</h1>

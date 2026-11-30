@@ -56,3 +56,8 @@ Auswahl nach Recherche (Nov. 2026), welche Gesprächssituationen Lernende am hä
 - Prüfungen: Goethe-Zertifikat B1 / DTZ Sprechen Teil 3 („gemeinsam etwas planen“: Feier, Besuch), BAMF-Rahmencurriculum (Handlungsfelder Einkaufen, Banken, Mobilität, Wohnen, Arbeit),
 - Lernerforen (r/German, r/germany: Telefonieren mit Hausverwaltung/Handwerker/Hotline als größte Angst), Easy German (Bäckerei, Supermarkt, Pfandautomat), Phrasen-Guides „erster Monat in Deutschland“.
 Alle Dialoge sind eigene Texte (keine Übernahme aus diesen Apps/Kursen). Neue Themen in `data/meta.js`: essen, einkaufen, reise, service, telefon, freizeit.
+
+## تطبيق الهاتف (أندرويد)
+- تحميل مباشر: [deutsch-im-alltag.apk](https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/deutsch-im-alltag.apk) (~1.3 MB، يعمل دون إنترنت؛ اسمح بالتثبيت من مصادر غير معروفة).
+- منبّه دراسة يومي، وبطاقة اختيارية فوق شاشة القفل (زر أخضر يخفيها فقط – القفل يبقى)، «التالي»، وإعدادات صغيرة لاختيار الجمل/الأسئلة والقوائم والمواضيع.
+- المصدر وطريقة البناء والتوقيع: [`android/README.md`](android/README.md).

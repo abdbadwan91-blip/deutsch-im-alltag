@@ -1,0 +1,263 @@
+package com.abdbadwan.deutsch;
+
+import android.app.Activity;
+import android.app.KeyguardManager;
+import android.app.NotificationManager;
+import android.content.Intent;
+import android.graphics.Color;
+import android.graphics.drawable.GradientDrawable;
+import android.media.MediaPlayer;
+import android.os.Build;
+import android.os.Bundle;
+import android.speech.tts.TextToSpeech;
+import android.view.Gravity;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.Window;
+import android.view.WindowManager;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.TextClock;
+import android.widget.TextView;
+import java.io.File;
+import java.util.Locale;
+import java.util.Set;
+
+/**
+ * Lernkarte über der Sperre. Die Sperre (PIN/Muster/Biometrie) wird NICHT umgangen oder ersetzt:
+ * die Activity ist nur „showWhenLocked“. „إخفاء“ (grün) beendet die Activity → die normale Sperre ist wieder da.
+ */
+public class LockCardActivity extends Activity {
+    private Cards.Card card;
+    private FrameLayout root;
+    private LinearLayout cardBox;
+    private View sheet;
+    private TextToSpeech tts; private boolean ttsReady;
+    private MediaPlayer player;
+
+    @Override protected void onCreate(Bundle b) {
+        super.onCreate(b);
+        if (Build.VERSION.SDK_INT >= 27) setShowWhenLocked(true);
+        else getWindow().addFlags(WindowManager.LayoutParams.FLAG_SHOW_WHEN_LOCKED);
+        Window w = getWindow();
+        w.setStatusBarColor(Color.TRANSPARENT); w.setNavigationBarColor(0xFF0B1F48);
+        w.getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN);
+        getSystemService(NotificationManager.class).cancel(LockService.NOTI_CARD);
+        build();
+        showNext();
+    }
+
+    @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); getSystemService(NotificationManager.class).cancel(LockService.NOTI_CARD); hideSheet(); showNext(); }
+    @Override public void onBackPressed() { finish(); }
+    @Override protected void onDestroy() { if (tts != null) tts.shutdown(); if (player != null) player.release(); super.onDestroy(); }
+
+    private int dp(float v) { return Ui.dp(this, v); }
+
+    private void build() {
+        root = new FrameLayout(this);
+        root.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
+        GradientDrawable bg = new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, new int[]{0xFF0F2A5F, 0xFF1D4ED8, 0xFF0B1F48});
+        root.setBackground(bg);
+        LinearLayout col = new LinearLayout(this); col.setOrientation(LinearLayout.VERTICAL);
+        col.setPadding(dp(20), dp(40), dp(20), dp(22));
+        root.addView(col, new FrameLayout.LayoutParams(-1, -1));
+
+        // Kopf: Uhr + kleiner Einstellungsknopf
+        LinearLayout top = new LinearLayout(this); top.setOrientation(LinearLayout.HORIZONTAL); top.setGravity(Gravity.CENTER_VERTICAL);
+        LinearLayout clock = new LinearLayout(this); clock.setOrientation(LinearLayout.VERTICAL);
+        TextClock time = new TextClock(this); time.setFormat24Hour("HH:mm"); time.setFormat12Hour("h:mm"); time.setTextColor(Color.WHITE); time.setTextSize(44);
+        time.setTypeface(android.graphics.Typeface.create("sans-serif-light", android.graphics.Typeface.NORMAL));
+        TextClock date = new TextClock(this); date.setFormat24Hour("EEEE، d MMMM"); date.setFormat12Hour("EEEE، d MMMM"); date.setTextColor(0xCCFFFFFF); date.setTextSize(15);
+        clock.addView(time); clock.addView(date);
+        top.addView(clock, Ui.lpW(1));
+        TextView gear = new TextView(this);
+        LinearLayout gearBtn = new LinearLayout(this); gearBtn.setGravity(Gravity.CENTER);
+        Ui.ripple(gearBtn, Ui.round(this, 0x26FFFFFF, 22), 0x55FFFFFF);
+        gearBtn.addView(Ui.icon(this, R.drawable.ic_settings, Color.WHITE, 20));
+        gearBtn.setContentDescription("إعدادات البطاقة");
+        gearBtn.setOnClickListener(v -> toggleSheet());
+        top.addView(gearBtn, new LinearLayout.LayoutParams(dp(44), dp(44)));
+        col.addView(top);
+
+        ScrollView sv = new ScrollView(this); sv.setFillViewport(true);
+        FrameLayout center = new FrameLayout(this);
+        cardBox = new LinearLayout(this); cardBox.setOrientation(LinearLayout.VERTICAL);
+        cardBox.setBackground(Ui.round(this, Color.WHITE, 24)); cardBox.setPadding(dp(20), dp(18), dp(20), dp(20)); cardBox.setElevation(dp(6));
+        FrameLayout.LayoutParams cl = new FrameLayout.LayoutParams(-1, -2, Gravity.CENTER_VERTICAL); cl.topMargin = dp(18); cl.bottomMargin = dp(18);
+        center.addView(cardBox, cl);
+        sv.addView(center, new FrameLayout.LayoutParams(-1, -1));
+        col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
+
+        // Fuß: grün (nur ausblenden) + weiter
+        LinearLayout row = new LinearLayout(this); row.setOrientation(LinearLayout.HORIZONTAL);
+        LinearLayout green = Ui.button(this, R.drawable.ic_check, "إخفاء", Ui.GREEN, Color.WHITE, 18);
+        green.setContentDescription("إخفاء البطاقة (شاشة القفل تبقى)");
+        green.setOnClickListener(v -> finish());
+        LinearLayout next = Ui.button(this, R.drawable.ic_arrow_left, "التالي", 0x33FFFFFF, Color.WHITE, 18);
+        next.setOnClickListener(v -> showNext());
+        LinearLayout.LayoutParams gl = Ui.lpW(1.4f); gl.setMarginEnd(dp(10));
+        row.addView(green, gl); row.addView(next, Ui.lpW(1));
+        col.addView(row);
+        TextView hint = Ui.text(this, "الإخفاء يُظهر شاشة القفل العادية · رمزك يبقى كما هو", 12, 0x99FFFFFF, false);
+        hint.setGravity(Gravity.CENTER); hint.setPadding(0, dp(10), 0, 0);
+        col.addView(hint);
+        setContentView(root);
+    }
+
+    private void showNext() {
+        card = Cards.next(this);
+        render();
+    }
+
+    private void render() {
+        cardBox.removeAllViews();
+        // Quelle
+        LinearLayout head = new LinearLayout(this); head.setOrientation(LinearLayout.HORIZONTAL); head.setGravity(Gravity.CENTER_VERTICAL);
+        TextView chip = Ui.text(this, (card.question ? "سؤال · " : "") + Cards.label(card), 12, Ui.BLUE, true);
+        chip.setBackground(Ui.round(this, 0xFFEFF6FF, 20)); chip.setPadding(dp(10), dp(4), dp(10), dp(4)); chip.setSingleLine(true); chip.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        head.addView(chip, new LinearLayout.LayoutParams(0, -2, 1) {{ setMarginEnd(dp(8)); }});
+        if (!card.question && card.audio != null && !card.audio.isEmpty()) {
+            LinearLayout spk = new LinearLayout(this); spk.setGravity(Gravity.CENTER);
+            Ui.ripple(spk, Ui.round(this, 0xFFEFF6FF, 20), 0x332563EB);
+            spk.addView(Ui.icon(this, R.drawable.ic_volume_2, Ui.BLUE, 20)); spk.setContentDescription("استمع");
+            spk.setOnClickListener(v -> speak());
+            head.addView(spk, new LinearLayout.LayoutParams(dp(40), dp(40)));
+        }
+        cardBox.addView(head);
+
+        TextView de = Ui.de(this, card.de, card.de.length() > 90 ? 21 : 25, Ui.INK);
+        de.setPadding(0, dp(14), 0, dp(4));
+        cardBox.addView(de);
+
+        if (!card.question) {
+            cardBox.addView(arabicReveal(card.ar));
+        } else {
+            if (card.ar != null && !card.ar.isEmpty()) cardBox.addView(arabicReveal(card.ar));
+            if (card.options != null) {
+                for (int i = 0; i < card.options.length; i++) {
+                    final int idx = i;
+                    TextView o = Ui.de(this, card.options[i], 17, Ui.INK); o.setTypeface(null);
+                    o.setPadding(dp(14), dp(11), dp(14), dp(11));
+                    Ui.ripple(o, Ui.stroke(this, 0xFFF8FAFC, Ui.LINE, 14), 0x222563EB);
+                    LinearLayout.LayoutParams ol = new LinearLayout.LayoutParams(-1, -2); ol.topMargin = dp(8);
+                    o.setTag(i); o.setOnClickListener(v -> answer(idx));
+                    cardBox.addView(o, ol);
+                }
+            } else {
+                LinearLayout show = Ui.button(this, R.drawable.ic_eye, "أظهر الجواب", Ui.BLUE, Color.WHITE, 14);
+                LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(-1, -2); sl.topMargin = dp(12);
+                show.setOnClickListener(v -> {
+                    cardBox.removeView(show);
+                    TextView a = Ui.de(this, card.sample, 18, Ui.GREEN); a.setPadding(0, dp(10), 0, 0); cardBox.addView(a);
+                    explain();
+                });
+                cardBox.addView(show, sl);
+            }
+        }
+        if (sheet != null) sheet.bringToFront();
+    }
+
+    private View arabicReveal(String ar) {
+        TextView t = Ui.text(this, ar, 18, 0xFF334155, false);
+        t.setTextDirection(View.TEXT_DIRECTION_RTL); t.setLineSpacing(0, 1.2f);
+        t.setPadding(dp(14), dp(12), dp(14), dp(12));
+        boolean shown = Prefs.revealAr(this);
+        LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(-1, -2); l.topMargin = dp(10); t.setLayoutParams(l);
+        if (shown) { t.setBackground(Ui.round(this, 0xFFF1F5F9, 14)); return t; }
+        t.setText("اضغط لإظهار المعنى بالعربية");
+        t.setTextColor(Ui.MUTED); t.setTextSize(15); t.setGravity(Gravity.CENTER);
+        Ui.ripple(t, Ui.stroke(this, 0xFFF8FAFC, Ui.LINE, 14), 0x222563EB);
+        t.setOnClickListener(v -> { t.setText(ar); t.setTextColor(0xFF334155); t.setTextSize(18); t.setGravity(Gravity.START); t.setBackground(Ui.round(this, 0xFFF1F5F9, 14)); t.setOnClickListener(null); t.setClickable(false); });
+        return t;
+    }
+
+    private void answer(int idx) {
+        for (int i = 0; i < cardBox.getChildCount(); i++) {
+            View v = cardBox.getChildAt(i); Object tag = v.getTag();
+            if (!(tag instanceof Integer)) continue;
+            int k = (Integer) tag; v.setOnClickListener(null); v.setClickable(false);
+            if (k == card.answer) { v.setBackground(Ui.stroke(this, 0xFFDCFCE7, Ui.GREEN, 14)); ((TextView) v).setTextColor(0xFF166534); }
+            else if (k == idx) { v.setBackground(Ui.stroke(this, 0xFFFEE2E2, Ui.RED, 14)); ((TextView) v).setTextColor(0xFF991B1B); }
+        }
+        explain();
+    }
+
+    private void explain() {
+        if (card.explain == null || card.explain.isEmpty()) return;
+        TextView e = Ui.text(this, card.explain, 14, Ui.MUTED, false); e.setPadding(0, dp(10), 0, 0); e.setLineSpacing(0, 1.15f);
+        cardBox.addView(e);
+    }
+
+    // ---------- Ton: gespeicherte/entfernte Aufnahme, sonst Android-TTS (Deutsch) ----------
+    private void speak() {
+        final String rel = "assets/audio/" + card.audio + ".mp3"; final String text = card.de;
+        new Thread(() -> {
+            File f = AudioCache.get(this, rel);
+            runOnUiThread(() -> {
+                if (f != null) {
+                    try { if (player != null) player.release(); player = new MediaPlayer(); player.setDataSource(f.getPath()); player.prepare(); player.start(); return; }
+                    catch (Exception ignored) {}
+                }
+                tts(text);
+            });
+        }).start();
+    }
+    private void tts(String text) {
+        if (tts == null) {
+            tts = new TextToSpeech(this, s -> { ttsReady = s == TextToSpeech.SUCCESS; if (ttsReady) { tts.setLanguage(Locale.GERMAN); tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "c"); } });
+        } else if (ttsReady) tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "c");
+    }
+
+    // ---------- kleines Einstellungsblatt (auf der Sperre) ----------
+    private void toggleSheet() { if (sheet != null) hideSheet(); else showSheet(); }
+    private void hideSheet() { if (sheet != null) { root.removeView(sheet); sheet = null; } }
+
+    private void showSheet() {
+        FrameLayout scrim = new FrameLayout(this); scrim.setBackgroundColor(0x88000000); scrim.setOnClickListener(v -> hideSheet());
+        ScrollView sv = new ScrollView(this);
+        LinearLayout p = new LinearLayout(this); p.setOrientation(LinearLayout.VERTICAL); p.setPadding(dp(18), dp(16), dp(18), dp(18));
+        p.setBackground(Ui.round(this, Color.WHITE, 22)); p.setClickable(true);
+        sv.addView(p);
+        FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(-1, -2, Gravity.BOTTOM); sl.leftMargin = sl.rightMargin = dp(10); sl.bottomMargin = dp(12); sl.topMargin = dp(90);
+        scrim.addView(sv, sl);
+
+        LinearLayout h = new LinearLayout(this); h.setGravity(Gravity.CENTER_VERTICAL);
+        h.addView(Ui.text(this, "ماذا تعرض البطاقة؟", 18, Ui.INK, true), Ui.lpW(1));
+        LinearLayout x = new LinearLayout(this); x.setGravity(Gravity.CENTER); Ui.ripple(x, Ui.round(this, 0xFFF1F5F9, 18), 0x22000000);
+        x.addView(Ui.icon(this, R.drawable.ic_x, Ui.INK, 18)); x.setContentDescription("إغلاق"); x.setOnClickListener(v -> { hideSheet(); showNext(); });
+        h.addView(x, new LinearLayout.LayoutParams(dp(36), dp(36)));
+        p.addView(h);
+
+        p.addView(label("النوع"));
+        p.addView(Picker.modeRow(this, () -> {}));
+        p.addView(label("القوائم"));
+        p.addView(Picker.sourceChips(this, false, () -> {}));
+        p.addView(label("المواضيع (بلا اختيار = الكل)"));
+        p.addView(Picker.topicChips(this, () -> {}));
+
+        LinearLayout row = new LinearLayout(this); row.setPadding(0, dp(14), 0, 0);
+        LinearLayout done = Ui.button(this, R.drawable.ic_check, "تم", Ui.BLUE, Color.WHITE, 14);
+        done.setOnClickListener(v -> { hideSheet(); showNext(); });
+        LinearLayout more = Ui.button(this, R.drawable.ic_lock_keyhole, "إعدادات أكثر", 0xFFF1F5F9, Ui.INK, 14);
+        more.setOnClickListener(v -> openFullSettings());
+        LinearLayout.LayoutParams dl = Ui.lpW(1); dl.setMarginEnd(dp(8));
+        row.addView(done, dl); row.addView(more, Ui.lpW(1.3f));
+        p.addView(row);
+        sheet = scrim;
+        root.addView(scrim, new FrameLayout.LayoutParams(-1, -1));
+    }
+
+    private TextView label(String s) { TextView t = Ui.text(this, s, 13, Ui.MUTED, true); t.setPadding(0, dp(14), 0, dp(6)); return t; }
+
+    /** Volle Einstellungen nur nach normalem Entsperren (requestDismissKeyguard fragt PIN/Muster/Biometrie ab). */
+    private void openFullSettings() {
+        KeyguardManager km = getSystemService(KeyguardManager.class);
+        Runnable go = () -> { startActivity(new Intent(this, SettingsActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); finish(); };
+        if (km.isKeyguardLocked()) {
+            km.requestDismissKeyguard(this, new KeyguardManager.KeyguardDismissCallback() {
+                @Override public void onDismissSucceeded() { go.run(); }
+            });
+        } else go.run();
+    }
+}

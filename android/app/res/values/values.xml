@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="icon_bg">#F5B301</color>
+  <string name="app_name">ألماني يومي</string>
+  <string name="fgs_reason">Zeigt beim Aufwecken eine Lernkarte über der (weiterhin gesperrten) Sperre an; dafür muss ein SCREEN_OFF-Empfänger aktiv bleiben.</string>
+  <style name="CardTheme" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">#FF0F2A5F</item>
+    <item name="android:colorAccent">#2563EB</item>
+  </style>
+  <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:colorAccent">#2563EB</item>
+    <item name="android:colorPrimary">#0F2A5F</item>
+    <item name="android:colorPrimaryDark">#0F2A5F</item>
+  </style>
+</resources>

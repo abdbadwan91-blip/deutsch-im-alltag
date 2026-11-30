@@ -14,7 +14,7 @@ DA.addDialogues([
     ["B", "Vier normale und zwei Körnerbrötchen, bitte. | Und haben Sie noch Vollkornbrot?", "أربعة عادية واثنتان بالحبوب من فضلك. | وهل بقي عندكم خبز أسمر (كامل الحبة)؟"],
     ["A", "Ja, das Dinkelvollkornbrot ist noch warm. | Soll ich es Ihnen schneiden?", "نعم، خبز الحنطة الكاملة ما زال ساخناً. | هل أقطّعه لك شرائح؟"],
     ["B", "Ja, gern, aber nicht zu dünn. | Was ist das hier mit den Äpfeln?", "نعم بكل سرور، لكن ليس رقيقاً جداً. | ما هذا هنا بالتفاح؟"],
-    ["A", "Das ist Apfelkuchen, heute frisch gebacken. | Ein Stück kostet zwei Euro achtzig.", "هذه كعكة التفاح، مخبوزة طازجة اليوم. | القطعة بيوروين وثمانين سنتاً."],
+    ["A", "Das ist Apfelkuchen, heute frisch gebacken. | Ein Stück kostet zwei Euro achtzig.", "هذه كعكة التفاح، مخبوزة طازجة اليوم. | القطعة يوروين وثمانين سنتاً."],
     ["B", "Dann nehme ich drei Stück. | Ist da Alkohol oder Gelatine drin?", "إذن آخذ ثلاث قطع. | هل فيها كحول أو جيلاتين؟"],
     ["A", "Nein, im Apfelkuchen ist beides nicht drin. | Sonst noch etwas?", "لا، كعكة التفاح ليس فيها أيّ منهما. | هل تريدين شيئاً آخر؟"],
     ["B", "Nein, danke, das ist alles. | Kann ich mit Karte zahlen?", "لا، شكراً، هذا كل شيء. | هل أستطيع الدفع بالبطاقة؟"],
