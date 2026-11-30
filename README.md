@@ -46,3 +46,13 @@ tools/                سكربتات: توليد الصوت، فحص الكلم�
 - الإعدادات: تسجيلات التطبيق (موصى بها) أو صوت ألماني من الجهاز فقط (de-DE/de-AT/de-CH)، مع زر تجربة.
 - قائمة المواضيع: زر «المواضيع والأقسام» يفتح قائمة عمودية؛ كل موضوع له صفحة `#/topic/<id>`.
 - اضغط مطوّلاً على كلمة واسحب لتحديد عبارة؛ عند رفع الإصبع تظهر الترجمة.
+
+## Sammlung „top“ – Die gefragtesten Alltagsgespräche (50 Dialoge)
+Quelle: `content/top_*.txt` → `python3 tools/build_content.py` → `data/top.js`. Wörter: `content/lexicon2/b6.txt`, `b7.txt` → `python3 tools/build_lex2.py`.
+Audio: `tools/gen_audio3.py` (inkrementell, gleiche Stimmen wie alle anderen Dialoge).
+
+Auswahl nach Recherche (Nov. 2026), welche Gesprächssituationen Lernende am häufigsten brauchen und die App noch nicht hatte:
+- Kursinhalte von Babbel (Bäckerei/Café/Restaurant bestellen, Weg fragen, Fahrkarte, Kleidung, Einkaufen), Duolingo-Guidebook (Restaurant, Einkaufen, Reisen, Post, Bank), DW „Nicos Weg“ B1 (Gehalt, Benehmen im Restaurant, Bankgespräche, Arbeitsplatz),
+- Prüfungen: Goethe-Zertifikat B1 / DTZ Sprechen Teil 3 („gemeinsam etwas planen“: Feier, Besuch), BAMF-Rahmencurriculum (Handlungsfelder Einkaufen, Banken, Mobilität, Wohnen, Arbeit),
+- Lernerforen (r/German, r/germany: Telefonieren mit Hausverwaltung/Handwerker/Hotline als größte Angst), Easy German (Bäckerei, Supermarkt, Pfandautomat), Phrasen-Guides „erster Monat in Deutschland“.
+Alle Dialoge sind eigene Texte (keine Übernahme aus diesen Apps/Kursen). Neue Themen in `data/meta.js`: essen, einkaufen, reise, service, telefon, freizeit.

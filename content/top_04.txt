@@ -1,0 +1,194 @@
+=== top16 | 1 | verkehr | Nach dem Weg fragen | السؤال عن الطريق
+@ السيد حسن في مدينة دويسبورغ لأول مرة. يبحث عن مكتب الاستشارات في شارع Königstraße ويسأل امرأة في الشارع.
+A = Herr Hassan | زائر | m
+B = Frau Meier | مارّة | f
+A: Entschuldigung, können Sie mir helfen? | Ich suche die Königstraße. || عفواً، هل تستطيعين مساعدتي؟ | أبحث عن شارع كونيغ.
+B: Ja, gern. | Zu Fuß oder mit dem Bus? || نعم بكل سرور. | مشياً أم بالباص؟
+A: Zu Fuß, wenn es nicht zu weit ist. || مشياً إن لم يكن بعيداً جداً.
+B: Das sind ungefähr zehn Minuten. | Gehen Sie hier geradeaus bis zur Ampel. || حوالي عشر دقائق. | امشِ من هنا إلى الأمام حتى الإشارة الضوئية.
+A: Bis zur Ampel, okay. || حتى الإشارة، حسناً.
+B: An der Ampel gehen Sie nach links. | Dann kommen Sie an einer Kirche vorbei. | Nach der Kirche ist die zweite Straße rechts die Königstraße. || عند الإشارة اتجه يساراً. | ثم تمرّ بجانب كنيسة. | بعد الكنيسة الشارع الثاني على اليمين هو شارع كونيغ.
+A: Moment, ich wiederhole: | Geradeaus bis zur Ampel, dann links, an der Kirche vorbei und die zweite rechts? || لحظة، أكرّر: | إلى الأمام حتى الإشارة، ثم يساراً، بجانب الكنيسة، ثم الثاني يميناً؟
+B: Genau. | Welche Hausnummer suchen Sie denn? || تماماً. | ما رقم البيت الذي تبحث عنه؟
+A: Nummer achtzehn. || رقم ثمانية عشر.
+B: Das ist ziemlich am Anfang, gegenüber von einer Apotheke. || هذا تقريباً في بداية الشارع، مقابل صيدلية.
+A: Vielen Dank! | Gibt es dort in der Nähe auch eine Bushaltestelle für den Rückweg? || شكراً جزيلاً! | هل يوجد هناك قرب موقف باص لطريق العودة؟
+B: Ja, direkt an der Ecke, die Linie 923 fährt zum Hauptbahnhof. || نعم، مباشرة عند الزاوية، الخط 923 يذهب إلى المحطة الرئيسية.
+A: Perfekt. | Danke für Ihre Geduld! || ممتاز. | شكراً على صبرك!
+B: Gern geschehen. | Und wenn Sie sich verlaufen, fragen Sie einfach noch mal! || عفواً. | وإذا ضعت، فقط اسأل مرة أخرى!
+p: Ich suche … = أبحث عن …
+p: Zu Fuß oder mit dem Bus? = مشياً أم بالباص؟
+p: Gehen Sie geradeaus bis zur Ampel = امشِ إلى الأمام حتى الإشارة
+p: nach links / nach rechts = إلى اليسار / إلى اليمين
+p: an … vorbei = بجانب … (مروراً)
+p: die zweite Straße rechts = الشارع الثاني يميناً
+p: Gern geschehen = عفواً / لا شكر على واجب
+p: sich verlaufen = يضيع (مشياً)
+v: die Ampel, -n = الإشارة الضوئية
+v: geradeaus = إلى الأمام مباشرة
+v: die Kirche, -n = الكنيسة
+v: gegenüber von = مقابل
+v: die Ecke, -n = الزاوية
+v: der Rückweg = طريق العودة
+v: die Geduld = الصبر
+tip: كرّر التعليمات بصوت عالٍ، فهذا يساعدك على التذكّر ويُظهر للشخص ما فهمت. وإذا تكلّم بسرعة قل: «Langsamer, bitte». على الهاتف تستطيع أيضاً أن تسأل: «Können Sie mir das auf der Karte zeigen?».
+q: Wie lange geht Herr Hassan zu Fuß? || كم يمشي؟ || Fünf Minuten ;; *Ungefähr zehn Minuten ;; Eine halbe Stunde || «ungefähr zehn Minuten».
+q: Wohin geht er an der Ampel? || أين يذهب عند الإشارة؟ || Nach rechts ;; *Nach links ;; Geradeaus || «nach links».
+q: Was ist gegenüber von Nummer 18? || ماذا يقع مقابل رقم 18؟ || Eine Kirche ;; *Eine Apotheke ;; Eine Bushaltestelle || هذا ما قالته.
+q: Wohin fährt die Linie 923? || إلى أين يذهب الخط 923؟ || Zur Kirche ;; *Zum Hauptbahnhof ;; Zum Krankenhaus || هذا ما قالته.
+t: Ergänzen Sie: „Gehen Sie hier … bis zur Ampel.“ || أكمل || geradeaus || geradeaus || = إلى الأمام مباشرة.
+
+=== top17 | 1 | verkehr | Am Fahrkartenschalter | عند شباك التذاكر
+@ السيدة منى تريد السفر من فيزل إلى كولونيا لزيارة أختها. تسأل في مركز السفر في المحطة.
+A = Herr Vogel | موظف في مركز السفر | m
+B = Frau Mona | مسافرة | f
+A: Guten Tag, wohin möchten Sie fahren? || نهارك سعيد، إلى أين تريدين السفر؟
+B: Nach Köln, am Samstag. | Ich habe kein Deutschlandticket. | Was ist am günstigsten? || إلى كولونيا يوم السبت. | ليس عندي تذكرة ألمانيا. | ما الأرخص؟
+A: Möchten Sie hin und zurück? || ذهاباً وإياباً؟
+B: Ja, zurück am Sonntagabend. || نعم، العودة مساء الأحد.
+A: Mit dem Regionalexpress brauchen Sie etwa eine Stunde und vierzig Minuten. | Mit dem ICE geht es schneller, aber dann müssen Sie in Duisburg umsteigen, und es ist teurer. || بالقطار الإقليمي السريع تحتاجين ساعة وأربعين دقيقة تقريباً. | بالقطار السريع ICE أسرع، لكن يجب أن تبدّلي في دويسبورغ، وهو أغلى.
+B: Dann lieber der Regionalexpress. | Muss ich umsteigen? || إذن أفضّل القطار الإقليمي. | هل يجب أن أبدّل القطار؟
+A: Nein, der RE fährt direkt bis Köln Hauptbahnhof. | Abfahrt ist um neun Uhr zwölf auf Gleis zwei. || لا، القطار الإقليمي يذهب مباشرة حتى محطة كولونيا الرئيسية. | المغادرة الساعة التاسعة واثنتي عشرة دقيقة على الرصيف اثنين.
+B: Gibt es eine Ermäßigung? | Ich nehme meinen Sohn mit, er ist fünf. || هل يوجد تخفيض؟ | سآخذ ابني معي، عمره خمس سنوات.
+A: Kinder unter sechs Jahren fahren kostenlos. | Für Sie gibt es das Schöner-Tag-Ticket oder einfach eine Hin- und Rückfahrkarte. || الأطفال دون السادسة يسافرون مجاناً. | لكِ توجد تذكرة اليوم أو ببساطة تذكرة ذهاب وإياب.
+B: Ich komme erst am Sonntag zurück. | Dann ist die Hin- und Rückfahrkarte besser, oder? || أعود يوم الأحد فقط. | إذن تذكرة الذهاب والإياب أفضل، صحيح؟
+A: Genau, die Tagestickets gelten nur an einem Tag. | Möchten Sie die Fahrkarte ausgedruckt oder in der App? || تماماً، تذاكر اليوم صالحة ليوم واحد فقط. | هل تريدين التذكرة مطبوعة أم في التطبيق؟
+B: Bitte ausgedruckt. | Muss ich die Fahrkarte noch irgendwo stempeln? || مطبوعة من فضلك. | هل يجب أن أختم التذكرة في مكان ما؟
+A: Nein, sie ist schon für Samstag und Sonntag gültig. | Bitte nehmen Sie auch Ihren Ausweis mit. || لا، هي صالحة مسبقاً للسبت والأحد. | خذي معك بطاقتك الشخصية أيضاً من فضلك.
+B: Alles klar, vielen Dank! || تمام، شكراً جزيلاً!
+p: Wohin möchten Sie fahren? = إلى أين تريد السفر؟
+p: hin und zurück = ذهاباً وإياباً
+p: Was ist am günstigsten? = ما الأرخص؟
+p: Muss ich umsteigen? = هل يجب أن أبدّل؟
+p: Gibt es eine Ermäßigung? = هل يوجد تخفيض؟
+p: Die Fahrkarte gilt … = التذكرة صالحة …
+v: der Fahrkartenschalter / das Reisezentrum = شباك التذاكر / مركز السفر
+v: die Fahrkarte, -n = التذكرة
+v: umsteigen = يبدّل (القطار)
+v: das Gleis, -e = الرصيف (السكة)
+v: die Abfahrt = المغادرة
+v: die Ermäßigung, -en = التخفيض
+v: gültig = صالح
+tip: الأسعار والعروض تتغيّر كثيراً؛ اسأل دائماً «Was ist am günstigsten?». الأطفال دون ست سنوات يسافرون مجاناً مع البالغين في القطارات الألمانية. اشترِ التذكرة قبل الصعود، فالتذكرة داخل القطار الإقليمي غير ممكنة غالباً.
+q: Wohin fährt Frau Mona? || إلى أين تسافر؟ || Nach Düsseldorf ;; *Nach Köln ;; Nach Duisburg || «Nach Köln».
+q: Mit welchem Zug fährt sie? || بأيّ قطار؟ || Mit dem ICE ;; *Mit dem Regionalexpress ;; Mit dem Bus || أرخص ومباشر.
+q: Von welchem Gleis fährt der Zug ab? || من أيّ رصيف؟ || Gleis 12 ;; *Gleis 2 ;; Gleis 9 || «auf Gleis zwei».
+q: Was zahlt ihr Sohn? || كم يدفع ابنها؟ || Die Hälfte ;; *Nichts ;; Den vollen Preis || دون السادسة مجاناً.
+t: Ergänzen Sie: „Ich möchte eine Fahrkarte hin und …“ || أكمل || zurück || hin und zurück || ذهاباً وإياباً.
+
+=== top18 | 1 | verkehr | Im Bus: Fragen an den Busfahrer | في الباص: أسئلة للسائق
+@ السيد عمر يصعد في باص في فيزل. لا يعرف أيّ تذكرة يحتاج ولا أين ينزل.
+A = Herr Omar | راكب | m
+B = Herr Lange | سائق باص | m
+C = Frau Peters | راكبة كبيرة في السن | f
+A: Guten Tag. | Fährt dieser Bus zum Krankenhaus? || نهارك سعيد. | هل هذا الباص يذهب إلى المستشفى؟
+B: Ja, das ist die Endhaltestelle. | Haben Sie schon ein Ticket? || نعم، هي المحطة الأخيرة. | هل معك تذكرة؟
+A: Nein. | Kann ich bei Ihnen eins kaufen? || لا. | هل أستطيع شراء واحدة منك؟
+B: Ja, aber nur mit Karte, kein Bargeld. | Ein Einzelticket Preisstufe A kostet drei Euro zwanzig. | Mit der App ist es billiger. || نعم، لكن بالبطاقة فقط، بلا نقد. | التذكرة المفردة في الفئة A بثلاثة يورو وعشرين. | بالتطبيق أرخص.
+A: Okay, dann heute mit Karte und nächstes Mal mit der App. | Wie viele Haltestellen sind es bis zum Krankenhaus? || حسناً، اليوم بالبطاقة والمرة القادمة بالتطبيق. | كم محطة حتى المستشفى؟
+B: Ungefähr zwölf, das dauert eine Viertelstunde. | Sie sehen es auch auf dem Bildschirm. || حوالي اثنتي عشرة، تستغرق ربع ساعة. | تراها أيضاً على الشاشة.
+A: Danke. || شكراً.
+C: Junger Mann, würden Sie mich bitte durchlassen? | Ich muss hier aussteigen. || يا شاب، هل تسمح لي بالمرور من فضلك؟ | يجب أن أنزل هنا.
+A: Natürlich, Entschuldigung. | Soll ich Ihnen mit der Tasche helfen? || طبعاً، عذراً. | هل أساعدك بالحقيبة؟
+C: Das ist sehr nett, danke. | Drücken Sie bitte noch den Halteknopf? || هذا لطيف جداً، شكراً. | هل تضغط زر التوقف من فضلك؟
+A: Schon gemacht. | Kommen Sie gut nach Hause! || تمّ. | وصلتِ البيت بالسلامة!
+C: Danke, Ihnen auch alles Gute! || شكراً، ولك كل الخير!
+B: Nächste Haltestelle: Krankenhaus, Endhaltestelle. | Bitte alle aussteigen. || المحطة القادمة: المستشفى، المحطة الأخيرة. | الرجاء من الجميع النزول.
+p: Fährt dieser Bus zum …? = هل هذا الباص يذهب إلى …؟
+p: Kann ich bei Ihnen ein Ticket kaufen? = هل أشتري تذكرة منك؟
+p: Wie viele Haltestellen sind es bis …? = كم محطة حتى …؟
+p: Würden Sie mich bitte durchlassen? = هل تسمح لي بالمرور؟
+p: Soll ich Ihnen helfen? = هل أساعدك؟
+p: Kommen Sie gut nach Hause! = وصلت البيت بالسلامة!
+v: die Haltestelle, -n = موقف/محطة الباص
+v: die Endhaltestelle = المحطة الأخيرة
+v: das Einzelticket = التذكرة المفردة
+v: das Bargeld = النقد
+v: aussteigen = ينزل
+v: der Halteknopf = زر طلب التوقف
+v: die Viertelstunde = ربع ساعة
+tip: في كثير من مدن NRW لا يقبل سائق الباص النقد بعد الآن. التذكرة عبر التطبيق أرخص غالباً. وإذا أردت النزول اضغط زر «Stop» قبل المحطة.
+q: Wohin möchte Herr Omar? || إلى أين يريد عمر؟ || Zum Bahnhof ;; *Zum Krankenhaus ;; Zum Rathaus || هذا ما سأله.
+q: Wie kann er im Bus bezahlen? || كيف يدفع في الباص؟ || Nur bar ;; *Nur mit Karte ;; Gar nicht || «nur mit Karte, kein Bargeld».
+q: Wie lange dauert die Fahrt? || كم تستغرق الرحلة؟ || Fünf Minuten ;; *Eine Viertelstunde ;; Eine Stunde || «eine Viertelstunde».
+q: Was macht Herr Omar für die Frau? || ماذا يفعل للمرأة؟ || Er kauft ihr ein Ticket ;; *Er hilft mit der Tasche und drückt den Knopf ;; Er ruft ein Taxi || هذا ما حدث.
+t: Ergänzen Sie: „Ich muss hier …“ (= den Bus verlassen) || أكمل || aussteigen || Ich muss hier aussteigen. || = ينزل.
+
+=== top19 | 2 | verkehr | Fahrkartenkontrolle im Zug | التفتيش على التذاكر في القطار
+@ السيد زياد في القطار الإقليمي. تذكرته في التطبيق، لكن بطارية الهاتف تكاد تنفد، والمفتشة تقترب.
+A = Frau Klein | مفتشة تذاكر | f
+B = Herr Ziad | راكب | m
+A: Guten Tag, die Fahrkarten bitte! || نهارك سعيد، التذاكر من فضلكم!
+B: Guten Tag. | Mein Ticket ist in der App, aber mein Akku ist fast leer. | Einen Moment bitte. || نهارك سعيد. | تذكرتي في التطبيق، لكن البطارية تكاد تفرغ. | لحظة من فضلك.
+A: Kein Stress. || لا توتر.
+B: So, hier ist es: | Das Deutschlandticket. || تفضلي: | تذكرة ألمانيا.
+A: Danke. | Haben Sie auch einen Lichtbildausweis dabei? || شكراً. | هل معك أيضاً هوية عليها صورة؟
+B: Ja, meinen Aufenthaltstitel. || نعم، بطاقة إقامتي.
+A: Passt, danke schön. | Gute Fahrt! || تمام، شكراً جزيلاً. | رحلة سعيدة!
+B: Entschuldigung, noch eine Frage: | Der Zug hat zwanzig Minuten Verspätung. | Schaffe ich in Oberhausen noch meinen Anschluss nach Essen? || عفواً، سؤال آخر: | القطار متأخر عشرين دقيقة. | هل ألحق في أوبرهاوزن قطاري التالي إلى إيسن؟
+A: Der Anschlusszug ist leider schon weg. | Aber zehn Minuten später fährt eine S-Bahn nach Essen, auf Gleis vier. || القطار التالي للأسف غادر. | لكن بعد عشر دقائق ينطلق قطار S-Bahn إلى إيسن من الرصيف أربعة.
+B: Gilt mein Deutschlandticket auch in der S-Bahn? || هل تذكرة ألمانيا صالحة أيضاً في الـ S-Bahn؟
+A: Ja, in allen Nahverkehrszügen, Bussen und Straßenbahnen. | Nur nicht im ICE oder IC. || نعم، في كل القطارات المحلية والباصات والترامات. | فقط ليس في ICE أو IC.
+B: Und wenn ich wegen der Verspätung zu spät zur Arbeit komme? || وإذا تأخرت عن العمل بسبب التأخير؟
+A: Sie können in der App eine Bestätigung über die Verspätung herunterladen. | Die können Sie Ihrem Arbeitgeber zeigen. || تستطيع أن تنزّل من التطبيق تأكيداً على التأخير. | وتستطيع أن تريه لصاحب العمل.
+B: Ah, das wusste ich nicht. | Vielen Dank! || آه، لم أكن أعرف ذلك. | شكراً جزيلاً!
+p: Die Fahrkarten bitte! = التذاكر من فضلكم!
+p: Mein Akku ist fast leer = البطارية تكاد تفرغ
+p: Kein Stress = لا توتر
+p: Schaffe ich meinen Anschluss? = هل ألحق قطاري التالي؟
+p: Gilt mein Ticket auch …? = هل تذكرتي صالحة أيضاً …؟
+p: Gute Fahrt! = رحلة سعيدة!
+v: die Kontrolle, -n = التفتيش
+v: der Akku = البطارية
+v: der Lichtbildausweis = هوية عليها صورة
+v: die Verspätung, -en = التأخير
+v: der Anschluss = القطار التالي (الوصلة)
+v: der Nahverkehr = النقل المحلي
+v: die Bestätigung = التأكيد
+tip: تذكرة ألمانيا شخصية، فقد يطلب المفتش هوية بصورة. اشحن هاتفك أو خذ لقطة شاشة احتياطية إن سمح التطبيق. بدون تذكرة صالحة تدفع غرامة (erhöhtes Beförderungsentgelt).
+q: Wo ist das Ticket von Herrn Ziad? || أين تذكرته؟ || Auf Papier ;; *In der App ;; Er hat keins || «in der App».
+q: Was möchte die Kontrolleurin noch sehen? || ماذا تريد المفتشة أيضاً؟ || Den Führerschein ;; *Einen Lichtbildausweis ;; Den Arbeitsvertrag || هوية بصورة.
+q: Wie viel Verspätung hat der Zug? || كم التأخير؟ || 10 Minuten ;; *20 Minuten ;; 1 Stunde || «zwanzig Minuten Verspätung».
+q: Wo gilt das Deutschlandticket nicht? || أين لا تصلح تذكرة ألمانيا؟ || In der S-Bahn ;; *Im ICE und IC ;; Im Bus || هذا ما قالته.
+t: Ergänzen Sie: „Der Zug hat zwanzig Minuten …“ || أكمل || verspätung || Verspätung || = تأخير.
+
+=== top20 | 1 | verkehr | Mit dem Taxi zum Flughafen | بالتاكسي إلى المطار
+@ الساعة الرابعة صباحاً. السيدة سلوى تأخذ تاكسي إلى مطار دوسلدورف مع حقيبتين.
+A = Herr Yilmaz | سائق تاكسي | m
+B = Frau Salwa | راكبة | f
+A: Guten Morgen! | Wohin soll es gehen? || صباح الخير! | إلى أين؟
+B: Guten Morgen. | Zum Flughafen Düsseldorf, Terminal B, bitte. || صباح الخير. | إلى مطار دوسلدورف، الصالة B من فضلك.
+A: Gern. | Ich lege die Koffer in den Kofferraum. || بكل سرور. | سأضع الحقائب في صندوق السيارة.
+B: Danke. | Wie lange brauchen wir ungefähr? || شكراً. | كم نحتاج من الوقت تقريباً؟
+A: Um diese Zeit ist wenig Verkehr. | Ich denke, vierzig Minuten. || في هذا الوقت حركة السير قليلة. | أظن أربعين دقيقة.
+B: Und was kostet die Fahrt ungefähr? || وكم تكلّف الرحلة تقريباً؟
+A: Etwa fünfundachtzig Euro, je nach Strecke. | Der Preis steht auf dem Taxameter. || حوالي خمسة وثمانين يورو، حسب الطريق. | السعر يظهر على العدّاد.
+B: Kann ich mit Karte bezahlen? || هل أستطيع الدفع بالبطاقة؟
+A: Ja, mit Karte oder bar, wie Sie möchten. || نعم، بالبطاقة أو نقداً، كما تحبين.
+B: Könnten Sie die Heizung etwas wärmer machen? | Mir ist ein bisschen kalt. || هل يمكنك أن ترفع التدفئة قليلاً؟ | أشعر ببعض البرد.
+A: Natürlich. | Fliegen Sie in den Urlaub? || طبعاً. | هل تسافرين في عطلة؟
+B: Nein, ich besuche meine Eltern in Amman. | Ich habe sie drei Jahre nicht gesehen. || لا، أزور أهلي في عمّان. | لم أرهم منذ ثلاث سنوات.
+A: Oh, dann freuen sie sich bestimmt sehr. || أوه، إذن سيفرحون كثيراً بالتأكيد.
+B: Ja, und ich freue mich auch sehr. | Meine Mutter kocht schon seit Tagen. || نعم، وأنا أيضاً فرحانة جداً. | أمي تطبخ منذ أيام.
+A: So, wir sind da, Terminal B. | Das macht zweiundachtzig Euro sechzig. || ها قد وصلنا، الصالة B. | المجموع اثنان وثمانون يورو وستون.
+B: Hier ist meine Karte. | Machen Sie bitte neunzig, und ich brauche eine Quittung. || هذه بطاقتي. | اجعلها تسعين من فضلك، وأحتاج وصلاً.
+A: Vielen Dank! | Hier ist Ihre Quittung. | Guten Flug und schöne Zeit mit Ihrer Familie! || شكراً جزيلاً! | هذا وصلك. | رحلة موفقة ووقتاً جميلاً مع عائلتك!
+p: Wohin soll es gehen? = إلى أين؟
+p: Wie lange brauchen wir? = كم نحتاج من الوقت؟
+p: je nach Strecke = حسب الطريق
+p: Mir ist kalt = أشعر بالبرد
+p: Wir sind da = وصلنا
+p: Ich brauche eine Quittung = أحتاج وصلاً
+p: Guten Flug! = رحلة موفقة!
+v: der Flughafen = المطار
+v: der Kofferraum = صندوق السيارة
+v: der Verkehr = حركة السير
+v: das Taxameter = عدّاد التاكسي
+v: die Heizung = التدفئة
+v: der Koffer, - = الحقيبة
+tip: سعر التاكسي في ألمانيا محدد بتعرفة رسمية ويظهر على العدّاد. يمكنك أن تطلب تقديراً قبل الرحلة. البقشيش يُقال شفهياً كما في المطعم: «Machen Sie neunzig».
+q: Wohin fährt Frau Salwa? || إلى أين تذهب؟ || Zum Hauptbahnhof ;; *Zum Flughafen, Terminal B ;; Zum Hotel || هذا ما قالته.
+q: Wie lange dauert die Fahrt ungefähr? || كم تستغرق الرحلة؟ || 20 Minuten ;; *40 Minuten ;; 1 Stunde || «vierzig Minuten».
+q: Wen besucht sie? || من تزور؟ || Ihre Schwester ;; *Ihre Eltern ;; Ihre Freundin || في عمّان.
+q: Wie viel bezahlt sie insgesamt? || كم تدفع في المجموع؟ || 82,60 € ;; *90 € ;; 85 € || «Machen Sie bitte neunzig».
+t: Ergänzen Sie: „Wohin soll es …?“ || أكمل سؤال السائق || gehen || Wohin soll es gehen? || = إلى أين؟

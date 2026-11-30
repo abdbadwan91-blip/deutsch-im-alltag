@@ -1,0 +1,198 @@
+=== top46 | 1 | arbeit | In der Kantine: Die neue Kollegin | في مطعم العمل: الزميلة الجديدة
+@ السيدة سلمى بدأت هذا الأسبوع العمل في مستودع. في استراحة الغداء يجلس بجانبها زميل ويتعرف عليها.
+A = Markus | زميل | m
+B = Frau Salma | زميلة جديدة | f
+A: Hallo, ist hier noch frei? || أهلاً، هل هذا المكان شاغر؟
+B: Ja, klar, setz dich. || نعم طبعاً، اجلس.
+A: Du bist neu hier, oder? | Ich bin Markus, ich arbeite im Wareneingang. || أنتِ جديدة هنا، صحيح؟ | أنا ماركوس، أعمل في استلام البضائع.
+B: Ja, ich habe am Montag angefangen. | Ich heiße Salma und bin in der Kommissionierung. || نعم، بدأت يوم الإثنين. | اسمي سلمى وأعمل في تجهيز الطلبيات.
+A: Und, wie gefällt es dir bis jetzt? || وكيف يعجبك العمل حتى الآن؟
+B: Gut, die Kollegen sind nett. | Nur der Scanner ist noch ein bisschen kompliziert für mich. || جيد، الزملاء لطفاء. | فقط جهاز المسح ما زال معقداً قليلاً بالنسبة لي.
+A: Das geht allen am Anfang so. | Nach einer Woche machst du das im Schlaf. | Wenn du Fragen hast, frag ruhig. || هكذا الجميع في البداية. | بعد أسبوع ستفعلينه وأنتِ نائمة. | إن كان عندك أسئلة اسألي بلا تردد.
+B: Danke, das ist nett. | Wie lange arbeitest du schon hier? || شكراً، هذا لطيف. | منذ متى تعمل هنا؟
+A: Seit sechs Jahren. | Vorher war ich Busfahrer, aber die Schichten waren zu anstrengend. || منذ ست سنوات. | قبل ذلك كنت سائق باص، لكن المناوبات كانت متعبة جداً.
+B: Ich verstehe. | Das Essen hier ist übrigens gar nicht schlecht. || أفهم. | بالمناسبة الأكل هنا ليس سيئاً أبداً.
+A: Ja, mittwochs gibt es immer Currywurst, das ist der Lieblingstag von allen. | Aber es gibt auch jeden Tag ein vegetarisches Gericht. || نعم، كل أربعاء يوجد كاري فورست، وهو اليوم المفضّل للجميع. | لكن يوجد أيضاً كل يوم طبق نباتي.
+B: Gut zu wissen. | Wie bezahlt man hier eigentlich? || جيد أن أعرف. | بالمناسبة كيف يدفع المرء هنا؟
+A: Mit dem Mitarbeiterausweis. | Den lädst du am Automaten neben der Tür mit Geld auf. || ببطاقة الموظف. | تشحنينها بالمال في الآلة بجانب الباب.
+B: Ah, deshalb hat die Kassiererin vorhin so komisch geguckt! || آه، لهذا نظرت إليّ الكاشيرة بغرابة قبل قليل!
+A: Ha, keine Sorge, das passiert jedem Neuen. | Komm, ich zeige dir nach dem Essen den Automaten. || ها، لا تقلقي، يحدث هذا لكل شخص جديد. | تعالي، سأريك الآلة بعد الأكل.
+p: Ist hier noch frei? = هل المكان شاغر؟
+p: Wie gefällt es dir bis jetzt? = كيف يعجبك حتى الآن؟
+p: Das geht allen am Anfang so = هكذا الجميع في البداية
+p: im Schlaf = وأنت نائم (بسهولة جداً)
+p: Frag ruhig = اسأل بلا تردد
+p: Gut zu wissen = جيد أن أعرف
+p: Keine Sorge = لا تقلق
+v: die Kantine = مطعم العمل
+v: der Wareneingang = قسم استلام البضائع
+v: die Kommissionierung = تجهيز الطلبيات
+v: der Scanner = جهاز المسح
+v: anstrengend = متعب
+v: der Mitarbeiterausweis = بطاقة الموظف
+v: aufladen = يشحن (رصيداً)
+tip: استراحة الغداء فرصة ذهبية للحديث القصير مع الزملاء. في كثير من أماكن العمل يتكلم الزملاء بـ «du». إن لم تكن متأكداً ابدأ بـ «Sie» أو اسأل: «Sagt man hier du?».
+q: Wo arbeitet Markus? || أين يعمل ماركوس؟ || In der Kommissionierung ;; *Im Wareneingang ;; In der Kantine || هذا ما قاله.
+q: Was ist für Salma noch kompliziert? || ما المعقد بالنسبة لسلمى؟ || Die Kollegen ;; *Der Scanner ;; Die Kantine || هذا ما قالته.
+q: Was war Markus früher? || ماذا كان ماركوس سابقاً؟ || Koch ;; *Busfahrer ;; Lehrer || هذا ما قاله.
+q: Wie bezahlt man in der Kantine? || كيف يدفع المرء في المطعم؟ || Bar ;; *Mit dem Mitarbeiterausweis ;; Mit dem Handy || هذا ما قاله.
+t: Ergänzen Sie: „Ist hier noch …?“ || أكمل || frei || Ist hier noch frei? || = شاغر.
+
+=== top47 | 2 | arbeit | Schicht tauschen und Urlaub beantragen | تبديل المناوبة وطلب الإجازة
+@ السيد يحيى يعمل في دار رعاية. يريد إجازة في عيد الفطر، ويحتاج أن يبدّل مناوبة مع زميلة، ثم يتكلّم مع مديرة القسم.
+A = Herr Yahya | مساعد تمريض | m
+B = Anna | زميلة | f
+C = Frau Krämer | مديرة القسم | f
+A: Anna, hast du kurz Zeit? | Ich habe eine Bitte. || آنا، هل عندك وقت قصير؟ | عندي طلب.
+B: Klar, was gibt's? || طبعاً، ماذا هناك؟
+A: Nächsten Monat ist das Zuckerfest, und ich habe am Montag Frühdienst. | Könntest du mit mir tauschen? | Ich übernehme dafür deinen Spätdienst am Freitag. || الشهر القادم عيد الفطر، وعندي يوم الإثنين مناوبة صباحية. | هل تبدّلين معي؟ | وبالمقابل آخذ مناوبتك المسائية يوم الجمعة.
+B: Freitagabend? | Das wäre perfekt, da hat meine Tochter einen Auftritt in der Schule. | Abgemacht! || مساء الجمعة؟ | هذا مثالي، ابنتي عندها عرض في المدرسة. | اتفقنا!
+A: Super, danke! | Ich sage Frau Krämer Bescheid. || ممتاز، شكراً! | سأخبر السيدة كريمر.
+A: Frau Krämer, haben Sie einen Moment? || سيدة كريمر، هل عندك لحظة؟
+C: Ja, kommen Sie rein, Herr Yahya. || نعم، تفضل يا سيد يحيى.
+A: Anna und ich möchten zwei Schichten tauschen: | Ich arbeite ihren Spätdienst am Freitag, sie meinen Frühdienst am Montag. | Ist das in Ordnung? || أنا وآنا نريد تبديل مناوبتين: | أنا أعمل مناوبتها المسائية يوم الجمعة، وهي مناوبتي الصباحية يوم الإثنين. | هل هذا مقبول؟
+C: Wenn Sie beide einverstanden sind, ja. | Tragen Sie es bitte selbst in den Dienstplan ein. || إن كنتما موافقين، نعم. | سجّلا ذلك بنفسيكما في جدول المناوبات.
+A: Mache ich. | Und ich möchte noch Urlaub beantragen, und zwar für die zwei Wochen im August. || سأفعل. | وأريد أيضاً طلب إجازة، وتحديداً لأسبوعين في آب.
+C: August ist schwierig, da sind schon drei Kollegen im Urlaub. | Geht auch September? || آب صعب، ثلاثة زملاء في إجازة حينها. | هل أيلول ممكن؟
+A: Hm, ich wollte mit meiner Familie die Großeltern besuchen, wenn die Kinder Ferien haben. | Wäre wenigstens eine Woche im August möglich? || هممم، أردت أن أزور الجدّين مع عائلتي عندما يكون الأطفال في عطلة. | هل أسبوع واحد على الأقل في آب ممكن؟
+C: Die letzte Augustwoche könnte gehen. | Dann noch eine Woche Anfang September, da sind in NRW noch Ferien. || الأسبوع الأخير من آب قد يمشي. | ثم أسبوع في بداية أيلول، فالعطلة في NRW ما زالت مستمرة حينها.
+A: Das ist ein guter Kompromiss. | Ich stelle den Antrag heute noch im System. || هذا حل وسط جيد. | سأقدّم الطلب اليوم في النظام.
+C: Gut, ich genehmige ihn dann bis Ende der Woche. || جيد، سأوافق عليه حتى نهاية الأسبوع.
+p: Hast du kurz Zeit? = هل عندك وقت قصير؟
+p: Ich habe eine Bitte = عندي طلب
+p: Könntest du mit mir tauschen? = هل تبدّل معي؟
+p: Ich übernehme dafür … = بالمقابل آخذ …
+p: Wenn Sie beide einverstanden sind = إن كنتما موافقين
+p: Urlaub beantragen = يطلب إجازة
+p: Das ist ein guter Kompromiss = هذا حل وسط جيد
+v: die Schicht / der Dienst = المناوبة
+v: der Frühdienst / Spätdienst = المناوبة الصباحية / المسائية
+v: das Zuckerfest = عيد الفطر
+v: der Dienstplan = جدول المناوبات
+v: der Auftritt = العرض (على المسرح)
+v: genehmigen = يوافق
+v: der Antrag = الطلب
+tip: اطلب الإجازة مبكراً، خصوصاً في عطلة المدارس والأعياد. إن احتجت يوماً حراً في عيد يمكنك اقتراح تبديل المناوبة مع زميل أولاً، ثم إخبار المسؤول. كن مرناً واقترح حلولاً.
+q: Warum möchte Yahya am Montag frei haben? || لماذا يريد يحيى الإثنين؟ || Arzttermin ;; *Zuckerfest ;; Umzug || عيد الفطر.
+q: Warum ist Anna mit dem Tausch zufrieden? || لماذا آنا راضية؟ || Sie arbeitet gern früh ;; *Ihre Tochter hat am Freitag einen Auftritt ;; Sie braucht Geld || هذا ما قالته.
+q: Warum ist der August schwierig? || لماذا آب صعب؟ || Viel Arbeit ;; *Drei Kollegen sind schon im Urlaub ;; Die Chefin ist weg || هذا ما قالته.
+q: Welchen Urlaub bekommt Yahya? || أيّ إجازة يحصل عليها؟ || Zwei Wochen im August ;; *Letzte Augustwoche und eine Woche Anfang September ;; Nur September || الحل الوسط.
+t: Ergänzen Sie: „Ich möchte Urlaub …“ || أكمل || beantragen || Ich möchte Urlaub beantragen. || = يطلب.
+
+=== top48 | 3 | arbeit | Einen Fehler zugeben | الاعتراف بخطأ
+@ السيد هادي يعمل في مكتب شركة نقل. أرسل بالخطأ طلبية إلى العنوان الخطأ. يذهب إلى مديره بنفسه قبل أن يشتكي الزبون.
+A = Herr Hadi | موظف مكتب | m
+B = Herr Schäfer | مدير الفريق | m
+A: Herr Schäfer, haben Sie zwei Minuten? | Ich muss Ihnen leider etwas sagen. || سيد شيفر، هل عندك دقيقتان؟ | للأسف يجب أن أخبرك بشيء.
+B: Ja, natürlich. | Was ist los? || نعم طبعاً. | ماذا هناك؟
+A: Ich habe gestern bei der Lieferung für die Firma Becker die falsche Adresse eingegeben. | Die Ware ist jetzt in Dinslaken statt in Wesel. || أدخلت أمس العنوان الخطأ في توصيلة شركة بيكر. | البضاعة الآن في دينسلاكن بدل فيزل.
+B: Oh. | Weiß der Kunde das schon? || أوه. | هل يعرف الزبون ذلك؟
+A: Noch nicht. | Ich wollte zuerst mit Ihnen sprechen. | Aber ich habe schon eine Lösung vorbereitet. || ليس بعد. | أردت أن أكلّمك أولاً. | لكنني حضّرت حلاً.
+B: Ich höre. || أسمعك.
+A: Unser Fahrer Herr Krause ist heute Nachmittag sowieso in Dinslaken. | Er kann die Ware abholen und um sechzehn Uhr nach Wesel bringen. | Ich habe ihn schon gefragt, er macht das. || سائقنا السيد كراوزه في دينسلاكن بعد الظهر على أي حال. | يستطيع أخذ البضاعة وإيصالها إلى فيزل الساعة الرابعة. | سألته مسبقاً، وهو موافق.
+B: Gut mitgedacht. | Und wie ist das passiert? || تفكير جيد. | وكيف حدث ذلك؟
+A: Im System waren zwei Adressen für den Kunden gespeichert, und ich habe die alte genommen. | Ich hätte das besser kontrollieren müssen, das tut mir leid. || كان في النظام عنوانان محفوظان للزبون، وأخذت القديم. | كان عليّ أن أتحقق بشكل أفضل، أنا آسف.
+B: Fehler passieren. | Wichtig ist, dass Sie es sofort gesagt haben. | Rufen Sie bitte jetzt den Kunden an und erklären Sie es ihm ehrlich. || الأخطاء تحدث. | المهم أنك قلت ذلك فوراً. | من فضلك اتصل الآن بالزبون واشرح له بصدق.
+A: Mache ich. | Und ich lösche die alte Adresse im System, damit das nicht noch einmal passiert. || سأفعل. | وسأحذف العنوان القديم من النظام كي لا يتكرّر ذلك.
+B: Sehr gut. | Schreiben Sie das bitte auch kurz in unseren Team-Chat, vielleicht haben andere Kunden das gleiche Problem. || جيد جداً. | اكتب ذلك أيضاً باختصار في دردشة الفريق، ربما لدى زبائن آخرين المشكلة نفسها.
+A: Gute Idee. | Danke, dass Sie so ruhig reagieren. || فكرة جيدة. | شكراً لأنك تتصرف بهدوء.
+B: Ehrlichkeit ist mir lieber als Ausreden. | Gute Arbeit bei der Lösung! || الصدق أحب إليّ من الأعذار. | عمل جيد في إيجاد الحل!
+p: Haben Sie zwei Minuten? = هل عندك دقيقتان؟
+p: Ich muss Ihnen leider etwas sagen = للأسف يجب أن أخبرك بشيء
+p: Ich habe schon eine Lösung vorbereitet = حضّرت حلاً
+p: Ich hätte das besser kontrollieren müssen = كان عليّ أن أتحقق بشكل أفضل
+p: Fehler passieren = الأخطاء تحدث
+p: damit das nicht noch einmal passiert = كي لا يتكرّر
+p: Gut mitgedacht! = تفكير جيد!
+v: zugeben = يعترف
+v: die Lieferung, -en = التوصيلة
+v: eingeben = يُدخل (بيانات)
+v: speichern = يحفظ
+v: löschen = يحذف
+v: die Ehrlichkeit = الصدق
+v: die Ausrede, -n = العذر
+tip: في ألمانيا يُقدَّر كثيراً من يعترف بخطئه بسرعة. البنية الجيدة: ماذا حدث (باختصار) ← ما الحل ← كيف تمنع تكراره. لا تقدّم أعذاراً طويلة.
+q: Was war der Fehler? || ما الخطأ؟ || Falsche Ware ;; *Falsche Adresse ;; Zu spät geliefert || هذا ما قاله.
+q: Wo ist die Ware jetzt? || أين البضاعة الآن؟ || In Wesel ;; *In Dinslaken ;; Beim Kunden || «in Dinslaken statt in Wesel».
+q: Wer bringt die Ware nach Wesel? || من يوصلها إلى فيزل؟ || Herr Hadi ;; *Der Fahrer Herr Krause ;; Der Kunde || هذا ما رتّبه.
+q: Was ist dem Chef wichtig? || ما المهم للمدير؟ || Dass niemand es weiß ;; *Dass Hadi es sofort gesagt hat ;; Dass Hadi bezahlt || هذا ما قاله.
+t: Ergänzen Sie: „… passieren.“ (= Niemand ist perfekt) || أكمل || fehler || Fehler passieren. || = الأخطاء تحدث.
+
+=== top49 | 2 | arbeit | Eine Frage zur Gehaltsabrechnung | سؤال عن كشف الراتب
+@ السيدة رزان تعمل في مطبخ فندق. في كشف راتبها ساعات أقل مما عملت. تسأل في قسم الموظفين.
+A = Frau Razan | موظفة مطبخ | f
+B = Herr Otto | موظف في قسم الموظفين | m
+A: Guten Tag, Herr Otto. | Ich habe eine Frage zu meiner Gehaltsabrechnung für Oktober. || نهارك سعيد، سيد أوتو. | عندي سؤال عن كشف راتبي لشهر تشرين الأول.
+B: Gern, worum geht es? || بكل سرور، بخصوص ماذا؟
+A: Hier stehen hundertvierzig Stunden. | Aber ich habe laut meinem Stundenzettel hundertachtundfünfzig Stunden gearbeitet. || هنا مكتوب مئة وأربعون ساعة. | لكنني حسب ورقة ساعاتي عملت مئة وثمانياً وخمسين ساعة.
+B: Haben Sie den Stundenzettel dabei? || هل معك ورقة الساعات؟
+A: Ja, hier, mit Unterschrift von meiner Chefin. | Die Überstunden waren beim Hochzeitsfest am Wochenende. || نعم، تفضل، مع توقيع مديرتي. | الساعات الإضافية كانت في حفلة الزفاف في عطلة نهاية الأسبوع.
+B: Einen Moment, ich schaue im System nach. | Ah, ich sehe: Die Stunden vom letzten Wochenende sind noch nicht eingetragen worden. | Das war unser Fehler. || لحظة، سأنظر في النظام. | آه، أرى: ساعات عطلة نهاية الأسبوع الأخيرة لم تُسجّل بعد. | كان هذا خطأنا.
+A: Bekomme ich das Geld noch? || هل سأحصل على المال؟
+B: Ja, natürlich. | Die achtzehn Stunden werden mit der November-Abrechnung nachgezahlt, mit Sonntagszuschlag. || نعم طبعاً. | الثماني عشرة ساعة ستُدفع مع كشف تشرين الثاني، مع علاوة يوم الأحد.
+A: Gut, danke. | Darf ich noch etwas fragen? | Ich verstehe nicht alles auf der Abrechnung. | Was ist der Unterschied zwischen Brutto und Netto? || جيد، شكراً. | هل أستطيع أن أسأل شيئاً آخر؟ | لا أفهم كل شيء في الكشف. | ما الفرق بين الإجمالي والصافي؟
+B: Brutto ist Ihr Lohn vor den Abzügen. | Davon gehen Lohnsteuer und Sozialversicherung ab: | Rente, Krankenkasse, Pflegeversicherung und Arbeitslosenversicherung. | Was übrig bleibt, ist Netto, das kommt auf Ihr Konto. || الإجمالي هو أجرك قبل الاقتطاعات. | منه تُقتطع ضريبة الأجر والتأمينات الاجتماعية: | التقاعد، التأمين الصحي، تأمين الرعاية، وتأمين البطالة. | وما يبقى هو الصافي، وهو ما يصل إلى حسابك.
+A: Und was bedeutet „Steuerklasse eins“? || وماذا تعني «الفئة الضريبية الأولى»؟
+B: Das ist die Steuerklasse für Ledige ohne Kinder. | Wenn sich bei Ihnen etwas ändert, zum Beispiel Heirat, sagen Sie es dem Finanzamt. || هي الفئة الضريبية للعزّاب بدون أطفال. | إن تغيّر شيء عندك، مثلاً الزواج، أخبري مكتب الضرائب.
+A: Verstanden. | Vielen Dank für die Erklärung! || فهمت. | شكراً جزيلاً على الشرح!
+B: Gern. | Und heben Sie Ihre Abrechnungen gut auf, die brauchen Sie später, zum Beispiel für die Rente. || عفواً. | واحتفظي بكشوفك جيداً، ستحتاجينها لاحقاً، مثلاً للتقاعد.
+p: Ich habe eine Frage zu … = عندي سؤال عن …
+p: laut meinem Stundenzettel = حسب ورقة ساعاتي
+p: Das war unser Fehler = كان هذا خطأنا
+p: wird nachgezahlt = سيُدفع لاحقاً
+p: Darf ich noch etwas fragen? = هل أسأل شيئاً آخر؟
+p: Was ist der Unterschied zwischen … und …? = ما الفرق بين … و…؟
+v: die Gehaltsabrechnung / Lohnabrechnung = كشف الراتب
+v: der Stundenzettel = ورقة الساعات
+v: die Überstunde, -n = الساعة الإضافية
+v: der Zuschlag = العلاوة
+v: brutto / netto = إجمالي / صافي
+v: der Abzug, Abzüge = الاقتطاع
+v: die Steuerklasse = الفئة الضريبية
+v: ledig = أعزب
+tip: افحص كشف راتبك كل شهر: الساعات، العلاوات، الفئة الضريبية. سجّل ساعاتك بنفسك أيضاً. إن وجدت خطأ اسأل بهدوء ومعك الإثبات. احتفظ بكشوف الراتب لسنوات.
+q: Wie viele Stunden stehen auf der Abrechnung? || كم ساعة في الكشف؟ || 158 ;; *140 ;; 18 || «hundertvierzig Stunden».
+q: Wann hat Razan die Überstunden gemacht? || متى عملت الساعات الإضافية؟ || Unter der Woche ;; *Bei einem Hochzeitsfest am Wochenende ;; In der Nacht || هذا ما قالته.
+q: Wann bekommt sie das Geld? || متى تحصل على المال؟ || Sofort ;; *Mit der November-Abrechnung ;; Gar nicht || هذا ما قاله.
+q: Was ist „netto“? || ما هو «الصافي»؟ || Der Lohn vor den Abzügen ;; *Was nach den Abzügen übrig bleibt ;; Die Steuer || هذا ما شرحه.
+t: Wie heißen Stunden, die man mehr arbeitet? (ein Wort, Plural) || ما اسم الساعات الإضافية؟ || überstunden ;; die überstunden ;; ueberstunden || die Überstunden || = الساعات الإضافية.
+
+=== top50 | 3 | arbeit | In der Teambesprechung: Meinung sagen | في اجتماع الفريق: إبداء الرأي
+@ اجتماع الفريق في روضة أطفال. المديرة تقترح تغيير وقت الاجتماع الأسبوعي. السيدة لبنى، مربّية، تعبّر عن رأيها بأدب.
+A = Frau Jung | مديرة الروضة | f
+B = Frau Lubna | مربّية | f
+C = Herr Weiß | مربٍّ | m
+A: Als nächsten Punkt möchte ich über unsere Teamsitzung sprechen. | Ich schlage vor, dass wir sie auf siebzehn Uhr verschieben, nach dem Abholen. || كبند تالٍ أريد أن أتكلّم عن اجتماع الفريق. | أقترح أن ننقله إلى الساعة الخامسة، بعد استلام الأطفال.
+C: Für mich ist das in Ordnung. | Dann sind wir nicht mehr gestört. || بالنسبة لي هذا مقبول. | عندها لن نُقاطَع بعد الآن.
+B: Darf ich dazu etwas sagen? || هل أستطيع أن أقول شيئاً في ذلك؟
+A: Natürlich, Frau Lubna. || طبعاً سيدة لبنى.
+B: Ich verstehe den Vorschlag, die Ruhe nach dem Abholen ist ein Vorteil. | Aber für mich ist siebzehn Uhr schwierig. | Meine eigenen Kinder sind bis siebzehn Uhr in der Kita, und ich muss sie abholen. || أفهم الاقتراح، فالهدوء بعد استلام الأطفال ميزة. | لكن الساعة الخامسة صعبة بالنسبة لي. | أطفالي أنا في الحضانة حتى الخامسة ويجب أن أستلمهم.
+C: Das Problem hat Kollegin Meyer sicher auch. || الزميلة ماير عندها المشكلة نفسها بالتأكيد.
+A: Das ist ein wichtiger Punkt. | Haben Sie einen anderen Vorschlag? || هذه نقطة مهمة. | هل لديك اقتراح آخر؟
+B: Wie wäre es mit der Mittagsruhe, von dreizehn bis vierzehn Uhr? | Dann schlafen die Kleinen, und zwei Kolleginnen könnten die Aufsicht übernehmen. | Wir könnten die Kolleginnen jede Woche wechseln. || ما رأيكم بوقت القيلولة، من الواحدة حتى الثانية؟ | عندها ينام الصغار، وزميلتان تستطيعان تولّي المراقبة. | ونستطيع تبديل الزميلتين كل أسبوع.
+C: Hm, dann fehlen aber immer zwei Leute in der Sitzung. || هممم، لكن عندها يغيب دائماً شخصان عن الاجتماع.
+B: Das stimmt. | Wir könnten das Protokoll an alle schicken, dann sind trotzdem alle informiert. || هذا صحيح. | نستطيع إرسال المحضر للجميع، فيبقى الجميع على علم.
+A: Ich finde beide Ideen gut. | Lassen Sie uns die Mittagsruhe für zwei Monate ausprobieren und dann noch einmal sprechen. | Sind alle einverstanden? || أجد الفكرتين جيدتين. | لنجرّب وقت القيلولة لمدة شهرين ثم نتكلّم مرة أخرى. | هل الجميع موافقون؟
+C: Einverstanden. || موافق.
+B: Ja, danke, dass Sie das berücksichtigen. | Ich schreibe gern das erste Protokoll. || نعم، شكراً لأنك أخذت ذلك بعين الاعتبار. | سأكتب المحضر الأول بكل سرور.
+p: Ich schlage vor, dass … = أقترح أن …
+p: Darf ich dazu etwas sagen? = هل أقول شيئاً في ذلك؟
+p: Ich verstehe den Vorschlag, aber … = أفهم الاقتراح، لكن …
+p: Das ist ein wichtiger Punkt = هذه نقطة مهمة
+p: Wie wäre es mit …? = ما رأيكم بـ …؟
+p: Lassen Sie uns … ausprobieren = لنجرّب …
+p: Danke, dass Sie das berücksichtigen = شكراً لأخذ ذلك بعين الاعتبار
+v: die Teamsitzung / Besprechung = اجتماع الفريق
+v: verschieben = ينقل (موعداً)
+v: der Vorschlag, Vorschläge = الاقتراح
+v: der Vorteil, -e = الميزة
+v: die Mittagsruhe = وقت القيلولة
+v: die Aufsicht = المراقبة
+v: das Protokoll = المحضر
+v: einverstanden = موافق
+tip: لإبداء رأي مخالف بأدب: أظهر أولاً أنك فهمت الاقتراح («Ich verstehe …»)، ثم اذكر مشكلتك («aber …»)، ثم قدّم بديلاً («Wie wäre es mit …?»). هكذا تبدو متعاوناً لا معارضاً.
+q: Was schlägt Frau Jung vor? || ماذا تقترح المديرة؟ || Keine Sitzungen mehr ;; *Die Sitzung auf 17 Uhr verschieben ;; Online-Sitzungen || هذا ما قالته.
+q: Warum ist 17 Uhr für Frau Lubna schwierig? || لماذا الخامسة صعبة؟ || Sie hat einen zweiten Job ;; *Sie muss ihre Kinder aus der Kita abholen ;; Sie wohnt weit weg || هذا ما قالته.
+q: Was ist Lubnas Vorschlag? || ما اقتراح لبنى؟ || Am Morgen ;; *In der Mittagsruhe von 13 bis 14 Uhr ;; Am Samstag || هذا ما اقترحته.
+q: Was entscheidet die Leiterin? || ماذا تقرّر المديرة؟ || 17 Uhr ;; *Die Mittagsruhe zwei Monate ausprobieren ;; Nichts || هذا ما قالته.
+t: Ergänzen Sie: „Wie … es mit der Mittagsruhe?“ || أكمل || wäre ;; waere || Wie wäre es mit der Mittagsruhe? || = ما رأيكم بـ.

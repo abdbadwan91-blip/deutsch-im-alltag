@@ -1,0 +1,191 @@
+=== top21 | 1 | reise | Im Hotel einchecken | تسجيل الدخول في الفندق
+@ السيد وائل وزوجته يصلان مساءً إلى فندق في هامبورغ لعطلة نهاية أسبوع قصيرة.
+A = Frau Berger | موظفة الاستقبال | f
+B = Herr Wael | ضيف | m
+A: Guten Abend und herzlich willkommen! | Wie kann ich Ihnen helfen? || مساء الخير وأهلاً وسهلاً! | كيف أساعدك؟
+B: Guten Abend. | Wir haben ein Doppelzimmer für zwei Nächte reserviert, auf den Namen Wael Nasser. || مساء الخير. | حجزنا غرفة مزدوجة لليلتين باسم وائل ناصر.
+A: Einen Moment bitte. | Ja, hier habe ich Ihre Reservierung. | Darf ich bitte Ihren Ausweis sehen? || لحظة من فضلك. | نعم، هذا حجزك. | هل أستطيع رؤية بطاقتك الشخصية من فضلك؟
+B: Hier, bitte. | Ist das Frühstück inklusive? || تفضلي. | هل الفطور مشمول؟
+A: Ja, das Frühstück ist im Preis enthalten. | Es gibt Frühstück von halb sieben bis zehn Uhr im Erdgeschoss. || نعم، الفطور مشمول في السعر. | الفطور من السادسة والنصف حتى العاشرة في الطابق الأرضي.
+B: Gibt es WLAN im Zimmer? || هل يوجد واي فاي في الغرفة؟
+A: Ja, das Passwort steht auf Ihrer Schlüsselkarte. | Sie haben Zimmer 312 im dritten Stock. | Der Aufzug ist gleich links. || نعم، كلمة السر مكتوبة على بطاقة المفتاح. | غرفتكم 312 في الطابق الثالث. | المصعد على اليسار مباشرة.
+B: Danke. | Bis wann müssen wir am Sonntag auschecken? || شكراً. | حتى متى يجب أن نغادر يوم الأحد؟
+A: Bis elf Uhr. | Wenn Sie möchten, können Sie Ihr Gepäck danach noch hier lassen. || حتى الحادية عشرة. | إن أردتم تستطيعون ترك أمتعتكم هنا بعد ذلك.
+B: Sehr gut, unser Zug fährt erst am Nachmittag. | Können Sie uns ein Restaurant in der Nähe empfehlen? || ممتاز، قطارنا يغادر بعد الظهر. | هل تنصحيننا بمطعم قريب؟
+A: Gern. | Zwei Straßen weiter gibt es ein gutes libanesisches Restaurant, und am Hafen gibt es frischen Fisch. || بكل سرور. | بعد شارعين يوجد مطعم لبناني جيد، وعند الميناء يوجد سمك طازج.
+B: Libanesisch klingt gut! | Vielen Dank. || اللبناني يبدو جيداً! | شكراً جزيلاً.
+A: Gern geschehen. | Einen schönen Aufenthalt in Hamburg! || عفواً. | إقامة سعيدة في هامبورغ!
+p: Wir haben … reserviert = حجزنا …
+p: auf den Namen … = باسم …
+p: Ist das Frühstück inklusive? = هل الفطور مشمول؟
+p: im Preis enthalten = مشمول في السعر
+p: Bis wann müssen wir auschecken? = حتى متى يجب أن نغادر؟
+p: Können Sie … empfehlen? = هل تنصح بـ …؟
+p: Einen schönen Aufenthalt! = إقامة سعيدة!
+v: das Doppelzimmer = الغرفة المزدوجة
+v: die Reservierung = الحجز
+v: das Erdgeschoss = الطابق الأرضي
+v: die Schlüsselkarte = بطاقة المفتاح
+v: der Stock = الطابق
+v: der Aufzug = المصعد
+v: das Gepäck = الأمتعة
+tip: في الفنادق الألمانية يُطلب عادةً إظهار الهوية عند الوصول. اسأل عن وقت الفطور ووقت المغادرة (Check-out) وكلمة سر الواي فاي. معظم الفنادق تحفظ أمتعتك مجاناً بعد المغادرة.
+q: Wie viele Nächte bleibt Herr Wael? || كم ليلة يبقى؟ || Eine ;; *Zwei ;; Drei || «für zwei Nächte».
+q: Wo steht das WLAN-Passwort? || أين كلمة سر الواي فاي؟ || An der Tür ;; *Auf der Schlüsselkarte ;; Im Frühstücksraum || هذا ما قالته.
+q: Bis wann muss er auschecken? || حتى متى يجب أن يغادر؟ || 10 Uhr ;; *11 Uhr ;; 12 Uhr || «Bis elf Uhr».
+q: Welches Restaurant gefällt ihm? || أيّ مطعم أعجبه؟ || Das Fischrestaurant ;; *Das libanesische Restaurant ;; Das Hotelrestaurant || «Libanesisch klingt gut».
+t: Ergänzen Sie: „Ist das Frühstück …?“ (= im Preis) || أكمل || inklusive ;; inbegriffen || Ist das Frühstück inklusive? || = مشمول.
+
+=== top22 | 2 | reise | Problem im Hotelzimmer | مشكلة في غرفة الفندق
+@ بعد ساعة من الوصول تتصل السيدة أمل بالاستقبال: الغرفة باردة والدش لا يعطي ماءً ساخناً، والغرفة تطل على شارع صاخب.
+A = Frau Amal | ضيفة | f
+B = Herr Seidel | موظف الاستقبال | m
+A: Hallo, hier ist Amal Khoury aus Zimmer 214. | Leider gibt es ein paar Probleme mit dem Zimmer. || ألو، معك أمل خوري من الغرفة 214. | للأسف هناك بعض المشاكل في الغرفة.
+B: Oh, das tut mir leid. | Was ist denn passiert? || أوه، آسف لذلك. | ماذا حدث؟
+A: Die Heizung funktioniert nicht, es ist ziemlich kalt. | Und aus der Dusche kommt nur kaltes Wasser. || التدفئة لا تعمل، والجو بارد نوعاً ما. | ومن الدش يخرج ماء بارد فقط.
+B: Haben Sie das Ventil an der Heizung schon auf fünf gedreht? || هل أدرتِ صمام التدفئة إلى خمسة؟
+A: Ja, aber sie bleibt trotzdem kalt. | Außerdem ist das Zimmer zur Straße, und es ist sehr laut. || نعم، لكنها تبقى باردة مع ذلك. | بالإضافة إلى ذلك الغرفة على الشارع وهي صاخبة جداً.
+B: Ich schicke sofort unseren Haustechniker. | Oder möchten Sie lieber ein anderes Zimmer? || سأرسل فوراً فنيّ الفندق. | أم تفضّلين غرفة أخرى؟
+A: Lieber ein anderes Zimmer, wenn möglich zum Hof. | Ich muss morgen früh aufstehen und brauche Ruhe. || أفضّل غرفة أخرى، إن أمكن على الفناء. | يجب أن أستيقظ باكراً غداً وأحتاج الهدوء.
+B: Ich schaue nach. | Ja, Zimmer 305 ist frei, es liegt ruhig zum Innenhof. | Als Entschuldigung bekommen Sie morgen das Frühstück kostenlos. || سأتحقق. | نعم، الغرفة 305 شاغرة، وهي هادئة على الفناء الداخلي. | واعتذاراً تحصلين غداً على الفطور مجاناً.
+A: Das ist sehr freundlich, danke. | Soll ich die Schlüsselkarte an der Rezeption tauschen? || هذا لطيف جداً، شكراً. | هل أبدّل بطاقة المفتاح عند الاستقبال؟
+B: Ja, bitte kommen Sie mit Ihrem Gepäck nach unten. | Oder soll ich jemanden schicken, der Ihnen tragen hilft? || نعم، انزلي من فضلك مع أمتعتك. | أم أرسل أحداً يساعدك في الحمل؟
+A: Nicht nötig, ich habe nur einen kleinen Koffer. | Ich komme in fünf Minuten. || لا حاجة، معي حقيبة صغيرة فقط. | سآتي بعد خمس دقائق.
+B: Prima, bis gleich. | Und noch einmal Entschuldigung für die Unannehmlichkeiten. || ممتاز، إلى اللقاء بعد قليل. | وأعتذر مرة أخرى عن الإزعاج.
+p: Leider gibt es ein Problem mit … = للأسف هناك مشكلة في …
+p: Was ist denn passiert? = ماذا حدث؟
+p: … funktioniert nicht = … لا يعمل
+p: Ich brauche Ruhe = أحتاج الهدوء
+p: wenn möglich = إن أمكن
+p: Nicht nötig = لا حاجة
+p: Entschuldigung für die Unannehmlichkeiten = آسف على الإزعاج
+v: die Dusche = الدش
+v: das Ventil = الصمام
+v: der Haustechniker = فنّي المبنى
+v: der Innenhof / der Hof = الفناء الداخلي
+v: die Rezeption = الاستقبال
+v: laut / ruhig = صاخب / هادئ
+v: die Unannehmlichkeit, -en = الإزعاج
+tip: اشتكِ فوراً عند الاستقبال وليس عند المغادرة، فهكذا يستطيع الفندق إصلاح المشكلة أو تغيير الغرفة. اشرح المشكلة بجملتين وقل ما تريد: «Ich möchte lieber ein anderes Zimmer».
+q: Was funktioniert nicht? || ماذا لا يعمل؟ || Der Fernseher ;; *Die Heizung und das warme Wasser ;; Das WLAN || هذا ما قالته.
+q: Warum ist das Zimmer laut? || لماذا الغرفة صاخبة؟ || Wegen einer Party ;; *Es liegt zur Straße ;; Wegen Bauarbeiten || «zur Straße».
+q: Welches Zimmer bekommt sie? || أيّ غرفة تأخذ؟ || 214 ;; *305 ;; 312 || «Zimmer 305 ist frei».
+q: Was bekommt sie als Entschuldigung? || ماذا تأخذ اعتذاراً؟ || Eine Nacht gratis ;; *Das Frühstück kostenlos ;; Einen Gutschein || هذا ما قاله.
+t: Ergänzen Sie: „Die Heizung … nicht.“ || أكمل || funktioniert ;; geht || Die Heizung funktioniert nicht. || = لا تعمل.
+
+=== top23 | 2 | reise | Am Flughafen: Check-in und Gepäck | في المطار: تسجيل الوصول والأمتعة
+@ السيد معاذ في مطار دوسلدورف عند مكتب تسليم الحقائب. حقيبته أثقل من المسموح.
+A = Frau Wolff | موظفة شركة الطيران | f
+B = Herr Muath | مسافر | m
+A: Guten Morgen. | Ihren Reisepass und Ihre Bordkarte, bitte. || صباح الخير. | جواز سفرك وبطاقة الصعود من فضلك.
+B: Guten Morgen, hier bitte. | Ich habe schon online eingecheckt. || صباح الخير، تفضلي. | سجّلت الوصول أونلاين مسبقاً.
+A: Sehr gut. | Möchten Sie einen Koffer aufgeben? || جيد جداً. | هل تريد تسليم حقيبة؟
+B: Ja, diesen hier. || نعم، هذه.
+A: Bitte stellen Sie ihn auf das Band. | Oh, der Koffer wiegt sechsundzwanzig Kilo. | Erlaubt sind dreiundzwanzig. || ضعها على الحزام من فضلك. | أوه، الحقيبة تزن ستة وعشرين كيلو. | المسموح ثلاثة وعشرون.
+B: Was kostet das Übergepäck? || كم تكلفة الوزن الزائد؟
+A: Das wären fünfzig Euro. | Sie können aber auch etwas in Ihr Handgepäck umpacken. || ستكون خمسين يورو. | لكنك تستطيع أيضاً نقل بعض الأغراض إلى حقيبة اليد.
+B: Dann packe ich lieber um. | Wie schwer darf das Handgepäck sein? || إذن أفضّل أن أعيد الترتيب. | كم يجب أن يكون وزن حقيبة اليد على الأكثر؟
+A: Acht Kilo. | Aber bitte keine Flüssigkeiten über hundert Milliliter ins Handgepäck. || ثمانية كيلو. | لكن من فضلك لا سوائل أكثر من مئة مليلتر في حقيبة اليد.
+B: Verstanden, ich nehme nur Bücher und Schuhe raus. || فهمت، سأُخرج الكتب والأحذية فقط.
+A: So, jetzt sind es zweiundzwanzig Kilo, perfekt. | Hier ist Ihr Gepäckschein. || تفضل، الآن اثنان وعشرون كيلو، ممتاز. | هذا إيصال الأمتعة.
+B: Danke. | Von welchem Gate fliegt mein Flugzeug ab? || شكراً. | من أيّ بوابة تقلع طائرتي؟
+A: Von Gate B12. | Boarding ist um neun Uhr fünfzehn. | Bitte gehen Sie rechtzeitig durch die Sicherheitskontrolle. || من البوابة B12. | الصعود الساعة التاسعة والربع. | من فضلك مرّ في الوقت المناسب من التفتيش الأمني.
+B: Mache ich. | Vielen Dank für Ihre Hilfe! || سأفعل. | شكراً جزيلاً على مساعدتك!
+p: Möchten Sie einen Koffer aufgeben? = هل تريد تسليم حقيبة؟
+p: Erlaubt sind … = المسموح …
+p: Was kostet das Übergepäck? = كم تكلفة الوزن الزائد؟
+p: Ich packe lieber um = أفضّل أن أعيد الترتيب
+p: Von welchem Gate …? = من أيّ بوابة …؟
+p: rechtzeitig = في الوقت المناسب
+v: die Bordkarte = بطاقة الصعود
+v: aufgeben = يسلّم (حقيبة)
+v: das Band = الحزام الناقل
+v: das Übergepäck = الوزن الزائد
+v: das Handgepäck = حقيبة اليد
+v: die Flüssigkeit, -en = السائل
+v: die Sicherheitskontrolle = التفتيش الأمني
+tip: الوزن المسموح يختلف حسب شركة الطيران والتذكرة؛ تأكّد قبل السفر. وزن حقيبتك في البيت. السوائل في حقيبة اليد حتى 100 مل في كيس شفاف (القواعد قد تتغيّر حسب المطار).
+q: Wie schwer ist der Koffer zuerst? || كم وزن الحقيبة في البداية؟ || 23 kg ;; *26 kg ;; 22 kg || «sechsundzwanzig Kilo».
+q: Was macht Herr Muath? || ماذا يفعل معاذ؟ || Er zahlt 50 € ;; *Er packt um ;; Er lässt den Koffer da || «Dann packe ich lieber um».
+q: Was darf nicht ins Handgepäck? || ماذا لا يُسمح في حقيبة اليد؟ || Bücher ;; *Flüssigkeiten über 100 ml ;; Schuhe || هذا ما قالته.
+q: Wann ist Boarding? || متى الصعود؟ || 9:00 ;; *9:15 ;; 9:50 || «neun Uhr fünfzehn».
+t: Wie heißt das Gepäck, das man mit ins Flugzeug nimmt? (ein Wort) || ما اسم حقيبة اليد؟ || handgepäck ;; das handgepäck ;; handgepaeck || das Handgepäck || Hand + Gepäck.
+
+=== top24 | 2 | reise | Urlaub planen im Reisebüro | التخطيط لعطلة في مكتب السفر
+@ عائلة السيد خالد تريد قضاء عطلة صيفية بميزانية محدودة. يذهب إلى مكتب سفر ليستشير.
+A = Frau Engel | موظفة مكتب السفر | f
+B = Herr Khaled | أب لعائلة | m
+A: Guten Tag, nehmen Sie doch Platz. | Wohin soll die Reise gehen? || نهارك سعيد، تفضل اجلس. | إلى أين تريد السفر؟
+B: Danke. | Wir möchten im Sommer eine Woche Urlaub am Meer machen. | Wir sind zwei Erwachsene und drei Kinder. || شكراً. | نريد قضاء أسبوع عطلة على البحر في الصيف. | نحن شخصان بالغان وثلاثة أطفال.
+A: Schön! | Wie viel möchten Sie ungefähr ausgeben? || جميل! | كم تريد أن تصرف تقريباً؟
+B: Höchstens zweitausend Euro für alles. | Fliegen ist für uns zu teuer. || ألفي يورو على الأكثر لكل شيء. | الطيران غالٍ جداً بالنسبة لنا.
+A: Dann wäre die Nordsee oder die Ostsee eine gute Idee. | Mit dem Auto oder dem Zug ist man in ein paar Stunden da. || إذن بحر الشمال أو بحر البلطيق فكرة جيدة. | بالسيارة أو القطار تصل خلال بضع ساعات.
+B: Ist es dort im Sommer warm genug zum Baden? || هل الجو هناك دافئ بما يكفي للسباحة في الصيف؟
+A: Meistens schon, aber das Wetter kann wechseln. | Nehmen Sie auf jeden Fall auch Regenjacken mit. || غالباً نعم، لكن الطقس قد يتغيّر. | خذوا بالتأكيد سترات مطر أيضاً.
+B: Was empfehlen Sie: Hotel oder Ferienwohnung? || بماذا تنصحين: فندق أم شقة عطلة؟
+A: Mit drei Kindern ist eine Ferienwohnung meistens günstiger. | Dann können Sie auch selbst kochen. | Hier habe ich eine Wohnung auf der Insel Norderney, fünf Minuten zum Strand. || مع ثلاثة أطفال شقة العطلة أرخص غالباً. | وتستطيعون أيضاً الطبخ بأنفسكم. | عندي هنا شقة على جزيرة نوردرناي، خمس دقائق من الشاطئ.
+B: Was kostet sie für eine Woche? || كم سعرها للأسبوع؟
+A: Neunhundertachtzig Euro, plus Endreinigung und Kurtaxe. | Dazu kommen die Fähre und die Anreise. || تسعمئة وثمانون يورو، زائد التنظيف النهائي وضريبة المنتجع. | ويضاف إليها العبّارة والسفر إليها.
+B: Das passt in unser Budget. | Kann man kostenlos stornieren? || هذا يناسب ميزانيتنا. | هل يمكن الإلغاء مجاناً؟
+A: Bis vier Wochen vor der Anreise ja. | Danach kostet es fünfzig Prozent. | Ich empfehle Ihnen eine Reiserücktrittsversicherung. || حتى أربعة أسابيع قبل الوصول نعم. | بعد ذلك يكلّف خمسين بالمئة. | أنصحك بتأمين إلغاء السفر.
+B: Ich bespreche das heute Abend mit meiner Frau und rufe Sie morgen an. || سأناقش ذلك الليلة مع زوجتي وأتصل بك غداً.
+A: Sehr gern, ich reserviere die Wohnung bis morgen Mittag für Sie. || بكل سرور، سأحجز لك الشقة مبدئياً حتى ظهر الغد.
+p: Wohin soll die Reise gehen? = إلى أين تريد السفر؟
+p: Wie viel möchten Sie ausgeben? = كم تريد أن تصرف؟
+p: höchstens = على الأكثر
+p: auf jeden Fall = بالتأكيد
+p: Das passt in unser Budget = هذا يناسب ميزانيتنا
+p: Kann man kostenlos stornieren? = هل يمكن الإلغاء مجاناً؟
+p: Ich bespreche das mit … = سأناقش ذلك مع …
+v: das Reisebüro = مكتب السفر
+v: das Meer = البحر
+v: die Ferienwohnung = شقة العطلة
+v: der Strand = الشاطئ
+v: die Endreinigung = التنظيف النهائي
+v: die Kurtaxe = ضريبة المنتجع
+v: die Fähre = العبّارة
+v: stornieren = يلغي (حجزاً)
+tip: في شقق العطلة اقرأ «Nebenkosten»: التنظيف النهائي، ضريبة المنتجع، أغطية الأسرّة. وانتبه لشروط الإلغاء. إذا كنت تتلقى مساعدات من الجوب سنتر، أبلغ عن غيابك قبل السفر.
+q: Wie viele Personen fahren in den Urlaub? || كم شخصاً يسافر؟ || Vier ;; *Fünf ;; Drei || شخصان بالغان وثلاثة أطفال.
+q: Was ist das Budget? || ما الميزانية؟ || 980 € ;; *Höchstens 2000 € ;; 5000 € || هذا ما قاله.
+q: Was empfiehlt die Frau für Familien? || ماذا تنصح للعائلات؟ || Ein Hotel ;; *Eine Ferienwohnung ;; Einen Campingplatz || أرخص مع الأطفال.
+q: Bis wann kann man kostenlos stornieren? || حتى متى الإلغاء مجاني؟ || Bis einen Tag vorher ;; *Bis vier Wochen vor der Anreise ;; Gar nicht || هذا ما قالته.
+t: Ergänzen Sie: „Kann man kostenlos …?“ (= die Buchung absagen) || أكمل || stornieren || Kann man kostenlos stornieren? || = يلغي حجزاً.
+
+=== top25 | 2 | verkehr | In der Autowerkstatt | في ورشة السيارات
+@ السيد إبراهيم يسمع صوتاً غريباً عند الفرملة. يأخذ سيارته إلى ورشة في فيزل.
+A = Herr Brinkmann | ميكانيكي | m
+B = Herr Ibrahim | صاحب السيارة | m
+A: Moin! | Was kann ich für Sie tun? || أهلاً! | ماذا أستطيع أن أفعل لك؟
+B: Guten Tag. | Wenn ich bremse, quietscht es vorne rechts ganz laut. || نهارك سعيد. | عندما أفرمل يصدر صوت صرير عالٍ من الأمام على اليمين.
+A: Seit wann haben Sie das? || منذ متى لديك ذلك؟
+B: Seit ungefähr einer Woche. | Und das Lenkrad zittert ein bisschen beim Bremsen. || منذ أسبوع تقريباً. | والمقود يرتجف قليلاً عند الفرملة.
+A: Das klingt nach Bremsbelägen und vielleicht nach den Bremsscheiben. | Damit sollten Sie nicht mehr lange fahren. || يبدو أنها فحمات الفرامل وربما أقراص الفرامل. | لا يجب أن تقود بها طويلاً.
+B: Können Sie heute noch nachschauen? || هل تستطيع أن تفحصها اليوم؟
+A: Heute ist es voll, aber morgen früh um acht geht es. | Können Sie das Auto da lassen? || اليوم مزدحم، لكن غداً الساعة الثامنة صباحاً ممكن. | هل تستطيع ترك السيارة هنا؟
+B: Ja, ich fahre mit dem Bus zur Arbeit. | Was kostet die Reparatur ungefähr? || نعم، سأذهب إلى العمل بالباص. | كم تكلّف التصليح تقريباً؟
+A: Nur Beläge vorne etwa hundertfünfzig Euro. | Mit Scheiben ungefähr dreihundertfünfzig, inklusive Arbeit. | Ich rufe Sie vorher an, bevor wir etwas machen. || الفحمات الأمامية فقط حوالي مئة وخمسين يورو. | مع الأقراص حوالي ثلاثمئة وخمسين، شاملة العمل. | سأتصل بك قبل أن نفعل أي شيء.
+B: Danke, das ist mir wichtig. | Ich möchte keine Überraschungen auf der Rechnung. || شكراً، هذا مهم لي. | لا أريد مفاجآت في الفاتورة.
+A: Verstehe ich. | Wann ist eigentlich die nächste Hauptuntersuchung fällig? || أفهم ذلك. | بالمناسبة متى موعد الفحص الدوري القادم؟
+B: Im März, glaube ich. || في آذار على ما أظن.
+A: Dann können wir das zusammen machen, wenn Sie möchten. | Schreiben Sie mir bitte Ihre Handynummer auf. || إذن نستطيع فعل ذلك معاً إن أردت. | اكتب لي رقم هاتفك من فضلك.
+B: Hier. | Und der Schlüssel. | Bis morgen! || تفضل. | وهذا المفتاح. | إلى الغد!
+p: Wenn ich bremse, … = عندما أفرمل …
+p: Seit wann haben Sie das? = منذ متى لديك ذلك؟
+p: Das klingt nach … = يبدو أنه …
+p: Können Sie heute noch nachschauen? = هل تستطيع الفحص اليوم؟
+p: Ich rufe Sie vorher an = سأتصل بك قبلها
+p: keine Überraschungen auf der Rechnung = لا مفاجآت في الفاتورة
+v: die Werkstatt = الورشة
+v: bremsen = يفرمل
+v: quietschen = يصرّ (صوت)
+v: das Lenkrad = المقود
+v: der Bremsbelag, -beläge = فحمة الفرامل
+v: die Bremsscheibe, -n = قرص الفرامل
+v: die Hauptuntersuchung (HU) = الفحص الدوري للسيارة (TÜV)
+tip: اطلب دائماً تقدير السعر (Kostenvoranschlag) قبل التصليح، وقل: «Bitte rufen Sie mich an, bevor Sie etwas reparieren». في شمال ألمانيا «Moin» تحية شائعة في كل وقت.
+q: Was hört Herr Ibrahim beim Bremsen? || ماذا يسمع عند الفرملة؟ || Ein Klopfen hinten ;; *Ein Quietschen vorne rechts ;; Nichts || هذا ما قاله.
+q: Wann kann der Mechaniker das Auto ansehen? || متى يفحص الميكانيكي السيارة؟ || Heute ;; *Morgen um acht ;; Nächste Woche || اليوم مزدحم.
+q: Wie kommt Herr Ibrahim zur Arbeit? || كيف يذهب إلى العمل؟ || Mit dem Fahrrad ;; *Mit dem Bus ;; Mit einem Leihwagen || هذا ما قاله.
+q: Was ist ihm wichtig? || ما المهم بالنسبة له؟ || Schnelle Reparatur ;; *Keine Überraschungen auf der Rechnung ;; Ein neues Auto || هذا ما قاله.
+t: Ergänzen Sie: „… wann haben Sie das?“ || أكمل || seit || Seit wann haben Sie das? || = منذ متى.

@@ -3284,4 +3284,739 @@ Zustimmung|موافقة|f|
 zweit|ثانٍ (zu zweit = اثنان معاً)|num|
 zweite|الثاني|num|
 zweiter|الثاني|num|
+A|حرف A|abbr|
+abgemacht|اتفقنا|adj|abmachen
+abgeschraubt|مفكوك (بالبراغي)|adj|abschrauben
+abgesprochen|متفق عليه|adj|absprechen
+abheben|يسحب (مالاً)|v|hob ab, hat abgehoben
+Ablageort|مكان إيداع الطرد|m|
+abschneiden|يقصّ|v|schnitt ab, hat abgeschnitten
+Abzügen|الاقتطاعات|pl|der Abzug
+Achtunddreißig|ثمانية وثلاثون|num|
+achtundzwanzig|ثمانية وعشرون|num|
+achtzehn|ثمانية عشر|num|
+achtzig|ثمانون|num|
+Ahmad|أحمد|name|
+Akku|البطارية (القابلة للشحن)|m|
+Allnet-Flat|مكالمات مفتوحة لكل الشبكات|f|
+Amal|أمل|name|
+Amman|عمّان|name|
+ändern|يغيّر|v|
+angenommen|استلم / قَبِل|v|annehmen
+Anna|آنا|name|
+Anreise|الوصول / السفر إلى المكان|f|
+Anschluss|القطار التالي / الوصلة|m|
+Anschlusszug|قطار الوصلة|m|
+Anton|أنتون (اسم للتهجئة)|name|
+Apfelkuchen|كعكة التفاح|m|
+Äpfeln|التفاح|pl|der Apfel
+Apfelschorle|عصير تفاح بالماء الغازي|f|
+aufgeben|يسلّم (حقيبة/طرداً)|v|gab auf, hat aufgegeben
+aufheben|يحتفظ بـ|v|hob auf, hat aufgehoben
+aufmerksam|منتبه / لطيف مع الآخرين|adj|
+aufpassen|ينتبه|v|
+Auftritt|العرض (على المسرح)|m|
+Aufzug|المصعد|m|
+auschecken|يغادر الفندق (تسجيل خروج)|v|
+ausgeben|يصرف (مالاً)|v|gab aus, hat ausgegeben
+Ausland|الخارج (بلد آخر)|n|
+Auspacken|فكّ التغليف|n|auspacken
+ausprobieren|يجرّب|v|
+Ausreden|أعذار|pl|die Ausrede
+ausrichten|يوصل (رسالة)|v|
+ausverkauft|نفد|adj|
+Automat|الآلة|m|
+Ayran|العيران|m|
+B12|البوابة B12|abbr|
+Bad|الحمام|n|
+Baklava|البقلاوة|n|
+Balkon|الشرفة|m|
+Band|الحزام الناقل|n|
+Banking-App|تطبيق البنك|f|
+Bargeld|النقد (الكاش)|n|
+Becken|الحوض|n|
+Beläge|الفحمات|pl|der Belag
+Bellini|بيليني (اسم مطعم)|name|
+bequemer|أريح|adj|bequem
+berechnen|يحسب (سعراً)|v|
+besorgen|يحضر / يؤمّن|v|
+besorgst|تحضر / تؤمّن|v|besorgen
+Beton|الخرسانة|m|
+Bildschirm|الشاشة|m|
+billig|رخيص|adj|
+billiger|أرخص|adj|billig
+Bioabfall|النفايات العضوية|m|
+Blumen|أزهار|pl|die Blume
+Blumenerde|التربة الزراعية|f|
+Boarding|الصعود إلى الطائرة|n|
+bohren|يثقب|v|
+Bohrmaschine|المثقاب|f|
+Bote|الساعي|m|
+Box|الصندوق|f|
+Brandt|براندت (اسم عائلة)|name|
+Bremsbelägen|فحمات الفرامل|pl|der Bremsbelag
+Bring|أحضر!|v|bringen
+Brötchen|الخبز الصغير (بروتشن)|n|
+Brutto|الإجمالي (قبل الاقتطاع)|adv|
+Buch|الكتاب|n|
+Bücher|كتب|pl|das Buch
+Buchhandlung|مكتبة بيع الكتب|f|
+buchstabieren|يتهجّى|v|
+Budget|الميزانية|n|
+Buffet|البوفيه|n|
+Bulgur|البرغل|m|
+Bund|الربطة / الحزمة|m|
+Busch|بوش (اسم عائلة)|name|
+C|حرف C / الفئة C|abbr|
+Cappuccino|كابتشينو|m|
+Cola|كولا|f|
+Cousins|ابن العم / ابن الخال|m|der Cousin
+Croissants|كرواسون|pl|das Croissant
+daneben|بجانبه|adv|
+Datenvolumen|حجم بيانات الإنترنت|n|
+Delfine|دلافين|pl|der Delfin
+Deutschkurs|دورة اللغة الألمانية|m|
+Deutschlernen|تعلّم الألمانية|n|
+diesmal|هذه المرة|adv|
+Dill|الشبت|m|
+Dima|ديما|name|
+Dose|العلبة (المعدنية)|f|
+Dosen|علب|pl|die Dose
+Drehen|أدِر / يدير|v|drehen
+dreihundertfünfzig|ثلاثمئة وخمسون|num|
+dreiundzwanzig|ثلاثة وعشرون|num|
+dreizehn|ثلاثة عشر|num|
+Dübel|وتد التثبيت (فيشر)|m|
+Dübeln|أوتاد التثبيت|pl|der Dübel
+dünn|رقيق|adj|
+durchlassen|يسمح بالمرور|v|
+Düsseldorf|دوسلدورف|name|
+E-Books|كتب إلكترونية|pl|das E-Book
+EC-Karte|البطاقة البنكية|f|
+Eck|زاوية (جزء من كلمة)|n|Ecke
+Eckventil|صمام الزاوية (تحت الحوض)|n|
+eingecheckt|سجّل الوصول|v|einchecken
+eingedrückt|منبعج|adj|eindrücken
+eingegeben|أدخل (بيانات)|v|eingeben
+einmalig|مرة واحدة|adj|
+einstellen|يضبط (إعداداً)|v|
+einundzwanzig|واحد وعشرون|num|
+elektrischen|كهربائي|adj|elektrisch
+Empfängers|المستلم|m|der Empfänger
+Endreinigung|التنظيف النهائي|f|
+enthalten|مشمول / محتوى|adj|
+entlang|على طول|prep|
+Erdbeeren|فراولة|pl|die Erdbeere
+erkennt|يتعرّف على|v|erkennen
+Ermäßigung|التخفيض|f|
+Erwachsene|بالغون|pl|der/die Erwachsene
+Erzähl|احكِ!|v|erzählen
+Etikett|الملصق|n|
+EU|الاتحاد الأوروبي|abbr|
+euch|لكم / إياكم|pron|
+Eure|لكم (ملكية)|pron|euer
+Europas|أوروبا (مضاف)|name|Europa
+Falafel|الفلافل|f|
+fällig|مستحق (موعده)|adj|
+fanden|وجدوا (رأوا)|v|finden
+faul|كسول|adj|
+Feigen|تين|pl|die Feige
+feucht|رطب|adj|
+Filiale|الفرع|f|
+Finanzamt|مكتب الضرائب|n|
+Fisch|السمك|m|
+Flasche|الزجاجة|f|
+Flohmarkt|سوق المستعمل|m|
+Flughafen|المطار|m|
+Flugzeug|الطائرة|n|
+Flur|الممر|m|
+Flüssigkeiten|سوائل|pl|die Flüssigkeit
+fotografiere|أصوّر|v|fotografieren
+freikratzen|يكشط الجليد|v|
+freischalten|يفعّل|v|
+frisch|طازج|adj|
+Frost|الصقيع|m|
+fünfundachtzig|خمسة وثمانون|num|
+Fünfunddreißig|خمسة وثلاثون|num|
+Fünfundsiebzig|خمسة وسبعون|num|
+fünfundvierzig|خمسة وأربعون|num|
+Fünfundzwanzig|خمسة وعشرون|num|
+fünfzehn|خمسة عشر|num|
+funktionieren|تعمل / يعمل|v|
+Fußballturnier|بطولة كرة القدم|n|
+Garage|المرآب|f|
+Gärtnern|البستنة|n|gärtnern
+Gate|البوابة (في المطار)|n|
+gebacken|مخبوز|adj|backen
+gebrochen|مكسور|adj|brechen
+Gedeck|طقم المائدة / رسم الخدمة|n|
+geguckt|نظر|v|gucken
+geheizt|يُدفّأ|v|heizen
+geklappt|نجح|v|klappen
+Gelatine|الجيلاتين|f|
+Gemüseauflauf|غراتان الخضار|m|
+Gemüselasagne|لازانيا الخضار|f|
+Gemüsepfanne|مقلاة الخضار|f|
+Gemüsereste|بقايا الخضار|pl|
+genehmige|أوافق على|v|genehmigen
+Gepäck|الأمتعة|n|
+geregnet|أمطرت|v|regnen
+Gericht|الطبق (الأكلة)|n|
+Gerichte|أطباق|pl|das Gericht
+gesperrt|موقوف / محظور|adj|sperren
+gestört|مُقاطَع / مُزعَج|adj|stören
+Getränk|المشروب|n|
+Getränke|مشروبات|pl|das Getränk
+getrocknete|مجفّف|adj|getrocknet
+geworfen|رمى|v|werfen
+Gigabyte|غيغابايت|n|
+Girocard|البطاقة البنكية (جيروكارد)|f|
+Glascontainer|حاوية الزجاج|m|
+Gleis|الرصيف (السكة)|n|
+Grill|الشوّاية|m|
+grillen|يشوي|v|
+groß|كبير|adj|
+günstigsten|الأرخص|adj|günstig
+Gurken|خيار|pl|die Gurke
+Ha|ها!|int|
+Hafen|الميناء|m|
+Hahn|الصنبور|m|
+Hähnchen|الدجاج|n|
+Halloumi|جبنة الحلوم|m|
+Halteknopf|زر طلب التوقف|m|
+Hamza|حمزة|name|
+Handgepäck|حقيبة اليد|n|
+hängen|يعلّق|v|
+Haustechniker|فنّي المبنى|m|
+Hausverwaltung|إدارة العقار|f|
+Heirat|الزواج|f|
+Heizlüfter|المدفأة الكهربائية|m|
+Hellblau|أزرق فاتح|adj|
+Hemd|القميص|n|
+herunterladen|ينزّل (من الإنترنت)|v|
+Hi|أهلاً|int|
+Hiba|هبة|name|
+hinein|إلى الداخل|adv|
+Hobby|الهواية|n|
+Hochzeitsfest|حفلة الزفاف|n|
+Hof|الفناء|m|
+hohl|مجوّف / فارغ|adj|
+Hohlraumdübel|وتد للجدران المجوّفة|m|
+Hotspot|نقطة اتصال (هوتسبوت)|m|
+hundertachtundfünfzig|مئة وثمانية وخمسون|num|
+hundertfünfzig|مئة وخمسون|num|
+hundertvierzig|مئة وأربعون|num|
+Hundertzwanzig|مئة وعشرون|num|
+IC|قطار IC بين المدن|abbr|
+ICE|القطار السريع ICE|abbr|
+Identität|الهوية (الشخصية)|f|
+inklusive|مشمول|adv|
+Innenhof|الفناء الداخلي|m|
+Insel|الجزيرة|f|
+Interesse|الاهتمام|n|
+Jad|جاد|name|
+Joghurt|اللبن (الزبادي)|m|
+Kaffeesatz|تفل القهوة|m|
+Kalb|العجل|n|
+kalt|بارد|adj|
+kälter|أبرد|adj|kalt
+kaltes|بارد|adj|kalt
+Kartoffeln|بطاطا|pl|die Kartoffel
+Käsekuchen|كعكة الجبن|m|
+Kassiererin|الكاشيرة|f|
+Keller|القبو|m|
+Kenan|كنان|name|
+Khoury|خوري|name|
+Klingel|الجرس|f|
+klopfe|أطرق|v|klopfen
+Knopf|الزر|m|
+koche|أطبخ|v|kochen
+kochen|يطبخ|v|
+Koffer|الحقيبة|m|
+Kohlensäure|الغاز (في الماء)|f|
+Kolleginnen|زميلات|pl|die Kollegin
+Komma|فاصلة|n|
+Kommissionierung|تجهيز الطلبيات|f|
+kompliziert|معقّد|adj|
+Kontaktlos|بلا تلامس|adj|
+Körnerbrötchen|بروتشن بالحبوب|n|
+Krämer|كريمر (اسم عائلة)|name|
+Krause|كراوزه (اسم عائلة)|name|
+Kräuter|أعشاب|pl|das Kraut
+Krimis|روايات بوليسية|pl|der Krimi
+Kuchen|الكعكة|m|
+kündbar|قابل للإلغاء|adj|
+kündbaren|القابل للإلغاء|adj|kündbar
+Kündigungsbutton|زر الإلغاء|m|
+Kursende|نهاية الدورة|n|
+Kursraum|قاعة الدورة|m|
+Kurstag|يوم الدورة|m|
+Kurt|كورت|name|
+Kurtaxe|ضريبة المنتجع|f|
+lädst|تشحن (رصيداً)|v|laden
+Lampe|الضوء / المصباح|f|
+Lampen|أضواء|pl|die Lampe
+Laufzeit|مدة العقد|f|
+lauwarm|فاتر|adj|
+Ledige|العزّاب|pl|ledig
+Lehrbücher|كتب تعليمية|pl|das Lehrbuch
+Lehrerin|المعلّمة|f|
+leihen|يستعير / يعير|v|lieh, hat geliehen
+Leistungsverzeichnis|قائمة الخدمات|n|
+Leitung|الخط / الأنبوب|f|
+lesbar|مقروء|adj|
+leuchten|يضيء|v|
+Libanesisch|لبناني|adj|
+libanesisches|لبناني|adj|libanesisch
+lieb|لطيف|adj|
+Lieblingstag|اليوم المفضّل|m|
+liest|يقرأ|v|lesen
+Lisa|ليزا|name|
+Lorenz|لورنتس (اسم عائلة)|name|
+lösche|أحذف|v|löschen
+Lubna|لبنى|name|
+lustiger|أمتع / أكثر مرحاً|adj|lustig
+M|مقاس M / حرف M|abbr|
+Mailbox|البريد الصوتي|f|
+Majed|ماجد|name|
+Markus|ماركوس|name|
+Martha|مارتا (اسم للتهجئة)|name|
+Maschine|الماكينة / الآلة|f|
+Material|المادة|n|
+Meer|البحر|n|
+Meldung|البلاغ|f|
+Metall|المعدن|n|
+Meyer|ماير (اسم عائلة)|name|
+Mietservice|خدمة التأجير|m|
+Minze|النعناع|f|
+mitgedacht|فكّر (معنا) جيداً|v|mitdenken
+mitmachen|يشارك|v|
+Mittagsruhe|وقت القيلولة|f|
+monatlich|شهرياً|adj|
+Müll|القمامة|m|
+Nachbarschaft|الجيرة / الحيّ|f|
+nachschauen|يتحقّق / يلقي نظرة|v|
+Natur|الطبيعة|f|
+Netto|الصافي (بعد الاقتطاع)|adv|
+Neunhundertachtzig|تسعمئة وثمانون|num|
+neunundachtzig|تسعة وثمانون|num|
+neununddreißig|تسعة وثلاثون|num|
+neunundneunzig|تسعة وتسعون|num|
+neunundvierzig|تسعة وأربعون|num|
+neunundzwanzig|تسعة وعشرون|num|
+neunzehn|تسعة عشر|num|
+neunzig|تسعون|num|
+Nochmals|مرة أخرى|adv|
+Norderney|نوردرناي (جزيرة)|name|
+Nordpol|القطب الشمالي (للتهجئة)|m|
+Nudeln|معكرونة|pl|die Nudel
+Oberhausen|أوبرهاوزن|name|
+Obst|الفاكهة|n|
+Online-Banking|البنك الإلكتروني|n|
+ordentlich|مرتّب|adj|
+Ostsee|بحر البلطيق|f|
+Otto|أوتو|name|
+Päckchen|الطرد الصغير|n|
+packe|أحزم / أرتّب|v|packen
+Packstation|محطة الطرود الآلية|f|
+Paketbote|ساعي الطرود|m|
+passieren|يحدث|v|
+Passwort|كلمة السر|n|
+Paul|باول|name|
+pausieren|يوقف مؤقتاً|v|
+Pfandbon|إيصال الكفالة (البفاند)|m|
+Plastik|البلاستيك|n|
+Plastikflasche|زجاجة بلاستيكية|f|
+Plastiktüten|أكياس بلاستيكية|pl|die Plastiktüte
+plus|زائد|adv|
+Postfiliale|فرع البريد|f|
+Power-Lampe|ضوء التشغيل|f|
+praktisch|عملي|adj|
+Preis|السعر|m|
+Preisstufe|فئة السعر|f|
+Probetraining|التدريب التجريبي|n|
+Produkten|منتجات|pl|das Produkt
+Prüfungstraining|التدريب على الامتحان|n|
+Putzen|التنظيف|n|putzen
+Putzplan|جدول التنظيف|m|
+QR-Code|رمز QR|m|
+quietscht|يصرّ (صوت)|v|quietschen
+Rami|رامي|name|
+rangehe|أردّ (على الهاتف)|v|rangehen
+ranhalten|يقرّب (البطاقة)|v|
+rausholen|يُخرج|v|
+RE|القطار الإقليمي السريع|abbr|Regionalexpress
+Regionalexpress|القطار الإقليمي السريع|m|
+reinlegen|يضع في الداخل|v|
+Reisepass|جواز السفر|m|
+Reparatur|التصليح|f|
+reserviere|أحجز|v|reservieren
+reservieren|يحجز|v|
+reserviert|محجوز / حجز|v|reservieren
+Reservierung|الحجز|f|
+Restmüll|النفايات المتبقية|m|
+Rezeption|الاستقبال|f|
+Richard|ريتشارد (اسم للتهجئة)|name|
+richten|ننشئ / نرتّب|v|einrichten
+riecht|رائحته|v|riechen
+Rigips|ألواح الجبس|m|
+Riss|الشقّ|m|
+Ristorante|مطعم (بالإيطالية)|n|
+Rola|رولا|name|
+Romane|روايات|pl|der Roman
+Roth|روت (اسم عائلة)|name|
+Router|الراوتر|m|
+Rückenfit|لياقة الظهر (اسم دورة)|n|
+Rückentraining|تمارين الظهر|n|
+Rücksendeetikett|ملصق الإرجاع|n|
+Rückweg|طريق العودة|m|
+Rufnummernmitnahme|نقل رقم الهاتف|f|
+S|حرف S|abbr|
+S-A-L-E-H|صالح (تهجئة)|name|
+S-Bahn|قطار الضواحي|f|
+Sabine|زابينه|name|
+Said|سعيد|name|
+Salma|سلمى|name|
+Samuel|صموئيل (اسم للتهجئة)|name|
+Sanitär|التمديدات الصحية|n|
+Sattel|مقعد الدراجة|m|
+Schäfer|شيفر (اسم عائلة)|name|
+Schale|العلبة / الصحن|f|
+Schalen|علب|pl|die Schale
+Schau|انظر!|v|schauen
+schiefgelaufen|حدث خطأ|v|schieflaufen
+Schläger|المضرب|m|
+Schnitzel|الشنيتزل|n|
+Schorle|عصير بماء غازي|f|
+Schrauben|براغٍ|pl|die Schraube
+Schulleitung|إدارة المدرسة|f|
+Sechshundertfünfzig|ستمئة وخمسون|num|
+sechshundertzwanzig|ستمئة وعشرون|num|
+sechsundzwanzig|ستة وعشرون|num|
+sechzehn|ستة عشر|num|
+sechzig|ستون|num|
+seid|أنتم (تكونون)|v|sein
+Sendungsverfolgung|تتبّع الشحنة|f|
+Serie|المسلسل|f|
+seriöse|موثوق|adj|seriös
+siebzehn|سبعة عشر|num|
+Sitzung|الاجتماع / الجلسة|f|
+Sofa|الكنبة|n|
+Sohle|نعل الحذاء|f|
+Sonderkündigungsrecht|حق الإلغاء الاستثنائي|n|
+sonnig|مشمس|adj|
+Sonntag|الأحد|m|
+Sonntagszuschlag|علاوة يوم الأحد|m|
+Soße|الصلصة|f|
+Sozialpass|بطاقة التخفيض الاجتماعية|m|
+Sperr-Hotline|الخط الساخن لإيقاف البطاقة|f|
+spezielle|خاص|adj|speziell
+Spüle|المجلى|f|
+stempeln|يختم|v|
+stören|يزعج|v|
+stornieren|يلغي (حجزاً)|v|
+Strand|الشاطئ|m|
+Studio|الفرع / الاستوديو|n|
+Stufe|الدرجة|f|
+süß|حلو|adj|
+System|النظام|n|
+Tabbouleh|التبولة|n|
+Tagesgericht|طبق اليوم|n|
+Taille|الخصر|f|
+Tarif|العرض / التعرفة|m|
+Tarife|عروض / تعرفات|pl|der Tarif
+tauschen|يبدّل|v|
+Team-Chat|دردشة الفريق|m|
+Teamsitzung|اجتماع الفريق|f|
+Teebeutel|أكياس الشاي|pl|der Teebeutel
+Terminal|الصالة (في المطار)|n|
+Terrasse|الشرفة / الجلسة الخارجية|f|
+teurer|أغلى|adj|teuer
+Theoriekurs|دورة النظري|m|
+Tischtennis|كرة الطاولة|n|
+Tonne|الحاوية|f|
+Töpfe|أصص / قدور|pl|der Topf
+Trainer|المدرّب|m|
+Training|التدريب|n|
+Turnier|البطولة|n|
+Turniere|بطولات|pl|das Turnier
+U|حرف U|abbr|
+Übergang|التدرّج / الانتقال|m|
+Übergepäck|الوزن الزائد|n|
+übernachtet|يبيت|v|übernachten
+Überraschungen|مفاجآت|pl|die Überraschung
+Uhrzeigersinn|اتجاه عقارب الساعة|m|
+Ulrich|أولريش (اسم للتهجئة)|name|
+umgekehrt|بالمقابل / العكس|adv|
+Umkleidekabinen|غرف القياس|pl|die Umkleidekabine
+umpacken|يعيد التوضيب|v|
+umsteigen|يبدّل (وسيلة النقل)|v|stieg um, ist umgestiegen
+umziehe|أنتقل (من السكن)|v|umziehen
+Unannehmlichkeiten|الإزعاج / المضايقات|pl|die Unannehmlichkeit
+Unbekannte|مجهولين|pl|der/die Unbekannte
+Urlaub|الإجازة / العطلة|m|
+Vegetarierin|نباتية|f|
+Ventil|الصمام|n|
+Vereinsfest|حفلة النادي|n|
+verlaufen|يضيع (مشياً)|v|sich verlaufen
+Verlust|الضياع / الخسارة|m|
+verrückt|مجنون|adj|
+versprochen|وعدت / أعدك|v|versprechen
+Verwendungszweck|غرض الدفع|m|
+Videos|فيديوهات|pl|das Video
+Vierhundertzwanzig|أربعمئة وعشرون|num|
+vierundzwanzig|أربعة وعشرون|num|
+vierzig|أربعون|num|
+vorbeikommen|يمرّ / يأتي زائراً|v|
+vorbestellt|حجز مسبقاً|v|vorbestellen
+vorgestern|أول أمس|adv|
+Vormieter|المستأجر السابق|m|
+Waage|الميزان|f|
+wächst|ينمو|v|wachsen
+warm|دافئ / مع التدفئة (إيجار)|adj|
+warmes|دافئ / ساخن|adj|warm
+Wasserhahn|صنبور الماء|m|
+Wasserleitung|أنبوب الماء|f|
+Wasserwaage|ميزان الماء|f|
+Weber|فيبر (اسم عائلة)|name|
+Wechselkurs|سعر الصرف|m|
+wechseln|يصرف / يغيّر|v|
+Wein|النبيذ|m|
+wenigstens|على الأقل|adv|
+Werktag|يوم العمل|m|
+WhatsApp|واتساب|name|
+wiegt|يزن|v|wiegen
+wirken|يبدو / يعطي انطباعاً|v|
+WLAN|الواي فاي|n|
+Wohnungstür|باب الشقة|f|
+Yahya|يحيى|name|
+Zeitungen|صحف|pl|die Zeitung
+zerdrücken|يعصر / يسحق|v|
+Ziegel|الطوب|m|
+zittert|يرتجف|v|zittern
+Zoo|حديقة الحيوان|m|
+Zuckerfest|عيد الفطر|n|
+zudrehen|يغلق (بالتدوير)|v|
+zugelassene|مرخّص|adj|zugelassen
+zuletzt|آخر مرة|adv|
+zurückbringen|يعيد (يرجع شيئاً)|v|
+zurückrufen|يعاود الاتصال|v|
+zurückschicken|يعيد الإرسال|v|
+zurückzahlen|يرجع المال|v|
+zweihundert|مئتان|num|
+zweihundertzehn|مئتان وعشرة|num|
+zweitausend|ألفان|num|
+zweiundachtzig|اثنان وثمانون|num|
+Zwiebeln|بصل|pl|die Zwiebel
+Zwischenzeit|الفترة / في هذه الأثناء|f|
+Abfahrt|المغادرة|f|
+Abfallkalender|تقويم جمع القمامة|m|
+Abholtermine|مواعيد الجمع|pl|der Abholtermin
+Abrechnungen|كشوف (الراتب)|pl|die Abrechnung
+Anbieter|المزوّد / المزوّدون|m|
+anders|مختلف / بشكل آخر|adv|
+Angebote|عروض / أنشطة|pl|das Angebot
+Anschlussgebühr|رسوم التفعيل|f|
+anzahlen|يدفع عربوناً|v|
+arbeitest|تعمل|v|arbeiten
+Arbeitslosenversicherung|تأمين البطالة|f|
+aufs|على الـ (auf das)|prep|
+Augustwoche|أسبوع في آب|f|
+ausgedruckt|مطبوع|adj|ausdrucken
+ausgefüllt|ملأ (استمارة)|v|ausfüllen
+Auslandsüberweisung|تحويل إلى الخارج|f|
+auszudrucken|أن يطبع|v|ausdrucken
+Badezimmer|الحمام|n|
+Batterien|بطاريات|pl|die Batterie
+bekommst|تحصل على / تريد (بالكشك)|v|bekommen
+Belege|إيصالات|pl|der Beleg
+belegte|محشوّة (سندويشات)|adj|belegt
+beschwert|اشتكى|v|sich beschweren
+Bestellnummer|رقم الطلبية|f|
+bestellt|طلب|v|bestellen
+besuche|أزور|v|besuchen
+beweisen|يثبت|v|
+Bibliotheksausweis|بطاقة المكتبة|m|
+blinkt|يومض|v|blinken
+Bordkarte|بطاقة الصعود|f|
+Bremsscheiben|أقراص الفرامل|pl|die Bremsscheibe
+Briefen|رسائل|pl|der Brief
+bringt|يحضر / يوصل|v|bringen
+Bushaltestelle|موقف الباص|f|
+Bussen|باصات|pl|der Bus
+deinen|ـك (ملكية)|pron|dein
+Deutschlandticket|تذكرة ألمانيا الشهرية|n|
+dienstags|أيام الثلاثاء|adv|
+Dinkelvollkornbrot|خبز الحنطة الكاملة|n|
+donnerstags|أيام الخميس|adv|
+Doppelzimmer|غرفة مزدوجة|n|
+Drück|اضغط!|v|drücken
+Dusche|الدش|f|
+Einbauküche|المطبخ المركّب|f|
+Einkaufstaschen|أكياس التسوّق|pl|die Einkaufstasche
+Einzelticket|تذكرة مفردة|n|
+Endhaltestelle|المحطة الأخيرة|f|
+Energieausweis|شهادة الطاقة|m|
+ermäßigten|مخفّض|adj|ermäßigt
+erreicht|يصل إلى (هاتفياً)|v|erreichen
+Ersatzkarte|البطاقة البديلة|f|
+Essensliste|قائمة الطعام (من يحضر ماذا)|f|
+Fähre|العبّارة|f|
+falsche|خاطئ|adj|falsch
+feiern|يحتفل|v|
+Ferienwohnung|شقة العطلة|f|
+Fischer|فيشر (اسم عائلة)|name|
+fliegt|يطير / تقلع|v|fliegen
+fragst|تسأل|v|fragen
+Fremdsprache|لغة أجنبية|f|
+freuen|يفرحون|v|sich freuen
+Frühstück|الفطور|n|
+Fünfzigeuroschein|ورقة خمسين يورو|m|
+Garten|الحديقة|m|
+Gas-Zentralheizung|تدفئة مركزية على الغاز|f|
+Gebühren|رسوم|pl|die Gebühr
+geklingelt|رنّ الجرس|v|klingeln
+gelben|الأصفر|adj|gelb
+gelegen|استلقى|v|liegen
+Gepäckschein|إيصال الأمتعة|m|
+Geräte|أجهزة|pl|das Gerät
+Gesamtkosten|التكلفة الإجمالية|pl|
+geschaut|شاهد|v|schauen
+gestartet|شغّل|v|starten
+getragen|لبس / حمل|v|tragen
+getrennten|منفصل|adj|getrennt
+Gewürzen|بهارات|pl|das Gewürz
+gibst|تعطي|v|geben
+Ginge|هل يمشي / هل يناسب|v|gehen
+Goethestraße|شارع غوته|name|
+Großeltern|الجدّان|pl|
+großen|كبير|adj|groß
+größere|أكبر|adj|groß
+Grundschule|المدرسة الابتدائية|f|
+Günstigeres|شيء أرخص|adj|günstig
+Gutschein|قسيمة الشراء|m|
+Hafermilch|حليب الشوفان|f|
+Hähnchenbrust|صدر الدجاج|f|
+Haltestellen|محطات|pl|die Haltestelle
+Handynummer|رقم الهاتف المحمول|f|
+Hättest|هل عندك / لو كان عندك|v|haben
+hättet|كان عليكم|v|haben
+Hauptbahnhof|المحطة الرئيسية|m|
+Hausaufgaben|الواجبات المدرسية|pl|die Hausaufgabe
+Hausnummer|رقم البيت|f|
+Heizkörper|المشعّات (الشوفاج)|m|
+Heizungsanlage|نظام التدفئة|f|
+heller|فاتح|adj|hell
+Herrn|السيد|m|der Herr
+Hieressen|الأكل هنا|n|
+Hosen|سراويل|pl|die Hose
+Interessierst|هل تهتمّ|v|sich interessieren
+internationalen|عالمي|adj|international
+internationales|عالمي|adj|international
+jede|كل|pron|jeder
+Joghurtbecher|علب اللبن|pl|der Joghurtbecher
+Junger|شاب|adj|jung
+Kaltmiete|الإيجار الأساسي|f|
+Kaltmieten|إيجارات أساسية|pl|die Kaltmiete
+Kinderfahrrad|دراجة أطفال|n|
+Kinderstuhl|كرسي الأطفال|m|
+Kinderstühle|كراسي الأطفال|pl|der Kinderstuhl
+Kirschtomaten|بندورة الكرز|pl|die Kirschtomate
+kleinere|أصغر|adj|klein
+Knoblauch|الثوم|m|
+Königstraße|شارع كونيغ|name|
+Könntest|هل تستطيع|v|können
+kostenlosen|مجاني|adj|kostenlos
+Kühlregal|رف التبريد|n|
+Kundenkarte|بطاقة الزبون|f|
+kündigst|تلغي (العقد)|v|kündigen
+Kündigungsfrist|مهلة الإلغاء|f|
+Lachs|السلمون|m|
+Länder|دول|pl|das Land
+lege|أضع|v|legen
+Leitungswasser|ماء الحنفية|n|
+lernst|تتعلّم / تتعرّف|v|lernen
+lese|أقرأ|v|lesen
+Lichtbildausweis|هوية عليها صورة|m|
+Lohnsteuer|ضريبة الأجر|f|
+magst|تحب|v|mögen
+meinst|تقصد / ترى|v|meinen
+Mieterselbstauskunft|استمارة معلومات المستأجر|f|
+Mietschuldenfreiheitsbescheinigung|شهادة خلوّ من ديون الإيجار|f|
+Milliliter|مليلتر|m|
+Mineralwasser|المياه المعدنية|n|
+Mitarbeiterausweis|بطاقة الموظف|m|
+Mittagspause|استراحة الغداء|f|
+möchtet|تريدون|v|möchten
+nachgezahlt|يُدفع لاحقاً|v|nachzahlen
+Nächte|ليالٍ|pl|die Nacht
+Nahverkehrszügen|القطارات المحلية|pl|der Nahverkehrszug
+Nasser|ناصر|name|
+Niederlande|هولندا|name|
+Niederrhein|منطقة الراين السفلى|name|
+November-Abrechnung|كشف شهر تشرين الثاني|f|
+Pfandzeichen|علامة الكفالة (البفاند)|n|
+Pflegeversicherung|تأمين الرعاية|f|
+Prepaid-Nummer|رقم مسبق الدفع|f|
+räumt|يرتّب|v|aufräumen
+Regenjacken|سترات المطر|pl|die Regenjacke
+Reiserücktrittsversicherung|تأمين إلغاء السفر|f|
+Rückfahrkarte|تذكرة الذهاب والإياب|f|
+Rückschein|إشعار الاستلام|m|
+sammelt|يجمع|v|sammeln
+Schaffst|هل تلحق / تستطيع|v|schaffen
+Schalter|الشباك|m|
+Scheiben|الأقراص|pl|die Scheibe
+Schichten|مناوبات|pl|die Schicht
+Schlüsselkarte|بطاقة المفتاح|f|
+Schöner-Tag-Ticket|تذكرة اليوم في NRW|n|
+schwarze|أسود|adj|schwarz
+schwarzen|أسود|adj|schwarz
+Sendungsnummer|رقم الشحنة|f|
+Setzt|اجلسوا!|v|sich setzen
+Sicherheitskontrolle|التفتيش الأمني|f|
+SIM-Karte|شريحة الهاتف|f|
+Sonntagabend|مساء الأحد|m|
+Spätdienst|المناوبة المسائية|m|
+Speisekarte|قائمة الطعام|f|
+sperren|يوقف (بطاقة)|v|
+spiele|ألعب|v|spielen
+Spielplatz|ملعب الأطفال|m|
+Spielplätze|ملاعب أطفال|pl|der Spielplatz
+Spielst|هل تلعب|v|spielen
+Sportschuhe|أحذية رياضية|pl|der Sportschuh
+Startgebühr|رسم البداية|f|
+Stecker|القابس|m|
+Steuerklasse|الفئة الضريبية|f|
+Straßen|شوارع|pl|die Straße
+Strecke|الطريق / المسافة|f|
+Stundenzettel|ورقة الساعات|m|
+Tagestickets|تذاكر يومية|pl|das Tagesticket
+Taxameter|عدّاد التاكسي|n|
+Techniker|الفنّي|m|
+teilen|نقسم / يتقاسم|v|
+telefoniert|تحدّثنا هاتفياً|v|telefonieren
+Ticketnummer|رقم البلاغ|f|
+tropft|يقطر|v|tropfen
+vegetarisches|نباتي|adj|vegetarisch
+Verpackungen|التغليف|pl|die Verpackung
+vierzehnten|الرابع عشر|num|
+vorbereitet|محضَّر / حضّر|adj|vorbereiten
+Vorlesestunde|ساعة قراءة القصص|f|
+wären|لكانوا / سيكون|v|sein
+Wareneingang|استلام البضائع|m|
+wärmer|أدفأ|adj|warm
+weiteren|أخرى / إضافية|adj|weiter
+welchem|أيّ|pron|welcher
+wiederhole|أكرّر|v|wiederholen
+Winterjacke|سترة الشتاء|f|
+Wohnungsnummer|رقم الشقة|f|
+Wohnzimmer|غرفة المعيشة|n|
+worden|(فعل مساعد للمبني للمجهول)|v|werden
+Zahlungen|مدفوعات|pl|die Zahlung
+Zehen|أصابع القدم|pl|die Zehe
+Zentimeter|سنتيمتر|m|
+zurückgebe|أُرجع|v|zurückgeben
+zusätzliches|إضافي|adj|zusätzlich
+Zwölfmonatsvertrag|عقد لاثني عشر شهراً|m|
 `);

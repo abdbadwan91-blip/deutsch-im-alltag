@@ -1,0 +1,190 @@
+=== top11 | 2 | einkaufen | Schuhe zurückgeben – ohne Kassenbon? | إرجاع حذاء – بدون إيصال؟
+@ السيدة دعاء اشترت حذاءً رياضياً قبل أسبوع، لكنه يؤلمها. أضاعت الإيصال وتعود إلى المحل.
+A = Frau Doaa | زبونة | f
+B = Herr Wagner | بائع | m
+A: Guten Tag. | Ich habe diese Schuhe letzte Woche hier gekauft. | Ich möchte sie gern zurückgeben. || نهارك سعيد. | اشتريت هذا الحذاء هنا الأسبوع الماضي. | أريد أن أرجعه.
+B: Was ist denn das Problem? || ما المشكلة؟
+A: Sie drücken vorne an den Zehen. | Ich habe sie nur zweimal in der Wohnung getragen. || يضغط من الأمام على أصابع القدم. | لبسته مرتين فقط في البيت.
+B: Haben Sie den Kassenbon dabei? || هل معك الإيصال؟
+A: Leider habe ich ihn verloren. | Aber ich habe mit EC-Karte bezahlt. | Hier ist der Kontoauszug mit dem Betrag. || للأسف أضعته. | لكنني دفعت بالبطاقة البنكية. | هذا كشف الحساب مع المبلغ.
+B: Ohne Bon können wir das Geld leider nicht zurückzahlen. | Ich kann Ihnen aber einen Gutschein geben. || بدون إيصال لا نستطيع للأسف إرجاع المال. | لكن أستطيع أن أعطيك قسيمة شراء.
+A: Hm. | Kann ich die Schuhe auch gegen eine größere Größe umtauschen? || هممم. | هل أستطيع أيضاً استبدال الحذاء بمقاس أكبر؟
+B: Ja, das geht. | Welche Größe hatten Sie? || نعم، هذا ممكن. | أيّ مقاس كان عندك؟
+A: Achtunddreißig. || ثمانية وثلاثون.
+B: Probieren Sie mal neununddreißig. | Ich hole sie aus dem Lager. || جرّبي تسعة وثلاثين. | سأحضره من المخزن.
+A: Die sind viel bequemer, die passen gut. || هذا أريح بكثير، مناسب جداً.
+B: Schön. | Dann tauschen wir einfach um, das kostet nichts extra. | Und diesmal bitte gut auf den Bon aufpassen! || جميل. | إذن نستبدله ببساطة، بلا تكلفة إضافية. | وهذه المرة انتبهي جيداً على الإيصال!
+A: Ja, versprochen. | Ich mache gleich ein Foto davon. || نعم، أعدك. | سأصوّره فوراً.
+p: Ich möchte … zurückgeben = أريد أن أرجع …
+p: Was ist denn das Problem? = ما المشكلة؟
+p: Haben Sie den Kassenbon dabei? = هل معك الإيصال؟
+p: gegen … umtauschen = يستبدل بـ …
+p: Das kostet nichts extra = بلا تكلفة إضافية
+p: Versprochen = أعدك
+v: zurückgeben = يرجع
+v: drücken = يضغط
+v: die Zehe, -n = إصبع القدم
+v: der Kontoauszug = كشف الحساب
+v: der Gutschein, -e = قسيمة الشراء
+v: das Lager = المخزن
+v: bequem = مريح
+tip: في المحل لا يحق لك قانونياً إرجاع منتج سليم لمجرد أنه لم يعجبك؛ كثير من المحلات تقبل ذلك طوعاً مع الإيصال. أما المنتج المعيب فلك حق الضمان (Gewährleistung). صوّر الإيصالات بهاتفك فوراً.
+q: Warum möchte Frau Doaa die Schuhe zurückgeben? || لماذا تريد إرجاع الحذاء؟ || Falsche Farbe ;; *Sie drücken an den Zehen ;; Sie sind kaputt || هذا ما قالته.
+q: Was fehlt ihr? || ماذا ينقصها؟ || Die Schuhe ;; *Der Kassenbon ;; Die Karte || أضاعت الإيصال.
+q: Was bietet der Verkäufer zuerst an? || ماذا يعرض البائع أولاً؟ || Geld zurück ;; *Einen Gutschein ;; Nichts || بدون إيصال لا مال.
+q: Was macht sie am Ende? || ماذا تفعل في النهاية؟ || Sie nimmt den Gutschein ;; *Sie tauscht gegen Größe 39 um ;; Sie geht ohne Schuhe || الاستبدال بمقاس 39.
+t: Wie heißt das Papier, das man an der Kasse bekommt? (Kassen…) || ما اسم الورقة من الصندوق؟ || kassenbon ;; der kassenbon ;; bon || der Kassenbon || الإيصال.
+
+=== top12 | 2 | einkaufen | Online bestellt – Ware kaputt | طلبية أونلاين وصلت مكسورة
+@ السيد ماهر طلب غلاية ماء من متجر أونلاين، فوصلت مكسورة. يتصل بخدمة العملاء.
+A = Kundenservice | موظفة خدمة العملاء – السيدة Roth | f
+B = Herr Maher | زبون | m
+A: Kundenservice, mein Name ist Roth. | Was kann ich für Sie tun? || خدمة العملاء، اسمي روت. | ماذا أستطيع أن أفعل لك؟
+B: Guten Tag, Maher Haddad hier. | Ich habe einen Wasserkocher bestellt, und er ist kaputt angekommen. || نهارك سعيد، معك ماهر حداد. | طلبت غلاية ماء ووصلت مكسورة.
+A: Oh, das tut mir leid. | Können Sie mir bitte Ihre Bestellnummer nennen? || أوه، آسفة لذلك. | هل تعطيني رقم الطلبية من فضلك؟
+B: Ja, die Nummer ist vier sieben eins, zwei null acht, drei drei. || نعم، الرقم 471 208 33.
+A: Danke. | Was genau ist kaputt? || شكراً. | ما المكسور بالضبط؟
+B: Der Deckel ist gebrochen, und der Karton war schon beim Auspacken eingedrückt. || الغطاء مكسور، والكرتونة كانت منبعجة عند فتحها.
+A: Haben Sie Fotos gemacht? || هل التقطت صوراً؟
+B: Ja, vom Karton und vom Gerät. || نعم، للكرتونة وللجهاز.
+A: Sehr gut. | Ich schicke Ihnen jetzt eine E-Mail mit einem kostenlosen Rücksendeetikett. | Möchten Sie einen neuen Wasserkocher oder lieber das Geld zurück? || جيد جداً. | سأرسل لك الآن بريداً إلكترونياً مع ملصق إرجاع مجاني. | هل تريد غلاية جديدة أم تفضّل استرجاع المال؟
+B: Lieber einen neuen. | Muss ich zuerst den alten zurückschicken? || أفضّل غلاية جديدة. | هل يجب أن أعيد القديمة أولاً؟
+A: Nein, der neue geht schon morgen raus. | Bitte schicken Sie den alten innerhalb von vierzehn Tagen zurück. || لا، الجديدة تُرسل غداً. | من فضلك أعد القديمة خلال أربعة عشر يوماً.
+B: Wo kann ich das Paket abgeben? || أين أسلّم الطرد؟
+A: In jeder Postfiliale oder an einer Packstation. | Sie brauchen das Etikett nur auszudrucken oder den QR-Code zu zeigen. || في أيّ فرع بريد أو في محطة طرود. | تحتاج فقط أن تطبع الملصق أو تُظهر رمز QR.
+B: Gut, dann ist alles klar. | Vielen Dank für die schnelle Hilfe. || حسناً، إذن كل شيء واضح. | شكراً جزيلاً على المساعدة السريعة.
+p: Was kann ich für Sie tun? = ماذا أستطيع أن أفعل لك؟
+p: Er ist kaputt angekommen = وصل مكسوراً
+p: Können Sie mir … nennen? = هل تعطيني …؟
+p: Haben Sie Fotos gemacht? = هل التقطت صوراً؟
+p: lieber das Geld zurück = أفضّل استرجاع المال
+p: Der neue geht morgen raus = الجديد يُرسل غداً
+v: der Kundenservice = خدمة العملاء
+v: der Wasserkocher, - = غلاية الماء
+v: die Bestellnummer = رقم الطلبية
+v: der Deckel, - = الغطاء
+v: eingedrückt = منبعج
+v: das Rücksendeetikett = ملصق الإرجاع
+v: die Packstation, -en = محطة استلام الطرود الآلية
+tip: عند الشراء أونلاين لديك عادةً حق التراجع (Widerrufsrecht) لمدة 14 يوماً. إذا وصل الشيء معيباً صوّره فوراً، واطلب: «Ersatz» (بديل) أو «Geld zurück» (استرجاع المال).
+q: Was hat Herr Maher bestellt? || ماذا طلب؟ || Einen Toaster ;; *Einen Wasserkocher ;; Eine Kaffeemaschine || هذا ما قاله.
+q: Was ist kaputt? || ما المكسور؟ || Das Kabel ;; *Der Deckel ;; Der Schalter || «Der Deckel ist gebrochen».
+q: Was möchte er? || ماذا يريد؟ || Das Geld zurück ;; *Einen neuen Wasserkocher ;; Einen Gutschein || «Lieber einen neuen».
+q: Wo kann er das Paket abgeben? || أين يسلّم الطرد؟ || Nur im Laden ;; *In der Postfiliale oder an der Packstation ;; Beim Nachbarn || هذا ما قالته.
+t: Wie heißt die Nummer Ihrer Bestellung auf Deutsch? (ein Wort) || ما اسم رقم الطلبية؟ || bestellnummer ;; die bestellnummer || die Bestellnummer || Bestellung + Nummer.
+
+=== top13 | 2 | einkaufen | Im Handyladen: Ein neuer Tarif | في محل الهواتف: عقد جديد
+@ السيد أنس يريد خطاً جديداً لهاتفه، لكنه لا يريد عقداً طويلاً. موظف في محل الهواتف يشرح الخيارات.
+A = Herr Krüger | موظف في محل الهواتف | m
+B = Herr Anas | زبون | m
+A: Hallo, wie kann ich helfen? || أهلاً، كيف أساعدك؟
+B: Ich brauche eine neue SIM-Karte mit Internet. | Was haben Sie für Tarife? || أحتاج شريحة جديدة مع إنترنت. | ما العروض (التعرفات) عندكم؟
+A: Wie viel Datenvolumen brauchen Sie ungefähr im Monat? || كم من بيانات الإنترنت تحتاج تقريباً في الشهر؟
+B: Ich schaue viele Videos und telefoniere oft mit meiner Familie über WhatsApp. | Vielleicht zwanzig Gigabyte. || أشاهد فيديوهات كثيرة وأتصل كثيراً بعائلتي عبر واتساب. | ربما عشرين غيغابايت.
+A: Dann empfehle ich diesen Tarif: | Fünfundzwanzig Gigabyte, Allnet-Flat, fünfzehn Euro im Monat. || إذن أنصحك بهذا العرض: | خمسة وعشرون غيغابايت، مكالمات مفتوحة، بخمسة عشر يورو شهرياً.
+B: Wie lange läuft der Vertrag? || كم مدة العقد؟
+A: Vierundzwanzig Monate. | Es gibt ihn aber auch monatlich kündbar, dann kostet er zwei Euro mehr. || أربعة وعشرون شهراً. | لكن يوجد أيضاً بإمكانية الإلغاء شهرياً، وعندها يكلّف يوروين أكثر.
+B: Ich nehme lieber den monatlich kündbaren. | Gibt es eine Anschlussgebühr? || أفضّل الذي يُلغى شهرياً. | هل توجد رسوم تفعيل؟
+A: Ja, einmalig zehn Euro. | Haben Sie Ihren Ausweis dabei? | Wir müssen Ihre Identität prüfen. || نعم، عشرة يورو مرة واحدة. | هل معك بطاقة الهوية؟ | يجب أن نتحقق من هويتك.
+B: Ich habe meinen Aufenthaltstitel und meinen Reisepass. || معي بطاقة الإقامة وجواز السفر.
+A: Der Reisepass reicht. | Möchten Sie Ihre alte Nummer behalten? || جواز السفر يكفي. | هل تريد الاحتفاظ برقمك القديم؟
+B: Ja, wenn das möglich ist. | Meine alte Nummer ist eine Prepaid-Nummer. || نعم، إن كان ذلك ممكناً. | رقمي القديم رقم مسبق الدفع.
+A: Kein Problem, das nennt man Rufnummernmitnahme. | Das dauert ein paar Tage. | Bis dahin funktioniert Ihre alte Karte weiter. || لا مشكلة، هذا اسمه نقل الرقم. | يستغرق بضعة أيام. | وحتى ذلك الحين تبقى شريحتك القديمة تعمل.
+B: Und kann ich den Vertrag auch online kündigen? || وهل أستطيع أيضاً إلغاء العقد أونلاين؟
+A: Ja, über den Kündigungsbutton auf der Website. || نعم، عبر زر الإلغاء على الموقع.
+p: Was haben Sie für Tarife? = ما العروض عندكم؟
+p: Wie lange läuft der Vertrag? = كم مدة العقد؟
+p: monatlich kündbar = قابل للإلغاء شهرياً
+p: Gibt es eine Anschlussgebühr? = هل هناك رسوم تفعيل؟
+p: Möchten Sie Ihre Nummer behalten? = هل تريد الاحتفاظ برقمك؟
+p: bis dahin = حتى ذلك الحين
+v: der Tarif, -e = العرض / التعرفة
+v: das Datenvolumen = حجم بيانات الإنترنت
+v: die Allnet-Flat = مكالمات مفتوحة لكل الشبكات
+v: der Vertrag, Verträge = العقد
+v: einmalig = مرة واحدة
+v: die Rufnummernmitnahme = نقل الرقم
+v: kündigen = يلغي (عقداً)
+tip: العقود الطويلة (24 شهراً) قد تكون أرخص شهرياً لكنها تربطك. اقرأ دائماً: مدة العقد، رسوم التفعيل، والسعر بعد أول سنة. منذ 2022 يجب أن يكون على مواقع الشركات زر للإلغاء (Kündigungsbutton).
+q: Wie viel Datenvolumen braucht Herr Anas ungefähr? || كم من البيانات يحتاج؟ || 5 GB ;; *20 GB ;; 100 GB || «Vielleicht zwanzig Gigabyte».
+q: Welchen Vertrag nimmt er? || أيّ عقد يأخذ؟ || 24 Monate ;; *Monatlich kündbar ;; Prepaid || هذا ما قاله.
+q: Welches Dokument reicht für die Prüfung? || أيّ وثيقة تكفي؟ || Der Aufenthaltstitel ;; *Der Reisepass ;; Der Führerschein || «Der Reisepass reicht».
+q: Was passiert mit seiner alten Nummer? || ماذا يحدث برقمه القديم؟ || Sie geht verloren ;; *Er nimmt sie mit ;; Er bekommt zwei Nummern || نقل الرقم.
+t: Ergänzen Sie: „Wie lange … der Vertrag?“ || أكمل || läuft ;; laeuft || Wie lange läuft der Vertrag? || «laufen» للعقد = يسري.
+
+=== top14 | 1 | einkaufen | Im Baumarkt beraten lassen | الاستشارة في محل أدوات البناء
+@ السيد فادي انتقل إلى شقة جديدة ويريد تعليق رف على الحائط. يسأل موظفاً في محل أدوات البناء (Baumarkt).
+A = Herr Fadi | زبون | m
+B = Frau Schröder | موظفة في محل البناء | f
+A: Entschuldigung, ich möchte ein Regal an die Wand hängen. | Was brauche ich dafür? || عفواً، أريد أن أعلّق رفاً على الحائط. | ماذا أحتاج لذلك؟
+B: Aus welchem Material ist die Wand? | Beton, Ziegel oder Rigips? || من أيّ مادة الحائط؟ | خرسانة، طوب أم جبس؟
+A: Ich weiß es nicht genau. | Wenn ich klopfe, klingt es hohl. || لا أعرف بالضبط. | عندما أطرق عليه يبدو صوته فارغاً.
+B: Dann ist es wahrscheinlich Rigips. | Dafür brauchen Sie spezielle Hohlraumdübel. | Normale Dübel halten da nicht. || إذن على الأغلب جبس. | لذلك تحتاج براغي تثبيت خاصة للجدران المجوّفة. | البراغي العادية لا تثبت هناك.
+A: Wie schwer darf das Regal sein? || كم يجب أن يكون وزن الرف على الأكثر؟
+B: Mit diesen Dübeln ungefähr fünfzehn Kilo pro Dübel. | Für Bücher reicht das. || بهذه البراغي حوالي خمسة عشر كيلو لكل واحد. | هذا يكفي للكتب.
+A: Ich habe leider keine Bohrmaschine. | Kann ich hier eine leihen? || للأسف ليس عندي مثقاب. | هل أستطيع استعارة واحد هنا؟
+B: Ja, wir haben einen Mietservice. | Eine Bohrmaschine kostet acht Euro am Tag plus fünfzig Euro Kaution. || نعم، عندنا خدمة تأجير. | المثقاب بثمانية يورو لليوم زائد خمسين يورو تأميناً.
+A: Die Kaution bekomme ich zurück, oder? || التأمين أسترجعه، صحيح؟
+B: Ja, wenn Sie die Maschine sauber und pünktlich zurückbringen. | Und fragen Sie vorher Ihren Vermieter, ob Sie bohren dürfen. || نعم، إذا أعدت الآلة نظيفة وفي الموعد. | واسأل مالك الشقة قبل ذلك إن كان يُسمح لك بالثقب.
+A: Gute Idee. | Wo finde ich die Dübel? || فكرة جيدة. | أين أجد البراغي؟
+B: Gang zwölf, bei den Schrauben. | Die Wasserwaage liegt gleich daneben. || الممر الثاني عشر عند البراغي. | وميزان الماء بجانبها مباشرة.
+A: Danke, Sie haben mir sehr geholfen! || شكراً، ساعدتني كثيراً!
+p: Was brauche ich dafür? = ماذا أحتاج لذلك؟
+p: Aus welchem Material ist …? = من أيّ مادة …؟
+p: Es klingt hohl = صوته فارغ
+p: Das hält nicht = لا يثبت
+p: Kann ich hier … leihen? = هل أستطيع استعارة … هنا؟
+p: Sie haben mir sehr geholfen = ساعدتني كثيراً
+v: der Baumarkt = محل أدوات البناء
+v: der Dübel, - = وتد التثبيت (الفيشر)
+v: die Bohrmaschine = المثقاب
+v: der Rigips = ألواح الجبس
+v: die Kaution = التأمين / العربون
+v: bohren = يثقب
+v: die Wasserwaage = ميزان الماء
+tip: الموظفون في الـ Baumarkt يعطون نصائح جيدة؛ صف المشكلة ببساطة وبيّن ما تريد فعله. قبل الثقب في شقة مستأجرة اسأل المالك، وعند الخروج من الشقة قد تضطر إلى سدّ الثقوب.
+q: Was möchte Herr Fadi machen? || ماذا يريد أن يفعل؟ || Eine Lampe kaufen ;; *Ein Regal an die Wand hängen ;; Die Wand streichen || هذا ما قاله.
+q: Woraus ist seine Wand wahrscheinlich? || من أيّ مادة حائطه على الأغلب؟ || Beton ;; *Rigips ;; Holz || صوته فارغ.
+q: Was kostet die Bohrmaschine pro Tag? || كم سعر المثقاب لليوم؟ || 50 € ;; *8 € ;; 15 € || «acht Euro am Tag».
+q: Wen soll er vorher fragen? || من يجب أن يسأل قبل ذلك؟ || Den Nachbarn ;; *Den Vermieter ;; Die Polizei || هذا ما نصحت به.
+t: Ergänzen Sie: „Kann ich hier eine Bohrmaschine …?“ || أكمل || leihen || Kann ich hier eine Bohrmaschine leihen? || «leihen» = يستعير.
+
+=== top15 | 2 | einkaufen | Auf dem Flohmarkt handeln | المساومة في سوق المستعمل
+@ يوم الأحد في سوق المستعمل (Flohmarkt). السيدة ليلى تريد شراء دراجة أطفال مستعملة لابنها.
+A = Frau Laila | مشترية | f
+B = Herr Schmitz | بائع خاص | m
+A: Hallo! | Ist das Kinderfahrrad noch zu haben? || أهلاً! | هل دراجة الأطفال ما زالت للبيع؟
+B: Ja, klar. | Das ist für Kinder von etwa fünf bis sieben Jahren. || نعم طبعاً. | هي لأطفال من خمس إلى سبع سنوات تقريباً.
+A: Mein Sohn ist sechs, das passt. | Was soll es kosten? || ابني عمره ست سنوات، هذا مناسب. | كم تريد ثمنها؟
+B: Sechzig Euro. | Es ist fast wie neu, mein Sohn ist nur einen Sommer damit gefahren. || ستون يورو. | إنها تقريباً جديدة، ابني ركبها صيفاً واحداً فقط.
+A: Darf ich sie mir genauer ansehen? || هل أستطيع أن أفحصها عن قرب؟
+B: Natürlich. || طبعاً.
+A: Die Bremsen funktionieren gut. | Aber das Licht geht nicht, und der Sattel hat einen Riss. || المكابح تعمل جيداً. | لكن الضوء لا يعمل، والمقعد فيه شقّ.
+B: Stimmt, das Licht braucht nur neue Batterien. || صحيح، الضوء يحتاج فقط بطاريات جديدة.
+A: Trotzdem ist mir sechzig zu viel. | Ich würde Ihnen vierzig geben. || مع ذلك ستون كثير بالنسبة لي. | أعطيك أربعين.
+B: Vierzig ist zu wenig. | Sagen wir fünfzig? || أربعون قليل. | لنقل خمسين؟
+A: Fünfundvierzig, und Sie geben mir die Klingel dazu? || خمسة وأربعون، وتعطيني الجرس معها؟
+B: Na gut, abgemacht! | Die Klingel ist sowieso abgeschraubt, hier ist sie. || حسناً، اتفقنا! | الجرس مفكوك على أي حال، ها هو.
+A: Super. | Hier sind fünfundvierzig Euro. | Haben Sie vielleicht eine Quittung? || ممتاز. | هذه خمسة وأربعون يورو. | هل عندك ربما وصل؟
+B: Auf dem Flohmarkt eigentlich nicht, aber ich schreibe Ihnen schnell einen Zettel. || في سوق المستعمل عادةً لا، لكن سأكتب لك ورقة بسرعة.
+A: Danke, schönen Sonntag noch! || شكراً، أحداً سعيداً!
+p: Ist das noch zu haben? = هل ما زال للبيع؟
+p: Was soll es kosten? = كم ثمنه؟
+p: Darf ich es mir genauer ansehen? = هل أفحصه عن قرب؟
+p: Das ist mir zu viel = هذا كثير بالنسبة لي
+p: Ich würde Ihnen … geben = أعطيك …
+p: Sagen wir …? = لنقل …؟
+p: Abgemacht! = اتفقنا!
+v: der Flohmarkt = سوق المستعمل
+v: handeln = يساوم
+v: die Bremse, -n = المكبح (الفرامل)
+v: der Sattel = مقعد الدراجة
+v: der Riss, -e = الشقّ
+v: die Klingel = الجرس
+v: die Quittung, -en = الوصل
+tip: في سوق المستعمل وعلى مواقع مثل Kleinanzeigen المساومة طبيعية، لكن بأدب: ابدأ بسعر أقل قليلاً واذكر سبباً (عيب صغير). أما في المحلات العادية فلا يُساوَم عادةً.
+q: Wie alt ist der Sohn von Frau Laila? || كم عمر ابنها؟ || Fünf ;; *Sechs ;; Sieben || «Mein Sohn ist sechs».
+q: Was ist kaputt? || ما المعطّل؟ || Die Bremsen ;; *Das Licht und der Sattel ;; Die Klingel || هذا ما قالته.
+q: Für wie viel Euro kauft sie das Fahrrad? || بكم تشتري الدراجة؟ || 40 € ;; *45 € ;; 50 € || «Fünfundvierzig … abgemacht».
+q: Was bekommt sie dazu? || ماذا تأخذ معها؟ || Einen Helm ;; *Die Klingel ;; Neue Batterien || «die Klingel dazu».
+t: Was sagt man, wenn man sich einig ist? (ein Wort) || ماذا تقول عند الاتفاق؟ || abgemacht || Abgemacht! || = اتفقنا!

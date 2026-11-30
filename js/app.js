@@ -218,7 +218,7 @@
   function topicsUsedSorted() { return [...new Set(DA.dialogues.map((d) => d.topic))].filter((t) => DA.topics[t]).sort((a, b) => topicCount(b) - topicCount(a)); }
   function openTopicMenu() {
     openSheet({ title: "المواضيع والأقسام", icon: "layout-grid", groups: [
-      { title: "الأقسام (50 حواراً لكل قسم)", items: (DA.collections || []).map((c) => ({ value: "c:" + c.id, icon: c.icon, color: c.color, ar: c.ar, de: c.de, count: DA.dialogues.filter((d) => d.col === c.id).length, href: "#/list/" + c.id })) },
+      { title: `الأقسام (${(DA.collections || []).length} × 50 حواراً)`, items: (DA.collections || []).map((c) => ({ value: "c:" + c.id, icon: c.icon, color: c.color, ar: c.ar, de: c.de, count: DA.dialogues.filter((d) => d.col === c.id).length, href: "#/list/" + c.id })) },
       { title: "القوائم الخاصة", items: (DA.listMeta || []).filter((l) => DA.lists[l.id]).map((l) => ({ value: "l:" + l.id, icon: l.icon, color: l.color, ar: l.ar, de: l.de, count: listCount(l.id), href: "#/list/" + l.id })) },
       { title: `كل المواضيع (${topicsUsedSorted().length})`, items: topicsUsedSorted().map((t) => ({ value: "t:" + t, icon: DA.topics[t].icon, color: DA.topics[t].color, ar: DA.topics[t].ar, de: DA.topics[t].de || "", count: topicCount(t), href: "#/topic/" + t })) },
     ] });
@@ -274,7 +274,7 @@
         <div class="top"><div class="tico" style="background:${l.color}">${ic(l.icon)}</div><div><h3>${esc(l.ar)}</h3><div class="de-t" lang="de">${esc(l.de)}</div></div></div>
         <p class="tsub">${esc(l.sub)}</p>
         <div class="meta"><span class="tag">${ic("book-open")} ${listCount(l.id)} عبارة وكلمة</span><span class="tag">${ic("layers")} ${DA.lists[l.id].length} قسماً</span></div></article>`).join("");
-    return `<h2 class="grp-h">${ic("layout-grid")} الأقسام <small>150 حواراً جديداً + قائمتان</small></h2>
+    return `<h2 class="grp-h">${ic("layout-grid")} الأقسام <small>${DA.dialogues.filter((d) => d.col).length} حواراً + قائمتان</small></h2>
       <div class="grid tiles">${tiles}</div><div class="grid tiles two">${lists}</div>`;
   }
   function searchResultsHTML() {

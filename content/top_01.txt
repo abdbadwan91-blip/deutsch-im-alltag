@@ -1,0 +1,203 @@
+=== top01 | 1 | essen | Beim Bäcker | عند الخبّاز
+@ صباح السبت في مخبز صغير في فيزل. السيدة نور تريد شراء خبز وكعك للفطور مع العائلة.
+A = Frau Brandt | بائعة في المخبز | f
+B = Frau Nour | زبونة | f
+A: Guten Morgen! | Was darf es sein? || صباح الخير! | ماذا تحبين؟
+B: Guten Morgen. | Ich hätte gern sechs Brötchen, bitte. || صباح الخير. | أريد ستة أرغفة صغيرة (بروتشن) من فضلك.
+A: Normale Brötchen oder Körnerbrötchen? || بروتشن عادية أم بالحبوب؟
+B: Vier normale und zwei Körnerbrötchen, bitte. | Und haben Sie noch Vollkornbrot? || أربعة عادية واثنتان بالحبوب من فضلك. | وهل بقي عندكم خبز أسمر (كامل الحبة)؟
+A: Ja, das Dinkelvollkornbrot ist noch warm. | Soll ich es Ihnen schneiden? || نعم، خبز الحنطة الكاملة ما زال ساخناً. | هل أقطّعه لك شرائح؟
+B: Ja, gern, aber nicht zu dünn. | Was ist das hier mit den Äpfeln? || نعم بكل سرور، لكن ليس رقيقاً جداً. | ما هذا هنا بالتفاح؟
+A: Das ist Apfelkuchen, heute frisch gebacken. | Ein Stück kostet zwei Euro achtzig. || هذه كعكة التفاح، مخبوزة طازجة اليوم. | القطعة بيوروين وثمانين سنتاً.
+B: Dann nehme ich drei Stück. | Ist da Alkohol oder Gelatine drin? || إذن آخذ ثلاث قطع. | هل فيها كحول أو جيلاتين؟
+A: Nein, im Apfelkuchen ist beides nicht drin. | Sonst noch etwas? || لا، كعكة التفاح ليس فيها أيّ منهما. | هل تريدين شيئاً آخر؟
+B: Nein, danke, das ist alles. | Kann ich mit Karte zahlen? || لا، شكراً، هذا كل شيء. | هل أستطيع الدفع بالبطاقة؟
+A: Ja, ab fünf Euro geht das. | Das macht zusammen vierzehn Euro zwanzig. || نعم، ابتداءً من خمسة يورو ممكن. | المجموع أربعة عشر يورو وعشرون سنتاً.
+B: Hier, bitte. | Schönes Wochenende! || تفضّلي. | عطلة نهاية أسبوع سعيدة!
+A: Danke, Ihnen auch! || شكراً، ولكِ أيضاً!
+p: Was darf es sein? = ماذا تحب/تحبين؟ (سؤال البائع)
+p: Ich hätte gern … = أريد … (بأدب)
+p: Soll ich es Ihnen schneiden? = هل أقطّعه لك؟
+p: Ist da … drin? = هل فيه …؟
+p: Sonst noch etwas? = شيء آخر؟
+p: Das ist alles = هذا كل شيء
+p: Kann ich mit Karte zahlen? = هل أستطيع الدفع بالبطاقة؟
+p: Das macht zusammen … = المجموع …
+v: das Brötchen, - = الخبز الصغير (الصمّون)
+v: das Körnerbrötchen, - = بروتشن بالحبوب
+v: das Vollkornbrot = الخبز الأسمر الكامل
+v: schneiden = يقطّع
+v: frisch gebacken = مخبوز طازجاً
+v: das Stück, -e = القطعة
+v: die Gelatine = الجيلاتين
+tip: في المخابز الألمانية تقول عادةً «Ich hätte gern …» أو «Ich nehme …». كثير من المخابز الصغيرة تقبل البطاقة فقط فوق مبلغ معيّن، فاسأل قبل الطلب. إذا كنت لا تأكل الجيلاتين أو الكحول اسأل: «Ist da Gelatine drin?».
+q: Wie viele Brötchen kauft Frau Nour? || كم بروتشن تشتري؟ || Vier ;; *Sechs ;; Zwei || أربعة عادية واثنتان بالحبوب = ستة.
+q: Was macht die Verkäuferin mit dem Brot? || ماذا تفعل البائعة بالخبز؟ || Sie packt es ein ;; *Sie schneidet es ;; Sie wärmt es auf || «Soll ich es Ihnen schneiden?».
+q: Ab wie viel Euro kann man mit Karte zahlen? || من أيّ مبلغ يمكن الدفع بالبطاقة؟ || Ab zehn Euro ;; *Ab fünf Euro ;; Immer || «ab fünf Euro geht das».
+q: Wie viel kostet alles zusammen? || كم المجموع؟ || 12,80 € ;; *14,20 € ;; 2,80 € || «vierzehn Euro zwanzig».
+t: Ergänzen Sie: „Ich hätte … sechs Brötchen.“ || أكمل الجملة || gern ;; gerne || Ich hätte gern sechs Brötchen. || «Ich hätte gern» = أريد (بأدب).
+
+=== top02 | 1 | essen | Im Café bestellen | الطلب في المقهى
+@ السيد كريم وصديقته لينا يجلسان في مقهى في وسط المدينة. النادل يأتي إلى الطاولة.
+A = Herr Jansen | نادل | m
+B = Herr Karim | زبون | m
+C = Lina | صديقة كريم | f
+A: Hallo, was darf ich Ihnen bringen? || أهلاً، ماذا أحضر لكم؟
+B: Ich hätte gern einen Cappuccino mit Hafermilch. || أريد كابتشينو بحليب الشوفان.
+A: Gern. | Und für Sie? || بكل سرور. | ولكِ؟
+C: Für mich einen schwarzen Tee, bitte. | Haben Sie auch etwas Kleines zu essen? || لي شاي أسود من فضلك. | هل عندكم شيء صغير للأكل؟
+A: Wir haben Kuchen, Croissants und belegte Brötchen. | Der Käsekuchen ist sehr beliebt. || عندنا كعك وكرواسون وسندويشات. | كعكة الجبن مطلوبة كثيراً.
+C: Dann nehme ich ein Stück Käsekuchen. || إذن آخذ قطعة كعكة جبن.
+B: Für mich nichts, danke. | Ach doch, noch ein Glas Leitungswasser, bitte. || لا شيء لي، شكراً. | آه بلى، كأس ماء من الحنفية من فضلك.
+A: Kommt sofort. || حالاً.
+C: Das ist gemütlich hier. | Kommst du oft hierher? || المكان مريح هنا. | هل تأتي إلى هنا كثيراً؟
+B: Ja, fast jeden Samstag. | Der Kaffee ist gut und nicht so teuer. || نعم، تقريباً كل سبت. | القهوة جيدة وليست غالية جداً.
+A: So, einmal Cappuccino mit Hafermilch, einmal Tee und der Käsekuchen. | Guten Appetit! || تفضلوا، كابتشينو بحليب الشوفان، وشاي، وكعكة الجبن. | بالهناء والشفاء!
+C: Danke! || شكراً!
+B: Entschuldigung, wir möchten bitte zahlen. || عفواً، نريد أن ندفع من فضلك.
+A: Zusammen oder getrennt? || معاً أم كلٌّ على حدة؟
+B: Zusammen, ich lade dich ein. | Das macht elf vierzig, oder? | Machen Sie zwölf. || معاً، أنا أعزمك. | المجموع أحد عشر وأربعون، صحيح؟ | اجعلها اثني عشر.
+A: Vielen Dank, schönen Tag noch! || شكراً جزيلاً، نهاراً سعيداً!
+p: Was darf ich Ihnen bringen? = ماذا أحضر لكم؟
+p: Für mich …, bitte = لي … من فضلك
+p: Kommt sofort = حالاً
+p: Guten Appetit! = بالهناء والشفاء!
+p: Wir möchten bitte zahlen = نريد أن ندفع
+p: Zusammen oder getrennt? = معاً أم كلٌّ وحده؟
+p: Ich lade dich ein = أنا أعزمك (أدفع عنك)
+p: Machen Sie … = اجعلها … (مع البقشيش)
+v: die Hafermilch = حليب الشوفان
+v: das Leitungswasser = ماء الحنفية
+v: belegte Brötchen = سندويشات
+v: der Käsekuchen, - = كعكة الجبن
+v: gemütlich = مريح / دافئ الجو
+v: beliebt = محبوب / مطلوب
+tip: البقشيش (Trinkgeld) في ألمانيا يُقال شفهياً عند الدفع: تذكر المبلغ الذي تريد دفعه، مثلاً «Machen Sie zwölf». عادةً 5 إلى 10 بالمئة. ولا تترك المال على الطاولة إلا إذا كنت تدفع نقداً ولا تحتاج الباقي.
+q: Was trinkt Herr Karim? || ماذا يشرب كريم؟ || Schwarzen Tee ;; *Cappuccino mit Hafermilch ;; Orangensaft || هذا ما طلبه.
+q: Was isst Lina? || ماذا تأكل لينا؟ || Ein Croissant ;; *Käsekuchen ;; Ein belegtes Brötchen || «ein Stück Käsekuchen».
+q: Wie bezahlen sie? || كيف يدفعان؟ || Getrennt ;; *Zusammen ;; Gar nicht || «Zusammen, ich lade dich ein».
+q: Wie viel Trinkgeld gibt Karim ungefähr? || كم البقشيش تقريباً؟ || Fünf Euro ;; *Sechzig Cent ;; Kein Trinkgeld || من 11,40 إلى 12 = ستون سنتاً.
+t: Wie fragt der Kellner? „Zusammen oder …?“ || أكمل سؤال النادل || getrennt || getrennt || «Zusammen oder getrennt?».
+
+=== top03 | 1 | essen | Im Restaurant: Tisch und Bestellung | في المطعم: الطاولة والطلب
+@ مساء الجمعة. السيد سامر وزوجته ريم يدخلان مطعماً ألمانياً دون حجز.
+A = Frau Kowalski | نادلة | f
+B = Herr Samer | زبون | m
+C = Frau Reem | زوجة سامر | f
+A: Guten Abend! | Haben Sie reserviert? || مساء الخير! | هل حجزتم؟
+B: Nein, leider nicht. | Haben Sie noch einen Tisch für zwei Personen frei? || لا، للأسف. | هل لديكم طاولة شاغرة لشخصين؟
+A: Drinnen ist alles voll, aber draußen auf der Terrasse ist noch ein Tisch frei. || في الداخل كل شيء ممتلئ، لكن في الخارج على الشرفة ما زالت طاولة شاغرة.
+B: Draußen ist gut. | Bringen Sie uns bitte die Speisekarte? || الخارج جيد. | هل تحضرين لنا قائمة الطعام من فضلك؟
+A: Hier, bitte. | Möchten Sie schon etwas trinken? || تفضلوا. | هل تريدون أن تشربوا شيئاً الآن؟
+C: Eine große Flasche Mineralwasser für uns beide, bitte. || زجاجة كبيرة من المياه المعدنية لنا الاثنين من فضلك.
+A: Mit oder ohne Kohlensäure? || غازية أم غير غازية؟
+C: Ohne, bitte. | Was können Sie uns empfehlen? || غير غازية من فضلك. | بماذا تنصحيننا؟
+A: Heute ist das Tagesgericht Hähnchenbrust mit Gemüse und Kartoffeln. | Das ist sehr lecker. || طبق اليوم صدر دجاج مع خضار وبطاطا. | إنه لذيذ جداً.
+B: Ist das Fleisch halal, oder ist Schweinefleisch in der Soße? || هل اللحم حلال، أم يوجد لحم خنزير في الصلصة؟
+A: Halal ist es leider nicht. | Aber in der Soße ist kein Schweinefleisch und kein Wein. | Wir haben auch vegetarische Gerichte, zum Beispiel die Gemüselasagne. || للأسف ليس حلالاً. | لكن لا يوجد في الصلصة لحم خنزير ولا نبيذ. | ولدينا أيضاً أطباق نباتية، مثلاً لازانيا الخضار.
+C: Dann nehme ich die Gemüselasagne. || إذن آخذ لازانيا الخضار.
+B: Und ich nehme den Lachs mit Reis, bitte. | Kann ich statt Reis einen Salat haben? || وأنا آخذ السلمون مع الأرز من فضلك. | هل يمكن أن آخذ سلطة بدل الأرز؟
+A: Natürlich, kein Problem. || طبعاً، لا مشكلة.
+p: Haben Sie reserviert? = هل حجزتم؟
+p: Haben Sie noch einen Tisch für zwei frei? = هل لديكم طاولة لشخصين؟
+p: Was können Sie empfehlen? = بماذا تنصح؟
+p: Mit oder ohne Kohlensäure? = غازية أم لا؟
+p: Ist Schweinefleisch drin? = هل فيه لحم خنزير؟
+p: statt … = بدلاً من …
+p: Ich nehme … = آخذ …
+v: die Speisekarte, -n = قائمة الطعام
+v: das Tagesgericht, -e = طبق اليوم
+v: die Terrasse, -n = الشرفة / الجلسة الخارجية
+v: die Kohlensäure = الغاز (في الماء)
+v: vegetarisch = نباتي
+v: der Lachs = السلمون
+v: die Soße, -n = الصلصة
+tip: «Menü» في ألمانيا يعني وجبة كاملة بسعر ثابت، أما قائمة الطعام فهي «die Speisekarte» أو «die Karte». الماء لا يُقدَّم مجاناً عادةً؛ إن أردت ماء الحنفية اسأل بلطف: «Gibt es auch Leitungswasser?».
+q: Wo sitzen Herr Samer und Frau Reem? || أين يجلسان؟ || Drinnen am Fenster ;; *Draußen auf der Terrasse ;; An der Bar || الداخل ممتلئ.
+q: Welches Wasser trinken sie? || أيّ ماء يشربان؟ || Mit Kohlensäure ;; *Ohne Kohlensäure ;; Leitungswasser || «Ohne, bitte».
+q: Was isst Frau Reem? || ماذا تأكل ريم؟ || Hähnchenbrust ;; *Gemüselasagne ;; Lachs || طبق نباتي.
+q: Was möchte Herr Samer statt Reis? || ماذا يريد بدل الأرز؟ || Pommes ;; *Einen Salat ;; Kartoffeln || «statt Reis einen Salat».
+t: Wie heißt das Gericht des Tages auf Deutsch? (ein Wort) || ما اسم «طبق اليوم» بالألمانية؟ || tagesgericht ;; das tagesgericht || das Tagesgericht || Tag + Gericht.
+
+=== top04 | 2 | essen | Reklamation im Restaurant | شكوى في المطعم
+@ السيد طارق وزميله في مطعم. الطبق جاء خاطئاً وبارداً. يشتكي بأدب ثم يدفعان كلٌّ حسابه.
+A = Herr Tarek | زبون | m
+B = Herr Neumann | نادل | m
+C = Jonas | زميل طارق | m
+A: Entschuldigung, darf ich Sie kurz stören? || عفواً، هل أستطيع أن أزعجك لحظة؟
+B: Ja, natürlich. | Ist alles in Ordnung? || نعم طبعاً. | هل كل شيء على ما يرام؟
+A: Leider nicht ganz. | Ich habe die Gemüsepfanne ohne Käse bestellt, aber hier ist Käse drauf. | Und das Essen ist leider auch nur lauwarm. || للأسف ليس تماماً. | طلبت مقلاة الخضار بدون جبن، لكن عليها جبن. | والأكل للأسف فاتر فقط.
+B: Oh, das tut mir leid. | Da ist in der Küche etwas schiefgelaufen. | Ich lasse Ihnen sofort ein neues Gericht machen. || أوه، آسف. | حدث خطأ ما في المطبخ. | سأطلب لك طبقاً جديداً فوراً.
+A: Danke, das ist nett. | Wie lange dauert das ungefähr? || شكراً، هذا لطيف. | كم يستغرق تقريباً؟
+B: Etwa zehn Minuten. | Darf ich Ihnen in der Zwischenzeit ein Getränk aufs Haus bringen? || حوالي عشر دقائق. | هل أحضر لك في هذه الأثناء مشروباً على حساب المطعم؟
+A: Eine Apfelschorle wäre schön, danke. || عصير تفاح بالصودا سيكون جميلاً، شكراً.
+C: Siehst du, wenn man freundlich fragt, klappt das. || أرأيت، عندما يسأل المرء بلطف تنجح الأمور.
+A: Ja, ich hatte zuerst Angst, unhöflich zu wirken. || نعم، خفت في البداية أن أبدو قليل الأدب.
+B: So, die Gemüsepfanne, diesmal ohne Käse und schön heiß. | Nochmals Entschuldigung. || تفضل، مقلاة الخضار، هذه المرة بدون جبن وساخنة. | أعتذر مرة أخرى.
+A: Kein Problem, jetzt passt alles. || لا مشكلة، الآن كل شيء مناسب.
+C: Wir möchten bitte zahlen, getrennt. || نريد أن ندفع من فضلك، كلٌّ وحده.
+B: Gern. | Was hatten Sie? || بكل سرور. | ماذا كان طلبك؟
+C: Das Schnitzel und eine Cola. || الشنيتزل وكولا.
+B: Das macht siebzehn Euro neunzig. || المجموع سبعة عشر يورو وتسعون سنتاً.
+C: Neunzehn, bitte. || تسعة عشر من فضلك.
+B: Danke. | Und bei Ihnen die Gemüsepfanne, vierzehn fünfzig. | Die Schorle geht natürlich aufs Haus. || شكراً. | وعندك مقلاة الخضار، أربعة عشر وخمسون. | والعصير طبعاً على حساب المطعم.
+A: Sechzehn, stimmt so. || ستة عشر، احتفظ بالباقي.
+p: Darf ich Sie kurz stören? = هل أستطيع أن أزعجك لحظة؟
+p: Leider nicht ganz = للأسف ليس تماماً
+p: Ich habe … ohne … bestellt = طلبت … بدون …
+p: Da ist etwas schiefgelaufen = حدث خطأ ما
+p: aufs Haus = على حساب المحل
+p: in der Zwischenzeit = في هذه الأثناء
+p: Stimmt so = احتفظ بالباقي
+p: jetzt passt alles = الآن كل شيء مناسب
+v: die Reklamation, -en = الشكوى / الاعتراض على منتج
+v: lauwarm = فاتر
+v: die Apfelschorle = عصير تفاح ممزوج بماء غازي
+v: unhöflich = غير مؤدب
+v: wirken = يبدو / يعطي انطباعاً
+v: das Schnitzel, - = الشنيتزل (شريحة لحم مقلية)
+tip: الشكوى في ألمانيا مقبولة تماماً إذا كانت هادئة وواضحة: قل ما طلبت وما جاء. لا داعي للاعتذار كثيراً. «Stimmt so» تعني أن الباقي بقشيش للنادل.
+q: Was war falsch am Essen? || ما الخطأ في الطعام؟ || Es war zu scharf ;; *Es hatte Käse und war lauwarm ;; Es war zu klein || هذا ما قاله طارق.
+q: Was bekommt Tarek aufs Haus? || ماذا يحصل مجاناً؟ || Einen Nachtisch ;; *Eine Apfelschorle ;; Einen Kaffee || «Getränk aufs Haus».
+q: Wie bezahlen die beiden? || كيف يدفعان؟ || Zusammen ;; *Getrennt ;; Jonas zahlt alles || «getrennt».
+q: Was bedeutet „Stimmt so“? || ماذا تعني «Stimmt so»؟ || Das ist falsch ;; *Der Rest ist Trinkgeld ;; Ich möchte eine Quittung || احتفظ بالباقي.
+t: Ergänzen Sie: „Das Getränk geht aufs …“ || أكمل || haus || Haus || «aufs Haus» = مجاناً على حساب المحل.
+
+=== top05 | 1 | essen | Am Imbiss: Döner zum Mitnehmen | عند المطعم السريع: دونر سفري
+@ استراحة الغداء. السيد علي يقف في طابور عند كشك دونر قرب محطة القطار.
+A = Mehmet | بائع في كشك الدونر | m
+B = Herr Ali | زبون | m
+A: Der Nächste, bitte! | Was bekommst du? || التالي من فضلك! | ماذا تريد؟
+B: Einen Döner, bitte. || دونر واحد من فضلك.
+A: Hähnchen oder Kalb? || دجاج أم عجل؟
+B: Hähnchen. | Ist das Fleisch halal? || دجاج. | هل اللحم حلال؟
+A: Ja, alles bei uns ist halal. | Mit allem? || نعم، كل شيء عندنا حلال. | مع كل شيء؟
+B: Ohne Zwiebeln, bitte, aber mit viel Salat. || بدون بصل من فضلك، لكن مع سلطة كثيرة.
+A: Welche Soße? | Knoblauch, Kräuter oder scharf? || أيّ صلصة؟ | ثوم، أعشاب أم حارة؟
+B: Knoblauch und ein bisschen scharf. || ثوم وقليل من الحار.
+A: Zum Hieressen oder zum Mitnehmen? || تأكل هنا أم سفري؟
+B: Zum Mitnehmen. | Und noch eine Dose Ayran, bitte. || سفري. | وعلبة عيران أيضاً من فضلك.
+A: Ayran haben wir nur in der Flasche. || العيران عندنا في زجاجة فقط.
+B: Kein Problem, dann die Flasche. | Was macht das? || لا مشكلة، إذن الزجاجة. | كم الحساب؟
+A: Acht fünfzig. | Brauchst du eine Tüte? || ثمانية وخمسون. | هل تحتاج كيساً؟
+B: Nein, danke, geht so. | Tschüss! || لا شكراً، هكذا يمشي الحال. | مع السلامة!
+A: Tschüss, guten Appetit! || مع السلامة، صحتين!
+p: Der Nächste, bitte! = التالي من فضلك!
+p: Mit allem? = مع كل الإضافات؟
+p: ohne Zwiebeln = بدون بصل
+p: Zum Hieressen oder zum Mitnehmen? = هنا أم سفري؟
+p: Was macht das? = كم الحساب؟
+p: Brauchst du eine Tüte? = هل تحتاج كيساً؟
+v: der Imbiss, -e = المطعم السريع / الكشك
+v: das Kalb = العجل
+v: die Zwiebel, -n = البصل
+v: der Knoblauch = الثوم
+v: scharf = حار
+v: die Dose, -n = العلبة
+v: die Tüte, -n = الكيس
+tip: في الأكشاك والمطاعم السريعة يتكلّم الناس غالباً بـ «du»، وهذا طبيعي. «Mit allem?» تعني: مع كل الخضار والصلصات. إذا لم تفهم شيئاً قل ببساطة: «Wie bitte?».
+q: Welches Fleisch nimmt Herr Ali? || أيّ لحم يأخذ؟ || Kalb ;; *Hähnchen ;; Lamm || «Hähnchen».
+q: Was möchte er nicht? || ماذا لا يريد؟ || Salat ;; *Zwiebeln ;; Soße || «Ohne Zwiebeln».
+q: Was trinkt er? || ماذا يشرب؟ || Cola ;; *Ayran aus der Flasche ;; Wasser || العيران في زجاجة فقط.
+q: Isst er am Imbiss? || هل يأكل في الكشك؟ || Ja ;; *Nein, er nimmt das Essen mit ;; Das sagt er nicht || «Zum Mitnehmen».
+t: Ergänzen Sie: „Zum Hieressen oder zum …?“ || أكمل || mitnehmen || Mitnehmen || «zum Mitnehmen» = سفري.

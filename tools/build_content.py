@@ -115,14 +115,14 @@ def parse_list(path, kind):
 
 def main():
     allids = set(); stats = {}
-    for col in ('med', 'amt', 'int'):
+    for col in ('med', 'amt', 'int', 'top'):
         files = sorted(glob.glob(os.path.join(C, f'{col}_*.txt')))
         ds = [d for f in files for d in parse_dialogues(f)]
         for d in ds:
             if d['id'] in allids: err(f'duplicate id {d["id"]}')
             allids.add(d['id'])
         if ds:
-            hdr = {'med': 'Liste A – Beim Arzt (50 Dialoge)', 'amt': 'Liste B – Jobcenter, Sozialamt & Beratungsstellen (50 Dialoge)', 'int': 'Liste C – Vorstellungsgespräche & Behördengespräche (50 Dialoge)'}[col]
+            hdr = {'med': 'Liste A – Beim Arzt (50 Dialoge)', 'amt': 'Liste B – Jobcenter, Sozialamt & Beratungsstellen (50 Dialoge)', 'int': 'Liste C – Vorstellungsgespräche & Behördengespräche (50 Dialoge)', 'top': 'Liste D – Die gefragtesten Alltagsgespräche (50 Dialoge)'}[col]
             open(os.path.join(D, f'{col}.js'), 'w', encoding='utf-8').write(
                 f'/* {hdr}\n   automatisch erzeugt aus content/{col}_*.txt mit tools/build_content.py – bitte dort bearbeiten.\n   Format: siehe data/README.md */\nDA.addDialogues([\n' + ',\n'.join(emit_dialogue(d, col) for d in ds) + '\n]);\n')
         stats[col] = len(ds)

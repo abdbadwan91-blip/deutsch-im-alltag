@@ -1,0 +1,194 @@
+=== top06 | 2 | essen | Einen Tisch telefonisch reservieren | حجز طاولة بالهاتف
+@ السيدة هبة تريد الاحتفال بعيد ميلاد زوجها مع ستة أشخاص. تتصل بمطعم إيطالي في فيزل.
+A = Bellini | مطعم – الموظف | m
+B = Frau Hiba | زبونة | f
+A: Ristorante Bellini, guten Tag! || مطعم بيليني، نهارك سعيد!
+B: Guten Tag, hier ist Hiba Saleh. | Ich möchte gern einen Tisch reservieren. || نهارك سعيد، معك هبة صالح. | أريد أن أحجز طاولة.
+A: Gern. | Für wann und für wie viele Personen? || بكل سرور. | لأيّ موعد وكم شخصاً؟
+B: Für Samstag, den vierzehnten, um neunzehn Uhr. | Wir sind sechs Erwachsene und zwei Kinder. || ليوم السبت الرابع عشر الساعة السابعة مساءً. | نحن ستة بالغين وطفلان.
+A: Einen Moment, ich schaue nach. | Um neunzehn Uhr ist leider schon alles voll. | Ginge auch achtzehn Uhr dreißig? || لحظة، سأتحقق. | للأسف الساعة السابعة كل شيء محجوز. | هل تناسبك السادسة والنصف؟
+B: Ja, das geht auch. | Haben Sie Kinderstühle? || نعم، هذا ممكن أيضاً. | هل لديكم كراسٍ للأطفال؟
+A: Ja, ich lege Ihnen einen Kinderstuhl dazu. | Brauchen Sie zwei? || نعم، سأضع لكم كرسي أطفال. | هل تحتاجين اثنين؟
+B: Einer reicht, das andere Kind ist schon sieben. | Es ist ein Geburtstag. | Dürfen wir einen eigenen Kuchen mitbringen? || واحد يكفي، الطفل الآخر عمره سبع سنوات. | إنها حفلة عيد ميلاد. | هل يُسمح لنا بإحضار كعكتنا؟
+A: Das ist möglich, wir berechnen dann aber zwei Euro pro Person für das Gedeck. || ممكن، لكننا نحسب يوروين للشخص مقابل الأطباق والخدمة.
+B: Okay, das ist in Ordnung. | Muss ich etwas anzahlen? || حسناً، لا بأس. | هل يجب أن أدفع عربوناً؟
+A: Nein, aber bitte sagen Sie spätestens am Freitag Bescheid, wenn Sie absagen. | Auf welchen Namen darf ich reservieren? || لا، لكن من فضلك أخبرينا يوم الجمعة على الأكثر إن ألغيتِ. | على أيّ اسم أحجز؟
+B: Saleh, S-A-L-E-H. | Meine Handynummer ist null eins fünf zwei, drei vier fünf, sechs sieben acht. || صالح، S-A-L-E-H. | رقم هاتفي 0152 345 678.
+A: Ich wiederhole: | Samstag, achtzehn Uhr dreißig, acht Personen mit Kinderstuhl, auf den Namen Saleh. || أكرّر: | السبت، السادسة والنصف، ثمانية أشخاص مع كرسي أطفال، باسم صالح.
+B: Genau. | Vielen Dank, bis Samstag! || تماماً. | شكراً جزيلاً، إلى السبت!
+p: Ich möchte einen Tisch reservieren = أريد حجز طاولة
+p: Für wann und für wie viele Personen? = لأي موعد وكم شخصاً؟
+p: Ginge auch …? = هل يناسب أيضاً …؟
+p: Einer reicht = واحد يكفي
+p: Bescheid sagen = يُخبر
+p: Auf welchen Namen? = على أيّ اسم؟
+p: Ich wiederhole = أكرّر
+v: reservieren = يحجز
+v: der Kinderstuhl, -stühle = كرسي الأطفال
+v: das Gedeck = الطقم / رسم الخدمة
+v: anzahlen = يدفع عربوناً
+v: absagen = يلغي
+v: spätestens = على الأكثر / في موعد أقصاه
+tip: على الهاتف تهجّأ اسمك حرفاً حرفاً، وقل الأرقام مجموعات صغيرة. وفي النهاية كرّر الموعد أو اطلب من الطرف الآخر أن يكرّره: «Können Sie das bitte wiederholen?».
+q: Wann reserviert Frau Hiba am Ende? || متى حجزت في النهاية؟ || Um 19 Uhr ;; *Um 18:30 Uhr ;; Um 20 Uhr || السابعة محجوزة.
+q: Wie viele Kinderstühle braucht sie? || كم كرسي أطفال تحتاج؟ || Zwei ;; *Einen ;; Keinen || «Einer reicht».
+q: Was kostet es, wenn sie einen Kuchen mitbringen? || كم يكلّف إحضار الكعكة؟ || Nichts ;; *Zwei Euro pro Person ;; Zehn Euro || «zwei Euro pro Person».
+q: Bis wann muss sie absagen? || حتى متى يجب أن تلغي؟ || Bis Samstag ;; *Spätestens am Freitag ;; Gar nicht || هذا ما قاله الموظف.
+t: Ergänzen Sie: „Auf welchen … darf ich reservieren?“ || أكمل || namen || Namen || «Auf welchen Namen?» = على أيّ اسم؟
+
+=== top07 | 1 | einkaufen | Im Supermarkt: Wo finde ich …? | في السوبرماركت: أين أجد …؟
+@ السيد يوسف في سوبرماركت كبير لأول مرة. يبحث عن بعض الأغراض ويسأل موظفاً يرتّب الرفوف.
+A = Herr Yousef | زبون | m
+B = Herr Becker | موظف في السوبرماركت | m
+A: Entschuldigung, können Sie mir helfen? | Wo finde ich Reis? || عفواً، هل تستطيع مساعدتي؟ | أين أجد الأرز؟
+B: Reis ist in Gang fünf, bei den Nudeln. | Ganz unten im Regal. || الأرز في الممر الخامس، عند المعكرونة. | في أسفل الرف.
+A: Danke. | Und haben Sie auch Bulgur? || شكراً. | وهل عندكم برغل أيضاً؟
+B: Ja, Bulgur steht auch dort, oder im Regal mit den internationalen Produkten. | Das ist ganz hinten links. || نعم، البرغل هناك أيضاً، أو في رف المنتجات العالمية. | وهو في آخر المحل على اليسار.
+A: Und wo ist die Milch? || وأين الحليب؟
+B: Milch und Joghurt finden Sie im Kühlregal an der Wand. | Neben dem Käse. || الحليب واللبن تجدهما في الثلاجة عند الحائط. | بجانب الجبن.
+A: Ich suche noch frische Petersilie. | Ich sehe keine. || أبحث أيضاً عن بقدونس طازج. | لا أرى أيّ بقدونس.
+B: Die ist leider heute ausverkauft. | Morgen früh kommt neue Ware. | Wir haben aber getrocknete Petersilie bei den Gewürzen. || للأسف نفد اليوم. | صباح الغد تصل بضاعة جديدة. | لكن لدينا بقدونس مجفف عند البهارات.
+A: Nein, danke, ich brauche frische für Tabbouleh. | Ist das Olivenöl hier im Angebot? || لا شكراً، أحتاج طازجاً للتبولة. | هل زيت الزيتون هذا عليه عرض؟
+B: Ja, diese Woche ist es zwanzig Prozent billiger. | Der Preis steht auf dem gelben Schild. || نعم، هذا الأسبوع أرخص بعشرين بالمئة. | السعر مكتوب على اللافتة الصفراء.
+A: Super. | Letzte Frage: Wo sind die Einkaufstaschen? || ممتاز. | سؤال أخير: أين أكياس التسوّق؟
+B: Die gibt es direkt an der Kasse. || تجدها مباشرة عند الصندوق.
+A: Vielen Dank für Ihre Hilfe! || شكراً جزيلاً على مساعدتك!
+p: Können Sie mir helfen? = هل تستطيع مساعدتي؟
+p: Wo finde ich …? = أين أجد …؟
+p: ganz unten / ganz hinten = في الأسفل تماماً / في الخلف تماماً
+p: Das ist ausverkauft = نفد
+p: im Angebot = عليه عرض / تخفيض
+p: … Prozent billiger = أرخص بـ … بالمئة
+p: Letzte Frage = سؤال أخير
+v: der Gang, Gänge = الممر
+v: das Regal, -e = الرف
+v: das Kühlregal = رف التبريد (الثلاجة)
+v: die Petersilie = البقدونس
+v: die Ware = البضاعة
+v: das Gewürz, -e = البهار
+v: die Einkaufstasche, -n = كيس التسوّق
+tip: في كثير من السوبرماركت الألمانية رف خاص بالمنتجات العالمية (international / orientalisch). وفي النشرات الأسبوعية (Prospekt) أو تطبيق المحل تجد العروض. الأكياس ليست مجانية عادةً، فخذ كيسك معك.
+q: Wo ist der Reis? || أين الأرز؟ || Bei den Gewürzen ;; *In Gang fünf bei den Nudeln ;; An der Kasse || هذا ما قاله الموظف.
+q: Wo steht die Milch? || أين الحليب؟ || Neben dem Brot ;; *Im Kühlregal neben dem Käse ;; In Gang fünf || «im Kühlregal».
+q: Warum kauft Herr Yousef keine Petersilie? || لماذا لا يشتري البقدونس؟ || Sie ist zu teuer ;; *Frische ist ausverkauft ;; Er mag sie nicht || نفد الطازج.
+q: Was ist im Angebot? || ما الذي عليه عرض؟ || Reis ;; *Olivenöl ;; Milch || «zwanzig Prozent billiger».
+t: Wie fragt man nach einem Produkt? „Wo … ich Reis?“ || أكمل السؤال || finde || Wo finde ich Reis? || «Wo finde ich …?».
+
+=== top08 | 1 | einkaufen | An der Kasse und am Pfandautomaten | عند الصندوق وآلة استرجاع العبوات
+@ السيدة رنا تعيد زجاجات فارغة إلى آلة الاسترجاع ثم تدفع عند الصندوق. شاب يساعدها لأن الآلة لا تقبل زجاجة.
+A = Frau Rana | زبونة | f
+B = Tim | زبون شاب | m
+C = Frau Hoffmann | كاشيرة | f
+A: Entschuldigung, der Automat nimmt diese Flasche nicht. | Was mache ich falsch? || عفواً، الآلة لا تأخذ هذه الزجاجة. | ما الخطأ الذي أفعله؟
+B: Zeig mal. | Ah, die hat kein Pfandzeichen. | Die musst du in den Glascontainer werfen. || أريني. | آه، ليس عليها علامة الكفالة (البفاند). | يجب أن ترميها في حاوية الزجاج.
+A: Und diese Plastikflasche? || وهذه الزجاجة البلاستيكية؟
+B: Die geht. | Du musst sie nur mit dem Etikett nach vorne reinlegen. | Nicht zerdrücken, sonst erkennt der Automat sie nicht. || هذه تمشي. | فقط ضعيها والملصق إلى الأمام. | لا تعصريها، وإلا لن تتعرف عليها الآلة.
+A: Ah, jetzt hat es geklappt! | Und wo bekomme ich das Geld? || آه، الآن نجح الأمر! | وأين أحصل على المال؟
+B: Drück auf den grünen Knopf, dann kommt ein Bon. | Den gibst du an der Kasse ab. || اضغطي الزر الأخضر فتخرج ورقة (بون). | تسلّمينها عند الصندوق.
+A: Danke, das wusste ich nicht! || شكراً، لم أكن أعرف ذلك!
+C: Hallo! | Sammeln Sie Punkte? || أهلاً! | هل تجمعين نقاطاً؟
+A: Nein, ich habe keine Kundenkarte. | Hier ist mein Pfandbon. || لا، ليس عندي بطاقة زبون. | هذا إيصال البفاند.
+C: Danke, das ziehe ich ab. | Das macht dann dreiundzwanzig Euro fünfzehn. || شكراً، سأخصمه. | فيصبح المجموع ثلاثة وعشرين يورو وخمسة عشر سنتاً.
+A: Mit Karte, bitte. | Kontaktlos geht? || بالبطاقة من فضلك. | هل يمكن بدون تلامس؟
+C: Ja, einfach hier ranhalten. | Brauchen Sie den Kassenbon? || نعم، فقط قرّبيها هنا. | هل تحتاجين الإيصال؟
+A: Ja, bitte. | Schönen Tag noch! || نعم من فضلك. | نهاراً سعيداً!
+C: Danke, gleichfalls! || شكراً، وأنتِ كذلك!
+p: Der Automat nimmt die Flasche nicht = الآلة لا تأخذ الزجاجة
+p: Was mache ich falsch? = ما الخطأ الذي أفعله؟
+p: Jetzt hat es geklappt = الآن نجح
+p: Sammeln Sie Punkte? = هل تجمع نقاطاً؟
+p: Das ziehe ich ab = سأخصمه
+p: Kontaktlos geht? = هل يمكن الدفع بلا تلامس؟
+p: Danke, gleichfalls! = شكراً، ولك كذلك!
+v: das Pfand = الكفالة على العبوات
+v: der Pfandautomat = آلة استرجاع العبوات
+v: der Bon / der Kassenbon = الإيصال
+v: das Etikett, -en = الملصق
+v: zerdrücken = يعصر / يسحق
+v: der Glascontainer = حاوية الزجاج
+v: die Kundenkarte = بطاقة الزبون
+tip: على كثير من الزجاجات والعلب في ألمانيا «Pfand» (كفالة). تدفعها عند الشراء وتسترجعها في آلة الاسترجاع. الزجاجات بدون علامة البفاند تُرمى في حاوية الزجاج حسب اللون.
+q: Warum nimmt der Automat die erste Flasche nicht? || لماذا لا تأخذ الآلة الزجاجة الأولى؟ || Sie ist kaputt ;; *Sie hat kein Pfandzeichen ;; Sie ist zu groß || لا علامة بفاند.
+q: Was soll man mit Plastikflaschen nicht machen? || ماذا يجب ألّا تفعل بالزجاجات البلاستيكية؟ || Sie waschen ;; *Sie zerdrücken ;; Sie mitbringen || وإلا لا تتعرف عليها الآلة.
+q: Was macht Frau Rana mit dem Pfandbon? || ماذا تفعل بإيصال البفاند؟ || Sie wirft ihn weg ;; *Sie gibt ihn an der Kasse ab ;; Sie behält ihn || تسلّمه عند الصندوق.
+q: Wie bezahlt sie? || كيف تدفع؟ || Bar ;; *Kontaktlos mit Karte ;; Mit dem Handy || «Mit Karte … kontaktlos».
+t: Wie antwortet man auf „Schönen Tag noch!“? „Danke, …!“ || ماذا تردّ؟ || gleichfalls || Danke, gleichfalls! || «gleichfalls» = ولك كذلك.
+
+=== top09 | 1 | einkaufen | Auf dem Wochenmarkt | في السوق الأسبوعي
+@ صباح الأربعاء في السوق الأسبوعي في ساحة المدينة. السيدة سميرة تشتري خضاراً وفواكه من بائع.
+A = Herr Kamps | بائع خضار | m
+B = Frau Samira | زبونة | f
+A: Guten Morgen! | Frische Erdbeeren aus der Region, ganz süß! || صباح الخير! | فراولة طازجة من المنطقة، حلوة جداً!
+B: Guten Morgen. | Was kostet ein Kilo Tomaten? || صباح الخير. | كم سعر كيلو البندورة؟
+A: Die roten kosten drei Euro das Kilo, die kleinen Kirschtomaten vier fünfzig. || الحمراء بثلاثة يورو للكيلو، وبندورة الكرز الصغيرة بأربعة وخمسين.
+B: Dann ein Kilo von den roten, bitte. | Und zwei Gurken. || إذن كيلو من الحمراء من فضلك. | وخيارتان.
+A: Gern. | Darf es sonst noch etwas sein? || بكل سرور. | هل تريدين شيئاً آخر؟
+B: Ja, ich brauche Kräuter. | Haben Sie frische Minze? || نعم، أحتاج أعشاباً. | هل عندك نعناع طازج؟
+A: Minze habe ich heute nicht, aber nächste Woche wieder. | Petersilie und Dill sind da. || النعناع ليس عندي اليوم، لكن الأسبوع القادم مجدداً. | البقدونس والشبت موجودان.
+B: Dann drei Bund Petersilie, bitte. | Kann ich die Erdbeeren probieren? || إذن ثلاث ربطات بقدونس من فضلك. | هل أستطيع تذوّق الفراولة؟
+A: Natürlich, hier, nehmen Sie eine. || طبعاً، تفضلي، خذي واحدة.
+B: Mmh, die sind wirklich lecker! | Wie viel kostet die Schale? || ممم، لذيذة فعلاً! | كم سعر العلبة؟
+A: Eine Schale vier Euro, zwei Schalen sieben. || العلبة بأربعة يورو، والعلبتان بسبعة.
+B: Dann nehme ich zwei. | Was macht das alles zusammen? || إذن آخذ اثنتين. | كم المجموع كله؟
+A: Tomaten drei, Gurken eins sechzig, Petersilie drei, Erdbeeren sieben. | Vierzehn sechzig. || البندورة ثلاثة، الخيار واحد وستون، البقدونس ثلاثة، الفراولة سبعة. | أربعة عشر وستون.
+B: Ich habe leider nur einen Fünfzigeuroschein. || للأسف معي فقط ورقة خمسين يورو.
+A: Kein Problem, ich kann wechseln. | Fünfunddreißig vierzig zurück. | Bis nächste Woche! || لا مشكلة، أستطيع الصرف. | خمسة وثلاثون وأربعون سنتاً الباقي. | إلى الأسبوع القادم!
+p: Was kostet ein Kilo …? = كم سعر كيلو …؟
+p: Darf es sonst noch etwas sein? = هل تريد شيئاً آخر؟
+p: Kann ich … probieren? = هل أستطيع تذوّق …؟
+p: Was macht das alles zusammen? = كم المجموع كله؟
+p: Ich kann wechseln = أستطيع أن أصرف
+p: … zurück = الباقي …
+v: der Wochenmarkt = السوق الأسبوعي
+v: die Erdbeere, -n = الفراولة
+v: die Gurke, -n = الخيارة
+v: die Minze = النعناع
+v: der Bund = الربطة / الحزمة
+v: die Schale, -n = العلبة / الصحن
+v: der Schein, -e = الورقة النقدية
+tip: في السوق الأسبوعي يدفع الناس غالباً نقداً، فخذ معك أوراقاً صغيرة وقطعاً نقدية. تستطيع أن تطلب كمية صغيرة: «ein halbes Kilo» أو «drei Stück».
+q: Was kostet ein Kilo rote Tomaten? || كم كيلو البندورة الحمراء؟ || 4,50 € ;; *3 € ;; 1,60 € || «drei Euro das Kilo».
+q: Warum kauft Frau Samira keine Minze? || لماذا لا تشتري النعناع؟ || Zu teuer ;; *Es gibt heute keine ;; Sie mag keine || «Minze habe ich heute nicht».
+q: Wie viele Schalen Erdbeeren nimmt sie? || كم علبة فراولة؟ || Eine ;; *Zwei ;; Drei || «Dann nehme ich zwei».
+q: Wie viel Geld bekommt sie zurück? || كم الباقي؟ || 14,60 € ;; *35,40 € ;; 50 € || 50 − 14,60.
+t: Ergänzen Sie: „Kann ich die Erdbeeren …?“ || أكمل || probieren || Kann ich die Erdbeeren probieren? || «probieren» = يتذوّق / يجرّب.
+
+=== top10 | 1 | einkaufen | Kleidung anprobieren | تجربة الملابس
+@ السيد بلال يبحث عن قميص وسروال لمقابلة عمل في محل ملابس.
+A = Frau Lehmann | بائعة | f
+B = Herr Bilal | زبون | m
+A: Hallo! | Kann ich Ihnen helfen? || أهلاً! | هل أستطيع مساعدتك؟
+B: Ja, gern. | Ich suche ein Hemd und eine Hose für ein Vorstellungsgespräch. || نعم بكل سرور. | أبحث عن قميص وسروال لمقابلة عمل.
+A: Welche Größe haben Sie? || ما مقاسك؟
+B: Beim Hemd M, glaube ich. | Bei Hosen weiß ich die deutsche Größe nicht genau. || في القميص M على ما أظن. | في السراويل لا أعرف المقاس الألماني بالضبط.
+A: Kein Problem, wir messen kurz. | Probieren Sie diese Hose in Größe 32/32 an. | Die Umkleidekabinen sind dort hinten. || لا مشكلة، نقيس بسرعة. | جرّب هذا السروال بمقاس 32/32. | غرف القياس هناك في الخلف.
+B: Danke. || شكراً.
+A: Und? | Passt alles? || وكيف؟ | هل كل شيء مناسب؟
+B: Das Hemd passt gut. | Aber die Hose ist ein bisschen zu lang und an der Taille zu weit. || القميص مناسب. | لكن السروال طويل قليلاً وواسع عند الخصر.
+A: Dann nehmen Sie eine Nummer kleiner. | Ich bringe Ihnen 31/30. || إذن خذ مقاساً أصغر. | سأحضر لك 31/30.
+B: Haben Sie das Hemd auch in Hellblau? || هل عندكم القميص بالأزرق الفاتح أيضاً؟
+A: In M leider nur noch in Weiß. | Ich kann es aber für Sie bestellen, das dauert zwei bis drei Tage. || بمقاس M للأسف فقط بالأبيض. | لكن أستطيع أن أطلبه لك، يستغرق يومين إلى ثلاثة.
+B: Nein, Weiß ist auch gut für ein Vorstellungsgespräch. | Die kleinere Hose passt perfekt. | Was kostet beides zusammen? || لا، الأبيض جيد أيضاً للمقابلة. | السروال الأصغر مناسب تماماً. | كم سعر الاثنين معاً؟
+A: Das Hemd kostet neunundzwanzig neunundneunzig, die Hose neunundvierzig neunundneunzig. | Heute haben wir aber zehn Prozent auf alles. || القميص بتسعة وعشرين وتسعة وتسعين، والسروال بتسعة وأربعين وتسعة وتسعين. | لكن اليوم عندنا خصم عشرة بالمئة على كل شيء.
+B: Prima! | Kann ich die Sachen umtauschen, wenn etwas nicht passt? || ممتاز! | هل أستطيع استبدال الأغراض إن لم يناسبني شيء؟
+A: Ja, innerhalb von dreißig Tagen mit Kassenbon. | Viel Erfolg beim Vorstellungsgespräch! || نعم، خلال ثلاثين يوماً مع الإيصال. | بالتوفيق في المقابلة!
+p: Kann ich Ihnen helfen? = هل أستطيع مساعدتك؟
+p: Welche Größe haben Sie? = ما مقاسك؟
+p: Passt alles? = هل كل شيء مناسب؟
+p: zu lang / zu weit / zu eng = طويل جداً / واسع جداً / ضيّق جداً
+p: eine Nummer kleiner / größer = مقاس أصغر / أكبر
+p: Haben Sie das auch in …? = هل عندكم هذا بلون/مقاس …؟
+p: Kann ich das umtauschen? = هل أستطيع استبداله؟
+v: anprobieren = يجرّب (لبساً)
+v: die Größe, -n = المقاس
+v: die Umkleidekabine, -n = غرفة القياس
+v: die Taille = الخصر
+v: weit / eng = واسع / ضيّق
+v: hellblau = أزرق فاتح
+v: das Hemd, -en = القميص
+tip: مقاسات السراويل تُكتب أحياناً بالإنش: العرض/الطول (32/32). إذا لم تعرف مقاسك قل: «Können Sie mich kurz messen?». الاستبدال ليس حقاً قانونياً في المحلات، بل خدمة من المحل، فاسأل دائماً واحتفظ بالإيصال.
+q: Wofür braucht Herr Bilal neue Kleidung? || لماذا يحتاج ملابس جديدة؟ || Für eine Hochzeit ;; *Für ein Vorstellungsgespräch ;; Für den Urlaub || هذا ما قاله.
+q: Was ist das Problem mit der ersten Hose? || ما مشكلة السروال الأول؟ || Zu kurz und zu eng ;; *Zu lang und zu weit ;; Falsche Farbe || هذا ما قاله.
+q: Welche Farbe hat das Hemd am Ende? || ما لون القميص في النهاية؟ || Hellblau ;; *Weiß ;; Schwarz || في M فقط أبيض.
+q: Bis wann kann er umtauschen? || حتى متى يستطيع الاستبدال؟ || 14 Tage ;; *30 Tage mit Kassenbon ;; Gar nicht || هذا ما قالته البائعة.
+t: Ergänzen Sie: „Die Hose ist zu weit. Ich brauche eine Nummer …“ || أكمل || kleiner || eine Nummer kleiner || أصغر.

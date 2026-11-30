@@ -1,0 +1,197 @@
+=== top31 | 2 | freizeit | Im Fitnessstudio: Probetraining und Vertrag | في النادي الرياضي: تدريب تجريبي وعقد
+@ السيد يزن يريد الاشتراك في نادٍ رياضي. يسأل عن الأسعار والعقد قبل أن يوقّع.
+A = Frau Hahn | موظفة في النادي الرياضي | f
+B = Herr Yazan | مهتم بالاشتراك | m
+A: Hi, willkommen! | Interessierst du dich für eine Mitgliedschaft? || أهلاً، مرحباً بك! | هل أنت مهتم بالاشتراك؟
+B: Ja, aber ich möchte zuerst wissen, wie das funktioniert. | Kann ich erst einmal ein Probetraining machen? || نعم، لكن أريد أن أعرف أولاً كيف يجري الأمر. | هل أستطيع أولاً أن أقوم بتدريب تجريبي؟
+A: Klar, das Probetraining ist kostenlos. | Ein Trainer zeigt dir die Geräte und macht einen kleinen Plan mit dir. || طبعاً، التدريب التجريبي مجاني. | مدرّب يريك الأجهزة ويعدّ معك خطة صغيرة.
+B: Super. | Was kostet die Mitgliedschaft im Monat? || ممتاز. | كم يكلّف الاشتراك شهرياً؟
+A: Mit zwölf Monaten Laufzeit neunundzwanzig Euro. | Monatlich kündbar kostet es neununddreißig Euro. | Dazu kommt einmalig eine Startgebühr von zwanzig Euro. || بمدة اثني عشر شهراً تسعة وعشرون يورو. | بالإلغاء الشهري تسعة وثلاثون يورو. | ويضاف مرة واحدة رسم بداية بعشرين يورو.
+B: Wie lange ist die Kündigungsfrist bei dem Zwölfmonatsvertrag? || كم مهلة الإلغاء في عقد الاثني عشر شهراً؟
+A: Einen Monat vor Ende der Laufzeit. | Wenn du nicht kündigst, läuft er danach monatlich weiter. || شهر قبل نهاية المدة. | إن لم تلغِ يستمر بعد ذلك شهرياً.
+B: Und wenn ich krank werde oder umziehe? || وإن مرضت أو انتقلت؟
+A: Bei längerer Krankheit kannst du den Vertrag mit Attest pausieren. | Bei einem Umzug in eine andere Stadt gibt es ein Sonderkündigungsrecht, wenn wir dort kein Studio haben. || في حالة مرض طويل تستطيع إيقاف العقد مؤقتاً بشهادة طبية. | وعند الانتقال إلى مدينة أخرى يوجد حق إلغاء استثنائي إن لم يكن لدينا فرع هناك.
+B: Gibt es auch Kurse? | Ich würde gern Rückentraining machen. || هل توجد دورات أيضاً؟ | أودّ أن أتدرّب على عضلات الظهر.
+A: Ja, Rückenfit ist dienstags und donnerstags um achtzehn Uhr, das ist im Preis inklusive. || نعم، «لياقة الظهر» يوم الثلاثاء والخميس الساعة السادسة، وهو مشمول في السعر.
+B: Klingt gut. | Ich mache am Samstag das Probetraining und entscheide dann. | Kann ich den Vertrag mit nach Hause nehmen und in Ruhe lesen? || يبدو جيداً. | سأقوم بالتدريب التجريبي يوم السبت ثم أقرّر. | هل أستطيع أخذ العقد إلى البيت وقراءته بهدوء؟
+A: Natürlich, hier ist eine Kopie. | Bis Samstag! || طبعاً، هذه نسخة. | إلى السبت!
+p: Interessierst du dich für …? = هل أنت مهتم بـ …؟
+p: Kann ich erst einmal …? = هل أستطيع أولاً …؟
+p: Was kostet … im Monat? = كم يكلف … شهرياً؟
+p: Wie lange ist die Kündigungsfrist? = كم مهلة الإلغاء؟
+p: Der Vertrag läuft weiter = العقد يستمر
+p: in Ruhe lesen = يقرأ بهدوء
+v: die Mitgliedschaft = العضوية / الاشتراك
+v: das Probetraining = التدريب التجريبي
+v: das Gerät, -e = الجهاز
+v: die Laufzeit = مدة العقد
+v: die Startgebühr = رسم البداية
+v: die Kündigungsfrist = مهلة الإلغاء
+v: das Attest = الشهادة الطبية
+v: das Sonderkündigungsrecht = حق الإلغاء الاستثنائي
+tip: لا توقّع عقداً في النادي فوراً. خذ نسخة واقرأ: المدة، مهلة الإلغاء، رسوم البداية، وما يحدث عند المرض أو الانتقال. ألغِ دائماً كتابياً واحتفظ بإثبات.
+q: Was kostet das Probetraining? || كم يكلّف التدريب التجريبي؟ || 20 € ;; *Nichts ;; 29 € || «kostenlos».
+q: Wie viel kostet der monatlich kündbare Vertrag? || كم العقد الشهري؟ || 29 € ;; *39 € ;; 20 € || «neununddreißig Euro».
+q: Was braucht man, um den Vertrag bei Krankheit zu pausieren? || ماذا تحتاج لإيقاف العقد عند المرض؟ || Nichts ;; *Ein Attest ;; Eine Gebühr || «mit Attest».
+q: Was macht Herr Yazan am Samstag? || ماذا يفعل يوم السبت؟ || Er unterschreibt ;; *Er macht das Probetraining ;; Er kündigt || هذا ما قاله.
+t: Ergänzen Sie: „Wie lange ist die …frist?“ || أكمل || kündigungsfrist ;; kündigung ;; kuendigungsfrist || Kündigungsfrist || = مهلة الإلغاء.
+
+=== top32 | 1 | freizeit | In der Stadtbibliothek | في مكتبة المدينة
+@ السيدة سارة تذهب مع ابنتها إلى مكتبة المدينة لأول مرة. تريد بطاقة مكتبة وكتباً لتعلّم الألمانية.
+A = Frau Fischer | موظفة في المكتبة | f
+B = Frau Sara | زائرة | f
+A: Hallo, kann ich Ihnen helfen? || أهلاً، هل أستطيع مساعدتك؟
+B: Ja, ich möchte gern einen Bibliotheksausweis für mich und meine Tochter. || نعم، أريد بطاقة مكتبة لي ولابنتي.
+A: Gern. | Ich brauche Ihren Ausweis und eine Meldebescheinigung, wenn die Adresse nicht im Ausweis steht. | Wie alt ist Ihre Tochter? || بكل سرور. | أحتاج هويتك وشهادة السكن إن لم يكن العنوان في الهوية. | كم عمر ابنتك؟
+B: Sie ist acht. || عمرها ثماني سنوات.
+A: Für Kinder ist der Ausweis kostenlos. | Für Erwachsene kostet er zwölf Euro im Jahr. | Mit einem Sozialpass ist er ermäßigt. || للأطفال البطاقة مجانية. | للبالغين تكلّف اثني عشر يورو في السنة. | ومع بطاقة التخفيض الاجتماعية (Sozialpass) تكون أرخص.
+B: Den habe ich, hier. | Haben Sie Bücher zum Deutschlernen? || عندي واحدة، تفضلي. | هل عندكم كتب لتعلّم الألمانية؟
+A: Ja, im ersten Stock gibt es eine Ecke „Deutsch als Fremdsprache“. | Da finden Sie Lehrbücher, leichte Romane und Prüfungstraining für B1. || نعم، في الطابق الأول ركن «الألمانية كلغة أجنبية». | هناك تجدين كتباً تعليمية وروايات سهلة وتدريبات لامتحان B1.
+B: Wunderbar! | Wie lange darf ich die Bücher behalten? || رائع! | كم يحق لي الاحتفاظ بالكتب؟
+A: Vier Wochen. | Sie können online verlängern, wenn niemand das Buch vorbestellt hat. || أربعة أسابيع. | تستطيعين التمديد أونلاين إن لم يحجز أحد الكتاب مسبقاً.
+B: Und wenn ich zu spät zurückgebe? || وإن أرجعتها متأخرة؟
+A: Dann gibt es eine kleine Gebühr pro Tag. | Wir haben übrigens auch E-Books und eine App mit Zeitungen. || عندها توجد رسوم صغيرة عن كل يوم. | وبالمناسبة لدينا أيضاً كتب إلكترونية وتطبيق فيه صحف.
+B: Gibt es auch Angebote für Kinder? || هل توجد أنشطة للأطفال؟
+A: Ja, jeden Mittwoch um sechzehn Uhr ist Vorlesestunde. | Ihre Tochter kann einfach kommen. || نعم، كل أربعاء الساعة الرابعة ساعة قراءة قصص. | ابنتك تستطيع الحضور ببساطة.
+B: Das freut sie bestimmt. | Vielen Dank! || هذا سيفرحها بالتأكيد. | شكراً جزيلاً!
+p: Ich möchte einen … für mich und … = أريد … لي ولـ …
+p: Wie lange darf ich … behalten? = كم يحق لي الاحتفاظ بـ …؟
+p: online verlängern = يمدّد أونلاين
+p: Und wenn ich zu spät …? = وإن … متأخراً؟
+p: Gibt es auch Angebote für Kinder? = هل توجد أنشطة للأطفال؟
+v: die Stadtbibliothek = مكتبة المدينة
+v: der Bibliotheksausweis = بطاقة المكتبة
+v: ermäßigt = مخفّض
+v: das Lehrbuch, -bücher = الكتاب التعليمي
+v: der Roman, -e = الرواية
+v: vorbestellen = يحجز مسبقاً
+v: die Vorlesestunde = ساعة قراءة القصص
+tip: المكتبات العامة في ألمانيا مكان ممتاز لتعلّم اللغة: كتب تعليمية، أفلام، كتب صوتية، ومقاهٍ للغة أحياناً. كثير من المدن تعطي تخفيضاً لأصحاب الدخل المنخفض؛ اسأل عن ذلك.
+q: Was kostet der Ausweis für die Tochter? || كم بطاقة الابنة؟ || 12 € ;; *Nichts ;; 6 € || «Für Kinder ist der Ausweis kostenlos».
+q: Wo sind die Bücher zum Deutschlernen? || أين كتب تعلّم الألمانية؟ || Im Erdgeschoss ;; *Im ersten Stock ;; Im Keller || هذا ما قالته.
+q: Wie lange darf man Bücher behalten? || كم مدة الاستعارة؟ || Zwei Wochen ;; *Vier Wochen ;; Drei Monate || «Vier Wochen».
+q: Wann ist die Vorlesestunde? || متى ساعة القراءة؟ || Montags ;; *Mittwochs um 16 Uhr ;; Samstags || هذا ما قالته.
+t: Ergänzen Sie: „Kann ich die Bücher online …?“ (= länger behalten) || أكمل || verlängern || verlängern || = يمدّد.
+
+=== top33 | 2 | telefon | Die Heizung ist kaputt: Anruf bei der Hausverwaltung | التدفئة معطّلة: اتصال بإدارة العقار
+@ يناير، والتدفئة في شقة السيدة رولا لا تعمل منذ يومين. تتصل بإدارة العقار. الموظف يجيب باسم عائلته فقط.
+A = Herr Brandt | موظف في إدارة العقار | m
+B = Frau Rola | مستأجرة | f
+A: Brandt? || براندت؟
+B: Guten Tag, hier ist Rola Haddad. | Ist das die Hausverwaltung Niederrhein? || نهارك سعيد، معك رولا حداد. | هل هذه إدارة عقارات نيدرراين؟
+A: Ja, richtig. | Worum geht es? || نعم، صحيح. | بخصوص ماذا؟
+B: Ich wohne in der Goethestraße zwölf, zweiter Stock links. | Die Heizung funktioniert seit vorgestern nicht mehr. || أسكن في شارع غوته 12، الطابق الثاني يسار. | التدفئة لا تعمل منذ أول أمس.
+A: In der ganzen Wohnung oder nur in einem Zimmer? || في الشقة كلها أم في غرفة واحدة فقط؟
+B: In der ganzen Wohnung. | Die Heizkörper bleiben kalt, aber warmes Wasser haben wir. | Es sind nur noch sechzehn Grad, und ich habe ein Baby. || في الشقة كلها. | المشعّات تبقى باردة، لكن الماء الساخن موجود. | الحرارة ستة عشر درجة فقط، وعندي رضيع.
+A: Das ist dringend, verstehe. | Haben die Nachbarn auch keine Heizung? || هذا مستعجل، أفهم. | هل الجيران أيضاً بلا تدفئة؟
+B: Ich glaube schon, die Nachbarin hat sich auch beschwert. || أظن نعم، الجارة اشتكت أيضاً.
+A: Dann ist es wahrscheinlich die Heizungsanlage im Keller. | Ich schicke heute noch einen Techniker. | Sind Sie ab vierzehn Uhr zu Hause? || إذن على الأغلب نظام التدفئة في القبو. | سأرسل فنياً اليوم. | هل أنتِ في البيت ابتداءً من الثانية؟
+B: Ja, ich bin den ganzen Nachmittag da. | Entschuldigung, können Sie bitte etwas langsamer sprechen? | Was war die Uhrzeit? || نعم، أنا موجودة طوال بعد الظهر. | عفواً، هل تستطيع التكلّم أبطأ قليلاً؟ | ما كانت الساعة؟
+A: Natürlich. | Ab vierzehn Uhr. | Der Techniker heißt Herr Kurt, er ruft vorher an. || طبعاً. | من الساعة الثانية. | الفني اسمه السيد كورت، وسيتصل قبل أن يأتي.
+B: Danke. | Und wenn es heute nicht repariert werden kann? || شكراً. | وإن لم يكن ممكناً إصلاحها اليوم؟
+A: Dann bringt er Ihnen einen elektrischen Heizlüfter. | Bitte schicken Sie mir die Meldung trotzdem noch kurz per E-Mail. || عندها سيحضر لك مدفأة كهربائية. | ومع ذلك أرسلي لي البلاغ باختصار بالبريد الإلكتروني من فضلك.
+B: Mache ich. | Ich wiederhole: Heute ab vierzehn Uhr kommt Herr Kurt und ruft vorher an. || سأفعل. | أكرّر: اليوم من الثانية يأتي السيد كورت ويتصل قبل ذلك.
+A: Genau so. | Auf Wiederhören! || هكذا تماماً. | إلى اللقاء (على الهاتف)!
+p: Worum geht es? = بخصوص ماذا؟
+p: … funktioniert seit … nicht mehr = … لا يعمل منذ …
+p: Das ist dringend = هذا مستعجل
+p: Können Sie bitte langsamer sprechen? = هل تتكلم أبطأ؟
+p: Er ruft vorher an = سيتصل قبل ذلك
+p: Ich wiederhole = أكرّر
+p: Auf Wiederhören! = إلى اللقاء (هاتفياً)
+v: die Hausverwaltung = إدارة العقار
+v: der Heizkörper, - = المشعّ (الشوفاج)
+v: vorgestern = أول أمس
+v: die Heizungsanlage = نظام التدفئة
+v: der Keller = القبو
+v: der Heizlüfter = المدفأة الكهربائية
+v: die Meldung = البلاغ
+tip: على الهاتف كثير من الألمان يجيبون بالاسم العائلي فقط: «Brandt?». ابدأ أنت باسمك وعنوانك ثم المشكلة في جملة واحدة. بعد المكالمة أرسل البلاغ كتابياً أيضاً، فهذا مهم كإثبات. وفي نهاية المكالمة الهاتفية يقال «Auf Wiederhören» بدل «Auf Wiedersehen».
+q: Seit wann funktioniert die Heizung nicht? || منذ متى لا تعمل التدفئة؟ || Seit gestern ;; *Seit vorgestern ;; Seit einer Woche || «seit vorgestern».
+q: Was funktioniert noch? || ما الذي ما زال يعمل؟ || Nichts ;; *Das warme Wasser ;; Die Heizung im Bad || «warmes Wasser haben wir».
+q: Wann kommt der Techniker? || متى يأتي الفني؟ || Morgen früh ;; *Heute ab 14 Uhr ;; Nächste Woche || هذا ما قاله.
+q: Was soll Frau Rola noch machen? || ماذا يجب أن تفعل أيضاً؟ || Den Techniker bezahlen ;; *Die Meldung per E-Mail schicken ;; Die Polizei rufen || هذا ما طلبه.
+t: Was sagt man am Ende eines Telefonats? „Auf …!“ || ماذا تقول في نهاية المكالمة؟ || wiederhören || Auf Wiederhören! || هاتفياً.
+
+=== top34 | 2 | telefon | Der Handwerker kommt: Termin vereinbaren | موعد مع الفني (الحِرَفي)
+@ صنبور المطبخ عند السيد حمزة يقطر، والمالك قال إنه سيدفع. يتصل بشركة سباكة لتحديد موعد.
+A = Frau Lorenz | موظفة في شركة سباكة | f
+B = Herr Hamza | مستأجر | m
+A: Sanitär Lorenz, guten Tag! || شركة لورنتس للتمديدات الصحية، نهارك سعيد!
+B: Guten Tag, Hamza Ali hier. | Mein Vermieter hat gesagt, ich soll Sie anrufen. | Der Wasserhahn in der Küche tropft. || نهارك سعيد، معك حمزة علي. | المالك قال إن عليّ الاتصال بكم. | صنبور المطبخ يقطر.
+A: Tropft er nur ein bisschen oder läuft Wasser auf den Boden? || هل يقطر قليلاً فقط أم يسيل الماء على الأرض؟
+B: Nur ein bisschen, aber die ganze Zeit. | Unter der Spüle ist der Schrank auch feucht. || قليلاً فقط، لكن طوال الوقت. | والخزانة تحت المجلى رطبة أيضاً.
+A: Dann sollten wir uns das bald ansehen. | Drehen Sie bis dahin bitte das Eckventil unter der Spüle zu. || إذن يجب أن نلقي نظرة قريباً. | حتى ذلك الحين أغلق من فضلك الصمام تحت المجلى.
+B: Das Eck…? | Entschuldigung, was ist das? || الإيك…؟ | عفواً، ما هذا؟
+A: Das ist der kleine Hahn an der Wasserleitung unter dem Becken. | Einfach im Uhrzeigersinn zudrehen. || هو الصنبور الصغير على أنبوب الماء تحت الحوض. | فقط أغلقه باتجاه عقارب الساعة.
+B: Ah, verstehe. | Wann kann jemand kommen? || آه، فهمت. | متى يستطيع أحد أن يأتي؟
+A: Donnerstag zwischen acht und zwölf Uhr. || الخميس بين الثامنة والثانية عشرة.
+B: Vormittags arbeite ich leider. | Geht es auch am Nachmittag oder am Freitag? || للأسف أعمل في الصباح. | هل يمكن بعد الظهر أو يوم الجمعة؟
+A: Freitag ab fünfzehn Uhr hätte ich noch einen Termin. || يوم الجمعة من الثالثة عندي موعد شاغر.
+B: Das passt. | Wer bezahlt die Rechnung, ich oder der Vermieter? || هذا مناسب. | من يدفع الفاتورة، أنا أم المالك؟
+A: Wir schicken die Rechnung an Ihren Vermieter, das ist so abgesprochen. | Bitte schreiben Sie Ihren Namen gut lesbar an die Klingel. || نرسل الفاتورة لمالكك، هذا متفق عليه. | من فضلك اكتب اسمك بشكل مقروء على الجرس.
+B: Steht schon dran. | Also Freitag ab fünfzehn Uhr. | Können Sie mir den Termin per SMS bestätigen? || مكتوب سابقاً. | إذن الجمعة من الثالثة. | هل تؤكدين لي الموعد برسالة نصية؟
+A: Ja, Sie bekommen gleich eine SMS. | Bis Freitag! || نعم، ستصلك رسالة حالاً. | إلى الجمعة!
+p: … hat gesagt, ich soll Sie anrufen = … قال إن عليّ الاتصال بكم
+p: Der Wasserhahn tropft = الصنبور يقطر
+p: Wann kann jemand kommen? = متى يستطيع أحد أن يأتي؟
+p: Geht es auch am …? = هل يمكن يوم …؟
+p: Das passt = هذا مناسب
+p: Wer bezahlt die Rechnung? = من يدفع الفاتورة؟
+p: Können Sie den Termin bestätigen? = هل تؤكد الموعد؟
+v: der Handwerker, - = الحِرَفي / الفني
+v: der Wasserhahn = صنبور الماء
+v: tropfen = يقطر
+v: die Spüle = المجلى
+v: feucht = رطب
+v: das Eckventil = صمام الزاوية (تحت الحوض)
+v: im Uhrzeigersinn = باتجاه عقارب الساعة
+v: zudrehen = يغلق (بالتدوير)
+tip: قبل أن تطلب فنياً بنفسك اسأل المالك أو إدارة العقار: من يطلب ومن يدفع؟ اطلب تأكيد الموعد كتابياً، وإن لم تفهم كلمة اسأل مباشرة: «Was ist das?». الخطأ ليس مشكلة، لكن سوء الفهم قد يكلّفك.
+q: Was ist kaputt? || ما المعطّل؟ || Die Toilette ;; *Der Wasserhahn in der Küche ;; Die Dusche || «Der Wasserhahn in der Küche tropft».
+q: Was soll Herr Hamza bis zum Termin machen? || ماذا يفعل حتى الموعد؟ || Nichts ;; *Das Eckventil zudrehen ;; Den Schrank ausräumen || هذا ما قالته.
+q: Wann kommt der Handwerker? || متى يأتي الفني؟ || Donnerstag 8–12 Uhr ;; *Freitag ab 15 Uhr ;; Montag || الصباح لا يناسبه.
+q: Wer bezahlt die Rechnung? || من يدفع الفاتورة؟ || Herr Hamza ;; *Der Vermieter ;; Die Firma || «an Ihren Vermieter».
+t: Ergänzen Sie: „Der Wasserhahn …“ (= Wasser kommt in Tropfen) || أكمل || tropft || Der Wasserhahn tropft. || = يقطر.
+
+=== top35 | 2 | telefon | Internet-Störung: Anruf bei der Hotline | عطل الإنترنت: اتصال بالخط الساخن
+@ الإنترنت عند السيدة ديما مقطوع منذ يوم، وأطفالها يحتاجونه للمدرسة. تتصل بالخط الساخن للشركة.
+A = Herr Busch | موظف في الخط الساخن | m
+B = Frau Dima | زبونة | f
+A: Herzlich willkommen beim Kundenservice, Sie sprechen mit Herrn Busch. | Wie kann ich Ihnen helfen? || أهلاً بك في خدمة العملاء، معك السيد بوش. | كيف أساعدك؟
+B: Guten Tag, mein Name ist Dima Saleh. | Seit gestern Abend habe ich kein Internet. || نهارك سعيد، اسمي ديما صالح. | منذ مساء أمس ليس عندي إنترنت.
+A: Das tut mir leid. | Nennen Sie mir bitte Ihre Kundennummer oder Ihr Geburtsdatum und Ihre Adresse. || آسف لذلك. | أعطيني من فضلك رقم الزبون أو تاريخ ميلادك وعنوانك.
+B: Die Kundennummer ist K, acht, acht, zwei, null, sieben, eins. || رقم الزبون K 882071.
+A: Danke, Frau Saleh. | Welche Lampen leuchten am Router? || شكراً سيدة صالح. | أيّ أضواء تضيء على الراوتر؟
+B: Die Power-Lampe ist grün, aber die Lampe „Internet“ blinkt rot. || ضوء التشغيل أخضر، لكن ضوء «الإنترنت» يومض بالأحمر.
+A: Haben Sie den Router schon neu gestartet? | Also Stecker raus, dreißig Sekunden warten, Stecker wieder rein? || هل أعدتِ تشغيل الراوتر؟ | يعني أخرجي القابس، انتظري ثلاثين ثانية، ثم أدخليه من جديد؟
+B: Ja, schon zweimal. | Es hat nichts geändert. || نعم، مرتين. | لم يتغيّر شيء.
+A: Einen Moment, ich prüfe die Leitung. | Ah, ich sehe es: | In Ihrer Straße gibt es eine Störung, die Techniker arbeiten schon daran. || لحظة، سأفحص الخط. | آه، أرى ذلك: | في شارعك يوجد عطل، والفنيون يعملون عليه.
+B: Wie lange dauert das noch? | Meine Kinder brauchen das Internet für die Hausaufgaben. || كم سيستغرق بعد؟ | أطفالي يحتاجون الإنترنت للواجبات.
+A: Voraussichtlich bis morgen Mittag. | Ich kann Ihnen kostenlos zusätzliches Datenvolumen für Ihr Handy freischalten, damit Sie einen Hotspot machen können. || على الأرجح حتى ظهر الغد. | أستطيع أن أفعّل لك مجاناً بيانات إضافية لهاتفك كي تستعملي نقطة اتصال.
+B: Das wäre sehr hilfreich. | Bekomme ich für die Zeit ohne Internet etwas Geld zurück? || هذا سيكون مفيداً جداً. | هل أسترجع بعض المال عن الوقت بدون إنترنت؟
+A: Ab dem dritten Tag gibt es eine Entschädigung pro Tag. | Wenn es länger dauert, melden Sie sich bitte wieder bei uns. || ابتداءً من اليوم الثالث يوجد تعويض عن كل يوم. | إن طالت المدة تواصلي معنا مجدداً من فضلك.
+B: In Ordnung. | Können Sie mir eine Ticketnummer geben? || حسناً. | هل تعطيني رقم البلاغ؟
+A: Natürlich: Ihre Ticketnummer ist vier fünf sechs sieben acht. || طبعاً: رقم بلاغك 45678.
+B: Danke, ich habe es notiert. || شكراً، سجّلته.
+p: Seit … habe ich kein Internet = منذ … ليس عندي إنترنت
+p: Nennen Sie mir bitte … = أعطني من فضلك …
+p: Haben Sie … neu gestartet? = هل أعدت تشغيل …؟
+p: Es hat nichts geändert = لم يتغيّر شيء
+p: Wie lange dauert das noch? = كم سيستغرق بعد؟
+p: voraussichtlich = على الأرجح / من المتوقع
+p: Können Sie mir eine Ticketnummer geben? = هل تعطيني رقم البلاغ؟
+v: die Störung, -en = العطل
+v: die Kundennummer = رقم الزبون
+v: der Router = الراوتر
+v: blinken = يومض
+v: der Stecker = القابس
+v: die Leitung = الخط
+v: freischalten = يفعّل
+v: die Entschädigung = التعويض
+tip: قبل الاتصال اكتب رقم الزبون وجهّز الراوتر. اسأل دائماً عن رقم البلاغ (Ticketnummer) واكتب التاريخ والوقت. في ألمانيا يحق لك تعويض إذا استمر انقطاع الإنترنت أكثر من يومين بعد البلاغ.
+q: Seit wann hat Frau Dima kein Internet? || منذ متى بلا إنترنت؟ || Seit einer Woche ;; *Seit gestern Abend ;; Seit heute Morgen || هذا ما قالته.
+q: Welche Lampe blinkt rot? || أيّ ضوء يومض بالأحمر؟ || Power ;; *Internet ;; WLAN || هذا ما قالته.
+q: Was ist das Problem? || ما المشكلة؟ || Der Router ist kaputt ;; *Eine Störung in der Straße ;; Sie hat nicht bezahlt || هذا ما رآه الموظف.
+q: Was bekommt sie sofort? || ماذا تحصل فوراً؟ || Einen neuen Router ;; *Zusätzliches Datenvolumen fürs Handy ;; Geld zurück || هذا ما عرضه.
+t: Ergänzen Sie: „Ich habe den Router neu …“ || أكمل || gestartet ;; neugestartet || neu gestartet || = أعاد التشغيل.

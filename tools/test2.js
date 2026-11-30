@@ -19,6 +19,8 @@ const BASE = process.env.BASE || 'http://localhost:8765/index.html';
   await p.click('#pk-topics'); await p.waitForSelector('#sheet.open .sh-opt'); await p.waitForTimeout(300);
   r.topicMenuItems = await p.locator('#sheet .sh-opt').count();
   r.topicMenuTopics = await p.locator('#sheet .sh-opt[data-href^="#/topic/"]').count();
+  r.topicMenuHasTop = await p.locator('#sheet .sh-opt[data-href="#/list/top"]').count();
+  r.topicMenuNewTopics = await p.locator('#sheet .sh-opt[data-href="#/topic/essen"], #sheet .sh-opt[data-href="#/topic/einkaufen"], #sheet .sh-opt[data-href="#/topic/telefon"]').count();
   await p.screenshot({ path: SS + 'n01b-topic-menu.png' });
   await p.click('#sheet .sh-opt[data-href="#/topic/arzt"]'); await p.waitForSelector('#tbody .card');
   r.topicHash = await p.evaluate(() => location.hash); r.topicCards = await p.locator('#tbody .card[data-id]').count();
@@ -32,14 +34,14 @@ const BASE = process.env.BASE || 'http://localhost:8765/index.html';
   await p.fill('#q', 'Hömma'); await p.waitForTimeout(300); r.searchHomma = await p.locator('.pitem.hit').count();
   await p.fill('#q', '');
   // Sammlungen
-  for (const c of ['med', 'amt', 'int']) {
+  for (const c of ['med', 'amt', 'int', 'top']) {
     await p.goto(BASE + '#/list/' + c); await p.waitForSelector('#cgrid .card');
     r['col_' + c] = await p.locator('#cgrid .card[data-id]').count();
     await p.screenshot({ path: SS + `n03-col-${c}.png`, fullPage: false });
   }
   // Dialoge aus jeder Sammlung: Wort, Auswahl, Quiz
   const sel = async (line, a, bw) => p.evaluate(([line, a, bw]) => { const s = document.querySelector(`.w[data-l="${line}"][data-w="${a}"]`), e = document.querySelector(`.w[data-l="${line}"][data-w="${bw}"]`); const rg = document.createRange(); rg.setStart(s.firstChild, 0); rg.setEnd(e.firstChild, e.textContent.length); const se = getSelection(); se.removeAllRanges(); se.addRange(rg); document.dispatchEvent(new MouseEvent('mouseup', { bubbles: true })); }, [line, a, bw]);
-  for (const id of ['med01', 'amt01', 'int01']) {
+  for (const id of ['med01', 'amt01', 'int01', 'top01']) {
     await p.goto(BASE + '#/d/' + id); await p.waitForSelector('#sec-dlg .w');
     await p.locator('.ln[data-i="1"] .w').nth(1).click(); await p.waitForSelector('.pop'); await p.waitForTimeout(200);
     r[id + '_word'] = (await p.locator('.pop .gw').innerText()) + ' = ' + (await p.locator('.pop .mean').innerText());
@@ -97,7 +99,7 @@ const BASE = process.env.BASE || 'http://localhost:8765/index.html';
   r.previewPlaying = await p.evaluate(() => { const a = [...document.querySelectorAll('audio')]; return true; });
   await p.screenshot({ path: SS + 'n10-voice-settings.png' });
   await p.click('#v-ok');
-  for (const id of ['med01', 'd01']) {
+  for (const id of ['med01', 'd01', 'top03']) {
     await p.goto(BASE + '#/d/' + id); await p.waitForSelector('#sec-dlg .w');
     await p.locator('.ln[data-i="0"] .play').click(); await p.waitForTimeout(900);
     r['play_' + id] = await p.evaluate(() => { const el = document.querySelector('.ln.playing'); return !!el; });
@@ -105,7 +107,7 @@ const BASE = process.env.BASE || 'http://localhost:8765/index.html';
   }
   // Mobil 390px
   const m = await mk({ width: 390, height: 844 }, true);
-  for (const [n, h] of [['home', ''], ['umgang', '#/list/umgang'], ['fahrschule', '#/list/fahrschule'], ['med', '#/list/med'], ['med02', '#/d/med02']]) {
+  for (const [n, h] of [['home', ''], ['umgang', '#/list/umgang'], ['fahrschule', '#/list/fahrschule'], ['med', '#/list/med'], ['med02', '#/d/med02'], ['top', '#/list/top'], ['top37', '#/d/top37'], ['t_essen', '#/topic/essen']]) {
     await m.goto(BASE + h); await m.waitForTimeout(500);
     r['m_' + n + '_overflow'] = await m.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     await m.screenshot({ path: SS + `n08-mobile-${n}.png` });

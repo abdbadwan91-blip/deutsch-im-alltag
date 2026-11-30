@@ -1,0 +1,200 @@
+=== top36 | 1 | telefon | Am Telefon: Rückruf und Nachricht | على الهاتف: معاودة الاتصال وترك رسالة
+@ السيد جاد يتصل بمدرسة تعليم السياقة ليسأل عن دورة، لكن المسؤول غير موجود. الموظفة تأخذ رسالة.
+A = Frau Weber | موظفة في المكتب | f
+B = Herr Jad | متصل | m
+A: Fahrschule Weber, Weber am Apparat. || مدرسة فيبر لتعليم السياقة، معك فيبر.
+B: Guten Tag, mein Name ist Jad Mansour. | Könnte ich bitte mit Herrn Roth sprechen? || نهارك سعيد، اسمي جاد منصور. | هل أستطيع التحدث مع السيد روت من فضلك؟
+A: Herr Roth ist gerade in einer Fahrstunde. | Kann ich ihm etwas ausrichten? || السيد روت الآن في درس قيادة. | هل أوصل له رسالة؟
+B: Ja, bitte. | Ich habe eine Frage zum Theoriekurs. | Kann er mich zurückrufen? || نعم من فضلك. | عندي سؤال عن دورة النظري. | هل يستطيع أن يعاود الاتصال بي؟
+A: Gern. | Wie war Ihr Name noch mal? | Könnten Sie ihn bitte buchstabieren? || بكل سرور. | ما كان اسمك مرة أخرى؟ | هل تتهجّاه من فضلك؟
+B: Mansour: M wie Martha, A wie Anton, N wie Nordpol, S wie Samuel, O wie Otto, U wie Ulrich, R wie Richard. || منصور: M مثل مارتا، A مثل أنتون، N مثل نوردبول، S مثل صموئيل، O مثل أوتو، U مثل أولريش، R مثل ريتشارد.
+A: Danke. | Und unter welcher Nummer erreicht er Sie? || شكراً. | وعلى أيّ رقم يصل إليك؟
+B: Null eins sieben sechs, zwei drei, vier fünf, sechs sieben. || 0176 23 45 67.
+A: Ich wiederhole: null eins sieben sechs, zwei drei, vier fünf, sechs sieben. || أكرّر: 0176 23 45 67.
+B: Richtig. | Am besten nach sechzehn Uhr, vorher bin ich im Deutschkurs. || صحيح. | الأفضل بعد الرابعة، قبل ذلك أكون في دورة الألمانية.
+A: Gut, ich lege ihm einen Zettel hin. | Er ruft Sie heute oder morgen nach sechzehn Uhr zurück. || جيد، سأترك له ورقة. | سيعاود الاتصال بك اليوم أو غداً بعد الرابعة.
+B: Und wenn ich nicht rangehe? || وإن لم أردّ؟
+A: Dann spricht er Ihnen auf die Mailbox. || عندها يترك لك رسالة صوتية.
+B: Perfekt. | Vielen Dank, auf Wiederhören! || ممتاز. | شكراً جزيلاً، إلى اللقاء!
+A: Auf Wiederhören, Herr Mansour! || إلى اللقاء يا سيد منصور!
+p: … am Apparat = معك … (على الهاتف)
+p: Könnte ich bitte mit … sprechen? = هل أستطيع التحدث مع …؟
+p: Kann ich etwas ausrichten? = هل أوصل رسالة؟
+p: Kann er mich zurückrufen? = هل يعاود الاتصال بي؟
+p: Könnten Sie das buchstabieren? = هل تتهجّاه؟
+p: Unter welcher Nummer erreicht man Sie? = على أيّ رقم يصل إليك؟
+p: Ich wiederhole = أكرّر
+v: zurückrufen = يعاود الاتصال
+v: ausrichten = يوصل (رسالة)
+v: buchstabieren = يتهجّى
+v: erreichen = يصل إلى (هاتفياً)
+v: rangehen = يردّ على الهاتف
+v: die Mailbox = البريد الصوتي
+v: der Zettel = الورقة الصغيرة
+tip: تعلّم التهجئة بأسماء ألمانية (أبجدية الهاتف: A wie Anton…)، فهي تساعد كثيراً مع الأسماء العربية. قل رقم هاتفك في مجموعات صغيرة، واطلب أن يُكرّر. اذكر أفضل وقت لمعاودة الاتصال.
+q: Warum kann Herr Roth nicht sprechen? || لماذا لا يستطيع السيد روت الكلام؟ || Er ist krank ;; *Er ist in einer Fahrstunde ;; Er ist im Urlaub || هذا ما قالته.
+q: Was möchte Herr Jad? || ماذا يريد جاد؟ || Einen Termin absagen ;; *Einen Rückruf ;; Eine Rechnung || «Kann er mich zurückrufen?».
+q: Wann ist er am besten erreichbar? || متى يمكن الوصول إليه؟ || Vormittags ;; *Nach 16 Uhr ;; Am Wochenende || في الدورة قبل ذلك.
+q: Was passiert, wenn er nicht rangeht? || ماذا يحدث إن لم يردّ؟ || Nichts ;; *Herr Roth spricht auf die Mailbox ;; Er schreibt einen Brief || هذا ما قالته.
+t: Ergänzen Sie: „Kann ich ihm etwas …?“ (= eine Nachricht weitergeben) || أكمل || ausrichten || Kann ich ihm etwas ausrichten? || = أوصل رسالة.
+
+=== top37 | 2 | wohnung | Wohnungsbesichtigung | معاينة شقة
+@ السيد معتز وزوجته يعاينان شقة من ثلاث غرف في فيزل. المالكة تريهما الشقة ويطرحان أسئلة.
+A = Frau Köhler | مالكة الشقة | f
+B = Herr Moataz | مهتم بالشقة | m
+A: Guten Tag, kommen Sie herein. | Hier ist der Flur, links das Badezimmer, geradeaus das Wohnzimmer. || نهارك سعيد، تفضلوا ادخلوا. | هذا الممر، على اليسار الحمام، وإلى الأمام غرفة المعيشة.
+B: Guten Tag. | Die Wohnung ist schön hell. | Wie groß ist sie genau? || نهارك سعيد. | الشقة مضيئة وجميلة. | كم مساحتها بالضبط؟
+A: Fünfundsiebzig Quadratmeter, drei Zimmer, Küche, Bad und ein Balkon. || خمسة وسبعون متراً مربعاً، ثلاث غرف، مطبخ، حمام وشرفة.
+B: Wie hoch ist die Kaltmiete, und wie hoch sind die Nebenkosten? || كم الإيجار الأساسي، وكم التكاليف الإضافية؟
+A: Die Kaltmiete ist sechshundertzwanzig Euro. | Dazu kommen etwa zweihundertzehn Euro Nebenkosten mit Heizung. || الإيجار الأساسي ستمئة وعشرون يورو. | ويضاف حوالي مئتين وعشرة يورو تكاليف إضافية مع التدفئة.
+B: Ist die Küche dabei? || هل المطبخ موجود (مع الشقة)؟
+A: Ja, die Einbauküche bleibt in der Wohnung. | Nur eine Waschmaschine müssen Sie selbst mitbringen. | Der Anschluss ist im Bad. || نعم، المطبخ المركّب يبقى في الشقة. | فقط الغسالة عليكم إحضارها بأنفسكم. | الوصلة في الحمام.
+B: Wie wird geheizt? || كيف تتم التدفئة؟
+A: Mit Gas-Zentralheizung. | Der Energieausweis liegt hier, Klasse C. || بالتدفئة المركزية على الغاز. | شهادة الطاقة هنا، الفئة C.
+B: Wie hoch ist die Kaution? || كم التأمين؟
+A: Drei Kaltmieten. | Die können Sie auch in drei Raten zahlen. || ثلاثة إيجارات أساسية. | تستطيعون دفعه أيضاً على ثلاث دفعات.
+B: Wir haben zwei Kinder. | Gibt es Spielplätze und eine Schule in der Nähe? || عندنا طفلان. | هل توجد ملاعب ومدرسة قريبة؟
+A: Ja, die Grundschule ist zehn Minuten zu Fuß, und hinter dem Haus ist ein Spielplatz. | Welche Unterlagen bringen Sie mir, wenn Sie Interesse haben? || نعم، المدرسة الابتدائية على بعد عشر دقائق مشياً، وخلف البيت ملعب. | ما الوثائق التي ستحضرونها إن كنتم مهتمين؟
+B: Wir haben eine Mieterselbstauskunft, Gehaltsnachweise und eine Mietschuldenfreiheitsbescheinigung vom alten Vermieter. || عندنا استمارة المعلومات الذاتية للمستأجر، وإثباتات الراتب، وشهادة خلوّ من ديون الإيجار من المالك السابق.
+A: Sehr gut vorbereitet! | Schicken Sie mir die Unterlagen bis Freitag per E-Mail. | Ich entscheide nächste Woche. || تحضير ممتاز! | أرسلوا لي الوثائق حتى الجمعة بالبريد الإلكتروني. | سأقرر الأسبوع القادم.
+B: Machen wir. | Vielen Dank für die Besichtigung! || سنفعل. | شكراً جزيلاً على المعاينة!
+p: Kommen Sie herein = تفضلوا ادخلوا
+p: Wie groß ist sie genau? = كم مساحتها بالضبط؟
+p: Wie hoch ist …? = كم يبلغ …؟
+p: Ist die Küche dabei? = هل المطبخ مع الشقة؟
+p: Wie wird geheizt? = كيف تتم التدفئة؟
+p: in Raten zahlen = يدفع على أقساط
+p: sehr gut vorbereitet = تحضير ممتاز
+v: die Besichtigung = المعاينة
+v: der Quadratmeter = المتر المربع
+v: die Kaltmiete = الإيجار الأساسي (بدون تكاليف)
+v: die Nebenkosten = التكاليف الإضافية
+v: die Einbauküche = المطبخ المركّب
+v: der Energieausweis = شهادة الطاقة
+v: die Kaution = التأمين
+v: die Mieterselbstauskunft = استمارة معلومات المستأجر
+tip: خذ معك ملفاً جاهزاً إلى المعاينة: نسخة الهوية، إثبات الدخل أو قرار الجوب سنتر، شهادة خلوّ من ديون الإيجار، واستمارة المعلومات الذاتية. يحق لك دفع التأمين على ثلاث دفعات شهرية. إن كنت تتلقى مساعدات اسأل الجوب سنتر قبل التوقيع.
+q: Wie groß ist die Wohnung? || كم مساحة الشقة؟ || 57 m² ;; *75 m² ;; 85 m² || «Fünfundsiebzig Quadratmeter».
+q: Wie hoch ist die Kaltmiete? || كم الإيجار الأساسي؟ || 210 € ;; *620 € ;; 830 € || «sechshundertzwanzig Euro».
+q: Was müssen sie selbst mitbringen? || ماذا يجب أن يحضروا بأنفسهم؟ || Eine Küche ;; *Eine Waschmaschine ;; Eine Heizung || المطبخ موجود.
+q: Bis wann sollen sie die Unterlagen schicken? || حتى متى يرسلون الوثائق؟ || Bis Montag ;; *Bis Freitag ;; Nächste Woche || هذا ما قالته.
+t: Wie heißt die Miete ohne Nebenkosten? (ein Wort) || ما اسم الإيجار بدون تكاليف؟ || kaltmiete ;; die kaltmiete || die Kaltmiete || = الإيجار الأساسي.
+
+=== top38 | 2 | wohnung | WG-Casting: Ein Zimmer in der WG | مقابلة سكن مشترك: غرفة في شقة مشتركة
+@ الطالب عمرو يبحث عن غرفة في سكن مشترك (WG) في دويسبورغ. شريكان في السكن يطرحان عليه أسئلة.
+A = Lisa | ساكنة في الـ WG | f
+B = Amr | باحث عن غرفة | m
+C = Paul | ساكن في الـ WG | m
+A: Hi Amr, komm rein! | Ich bin Lisa, das ist Paul. | Möchtest du einen Tee? || أهلاً عمرو، تفضل! | أنا ليزا، وهذا باول. | هل تريد شاياً؟
+B: Hallo, gern, danke! | Schön, dass ich vorbeikommen darf. || أهلاً، بكل سرور، شكراً! | جميل أنكم سمحتم لي بالمجيء.
+C: Erzähl mal ein bisschen von dir. | Was machst du so? || احكِ لنا قليلاً عن نفسك. | ماذا تفعل عادةً؟
+B: Ich mache eine Ausbildung als Elektroniker und arbeite in Schichten. | In meiner Freizeit spiele ich Fußball und koche gern. || أتدرّب مهنياً لأصبح فنّي إلكترونيات وأعمل بنظام المناوبات. | في وقت فراغي ألعب كرة القدم وأحب الطبخ.
+A: Kochen klingt super! | Wir kochen manchmal am Sonntag zusammen. | Hättest du da auch Lust drauf? || الطبخ يبدو رائعاً! | نطبخ أحياناً معاً يوم الأحد. | هل تحب ذلك أيضاً؟
+B: Ja, sehr gern. | Ich esse kein Schweinefleisch, ist das ein Problem? || نعم، كثيراً. | لا آكل لحم الخنزير، هل هذه مشكلة؟
+C: Nein, gar nicht. | Lisa ist sowieso Vegetarierin. | Wie ist es mit Ordnung und Putzen? || لا، أبداً. | ليزا نباتية على أي حال. | ماذا عن الترتيب والتنظيف؟
+B: Ich bin ziemlich ordentlich. | Habt ihr einen Putzplan? || أنا مرتّب نوعاً ما. | هل عندكم جدول تنظيف؟
+A: Ja, jede Woche ist jemand anders für Bad, Küche und Flur zuständig. | Und den Müll bringt jeder raus, wenn er voll ist. || نعم، كل أسبوع شخص مختلف مسؤول عن الحمام والمطبخ والممر. | والقمامة يخرجها كل واحد عندما تمتلئ.
+B: Das finde ich fair. | Was kostet das Zimmer warm? || أجد هذا عادلاً. | كم إيجار الغرفة مع التكاليف؟
+C: Vierhundertzwanzig Euro warm, mit Internet. | Strom teilen wir durch drei. || أربعمئة وعشرون يورو مع التكاليف والإنترنت. | والكهرباء نقسمها على ثلاثة.
+B: Und darf man Besuch haben? || وهل يُسمح بالزوار؟
+A: Klar, nur bitte vorher kurz Bescheid sagen, wenn jemand übernachtet. | Hast du noch Fragen? || طبعاً، فقط أخبرنا قبل ذلك إن كان أحد سيبيت. | هل لديك أسئلة أخرى؟
+B: Nein, ich glaube, das ist alles. | Wann entscheidet ihr euch? || لا، أظن هذا كل شيء. | متى ستقرّرون؟
+C: Wir haben noch zwei Termine heute. | Wir melden uns bis Sonntag per WhatsApp. || عندنا موعدان آخران اليوم. | سنتواصل معك حتى الأحد عبر واتساب.
+B: Super, danke für den Tee und bis bald! || ممتاز، شكراً على الشاي وإلى اللقاء قريباً!
+p: Komm rein! = تفضل ادخل!
+p: Erzähl mal ein bisschen von dir = احكِ قليلاً عن نفسك
+p: Hättest du Lust drauf? = هل تحب ذلك؟
+p: Ist das ein Problem? = هل هذه مشكلة؟
+p: Das finde ich fair = أجده عادلاً
+p: Bescheid sagen = يُخبر
+p: Wir melden uns = سنتواصل
+v: die WG (Wohngemeinschaft) = السكن المشترك
+v: die Schicht, -en = المناوبة
+v: ordentlich = مرتّب
+v: der Putzplan = جدول التنظيف
+v: zuständig = مسؤول
+v: warm (Miete) = مع التدفئة والتكاليف
+v: übernachten = يبيت
+tip: في «WG-Casting» يتكلّم الجميع بـ «du». يريد الساكنون معرفة إن كنت تتأقلم معهم: احكِ عن هواياتك وعاداتك واسأل عن جدول التنظيف والقواعد. في دويسبورغ وغيرها، الغرفة في WG غالباً أرخص من شقة صغيرة.
+q: Was macht Amr beruflich? || ماذا يعمل عمرو؟ || Er studiert Medizin ;; *Eine Ausbildung als Elektroniker ;; Er ist Koch || هذا ما قاله.
+q: Wer ist Vegetarierin? || من النباتية؟ || Amr ;; *Lisa ;; Paul || «Lisa ist sowieso Vegetarierin».
+q: Was kostet das Zimmer? || كم الغرفة؟ || 320 € ;; *420 € warm ;; 500 € || «Vierhundertzwanzig Euro warm».
+q: Wie melden sich Lisa und Paul? || كيف يتواصلان؟ || Per E-Mail ;; *Per WhatsApp bis Sonntag ;; Per Brief || هذا ما قاله باول.
+t: Wie heißt der Plan für die Hausarbeit in der WG? (ein Wort) || ما اسم جدول التنظيف؟ || putzplan ;; der putzplan || der Putzplan || = جدول التنظيف.
+
+=== top39 | 1 | wohnung | Mülltrennung: Der Hausmeister erklärt | فرز القمامة: البوّاب يشرح
+@ السيدة وداد انتقلت حديثاً. وضعت كرتونة في حاوية خاطئة، والبوّاب يشرح لها بلطف نظام الفرز.
+A = Herr Janssen | بوّاب العمارة | m
+B = Frau Widad | ساكنة جديدة | f
+A: Guten Morgen! | Sie sind neu hier, oder? || صباح الخير! | أنتِ جديدة هنا، صحيح؟
+B: Ja, ich wohne seit zwei Wochen im dritten Stock. || نعم، أسكن منذ أسبوعين في الطابق الثالث.
+A: Herzlich willkommen! | Darf ich Ihnen kurz die Mülltonnen erklären? | Viele Leute machen das am Anfang falsch. || أهلاً وسهلاً! | هل أشرح لكِ الحاويات باختصار؟ | كثير من الناس يخطئون في البداية.
+B: Ja, bitte, ich bin nicht sicher. || نعم من فضلك، لست متأكدة.
+A: In die blaue Tonne kommen Papier und Kartons. | Bitte die Kartons klein machen, sonst ist die Tonne sofort voll. || في الحاوية الزرقاء يوضع الورق والكرتون. | من فضلك اطوي الكراتين، وإلا تمتلئ الحاوية فوراً.
+B: Oh, ich habe gestern einen großen Karton in die schwarze Tonne geworfen. | Entschuldigung! || أوه، رميت أمس كرتونة كبيرة في الحاوية السوداء. | آسفة!
+A: Kein Problem, das kann passieren. | Die gelbe Tonne ist für Verpackungen aus Plastik und Metall, zum Beispiel Joghurtbecher und Dosen. || لا مشكلة، يحدث ذلك. | الحاوية الصفراء للتغليف البلاستيكي والمعدني، مثلاً علب اللبن والعلب المعدنية.
+B: Und die braune Tonne? || والحاوية البنية؟
+A: Die ist für Bioabfall: | Obst- und Gemüsereste, Kaffeesatz, Teebeutel. | Aber bitte keine Plastiktüten hinein. || هي للنفايات العضوية: | بقايا الفواكه والخضار، تفل القهوة، أكياس الشاي. | لكن من فضلك لا أكياس بلاستيكية فيها.
+B: Und alles andere in die schwarze Tonne? || وكل شيء آخر في الحاوية السوداء؟
+A: Genau, das ist der Restmüll. | Glas bringen Sie zum Glascontainer an der Ecke, nach Farben getrennt. || تماماً، هذه للنفايات المتبقية. | الزجاج تأخذينه إلى حاوية الزجاج عند الزاوية، مفصولاً حسب اللون.
+B: Und alte Batterien? || والبطاريات القديمة؟
+A: Die können Sie im Supermarkt in eine Box an der Kasse werfen. | Hier, ich gebe Ihnen den Abfallkalender von der Stadt. | Da stehen alle Abholtermine drin. || تستطيعين رميها في صندوق عند صندوق الدفع في السوبرماركت. | تفضلي، أعطيك تقويم القمامة من البلدية. | فيه كل مواعيد الجمع.
+B: Vielen Dank, Sie sind sehr nett! || شكراً جزيلاً، أنت لطيف جداً!
+p: Sie sind neu hier, oder? = أنت جديد هنا، صحيح؟
+p: Darf ich Ihnen … erklären? = هل أشرح لك …؟
+p: Das kann passieren = يحدث ذلك
+p: Bitte klein machen = اطوِه / صغّره
+p: nach Farben getrennt = مفصولاً حسب اللون
+p: Da stehen alle Termine drin = فيه كل المواعيد
+v: die Mülltrennung = فرز القمامة
+v: die Mülltonne / Tonne, -n = حاوية القمامة
+v: der Hausmeister = البوّاب / مسؤول المبنى
+v: die Verpackung, -en = التغليف
+v: der Bioabfall = النفايات العضوية
+v: der Restmüll = النفايات المتبقية
+v: der Kaffeesatz = تفل القهوة
+v: der Abfallkalender = تقويم جمع القمامة
+tip: الفرز يختلف قليلاً من مدينة لأخرى؛ اقرأ تقويم القمامة (Abfallkalender) أو تطبيق البلدية. القاعدة العامة: أزرق = ورق، أصفر = تغليف، بنّي = عضوي، أسود = الباقي، والزجاج في حاويات خاصة.
+q: Was kommt in die blaue Tonne? || ماذا يوضع في الزرقاء؟ || Plastik ;; *Papier und Kartons ;; Glas || هذا ما شرحه.
+q: Was hat Frau Widad falsch gemacht? || ماذا أخطأت وداد؟ || Glas in die gelbe Tonne ;; *Einen Karton in die schwarze Tonne ;; Nichts || هذا ما قالته.
+q: Wohin kommen Teebeutel? || أين توضع أكياس الشاي؟ || Gelbe Tonne ;; *Braune Tonne ;; Blaue Tonne || نفايات عضوية.
+q: Wo kann man Batterien abgeben? || أين تسلّم البطاريات؟ || In der schwarzen Tonne ;; *Im Supermarkt an der Kasse ;; Beim Hausmeister || هذا ما قاله.
+t: Wie heißt der Müll für die schwarze Tonne? (ein Wort) || ما اسم نفايات الحاوية السوداء؟ || restmüll ;; der restmüll ;; restmuell || der Restmüll || = النفايات المتبقية.
+
+=== top40 | 1 | wohnung | Ein Paket für den Nachbarn | طرد للجار
+@ الجار السيد فيشر يقرع باب السيد أيمن ليسأل عن طرد، ثم يتحدّثان قليلاً عند الباب.
+A = Herr Fischer | جار | m
+B = Herr Ayman | ساكن | m
+A: Hallo, entschuldigen Sie die Störung. | Ich habe einen Zettel im Briefkasten: | Mein Paket ist bei Ihnen abgegeben worden. || أهلاً، عذراً على الإزعاج. | وجدت ورقة في صندوق البريد: | طردي سُلّم عندك.
+B: Ah ja, Herr Fischer, richtig! | Der Paketbote war heute Mittag hier. | Einen Moment, ich hole es. || آه نعم، سيد فيشر، صحيح! | ساعي الطرود كان هنا ظهراً. | لحظة، سأحضره.
+A: Vielen Dank, dass Sie es angenommen haben. || شكراً جزيلاً لأنك استلمته.
+B: Kein Problem, gern geschehen. | Hier ist es. | Es ist ziemlich schwer! || لا مشكلة، بكل سرور. | ها هو. | إنه ثقيل نوعاً ما!
+A: Ja, das sind Blumenerde und Töpfe für meinen Balkon. || نعم، هذه تربة زراعية وأصص لشرفتي.
+B: Ach, Sie haben so schöne Blumen auf dem Balkon. | Die sehe ich jeden Morgen. || آه، عندك أزهار جميلة جداً على الشرفة. | أراها كل صباح.
+A: Danke! | Gärtnern ist mein Hobby. | Im Sommer habe ich sogar Tomaten und Kräuter. || شكراً! | البستنة هوايتي. | في الصيف عندي حتى بندورة وأعشاب.
+B: Das kenne ich von meiner Mutter. | Sie hatte in Syrien einen großen Garten mit Feigen und Minze. || أعرف ذلك من أمي. | كانت عندها في سوريا حديقة كبيرة فيها تين ونعناع.
+A: Minze! | Die wächst bei mir wie verrückt. | Wenn Sie möchten, gebe ich Ihnen gern welche für Tee. || النعناع! | ينمو عندي بجنون. | إن أردت أعطيك منه بكل سرور للشاي.
+B: Sehr gern! | Und wenn Sie mal wieder nicht da sind, nehme ich Ihre Pakete gern an. || بكل سرور! | وإن لم تكن موجوداً مرة أخرى أستلم طرودك بكل سرور.
+A: Das ist nett. | Ich mache das umgekehrt natürlich auch. | Ich bin meistens nachmittags zu Hause. || هذا لطيف. | وأنا أفعل ذلك بالمقابل طبعاً. | أنا غالباً في البيت بعد الظهر.
+B: Prima, gute Nachbarschaft ist wichtig. | Schönen Abend noch! || ممتاز، الجيرة الطيبة مهمة. | مساءً سعيداً!
+A: Ihnen auch, und bis bald mit der Minze! || ولك أيضاً، وإلى اللقاء قريباً مع النعناع!
+p: Entschuldigen Sie die Störung = عذراً على الإزعاج
+p: Einen Moment, ich hole es = لحظة، سأحضره
+p: Danke, dass Sie … = شكراً لأنك …
+p: Das kenne ich von … = أعرف ذلك من …
+p: wie verrückt = بجنون (كثيراً جداً)
+p: umgekehrt = بالمقابل / العكس
+p: Gute Nachbarschaft ist wichtig = الجيرة الطيبة مهمة
+v: annehmen (ein Paket) = يستلم (طرداً)
+v: der Paketbote = ساعي الطرود
+v: die Blumenerde = التربة الزراعية
+v: der Topf, Töpfe = الأصيص / القدر
+v: gärtnern = يعمل في البستنة
+v: die Feige, -n = التين
+v: die Nachbarschaft = الجيرة
+tip: استلام الطرود للجيران عادة منتشرة في ألمانيا، وهي فرصة جيدة لبدء حديث صغير. لا يجب عليك أن تستلم، لكنها لفتة لطيفة. وإن استلمت فأعطِ الطرد فقط لصاحبه.
+q: Warum klingelt Herr Fischer? || لماذا يرنّ فيشر الجرس؟ || Er braucht Zucker ;; *Er holt sein Paket ab ;; Er beschwert sich || هذا ما قاله.
+q: Was ist im Paket? || ماذا في الطرد؟ || Bücher ;; *Blumenerde und Töpfe ;; Kleidung || هذا ما قاله.
+q: Was wächst bei Herrn Fischer wie verrückt? || ماذا ينمو عنده بجنون؟ || Tomaten ;; *Minze ;; Feigen || «Minze!».
+q: Was versprechen sich die beiden? || بماذا يتواعدان؟ || Zusammen kochen ;; *Pakete füreinander annehmen ;; Zusammen gärtnern || هذا ما قالاه.
+t: Ergänzen Sie: „Entschuldigen Sie die …“ || أكمل || störung ;; stoerung || Entschuldigen Sie die Störung. || = عذراً على الإزعاج.

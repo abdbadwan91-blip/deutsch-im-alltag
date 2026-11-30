@@ -1,0 +1,197 @@
+=== top41 | 1 | freizeit | Eine Einladung annehmen oder absagen | قبول دعوة أو الاعتذار عنها
+@ الزميلة كاترين تدعو السيدة هالة إلى حفلة شواء في حديقتها. هالة تريد القبول، لكن عندها موعد آخر يوم السبت.
+A = Katrin | زميلة عمل | f
+B = Frau Hala | زميلة | f
+A: Hala, hast du am Samstag schon was vor? | Wir grillen bei uns im Garten, und ich würde dich gern einladen. || هالة، هل عندك خطط يوم السبت؟ | سنقوم بالشواء في حديقتنا، وأودّ أن أدعوك.
+B: Oh, wie nett, danke für die Einladung! | Am Samstag passt es leider nicht so gut. | Mein Sohn hat ein Fußballturnier bis zum Nachmittag. || أوه، كم هذا لطيف، شكراً على الدعوة! | يوم السبت للأسف ليس مناسباً كثيراً. | ابني عنده بطولة كرة قدم حتى بعد الظهر.
+A: Wir fangen erst um achtzehn Uhr an. | Schaffst du das danach vielleicht? || نبدأ الساعة السادسة فقط. | هل تستطيعين المجيء بعدها ربما؟
+B: Ach so, dann geht es vielleicht doch! | Darf ich meinen Mann und die Kinder mitbringen? || آه هكذا، إذن ربما يمكن! | هل أستطيع إحضار زوجي والأطفال؟
+A: Na klar, je mehr, desto lustiger! | Unsere Kinder freuen sich bestimmt. || طبعاً، كلما زاد العدد زاد المرح! | أطفالنا سيفرحون بالتأكيد.
+B: Super. | Wir essen kein Schweinefleisch. | Ist das in Ordnung? || ممتاز. | نحن لا نأكل لحم الخنزير. | هل هذا مقبول؟
+A: Kein Problem. | Ich kaufe Hähnchen und Halloumi und lege sie auf einen extra Grill. || لا مشكلة. | سأشتري دجاجاً وحلوم وأضعها على شوّاية منفصلة.
+B: Das ist sehr aufmerksam von dir! | Was soll ich mitbringen? || هذا لطف كبير منك! | ماذا أحضر معي؟
+A: Wenn du magst, einen Salat. | Getränke haben wir genug. || إن أحببت، سلطة. | المشروبات عندنا ما يكفي.
+B: Dann mache ich Tabbouleh und vielleicht ein paar Falafel. || إذن أعمل تبولة وربما بعض الفلافل.
+A: Oh, lecker! | Schick mir einfach kurz eine Nachricht, wenn ihr sicher kommt. || ممم، لذيذ! | فقط أرسلي لي رسالة قصيرة عندما تتأكدين من مجيئكم.
+B: Mache ich, spätestens am Freitag. | Und falls es mit dem Turnier zu spät wird, sage ich rechtzeitig ab. || سأفعل، يوم الجمعة على الأكثر. | وإذا تأخرت البطولة كثيراً سأعتذر في الوقت المناسب.
+A: Alles klar, ich hoffe, es klappt! || تمام، أتمنى أن ينجح الأمر!
+p: Hast du am Samstag schon was vor? = هل عندك خطط يوم السبت؟
+p: Ich würde dich gern einladen = أودّ أن أدعوك
+p: Danke für die Einladung! = شكراً على الدعوة!
+p: Das passt leider nicht so gut = للأسف ليس مناسباً كثيراً
+p: Je mehr, desto lustiger = كلما زاد العدد زاد المرح
+p: Was soll ich mitbringen? = ماذا أحضر معي؟
+p: rechtzeitig absagen = يعتذر في الوقت المناسب
+v: die Einladung, -en = الدعوة
+v: grillen = يشوي
+v: das Turnier = البطولة
+v: aufmerksam = لطيف / منتبه لغيره
+v: spätestens = على الأكثر
+v: absagen = يعتذر / يلغي
+tip: في ألمانيا من اللطيف أن تؤكد أو تعتذر بوضوح وفي الوقت المناسب. عندما تُدعى إلى حفلة شواء من الطبيعي أن تسأل: «Was soll ich mitbringen?». وإن كانت عندك قيود في الطعام قلها مبكراً وبلطف.
+q: Was macht Katrin am Samstag? || ماذا تفعل كاترين السبت؟ || Sie geht ins Kino ;; *Sie grillt im Garten ;; Sie arbeitet || هذا ما قالته.
+q: Warum ist Hala zuerst unsicher? || لماذا هالة مترددة في البداية؟ || Sie ist krank ;; *Ihr Sohn hat ein Fußballturnier ;; Sie mag kein Grillen || هذا ما قالته.
+q: Wann beginnt das Grillen? || متى يبدأ الشواء؟ || Um 15 Uhr ;; *Um 18 Uhr ;; Um 20 Uhr || «um achtzehn Uhr».
+q: Was bringt Hala mit? || ماذا تحضر هالة؟ || Getränke ;; *Tabbouleh und Falafel ;; Kuchen || هذا ما قالته.
+t: Ergänzen Sie: „Danke für die …!“ || أكمل || einladung || Danke für die Einladung! || = الدعوة.
+
+=== top42 | 1 | freizeit | Zu Besuch bei Kollegen | في زيارة عند زملاء
+@ السيد ماجد وزوجته يزوران زميله توماس في بيته لأول مرة لتناول العشاء.
+A = Thomas | زميل ماجد | m
+B = Herr Majed | ضيف | m
+C = Sabine | زوجة توماس | f
+A: Hallo Majed, schön, dass ihr da seid! | Kommt rein! || أهلاً ماجد، جميل أنكم هنا! | تفضلوا!
+B: Hallo Thomas, danke für die Einladung! | Wir haben euch eine Kleinigkeit mitgebracht: | Baklava aus der Bäckerei meines Cousins. || أهلاً توماس، شكراً على الدعوة! | أحضرنا لكم شيئاً بسيطاً: | بقلاوة من مخبز ابن عمي.
+C: Oh, wie lieb! | Das hättet ihr doch nicht machen müssen. | Ich bin Sabine, freut mich! || أوه، ما ألطفكم! | ما كان عليكم أن تتكلفوا. | أنا زابينه، تشرفت!
+B: Freut mich auch. | Sollen wir die Schuhe ausziehen? || تشرفت أيضاً. | هل نخلع الأحذية؟
+C: Wie ihr möchtet. | Hier sind Hausschuhe, falls euch kalt wird. || كما تحبون. | هذه شباشب للبيت إن شعرتم بالبرد.
+A: Setzt euch doch. | Was möchtet ihr trinken? | Wir haben Saft, Wasser, Tee… || اجلسوا. | ماذا تحبون أن تشربوا؟ | عندنا عصير، ماء، شاي…
+B: Ein Wasser, bitte. || ماء من فضلك.
+C: Das Essen ist gleich fertig. | Es gibt Gemüseauflauf und Reis, ganz ohne Fleisch. || الطعام جاهز بعد قليل. | يوجد غراتان خضار وأرز، بدون لحم أبداً.
+B: Das riecht schon super! || رائحته رائعة!
+A: Eure Wohnung ist wirklich gemütlich. || شقتكم مريحة جداً.
+C: Danke! | Wir wohnen hier seit zehn Jahren. | Wie lange seid ihr schon in Wesel? || شكراً! | نسكن هنا منذ عشر سنوات. | منذ متى أنتم في فيزل؟
+B: Seit vier Jahren. | Am Anfang war alles neu, aber jetzt fühlen wir uns hier zu Hause. || منذ أربع سنوات. | في البداية كان كل شيء جديداً، لكن الآن نشعر أننا في بيتنا.
+C: Das freut mich zu hören. | So, guten Appetit zusammen! || يسعدني سماع ذلك. | تفضلوا، بالهناء والشفاء جميعاً!
+B: Danke, gleichfalls! | Sabine, das schmeckt wirklich sehr lecker. | Kannst du mir das Rezept geben? || شكراً، ولكم كذلك! | زابينه، هذا لذيذ جداً فعلاً. | هل تعطينني الوصفة؟
+C: Klar, und du mir dafür das Rezept für Baklava! || طبعاً، وأنت تعطيني بالمقابل وصفة البقلاوة!
+p: Schön, dass ihr da seid! = جميل أنكم هنا!
+p: Wir haben euch eine Kleinigkeit mitgebracht = أحضرنا لكم شيئاً بسيطاً
+p: Das hättet ihr nicht machen müssen = ما كان عليكم أن تتكلفوا
+p: Sollen wir die Schuhe ausziehen? = هل نخلع الأحذية؟
+p: Wie ihr möchtet = كما تحبون
+p: Das riecht super = رائحته رائعة
+p: Kannst du mir das Rezept geben? = هل تعطيني الوصفة؟
+v: die Kleinigkeit = الشيء البسيط
+v: die Hausschuhe = شباشب البيت
+v: der Auflauf = الغراتان (طبق بالفرن)
+v: riechen = يشمّ / رائحته
+v: gemütlich = مريح
+v: das Rezept, -e = الوصفة
+tip: عند الزيارة الأولى من الطبيعي أن تحضر هدية بسيطة: أزهار، حلويات، أو شيئاً من مطبخك. تعال في الموعد أو بعده بخمس دقائق كحد أقصى. «Das hättet ihr nicht machen müssen» عبارة مجاملة وليست رفضاً.
+q: Was bringen Majed und seine Frau mit? || ماذا أحضرا؟ || Blumen ;; *Baklava ;; Wein || من مخبز ابن عمه.
+q: Was gibt es zu essen? || ماذا يوجد للأكل؟ || Hähnchen ;; *Gemüseauflauf und Reis ;; Pizza || «ganz ohne Fleisch».
+q: Seit wann wohnt Majed in Wesel? || منذ متى في فيزل؟ || Seit zehn Jahren ;; *Seit vier Jahren ;; Seit einem Jahr || هذا ما قاله.
+q: Was möchte Sabine haben? || ماذا تريد زابينه؟ || Geld ;; *Das Baklava-Rezept ;; Hausschuhe || بالمقابل.
+t: Ergänzen Sie: „Schön, dass ihr … seid!“ || أكمل || da || Schön, dass ihr da seid! || = هنا.
+
+=== top43 | 2 | freizeit | Eine Geburtstagsfeier planen | التخطيط لحفلة عيد ميلاد
+@ في دورة الاندماج: نادية وأحمد يخططان معاً لحفلة مفاجئة لمعلمتهم في آخر يوم من الدورة (مثل الجزء الثالث من امتحان DTZ).
+A = Nadia | مشاركة في الدورة | f
+B = Ahmad | مشارك في الدورة | m
+A: Ahmad, unsere Lehrerin hat nächsten Freitag Geburtstag, und es ist auch der letzte Kurstag. | Sollen wir eine kleine Feier organisieren? || أحمد، معلمتنا عيد ميلادها الجمعة القادمة، وهو أيضاً آخر يوم في الدورة. | هل ننظّم حفلة صغيرة؟
+B: Gute Idee! | Wo sollen wir feiern, im Kursraum oder in einem Café? || فكرة جيدة! | أين نحتفل، في قاعة الدورة أم في مقهى؟
+A: Ich finde, im Kursraum ist es besser. | Das ist kostenlos, und alle sind sowieso da. || أرى أن قاعة الدورة أفضل. | إنها مجانية والكل موجود على أي حال.
+B: Stimmt. | Aber wir müssen vorher die Schulleitung fragen. | Das kann ich übernehmen. || صحيح. | لكن يجب أن نسأل إدارة المدرسة قبل ذلك. | أستطيع أن أتولّى ذلك.
+A: Super. | Was machen wir mit dem Essen? || ممتاز. | ماذا نفعل بالطعام؟
+B: Jeder bringt etwas aus seinem Land mit. | So gibt es ein internationales Buffet. || كل واحد يحضر شيئاً من بلده. | وهكذا يكون عندنا بوفيه عالمي.
+A: Das gefällt mir! | Ich mache eine Liste, damit nicht alle Kuchen mitbringen. || هذا يعجبني! | سأعمل قائمة كي لا يحضر الجميع كعكاً.
+B: Und ein Geschenk? | Was meinst du? || وهدية؟ | ما رأيك؟
+A: Vielleicht einen Gutschein für eine Buchhandlung. | Sie liest doch so gern. || ربما قسيمة لمكتبة بيع الكتب. | إنها تحب القراءة كثيراً.
+B: Gute Idee. | Wenn jeder drei Euro gibt, haben wir etwa fünfundvierzig Euro. | Wer sammelt das Geld? || فكرة جيدة. | إن دفع كل واحد ثلاثة يورو يصبح عندنا حوالي خمسة وأربعين يورو. | من يجمع المال؟
+A: Das mache ich, und ich kaufe den Gutschein am Mittwoch. | Kannst du eine Karte besorgen, auf der alle unterschreiben? || أنا أفعل ذلك، وأشتري القسيمة يوم الأربعاء. | هل تستطيع إحضار بطاقة يوقّع عليها الجميع؟
+B: Ja, klar. | Wann fangen wir an? || نعم طبعاً. | متى نبدأ؟
+A: Nach der Pause, um elf Uhr. | Dann haben wir eine Stunde bis Kursende. || بعد الاستراحة، الساعة الحادية عشرة. | فيكون لدينا ساعة حتى نهاية الدورة.
+B: Und wer bleibt danach und räumt auf? || ومن يبقى بعد ذلك ويرتّب؟
+A: Wir beide und alle, die Zeit haben. | Also, fassen wir zusammen: | Ich mache die Essensliste und kaufe den Gutschein, du fragst die Schulleitung und besorgst die Karte. || نحن الاثنان وكل من عنده وقت. | إذن لنلخّص: | أنا أعمل قائمة الطعام وأشتري القسيمة، وأنت تسأل الإدارة وتحضر البطاقة.
+B: Perfekt, so machen wir es! || ممتاز، هكذا نفعل!
+p: Sollen wir … organisieren? = هل ننظّم …؟
+p: Ich finde, … ist besser = أرى أن … أفضل
+p: Das kann ich übernehmen = أستطيع أن أتولى ذلك
+p: Das gefällt mir = هذا يعجبني
+p: Was meinst du? = ما رأيك؟
+p: Wer sammelt das Geld? = من يجمع المال؟
+p: Fassen wir zusammen = لنلخّص
+p: So machen wir es! = هكذا نفعل!
+v: die Feier, -n = الحفلة
+v: der Kursraum = قاعة الدورة
+v: die Schulleitung = إدارة المدرسة
+v: das Buffet = البوفيه
+v: die Buchhandlung = مكتبة بيع الكتب
+v: besorgen = يحضر / يؤمّن
+v: aufräumen = يرتّب
+tip: في امتحان DTZ (الجزء الثالث) وفي Goethe B1 تخطّطان شيئاً معاً: اقترح، وردّ على الاقتراح، ووزّعا المهام، ولخّصا في النهاية. عبارات مفيدة: «Ich schlage vor …»، «Gute Idee, aber …»، «Wer macht was?».
+q: Warum feiern sie? || لماذا يحتفلان؟ || Ahmad hat Geburtstag ;; *Die Lehrerin hat Geburtstag und es ist der letzte Kurstag ;; Prüfung bestanden || هذا ما قالته نادية.
+q: Wo feiern sie? || أين يحتفلان؟ || Im Café ;; *Im Kursraum ;; Bei Nadia || مجاني والكل موجود.
+q: Was schenken sie? || ماذا يهديان؟ || Blumen ;; *Einen Gutschein für eine Buchhandlung ;; Einen Kuchen || تحب القراءة.
+q: Was macht Ahmad? || ماذا يفعل أحمد؟ || Er kauft den Gutschein ;; *Er fragt die Schulleitung und besorgt die Karte ;; Er sammelt das Geld || حسب التلخيص.
+t: Ergänzen Sie: „Das kann ich …“ (= diese Aufgabe nehme ich) || أكمل || übernehmen ;; uebernehmen || Das kann ich übernehmen. || = أتولّى ذلك.
+
+=== top44 | 1 | freizeit | Über Hobbys sprechen: Im Sportverein | الحديث عن الهوايات: في النادي الرياضي
+@ السيد كنان يريد الانضمام إلى نادي كرة الطاولة في حيّه. مدرّب النادي يسأله عن هواياته ويشرح كيف يجري التدريب.
+A = Herr Möller | مدرّب في النادي | m
+B = Herr Kenan | مهتم | m
+A: Hallo, du bist Kenan, oder? | Wir hatten telefoniert. || أهلاً، أنت كنان، صحيح؟ | تحدثنا على الهاتف.
+B: Ja, genau. | Schön, dich kennenzulernen! || نعم، تماماً. | سعيد بالتعرف عليك!
+A: Spielst du schon lange Tischtennis? || هل تلعب كرة الطاولة منذ زمن؟
+B: In Syrien habe ich als Jugendlicher viel gespielt, aber jetzt seit Jahren nicht mehr. | Ich will wieder anfangen, weil ich mehr Sport machen möchte. || في سوريا لعبت كثيراً في شبابي، لكن الآن لم ألعب منذ سنوات. | أريد أن أعود لأنني أريد أن أمارس رياضة أكثر.
+A: Super. | Was machst du sonst noch gern in deiner Freizeit? || ممتاز. | ماذا تحب أن تفعل أيضاً في وقت فراغك؟
+B: Ich fotografiere gern, vor allem die Natur am Rhein. | Und ich lese viel, im Moment Krimis auf Deutsch, das ist gut für die Sprache. || أحب التصوير، خاصة الطبيعة عند نهر الراين. | وأقرأ كثيراً، حالياً روايات بوليسية بالألمانية، فهذا جيد للغة.
+A: Respekt! | Bei uns ist das Training dienstags und freitags von neunzehn bis einundzwanzig Uhr. | Du kannst dreimal kostenlos mitmachen. || أحسنت! | عندنا التدريب يومي الثلاثاء والجمعة من السابعة حتى التاسعة مساءً. | تستطيع المشاركة ثلاث مرات مجاناً.
+B: Was kostet die Mitgliedschaft danach? || كم يكلّف الاشتراك بعد ذلك؟
+A: Hundertzwanzig Euro im Jahr für Erwachsene. | Wenn du Grundsicherung bekommst oder wenig Einkommen hast, gibt es einen ermäßigten Beitrag. || مئة وعشرون يورو في السنة للبالغين. | إن كنت تتلقى مساعدات أو دخلك قليل يوجد اشتراك مخفّض.
+B: Gut zu wissen. | Brauche ich einen eigenen Schläger? || جيد أن أعرف. | هل أحتاج مضرباً خاصاً بي؟
+A: Am Anfang nicht, wir haben Schläger im Verein. | Bring einfach Sportschuhe mit heller Sohle mit, damit der Boden sauber bleibt. || في البداية لا، عندنا مضارب في النادي. | فقط أحضر حذاء رياضياً بنعل فاتح كي تبقى الأرضية نظيفة.
+B: Mache ich. | Und gibt es auch Turniere? || سأفعل. | وهل توجد بطولات أيضاً؟
+A: Ja, und im Sommer machen wir ein Vereinsfest. | Da lernst du alle kennen. || نعم، وفي الصيف نقيم حفلة للنادي. | هناك تتعرف على الجميع.
+B: Das klingt toll. | Dann bis Dienstag! || هذا رائع. | إذن إلى الثلاثاء!
+p: Schön, dich kennenzulernen! = سعيد بالتعرف عليك!
+p: Spielst du schon lange …? = هل تلعب … منذ زمن؟
+p: Was machst du gern in deiner Freizeit? = ماذا تحب أن تفعل في وقت فراغك؟
+p: vor allem = خاصةً
+p: Gut zu wissen = جيد أن أعرف
+p: mitmachen = يشارك
+v: der Sportverein = النادي الرياضي
+v: das Tischtennis = كرة الطاولة
+v: fotografieren = يصوّر
+v: der Krimi, -s = الرواية البوليسية
+v: der Beitrag = الاشتراك (الرسوم)
+v: der Schläger = المضرب
+v: die Sohle = نعل الحذاء
+v: das Vereinsfest = حفلة النادي
+tip: النوادي (Vereine) أفضل طريقة لتكوين صداقات مع ألمان. كثير منها يسمح بتجربة مجانية، وتوجد اشتراكات مخفضة. للأطفال يمكن أحياناً دفع الاشتراك عن طريق «Bildung und Teilhabe».
+q: Welchen Sport möchte Kenan machen? || أيّ رياضة؟ || Fußball ;; *Tischtennis ;; Schwimmen || هذا موضوع الحوار.
+q: Was fotografiert er gern? || ماذا يحب أن يصوّر؟ || Menschen ;; *Die Natur am Rhein ;; Autos || «vor allem die Natur am Rhein».
+q: Wann ist das Training? || متى التدريب؟ || Montags und mittwochs ;; *Dienstags und freitags 19–21 Uhr ;; Am Wochenende || هذا ما قاله المدرّب.
+q: Was muss er mitbringen? || ماذا يحضر؟ || Einen Schläger ;; *Sportschuhe mit heller Sohle ;; Ein Attest || المضارب موجودة.
+t: Ergänzen Sie: „Was machst du gern in deiner …?“ || أكمل || freizeit || Freizeit || = وقت الفراغ.
+
+=== top45 | 1 | smalltalk | Montagmorgen: Wie war dein Wochenende? | صباح الإثنين: كيف كانت عطلتك؟
+@ صباح الإثنين في المطبخ الصغير في العمل. الزميلة يوليا والسيد رامي يتحدثان عن عطلة نهاية الأسبوع والطقس.
+A = Julia | زميلة | f
+B = Rami | زميل | m
+A: Morgen, Rami! | Na, wie war dein Wochenende? || صباح الخير يا رامي! | إذن، كيف كانت عطلتك؟
+B: Morgen! | Ganz schön, danke. | Am Samstag waren wir mit den Kindern im Zoo in Duisburg. || صباح الخير! | جميلة جداً، شكراً. | يوم السبت ذهبنا مع الأطفال إلى حديقة الحيوان في دويسبورغ.
+A: Oh, wie schön! | Bei dem Wetter? | Es hat doch den ganzen Samstag geregnet. || أوه، جميل! | في هذا الطقس؟ | لقد أمطرت طوال السبت.
+B: Ja, leider. | Aber die Kinder fanden es trotzdem toll, besonders die Delfine. | Und du? || نعم، للأسف. | لكن الأطفال استمتعوا مع ذلك، خاصة بالدلافين. | وأنتِ؟
+A: Ich war ganz faul. | Am Samstag habe ich nur auf dem Sofa gelegen und eine Serie geschaut. | Am Sonntag bin ich mit Freunden Fahrrad gefahren, da war es ja endlich sonnig. || كنت كسولة تماماً. | يوم السبت استلقيت على الكنبة فقط وشاهدت مسلسلاً. | يوم الأحد ركبت الدراجة مع أصدقاء، فقد كان الجو مشمساً أخيراً.
+B: Wo seid ihr gefahren? || أين ركبتم الدراجة؟
+A: Am Rhein entlang bis nach Xanten. | Ungefähr vierzig Kilometer. || على طول نهر الراين حتى كسانتن. | حوالي أربعين كيلومتراً.
+B: Respekt, das ist weit! | Ich war am Sonntag nur im Garten. | Ich habe endlich die Hecke geschnitten. || أحسنتِ، هذا بعيد! | أنا كنت يوم الأحد في الحديقة فقط. | قصصت السياج أخيراً.
+A: Auch nicht schlecht. | Weißt du, wie das Wetter diese Woche wird? || هذا ليس سيئاً أيضاً. | هل تعرف كيف سيكون الطقس هذا الأسبوع؟
+B: Ich habe gehört, es wird kälter. | Ab Mittwoch soll es nachts sogar Frost geben. || سمعت أنه سيبرد. | ومن الأربعاء يُقال إنه سيكون هناك صقيع في الليل.
+A: Oh nein, schon? | Dann muss ich die Winterjacke rausholen. || أوه لا، منذ الآن؟ | إذن يجب أن أُخرج سترة الشتاء.
+B: Und ich muss morgens das Auto freikratzen. | So, ich muss los, um neun habe ich eine Besprechung. || وأنا يجب أن أكشط الجليد عن السيارة صباحاً. | حسناً، يجب أن أذهب، عندي اجتماع الساعة التاسعة.
+A: Viel Erfolg! | Bis später in der Mittagspause! || بالتوفيق! | إلى اللقاء لاحقاً في استراحة الغداء!
+p: Na, wie war dein Wochenende? = إذن، كيف كانت عطلتك؟
+p: Ganz schön, danke = جميلة جداً، شكراً
+p: bei dem Wetter = في هذا الطقس
+p: Ich war ganz faul = كنت كسولاً تماماً
+p: am Rhein entlang = على طول الراين
+p: Es soll … geben = يُقال إنه سيكون …
+p: Ich muss los = يجب أن أذهب
+p: Bis später! = إلى اللقاء لاحقاً!
+v: das Wochenende = عطلة نهاية الأسبوع
+v: regnen = تمطر
+v: sonnig = مشمس
+v: die Serie, -n = المسلسل
+v: die Hecke = السياج النباتي
+v: der Frost = الصقيع
+v: freikratzen = يكشط الجليد
+v: die Besprechung = الاجتماع
+tip: «Wie war dein Wochenende?» سؤال شائع جداً صباح الإثنين في العمل. لا يحتاج جواباً طويلاً: جملتان عما فعلته ثم سؤال «Und du?». الطقس موضوع آمن ومحبّب للحديث القصير.
+q: Wo war Rami am Samstag? || أين كان رامي السبت؟ || Im Kino ;; *Im Zoo in Duisburg ;; Am Rhein || مع الأطفال.
+q: Wie war das Wetter am Samstag? || كيف كان الطقس السبت؟ || Sonnig ;; *Es hat geregnet ;; Es hat geschneit || «den ganzen Samstag geregnet».
+q: Wie weit ist Julia Fahrrad gefahren? || كم كيلومتراً ركبت؟ || 14 km ;; *Ungefähr 40 km ;; 100 km || «Ungefähr vierzig Kilometer».
+q: Was soll ab Mittwoch kommen? || ماذا سيأتي من الأربعاء؟ || Hitze ;; *Frost in der Nacht ;; Sturm || هذا ما سمعه.
+t: Ergänzen Sie: „Na, wie war dein …?“ || أكمل || wochenende || Wochenende || = عطلة نهاية الأسبوع.

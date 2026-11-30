@@ -26,13 +26,20 @@ DA.setMeta({
     bewerbung: { ar: "مقابلات العمل", de: "Bewerbung", icon: "award", color: "#6d28d9" },
     polizei: { ar: "الشرطة", de: "Polizei", icon: "siren", color: "#1e3a8a" },
     schule: { ar: "المدرسة والروضة", de: "Schule & Kita", icon: "graduation-cap", color: "#0369a1" },
-    fuehrerschein: { ar: "السيارة والرخصة", de: "Auto & Führerschein", icon: "car", color: "#475569" }
+    fuehrerschein: { ar: "السيارة والرخصة", de: "Auto & Führerschein", icon: "car", color: "#475569" },
+    essen: { ar: "المطعم والمقهى", de: "Essen & Trinken", icon: "utensils", color: "#c2410c" },
+    einkaufen: { ar: "التسوّق", de: "Einkaufen", icon: "shopping-cart", color: "#15803d" },
+    reise: { ar: "السفر والفندق", de: "Reisen & Hotel", icon: "luggage", color: "#0e7490" },
+    service: { ar: "البريد والبنك والخدمات", de: "Post, Bank & Service", icon: "mail", color: "#9333ea" },
+    telefon: { ar: "المكالمات الهاتفية", de: "Telefonieren", icon: "phone-call", color: "#0369a1" },
+    freizeit: { ar: "الدعوات ووقت الفراغ", de: "Freizeit & Einladungen", icon: "party-popper", color: "#e11d48" }
   },
-  /* Die drei großen Dialoglisten (Feld col in den Dialogen) */
+  /* Die großen Dialoglisten (Feld col in den Dialogen) */
   collections: [
     { id: "med", ar: "عند الطبيب", de: "Beim Arzt", icon: "stethoscope", color: "#059669", sub: "50 حواراً: ألم الظهر، طبيب الأسنان، الأطفال، الطوارئ، الصيدلية…" },
     { id: "amt", ar: "الجوب سنتر والمساعدات والدوائر", de: "Jobcenter, Sozialamt & Beratung", icon: "building-2", color: "#1d4ed8", sub: "50 حواراً: Grundsicherungsgeld، الاعتراض، بدل السكن، مكتب الأجانب، الاستشارات…" },
-    { id: "int", ar: "المقابلات والمراجعات الرسمية", de: "Vorstellungsgespräche & Behörden", icon: "briefcase-business", color: "#7c3aed", sub: "50 حواراً: مقابلات عمل، عقد العمل، الشرطة، المدرسة، الأحوال المدنية…" }
+    { id: "int", ar: "المقابلات والمراجعات الرسمية", de: "Vorstellungsgespräche & Behörden", icon: "briefcase-business", color: "#7c3aed", sub: "50 حواراً: مقابلات عمل، عقد العمل، الشرطة، المدرسة، الأحوال المدنية…" },
+    { id: "top", ar: "أكثر المحادثات طلباً", de: "Die gefragtesten Alltagsgespräche", icon: "star", color: "#d97706", sub: "50 حواراً: المطعم والمخبز، السوبرماركت والملابس، السؤال عن الطريق، التذاكر والفندق، البريد والبنك، المكالمات، الدعوات، الحياة في العمل…" }
   ],
   /* Wort- und Satzlisten (data/list_*.js) */
   lists: [

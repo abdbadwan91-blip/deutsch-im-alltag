@@ -1,0 +1,194 @@
+=== top26 | 1 | service | Bei der Post: Ein Paket verschicken | في البريد: إرسال طرد
+@ السيدة رهف تريد إرسال طرد صغير إلى أختها في هولندا، ورسالة مسجّلة إلى مكتب.
+A = Herr Schulte | موظف في فرع البريد | m
+B = Frau Rahaf | زبونة | f
+A: Der Nächste, bitte. | Guten Tag! || التالي من فضلك. | نهارك سعيد!
+B: Guten Tag. | Ich möchte dieses Paket in die Niederlande schicken. || نهارك سعيد. | أريد إرسال هذا الطرد إلى هولندا.
+A: Stellen Sie es bitte auf die Waage. | Zwei Komma vier Kilo. | Das kostet als Paket ins Ausland siebzehn Euro neunundneunzig. || ضعيه على الميزان من فضلك. | اثنان فاصلة أربعة كيلو. | كطرد إلى الخارج يكلّف سبعة عشر يورو وتسعة وتسعين.
+B: Gibt es auch etwas Günstigeres? || هل يوجد شيء أرخص؟
+A: Ein Päckchen wäre billiger, aber das geht nur bis zwei Kilo und ist nicht versichert. || الطرد الصغير أرخص، لكنه حتى كيلوين فقط وليس مؤمّناً.
+B: Dann nehme ich das Paket. | Ist da eine Sendungsnummer dabei? || إذن آخذ الطرد العادي. | هل معه رقم تتبّع؟
+A: Ja, Sie bekommen die Sendungsverfolgung auf dem Beleg. | Haben Sie das Formular für den Zoll ausgefüllt? || نعم، تحصلين على رقم التتبّع في الإيصال. | هل ملأتِ استمارة الجمارك؟
+B: Brauche ich das für die Niederlande? || هل أحتاجها لهولندا؟
+A: Nein, innerhalb der EU nicht. | Nur für Länder außerhalb der EU. || لا، داخل الاتحاد الأوروبي لا. | فقط للدول خارج الاتحاد.
+B: Gut. | Dann habe ich noch diesen Brief. | Ich möchte ihn als Einschreiben schicken. || جيد. | ثم عندي هذه الرسالة أيضاً. | أريد إرسالها بالبريد المسجّل.
+A: Mit Rückschein oder ohne? || مع إشعار استلام أم بدون؟
+B: Was ist ein Rückschein? || ما هو إشعار الاستلام؟
+A: Dann bekommen Sie eine Karte mit der Unterschrift des Empfängers zurück. | So können Sie beweisen, dass der Brief angekommen ist. || عندها تحصلين على بطاقة عليها توقيع المستلم. | وهكذا تستطيعين إثبات أن الرسالة وصلت.
+B: Das ist wichtig, der Brief geht an meinen Vermieter. | Also bitte mit Rückschein. || هذا مهم، الرسالة لمالك الشقة. | إذن مع إشعار الاستلام من فضلك.
+A: Zusammen macht das sechsundzwanzig Euro neunundachtzig. | Hier sind Ihre Belege, bitte gut aufheben. || المجموع ستة وعشرون يورو وتسعة وثمانون. | هذه إيصالاتك، احتفظي بها جيداً من فضلك.
+p: Ich möchte … schicken = أريد إرسال …
+p: Gibt es etwas Günstigeres? = هل يوجد شيء أرخص؟
+p: ins Ausland = إلى الخارج
+p: innerhalb / außerhalb der EU = داخل / خارج الاتحاد الأوروبي
+p: als Einschreiben = بالبريد المسجّل
+p: Bitte gut aufheben = احتفظ به جيداً
+v: das Paket, -e = الطرد
+v: das Päckchen = الطرد الصغير
+v: die Waage = الميزان
+v: die Sendungsnummer / Sendungsverfolgung = رقم التتبع / التتبع
+v: der Zoll = الجمارك
+v: das Einschreiben = البريد المسجّل
+v: der Rückschein = إشعار الاستلام
+v: der Empfänger = المستلم
+tip: للرسائل المهمة (إلغاء عقد، اعتراض، رسالة للمالك) استعمل «Einschreiben mit Rückschein» واحتفظ بالإيصال ونسخة من الرسالة. الأسعار تتغيّر؛ تحقّق منها على موقع البريد.
+q: Wohin schickt Frau Rahaf das Paket? || إلى أين ترسل الطرد؟ || Nach Belgien ;; *In die Niederlande ;; Nach Syrien || «in die Niederlande».
+q: Warum nimmt sie kein Päckchen? || لماذا لا تأخذ الطرد الصغير؟ || Es ist zu teuer ;; *Das Paket ist zu schwer und nicht versichert ;; Es gibt keins || حتى كيلوين فقط.
+q: Braucht sie ein Zollformular? || هل تحتاج استمارة جمارك؟ || Ja ;; *Nein, innerhalb der EU nicht ;; Nur für Briefe || هذا ما قاله.
+q: Warum möchte sie einen Rückschein? || لماذا تريد إشعار الاستلام؟ || Es ist billiger ;; *Sie will beweisen, dass der Brief angekommen ist ;; Der Vermieter will das || الرسالة مهمة.
+t: Wie heißt ein Brief mit Nachweis? (ein Wort) || ما اسم الرسالة المسجّلة؟ || einschreiben ;; das einschreiben || das Einschreiben || = بريد مسجّل.
+
+=== top27 | 1 | service | Das Paket ist nicht angekommen | الطرد لم يصل
+@ السيد نزار كان ينتظر طرداً، فوجد في صندوق البريد ورقة إشعار. يذهب إلى فرع البريد ليستلمه.
+A = Herr Nizar | زبون | m
+B = Frau Yildiz | موظفة في فرع البريد | f
+A: Guten Tag. | Ich war gestern den ganzen Tag zu Hause, aber mein Paket ist nicht gekommen. | Heute war diese Benachrichtigungskarte im Briefkasten. || نهارك سعيد. | كنت أمس طوال اليوم في البيت، لكن طردي لم يصل. | اليوم وجدت ورقة الإشعار هذه في صندوق البريد.
+B: Zeigen Sie mal. | Das Paket liegt hier bei uns in der Filiale. | Haben Sie einen Ausweis dabei? || أرني. | الطرد عندنا هنا في الفرع. | هل معك بطاقة هوية؟
+A: Ja, hier. | Aber warum hat der Bote nicht geklingelt? || نعم، تفضلي. | لكن لماذا لم يرنّ الساعي الجرس؟
+B: Das kann ich leider nicht sagen. | Vielleicht hat die Klingel nicht funktioniert, oder Ihr Name steht nicht richtig an der Klingel. || لا أستطيع أن أقول للأسف. | ربما لم يعمل الجرس، أو اسمك ليس مكتوباً بشكل صحيح على الجرس.
+A: Hm, auf der Klingel steht noch der Name vom Vormieter. | Das muss ich ändern. || هممم، على الجرس ما زال اسم المستأجر السابق. | يجب أن أغيّره.
+B: Ja, das hilft bestimmt. | Hier ist Ihr Paket. | Bitte unterschreiben Sie hier. || نعم، هذا سيساعد بالتأكيد. | هذا طردك. | وقّع هنا من فضلك.
+A: Gern. | Kann man auch sagen, dass das Paket immer zu einem Nachbarn oder an einen Ablageort geht? || بكل سرور. | هل يمكن أيضاً أن أطلب أن يذهب الطرد دائماً إلى جار أو إلى مكان إيداع؟
+B: Ja, das können Sie in der App einstellen. | Sie können zum Beispiel „vor der Wohnungstür“ oder „in der Garage“ wählen. | Oder Sie lassen Pakete an eine Packstation schicken. || نعم، تستطيع ضبط ذلك في التطبيق. | تستطيع مثلاً أن تختار «أمام باب الشقة» أو «في المرآب». | أو أن ترسل الطرود إلى محطة طرود.
+A: Was ist besser? || ما الأفضل؟
+B: Die Packstation ist sicher und vierundzwanzig Stunden offen. | Sie bekommen einen Code aufs Handy. || محطة الطرود آمنة ومفتوحة أربعاً وعشرين ساعة. | تحصل على رمز على هاتفك.
+A: Das klingt praktisch. | Danke für den Tipp! || هذا يبدو عملياً. | شكراً على النصيحة!
+p: Mein Paket ist nicht gekommen = طردي لم يصل
+p: Zeigen Sie mal = أرني
+p: Warum hat der Bote nicht geklingelt? = لماذا لم يرن الساعي؟
+p: Bitte unterschreiben Sie hier = وقّع هنا من فضلك
+p: Das können Sie in der App einstellen = تستطيع ضبطه في التطبيق
+p: Das klingt praktisch = يبدو عملياً
+v: die Benachrichtigungskarte = ورقة الإشعار
+v: der Briefkasten = صندوق البريد
+v: die Filiale, -n = الفرع
+v: der Bote = الساعي
+v: der Vormieter = المستأجر السابق
+v: der Ablageort = مكان الإيداع
+v: unterschreiben = يوقّع
+tip: اكتب اسمك بوضوح على الجرس وصندوق البريد، وإلا قد لا تصلك الرسائل والطرود، حتى الرسائل الرسمية. خذ بطاقة الإشعار وهويتك عند الاستلام، وإذا استلم شخص آخر عنك يحتاج توكيلاً.
+q: Wo war Herr Nizar gestern? || أين كان أمس؟ || Bei der Arbeit ;; *Den ganzen Tag zu Hause ;; Im Urlaub || هذا ما قاله.
+q: Was steht auf seiner Klingel? || ماذا مكتوب على جرسه؟ || Sein Name ;; *Der Name vom Vormieter ;; Nichts || المستأجر السابق.
+q: Was braucht er in der Filiale? || ماذا يحتاج في الفرع؟ || Geld ;; *Einen Ausweis ;; Einen Termin || «Haben Sie einen Ausweis dabei?».
+q: Was ist der Vorteil der Packstation? || ما ميزة محطة الطرود؟ || Sie ist billig ;; *Sie ist sicher und immer offen ;; Sie bringt das Paket nach Hause || «sicher und vierundzwanzig Stunden offen».
+t: Ergänzen Sie: „Bitte … Sie hier.“ (= Namen schreiben) || أكمل || unterschreiben || Bitte unterschreiben Sie hier. || = وقّع.
+
+=== top28 | 2 | service | Bei der Bank: Die Karte ist weg | في البنك: البطاقة ضاعت
+@ السيدة جميلة لا تجد بطاقتها البنكية منذ الصباح. بعد أن أوقفتها عبر الرقم الطارئ تذهب إلى البنك.
+A = Frau Jamila | زبونة | f
+B = Herr Hartmann | موظف بنك | m
+A: Guten Tag. | Ich habe meine Girocard verloren. | Ich habe sie heute Morgen schon über die Sperr-Hotline sperren lassen. || نهارك سعيد. | أضعت بطاقتي البنكية. | أوقفتها صباح اليوم عبر الخط الساخن للإيقاف.
+B: Das haben Sie genau richtig gemacht. | Wann haben Sie die Karte zuletzt benutzt? || فعلتِ الصواب تماماً. | متى استعملتِ البطاقة آخر مرة؟
+A: Gestern Abend im Supermarkt. || مساء أمس في السوبرماركت.
+B: Ich schaue mal auf Ihr Konto. | Nach dem Einkauf im Supermarkt gibt es keine weiteren Zahlungen. | Ihr Geld ist also sicher. || سأنظر في حسابك. | بعد الشراء في السوبرماركت لا توجد مدفوعات أخرى. | إذن مالك آمن.
+A: Gott sei Dank! | Ich hatte solche Angst. || الحمد لله! | كنت خائفة جداً.
+B: Verstehe ich. | Möchten Sie eine neue Karte bestellen? || أفهم ذلك. | هل تريدين طلب بطاقة جديدة؟
+A: Ja, bitte. | Wie lange dauert das? || نعم من فضلك. | كم يستغرق ذلك؟
+B: Etwa eine Woche. | Die Karte und die neue PIN kommen in zwei getrennten Briefen. || حوالي أسبوع. | البطاقة والرقم السري الجديد يصلان في رسالتين منفصلتين.
+A: Und wie bekomme ich bis dahin Bargeld? || وكيف أحصل على نقود حتى ذلك الحين؟
+B: Sie können hier am Schalter mit Ihrem Ausweis Geld abheben. | Oder Sie bezahlen mit dem Handy, wenn Sie die Banking-App haben. || تستطيعين سحب المال هنا عند الشباك بهويتك. | أو الدفع بالهاتف إن كان عندك تطبيق البنك.
+A: Dann hebe ich jetzt zweihundert Euro ab. | Muss ich für die neue Karte etwas bezahlen? || إذن أسحب الآن مئتي يورو. | هل يجب أن أدفع شيئاً للبطاقة الجديدة؟
+B: Bei Verlust kostet die Ersatzkarte bei uns fünfzehn Euro. | Das steht im Preis- und Leistungsverzeichnis. || عند الضياع تكلّف البطاقة البديلة عندنا خمسة عشر يورو. | هذا مكتوب في قائمة الأسعار والخدمات.
+A: Okay. | Und wenn ich die alte Karte doch noch finde? || حسناً. | وإن وجدت البطاقة القديمة بعد ذلك؟
+B: Bitte nicht mehr benutzen, sie bleibt gesperrt. | Schneiden Sie sie einfach durch. || من فضلك لا تستعمليها بعد الآن، ستبقى موقوفة. | قصّيها ببساطة.
+p: Ich habe meine Karte verloren = أضعت بطاقتي
+p: Ich habe sie sperren lassen = أوقفتها
+p: Das haben Sie richtig gemacht = فعلت الصواب
+p: Gott sei Dank! = الحمد لله!
+p: Wie lange dauert das? = كم يستغرق؟
+p: Geld abheben = يسحب مالاً
+p: bei Verlust = عند الضياع
+v: die Girocard = البطاقة البنكية (EC)
+v: sperren = يوقف / يحظر
+v: das Konto, Konten = الحساب
+v: die Zahlung, -en = الدفعة
+v: die PIN = الرقم السري
+v: der Schalter = الشباك
+v: die Ersatzkarte = البطاقة البديلة
+tip: عند ضياع البطاقة اتصل فوراً بالرقم الموحّد للإيقاف 116 116 (مجاني داخل ألمانيا) أو برقم بنكك. لا تكتب الرقم السري أبداً على البطاقة. إذا سُرقت البطاقة قدّم أيضاً بلاغاً للشرطة.
+q: Was hat Frau Jamila schon gemacht? || ماذا فعلت مسبقاً؟ || Eine neue Karte bestellt ;; *Die Karte sperren lassen ;; Die Polizei angerufen || عبر الخط الساخن.
+q: Wann hat sie die Karte zuletzt benutzt? || متى استعملتها آخر مرة؟ || Heute Morgen ;; *Gestern Abend im Supermarkt ;; Letzte Woche || هذا ما قالته.
+q: Wie lange dauert die neue Karte? || كم تستغرق البطاقة الجديدة؟ || Einen Tag ;; *Etwa eine Woche ;; Einen Monat || «Etwa eine Woche».
+q: Was soll sie mit der alten Karte machen, wenn sie sie findet? || ماذا تفعل بالقديمة إن وجدتها؟ || Wieder benutzen ;; *Durchschneiden ;; Zur Bank bringen || تبقى موقوفة.
+t: Ergänzen Sie: „Ich möchte zweihundert Euro …“ (= vom Konto nehmen) || أكمل || abheben || Ich möchte zweihundert Euro abheben. || = يسحب.
+
+=== top29 | 2 | service | Bei der Bank: Überweisung und Dauerauftrag | في البنك: تحويل وأمر دفع دائم
+@ السيد سعيد يريد دفع الإيجار كل شهر تلقائياً، وعنده سؤال عن تحويل إلى الخارج. يجلس مع موظفة في البنك.
+A = Frau Kaiser | موظفة بنك | f
+B = Herr Said | زبون | m
+A: Herr Said, was kann ich heute für Sie tun? || سيد سعيد، ماذا أستطيع أن أفعل لك اليوم؟
+B: Ich möchte meine Miete jeden Monat automatisch bezahlen. | Ich vergesse es sonst manchmal. || أريد دفع إيجاري كل شهر تلقائياً. | وإلا أنساه أحياناً.
+A: Dafür richten wir einen Dauerauftrag ein. | Haben Sie die IBAN von Ihrem Vermieter? || لهذا ننشئ أمر دفع دائماً. | هل معك رقم IBAN لمالك الشقة؟
+B: Ja, sie steht hier im Mietvertrag. || نعم، مكتوب هنا في عقد الإيجار.
+A: Gut. | Wie hoch ist die Miete, und wann muss sie bezahlt werden? || جيد. | كم الإيجار، ومتى يجب دفعه؟
+B: Sechshundertfünfzig Euro warm, immer bis zum dritten Werktag des Monats. || ستمئة وخمسون يورو مع التدفئة، دائماً حتى ثالث يوم عمل في الشهر.
+A: Dann stellen wir den Dauerauftrag auf den Ersten jedes Monats. | Was schreiben wir als Verwendungszweck? || إذن نضبط أمر الدفع على أول كل شهر. | ماذا نكتب في غرض الدفع؟
+B: „Miete“, meinen Namen und die Wohnungsnummer. | Muss ich zum Ändern immer zur Bank kommen? || «إيجار»، واسمي ورقم الشقة. | هل يجب أن آتي إلى البنك دائماً لأغيّره؟
+A: Nein, das können Sie auch im Online-Banking machen. | Noch eine Frage? || لا، تستطيع فعل ذلك أيضاً في البنك الإلكتروني. | سؤال آخر؟
+B: Ja. | Ich möchte meiner Mutter in Jordanien Geld schicken. | Wie geht das am günstigsten? || نعم. | أريد إرسال مال لأمي في الأردن. | ما أرخص طريقة لذلك؟
+A: Eine Auslandsüberweisung außerhalb Europas ist bei uns leider nicht billig. | Es gibt Gebühren und einen Wechselkurs. | Vergleichen Sie am besten vorher mehrere Anbieter. || التحويل إلى خارج أوروبا عندنا للأسف ليس رخيصاً. | هناك رسوم وسعر صرف. | الأفضل أن تقارن عدة مزوّدين قبل ذلك.
+B: Und worauf muss ich achten? || وإلى ماذا يجب أن أنتبه؟
+A: Auf die Gesamtkosten: Gebühr plus Wechselkurs. | Und nutzen Sie nur seriöse, zugelassene Anbieter, nie Bargeld über Unbekannte. || على التكلفة الإجمالية: الرسوم زائد سعر الصرف. | واستعمل فقط مزوّدين موثوقين ومرخّصين، ولا ترسل نقداً عبر أشخاص مجهولين أبداً.
+B: Danke für die ehrliche Beratung! || شكراً على الاستشارة الصادقة!
+p: Ich möchte … automatisch bezahlen = أريد دفع … تلقائياً
+p: einen Dauerauftrag einrichten = ينشئ أمر دفع دائماً
+p: Wie hoch ist …? = كم يبلغ …؟
+p: Was schreiben wir als Verwendungszweck? = ماذا نكتب في غرض الدفع؟
+p: Wie geht das am günstigsten? = ما أرخص طريقة؟
+p: Worauf muss ich achten? = إلى ماذا يجب أن أنتبه؟
+v: die Überweisung, -en = التحويل
+v: der Dauerauftrag = أمر الدفع الدائم
+v: die IBAN = رقم الحساب الدولي
+v: der Verwendungszweck = غرض الدفع
+v: der Werktag = يوم العمل
+v: die Gebühr, -en = الرسم
+v: der Wechselkurs = سعر الصرف
+v: der Anbieter, - = المزوّد
+tip: أمر الدفع الدائم (Dauerauftrag) مثالي للإيجار. اكتب في «Verwendungszweck» دائماً معلومات واضحة كي يعرف المستلم لماذا تدفع. عند التحويل للخارج قارن الرسوم وسعر الصرف معاً، واستعمل مزوّدين مرخّصين فقط.
+q: Was möchte Herr Said automatisch bezahlen? || ماذا يريد أن يدفع تلقائياً؟ || Den Strom ;; *Die Miete ;; Das Handy || هذا ما قاله.
+q: Wo findet er die IBAN des Vermieters? || أين يجد رقم الحساب؟ || Im Internet ;; *Im Mietvertrag ;; Auf der Karte || هذا ما قاله.
+q: An welchem Tag läuft der Dauerauftrag? || في أيّ يوم يُنفّذ الأمر؟ || Am Dritten ;; *Am Ersten jedes Monats ;; Am Fünfzehnten || هذا ما قالته.
+q: Was soll er bei der Auslandsüberweisung vergleichen? || ماذا يقارن في التحويل للخارج؟ || Nur die Gebühr ;; *Gebühr plus Wechselkurs ;; Die Öffnungszeiten || التكلفة الإجمالية.
+t: Wie heißt eine regelmäßige automatische Überweisung? (ein Wort) || ما اسم التحويل التلقائي الدوري؟ || dauerauftrag ;; der dauerauftrag || der Dauerauftrag || = أمر دفع دائم.
+
+=== top30 | 1 | service | Beim Friseur | عند الحلاق
+@ السيد مصطفى عند حلاق في المدينة. يريد قصّة قصيرة ولكن ليس قصيرة جداً، وتهذيب اللحية.
+A = Herr Karaca | حلاق | m
+B = Herr Mustafa | زبون | m
+A: Hallo! | Hast du einen Termin? || أهلاً! | هل عندك موعد؟
+B: Nein, geht es auch ohne Termin? || لا، هل يمكن بدون موعد؟
+A: Ja, in etwa zehn Minuten bin ich frei. | Setz dich so lange. || نعم، بعد عشر دقائق تقريباً أكون متفرغاً. | اجلس ريثما.
+B: Okay, ich warte gern. || حسناً، أنتظر بكل سرور.
+A: So, bitte hier Platz nehmen. | Wie möchtest du die Haare? || تفضل اجلس هنا. | كيف تريد شعرك؟
+B: An den Seiten kurz, aber oben nicht zu kurz. | Vielleicht drei Zentimeter abschneiden. || على الجانبين قصير، لكن من الأعلى ليس قصيراً جداً. | ربما قصّ ثلاثة سنتيمترات.
+A: Mit der Maschine an den Seiten? | Welche Stufe, drei Millimeter? || بالماكينة على الجانبين؟ | أيّ درجة، ثلاثة مليمترات؟
+B: Lieber sechs Millimeter, und dann einen Übergang nach oben. || أفضّل ستة مليمترات، ثم تدرّج نحو الأعلى.
+A: Alles klar. | Und den Bart? || تمام. | واللحية؟
+B: Nur ein bisschen kürzen und die Konturen sauber machen. | Bitte nicht zu viel. || فقط تقصير قليل وتنظيف الحواف. | من فضلك ليس كثيراً.
+A: Kein Problem. | Möchtest du auch die Haare waschen? || لا مشكلة. | هل تريد غسل الشعر أيضاً؟
+B: Nein, danke, nicht nötig. | Was kostet das zusammen? || لا شكراً، لا حاجة. | كم يكلّف المجموع؟
+A: Haare und Bart zusammen achtundzwanzig Euro. | Schau mal in den Spiegel. | Ist es so gut? || الشعر واللحية معاً ثمانية وعشرون يورو. | انظر في المرآة. | هل هكذا جيد؟
+B: Oben vielleicht noch ein kleines bisschen kürzer. || من الأعلى ربما أقصر قليلاً بعد.
+A: So? || هكذا؟
+B: Perfekt, genau so! | Hier sind dreißig, stimmt so. || ممتاز، هكذا تماماً! | هذه ثلاثون، احتفظ بالباقي.
+p: Geht es auch ohne Termin? = هل يمكن بدون موعد؟
+p: Wie möchtest du die Haare? = كيف تريد شعرك؟
+p: an den Seiten kurz = قصير على الجانبين
+p: oben nicht zu kurz = من الأعلى ليس قصيراً جداً
+p: ein bisschen kürzen = يقصّر قليلاً
+p: Ist es so gut? = هل هكذا جيد؟
+p: genau so = هكذا تماماً
+v: der Friseur = الحلاق / مصفف الشعر
+v: abschneiden = يقصّ
+v: die Maschine = الماكينة
+v: die Stufe = الدرجة
+v: der Übergang = التدرّج
+v: der Bart = اللحية
+v: die Kontur, -en = الحافة / الخط
+v: der Spiegel = المرآة
+tip: عند الحلاق قل الطول بالسنتيمتر أو بدرجة الماكينة بالمليمتر، أو أظهر صورة على هاتفك. في كثير من صالونات الحلاقة يتكلم الناس بـ «du»، وفي الصالونات الكبيرة غالباً بـ «Sie».
+q: Hat Herr Mustafa einen Termin? || هل عنده موعد؟ || Ja ;; *Nein ;; Morgen || «Nein, geht es auch ohne Termin?».
+q: Welche Stufe möchte er an den Seiten? || أيّ درجة على الجانبين؟ || 3 mm ;; *6 mm ;; 9 mm || «Lieber sechs Millimeter».
+q: Was kostet Haare und Bart? || كم الشعر واللحية؟ || 30 € ;; *28 € ;; 20 € || «achtundzwanzig Euro».
+q: Was ändert der Friseur am Ende noch? || ماذا يغيّر الحلاق في النهاية؟ || Den Bart ;; *Oben etwas kürzer ;; Die Seiten länger || هذا ما طلبه.
+t: Ergänzen Sie: „Geht es auch ohne …?“ || أكمل || termin || Geht es auch ohne Termin? || = موعد.
