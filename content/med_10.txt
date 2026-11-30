@@ -1,0 +1,180 @@
+=== med46 | 3 | arzt | Mit dem Rauchen aufhören | الإقلاع عن التدخين
+@ السيد بلال يريد أن يتوقف عن التدخين، ويتحدث مع طبيبه عن الطرق الممكنة.
+A = Herr Bilal | مريض | m
+B = Dr. Yilmaz | طبيب العائلة | m
+A: Herr Doktor, ich möchte endlich mit dem Rauchen aufhören. | Ich habe es schon dreimal versucht. || دكتور، أريد أخيراً أن أتوقف عن التدخين. | جربت ذلك ثلاث مرات.
+B: Das ist eine sehr gute Entscheidung. | Woran ist es bisher gescheitert? || هذا قرار جيد جداً. | بسبب ماذا فشلت المحاولات حتى الآن؟
+A: Nach zwei, drei Tagen werde ich total nervös und gereizt. | Und beim Kaffee mit Kollegen rauchen alle. || بعد يومين أو ثلاثة أصبح متوتراً وعصبياً جداً. | وعند القهوة مع الزملاء الجميع يدخّنون.
+B: Das kennen viele. | Der Körper ist abhängig vom Nikotin, und die Gewohnheit ist auch stark. || كثيرون يعرفون ذلك. | الجسم مدمن على النيكوتين، والعادة قوية أيضاً.
+A: Gibt es etwas, das mir hilft? || هل هناك شيء يساعدني؟
+B: Nikotinpflaster oder Kaugummis können die Entzugserscheinungen lindern. | Es gibt auch kostenlose Beratung am Telefon und Kurse, die manche Krankenkassen bezahlen. || لصقات أو علكة النيكوتين يمكن أن تخفف أعراض الانسحاب. | وهناك أيضاً استشارة مجانية بالهاتف ودورات تدفعها بعض شركات التأمين.
+A: Und was mache ich in der Kaffeepause? || وماذا أفعل في استراحة القهوة؟
+B: Planen Sie etwas anderes: kurz spazieren gehen, Wasser trinken oder mit einem Kollegen ohne Zigarette quatschen. || خطّط لشيء آخر: تمشَّ قليلاً، أو اشرب ماء، أو دردش مع زميل بلا سيجارة.
+A: Und wenn ich doch wieder eine rauche? || وإذا دخّنت سيجارة مرة أخرى؟
+B: Dann ist nicht alles verloren. | Machen Sie einfach weiter. | Legen Sie am besten ein festes Datum fest, zum Beispiel nächsten Montag. || عندها لا يضيع كل شيء. | تابع ببساطة. | الأفضل أن تحدد تاريخاً ثابتاً، مثلاً الإثنين القادم.
+A: Okay, nächster Montag. | Ich sage es auch meiner Familie, dann kontrollieren die mich. || حسناً، الإثنين القادم. | سأخبر عائلتي أيضاً، وعندها يراقبونني.
+p: mit dem Rauchen aufhören = التوقف عن التدخين
+p: Woran ist es gescheitert? = بسبب ماذا فشل؟
+p: nervös und gereizt = متوتر وعصبي
+p: Das kennen viele = كثيرون يعرفون ذلك
+p: abhängig vom Nikotin = مدمن على النيكوتين
+p: die Entzugserscheinungen lindern = تخفيف أعراض الانسحاب
+p: Dann ist nicht alles verloren = عندها لا يضيع كل شيء
+p: ein festes Datum festlegen = تحديد تاريخ ثابت
+v: die Entscheidung, -en = القرار
+v: scheitern = يفشل
+v: gereizt = عصبي / سريع الغضب
+v: die Gewohnheit, -en = العادة
+v: das Nikotinpflaster = لصقة النيكوتين
+v: lindern = يخفف
+v: quatschen = يدردش (عامي)
+tip: «Das kennen viele» جملة لطيفة يقولها الأطباء ليطمئنوك أنك لست وحدك. و«quatschen» كلمة عامية شائعة جداً بمعنى «يدردش».
+q: Wie oft hat Herr Bilal es schon versucht? || كم مرة حاول؟ || Einmal ;; *Dreimal ;; Nie || «Ich habe es schon dreimal versucht».
+q: Was hilft gegen Entzugserscheinungen? || ما الذي يساعد ضد أعراض الانسحاب؟ || Kaffee ;; *Nikotinpflaster oder Kaugummis ;; Schlaftabletten || «Nikotinpflaster oder Kaugummis».
+q: Was soll er tun, wenn er doch wieder raucht? || ماذا يفعل إن دخّن مرة أخرى؟ || Aufgeben ;; *Einfach weitermachen ;; Zum Arzt gehen || «Dann ist nicht alles verloren. Machen Sie einfach weiter».
+q: Was bedeutet „quatschen“? || ما معنى quatschen؟ || *يدردش ;; يدخّن ;; يشرب || كلمة عامية.
+t: Wann will er aufhören? (nächsten …) || متى يريد أن يتوقف؟ || montag ;; nächsten montag ;; am montag ;; nächster montag || Nächsten Montag. || «zum Beispiel nächsten Montag».
+
+=== med47 | 3 | arzt | Arbeitsunfall beim Durchgangsarzt | حادث عمل عند طبيب حوادث العمل
+@ السيد مهدي سقط عن سلّم في ورشة البناء. مديره أرسله إلى «طبيب حوادث العمل» (D-Arzt).
+A = Dr. Schröder | طبيب حوادث العمل | m
+B = Herr Mahdi | عامل بناء | m
+A: Herr Mahdi, Ihr Chef hat Sie zu mir geschickt, weil es ein Arbeitsunfall war. | Erzählen Sie bitte genau, was passiert ist. || سيد مهدي، مديرك أرسلك إليّ لأنه حادث عمل. | احكِ لي بالضبط ماذا حدث من فضلك.
+B: Ich stand auf einer Leiter, ungefähr zwei Meter hoch. | Die Leiter ist weggerutscht, und ich bin auf die rechte Seite gefallen. || كنت واقفاً على سلّم، على ارتفاع مترين تقريباً. | السلم انزلق، ووقعت على جنبي الأيمن.
+A: Um wie viel Uhr war das, und wo genau? || في أي ساعة كان ذلك، وأين بالضبط؟
+B: Heute um 10:15 Uhr, auf der Baustelle in der Schillstraße. || اليوم الساعة 10:15، في ورشة البناء في شارع شيل.
+A: Haben Sie den Kopf angeschlagen? | Waren Sie bewusstlos? || هل ضربت رأسك؟ | هل فقدت الوعي؟
+B: Nein, der Kopf ist okay. | Aber die Rippen tun beim Atmen weh und das Knie blutet. || لا، الرأس سليم. | لكن الأضلاع تؤلمني عند التنفس والركبة تنزف.
+A: Wir machen ein Röntgenbild von den Rippen. | Den Unfall melde ich an die Berufsgenossenschaft. || سنعمل صورة أشعة للأضلاع. | سأبلغ عن الحادث إلى نقابة التأمين المهني.
+B: Muss ich etwas bezahlen? || هل يجب أن أدفع شيئاً؟
+A: Nein, bei Arbeitsunfällen bezahlt die Berufsgenossenschaft die Behandlung, nicht Ihre Krankenkasse. || لا، في حوادث العمل تدفع نقابة التأمين المهني العلاج، لا شركة التأمين الصحي.
+B: Gut zu wissen. | Mein Chef wollte, dass ich gleich weiterarbeite. || جيد أن أعرف. | مديري أراد أن أتابع العمل فوراً.
+A: Das entscheide ich nach dem Röntgen. | Ihre Gesundheit geht vor. || أنا أقرر ذلك بعد الأشعة. | صحتك أولاً.
+p: Erzählen Sie genau, was passiert ist = احكِ بالضبط ماذا حدث
+p: Die Leiter ist weggerutscht = السلم انزلق
+p: auf die rechte Seite gefallen = وقع على الجنب الأيمن
+p: den Kopf angeschlagen = ضرب رأسه
+p: tun beim Atmen weh = تؤلم عند التنفس
+p: den Unfall melden = الإبلاغ عن الحادث
+p: Gut zu wissen = جيد أن أعرف
+p: Ihre Gesundheit geht vor = صحتك أولاً
+v: der Durchgangsarzt (D-Arzt) = طبيب حوادث العمل
+v: die Leiter, -n = السلّم
+v: die Baustelle, -n = ورشة البناء
+v: anschlagen = يصطدم / يضرب
+v: die Rippe, -n = الضلع
+v: die Berufsgenossenschaft (BG) = نقابة التأمين المهني (تأمين حوادث العمل)
+v: vorgehen = له الأولوية
+tip: في حادث العمل اذهب إلى طبيب «D-Arzt» وقل «Das war ein Arbeitsunfall». اذكر الوقت والمكان بدقة، فهذه معلومات مهمة للتأمين.
+q: Wie hoch stand Herr Mahdi? || على أي ارتفاع كان؟ || Fünf Meter ;; *Etwa zwei Meter ;; Einen Meter || «ungefähr zwei Meter hoch».
+q: Was tut beim Atmen weh? || ماذا يؤلم عند التنفس؟ || Der Kopf ;; *Die Rippen ;; Der Fuß || «die Rippen tun beim Atmen weh».
+q: Wer bezahlt die Behandlung? || من يدفع العلاج؟ || Die Krankenkasse ;; *Die Berufsgenossenschaft ;; Herr Mahdi || «bei Arbeitsunfällen bezahlt die Berufsgenossenschaft».
+q: Was bedeutet „Ihre Gesundheit geht vor“? || ما معنى الجملة؟ || *صحتك أولاً ;; صحتك تمشي ;; صحتك جيدة || vorgehen = له الأولوية.
+t: Um wie viel Uhr war der Unfall? || في أي ساعة كان الحادث؟ || 10:15 ;; 10.15 ;; um 10:15 ;; viertel nach zehn ;; 10:15 uhr ;; um 10:15 uhr || Um 10:15 Uhr. || 10:15 = Viertel nach zehn.
+
+=== med48 | 2 | arzt | Krankmeldung verlängern am Telefon | تمديد الإجازة المرضية بالهاتف
+@ السيدة سارة ما زالت مريضة بالإنفلونزا وتتصل بالعيادة لتسأل عن تمديد الإجازة.
+A = Frau Sara | مريضة | f
+B = Frau Lange | موظفة الاستقبال | f
+A: Guten Morgen, hier ist Sara Hamid. | Ich bin bis heute krankgeschrieben, aber es geht mir noch nicht besser. || صباح الخير، معك سارة حامد. | عندي إجازة مرضية حتى اليوم، لكنني لم أتحسن بعد.
+B: Oh, das tut mir leid. | Was haben Sie noch für Beschwerden? || أوه، آسفة لذلك. | ما الأعراض التي ما زالت عندك؟
+A: Ich habe immer noch Fieber und starken Husten. | Ich kann kaum aufstehen. || ما زالت عندي حرارة وسعال قوي. | بالكاد أستطيع النهوض.
+B: Dann sollte der Arzt Sie noch einmal sehen. | Oder geht es Ihnen so schlecht, dass Sie nicht kommen können? || إذن يجب أن يراك الطبيب مرة أخرى. | أم أن حالتك سيئة لدرجة أنك لا تستطيعين المجيء؟
+A: Ich könnte kommen, aber nur mit dem Taxi. || أستطيع المجيء، لكن فقط بالتاكسي.
+B: Bei bekannten Patienten kann der Arzt in manchen Fällen auch telefonisch verlängern. | Ich frage ihn kurz. | Bleiben Sie bitte dran. || للمرضى المعروفين يستطيع الطبيب في بعض الحالات أن يمدد بالهاتف أيضاً. | سأسأله بسرعة. | ابقي على الخط من فضلك.
+B: Frau Hamid? | Der Doktor ruft Sie in einer halben Stunde zurück und bespricht das mit Ihnen. || سيدة حامد؟ | الطبيب سيعاود الاتصال بك بعد نصف ساعة ويناقش ذلك معك.
+A: Super, vielen Dank. | Ich bin unter dieser Nummer erreichbar. || ممتاز، شكراً جزيلاً. | يمكن الوصول إليّ على هذا الرقم.
+B: Gut. | Denken Sie bitte daran, Ihrem Arbeitgeber Bescheid zu geben. || جيد. | تذكّري من فضلك أن تخبري صاحب العمل.
+A: Ja, das mache ich gleich nach dem Gespräch mit dem Arzt. || نعم، سأفعل ذلك فوراً بعد الحديث مع الطبيب.
+p: Ich bin bis heute krankgeschrieben = عندي إجازة مرضية حتى اليوم
+p: Was haben Sie noch für Beschwerden? = ما الأعراض التي ما زالت عندك؟
+p: Ich kann kaum aufstehen = بالكاد أستطيع النهوض
+p: in manchen Fällen = في بعض الحالات
+p: telefonisch verlängern = التمديد بالهاتف
+p: Bleiben Sie bitte dran = ابقي على الخط
+p: ruft Sie zurück = يعاود الاتصال بك
+p: unter dieser Nummer erreichbar = يمكن الوصول إليّ على هذا الرقم
+p: Denken Sie daran = تذكّري
+v: krankgeschrieben = في إجازة مرضية
+v: die Beschwerden (Pl.) = الأعراض
+v: telefonisch = هاتفياً
+v: verlängern = يمدّد
+v: zurückrufen = يعاود الاتصال
+v: erreichbar = يمكن الوصول إليه
+tip: «Bleiben Sie bitte dran» = ابقَ على الخط. و«Ich rufe zurück» = سأعاود الاتصال. الإجازة المرضية بالهاتف ممكنة فقط في حالات محددة، والطبيب هو من يقرر.
+q: Bis wann ist Frau Hamid krankgeschrieben? || حتى متى إجازتها؟ || Bis morgen ;; *Bis heute ;; Bis nächste Woche || «Ich bin bis heute krankgeschrieben».
+q: Welche Beschwerden hat sie noch? || ما أعراضها؟ || Bauchschmerzen ;; *Fieber und starken Husten ;; Rückenschmerzen || «immer noch Fieber und starken Husten».
+q: Was macht der Arzt? || ماذا يفعل الطبيب؟ || Er kommt zu ihr nach Hause ;; *Er ruft sie in einer halben Stunde zurück ;; Nichts || «Der Doktor ruft Sie in einer halben Stunde zurück».
+q: Was bedeutet „Bleiben Sie bitte dran“? || ما معنى الجملة؟ || *ابقي على الخط ;; ابقي في البيت ;; تعالي هنا || عبارة هاتفية شائعة جداً.
+t: Wem soll sie Bescheid geben? (ihrem …) || من تُخبر؟ || arbeitgeber ;; ihrem arbeitgeber ;; chef ;; dem arbeitgeber || Ihrem Arbeitgeber. || der Arbeitgeber = صاحب العمل.
+
+=== med49 | 1 | arzt | Ich habe das nicht verstanden | لم أفهم ذلك
+@ السيد حسام يفهم الألمانية جيداً، لكن الطبيب يتكلم بسرعة وبكلمات طبية. يتعلّم كيف يطلب التوضيح بأدب.
+A = Dr. Lehmann | طبيب العائلة | m
+B = Herr Hossam | مريض | m
+A: Also, Ihre Leberwerte sind leicht erhöht, wahrscheinlich medikamentös bedingt, wir sollten das in vier Wochen kontrollieren. || إذن، قيم الكبد عندك مرتفعة قليلاً، على الأرجح بسبب الأدوية، يجب أن نراقب ذلك بعد أربعة أسابيع.
+B: Entschuldigung, das war etwas schnell für mich. | Können Sie das bitte langsamer sagen? || عذراً، كان ذلك سريعاً قليلاً بالنسبة لي. | هل يمكنك أن تقوله ببطء أكثر من فضلك؟
+A: Natürlich, Entschuldigung. | Ihre Leber ist ein bisschen gestresst. || طبعاً، عذراً. | كبدك مرهق قليلاً.
+B: Was heißt „medikamentös bedingt“? || ماذا تعني «medikamentös bedingt»؟
+A: Das heißt: Das kommt wahrscheinlich von Ihren Tabletten. | Nicht von einer Krankheit. || يعني: هذا على الأرجح من حبوبك. | ليس من مرض.
+B: Ah, jetzt verstehe ich. | Habe ich richtig verstanden, dass ich in vier Wochen wiederkommen soll? || آه، الآن فهمت. | هل فهمت بشكل صحيح أنني يجب أن أعود بعد أربعة أسابيع؟
+A: Genau, zur Blutabnahme. | Bis dahin bitte keinen Alkohol und keine Schmerztabletten ohne Rücksprache. || بالضبط، لسحب الدم. | حتى ذلك الحين من فضلك لا كحول ولا مسكنات دون استشارة.
+B: Können Sie mir das bitte aufschreiben? | Dann kann ich es zu Hause noch mal lesen. || هل يمكنك أن تكتب لي ذلك من فضلك؟ | عندها أستطيع أن أقرأه في البيت مرة أخرى.
+A: Gute Idee. | Ich drucke Ihnen die Werte aus und schreibe die wichtigsten Punkte dazu. || فكرة جيدة. | سأطبع لك القيم وأكتب أهم النقاط معها.
+B: Vielen Dank für Ihre Geduld. || شكراً جزيلاً على صبرك.
+A: Gerne. | Fragen Sie immer, wenn etwas unklar ist. || بكل سرور. | اسأل دائماً إذا كان شيء غير واضح.
+p: Das war etwas schnell für mich = كان ذلك سريعاً بالنسبة لي
+p: Können Sie das bitte langsamer sagen? = هل يمكنك قوله ببطء أكثر؟
+p: Was heißt …? = ماذا تعني …؟
+p: Das kommt von Ihren Tabletten = هذا من حبوبك
+p: Habe ich richtig verstanden, dass …? = هل فهمت بشكل صحيح أن …؟
+p: ohne Rücksprache = دون استشارة
+p: Können Sie mir das aufschreiben? = هل يمكنك أن تكتب لي ذلك؟
+p: Vielen Dank für Ihre Geduld = شكراً على صبرك
+v: die Leber = الكبد
+v: medikamentös bedingt = بسبب الأدوية
+v: die Rücksprache = الاستشارة / المراجعة
+v: ausdrucken = يطبع
+v: die Geduld = الصبر
+v: unklar = غير واضح
+tip: أهم ثلاث جمل عند الطبيب: «Können Sie das bitte langsamer sagen?» – «Was heißt …?» – «Habe ich richtig verstanden, dass …?». يمكنك أيضاً طلب مترجم أو إحضار شخص تثق به.
+q: Was ist das Problem für Herrn Hossam? || ما مشكلة السيد حسام؟ || Er hört schlecht ;; *Der Arzt spricht zu schnell ;; Er hat keine Zeit || «das war etwas schnell für mich».
+q: Was bedeutet „medikamentös bedingt“? || ما معنى medikamentös bedingt؟ || Von einer Krankheit ;; *Von den Tabletten ;; Vom Essen || «Das kommt wahrscheinlich von Ihren Tabletten».
+q: Was soll er bis dahin nicht tun? || ماذا لا يفعل حتى ذلك الحين؟ || Wasser trinken ;; *Alkohol trinken ;; Spazieren gehen || «bitte keinen Alkohol».
+q: Wie prüft man, ob man richtig verstanden hat? || كيف تتأكد أنك فهمت؟ || *Habe ich richtig verstanden, dass …? ;; Was ist los? ;; Wie bitte, was? || جملة مهذبة للتأكد.
+t: Was druckt der Arzt aus? (die …) || ماذا يطبع الطبيب؟ || werte ;; die werte ;; die blutwerte || Die Werte. || «Ich drucke Ihnen die Werte aus».
+
+=== med50 | 1 | arzt | Rückenschmerzen: Es geht mir besser | ألم الظهر: صرت أفضل
+@ بعد ستة أسابيع من العلاج الطبيعي يعود السيد حداد إلى طبيبة العائلة للمراجعة الأخيرة.
+A = Dr. Schulz | طبيبة العائلة | f
+B = Herr Haddad | مريض | m
+A: Herr Haddad, schön Sie zu sehen. | Wie geht es Ihrem Rücken? || سيد حداد، سعيدة برؤيتك. | كيف حال ظهرك؟
+B: Viel besser, danke! | Die Physiotherapie hat sehr geholfen. || أفضل بكثير، شكراً! | العلاج الطبيعي ساعد كثيراً.
+A: Das freut mich. | Haben Sie noch Schmerzen? || هذا يسعدني. | هل ما زال عندك ألم؟
+B: Nur manchmal, wenn ich lange sitze. | Dann stehe ich kurz auf und mache meine Übungen. || فقط أحياناً، عندما أجلس طويلاً. | عندها أنهض قليلاً وأعمل تماريني.
+A: Genau richtig. | Und auf einer Skala von null bis zehn? || صحيح تماماً. | وعلى مقياس من صفر إلى عشرة؟
+B: Höchstens zwei. | Am Anfang war es acht. || اثنان على الأكثر. | في البداية كان ثمانية.
+A: Super. | Wie klappt es bei der Arbeit? || ممتاز. | كيف تسير الأمور في العمل؟
+B: Ich hebe jetzt richtig, aus den Knien. | Und mein Chef hat uns einen neuen Hubwagen besorgt. || أرفع الآن بشكل صحيح، من الركبتين. | ومديري أحضر لنا رافعة جديدة.
+A: Das ist toll. | Machen Sie die Übungen bitte weiter, zwei- bis dreimal pro Woche reicht. || هذا رائع. | تابع التمارين من فضلك، مرتين إلى ثلاث مرات أسبوعياً تكفي.
+B: Mache ich. | Muss ich noch einmal kommen? || سأفعل. | هل يجب أن آتي مرة أخرى؟
+A: Nur wenn es wieder schlimmer wird. | Alles Gute, Herr Haddad! || فقط إذا ساءت الحالة مرة أخرى. | كل التوفيق يا سيد حداد!
+p: schön Sie zu sehen = سعيدة برؤيتك
+p: Viel besser, danke! = أفضل بكثير، شكراً!
+p: hat sehr geholfen = ساعد كثيراً
+p: wenn ich lange sitze = عندما أجلس طويلاً
+p: Genau richtig = صحيح تماماً
+p: Wie klappt es bei der Arbeit? = كيف تسير الأمور في العمل؟
+p: Ich hebe jetzt richtig = أرفع الآن بشكل صحيح
+p: Nur wenn es wieder schlimmer wird = فقط إذا ساءت الحالة مرة أخرى
+v: höchstens = على الأكثر
+v: klappen = ينجح / يسير جيداً (عامي)
+v: besorgen = يحضر / يؤمّن
+v: der Hubwagen, - = الرافعة اليدوية
+v: weitermachen = يتابع
+tip: لوصف التحسن: «Es geht mir viel besser», «Die Schmerzen sind fast weg», «Es ist deutlich besser geworden». و«Wie klappt es?» سؤال عامي لطيف يعني «كيف تسير الأمور؟».
+q: Was hat sehr geholfen? || ما الذي ساعد كثيراً؟ || Die Tabletten ;; *Die Physiotherapie ;; Das Bett || «Die Physiotherapie hat sehr geholfen».
+q: Wann hat er noch manchmal Schmerzen? || متى ما زال يتألم أحياناً؟ || Beim Gehen ;; *Wenn er lange sitzt ;; Beim Schlafen || «wenn ich lange sitze».
+q: Was hat der Chef besorgt? || ماذا أحضر المدير؟ || Einen Stuhl ;; *Einen neuen Hubwagen ;; Ein Auto || «einen neuen Hubwagen».
+q: Wie oft soll er weiter üben? || كم مرة يتمرن؟ || Jeden Tag dreimal ;; *Zwei- bis dreimal pro Woche ;; Gar nicht || «zwei- bis dreimal pro Woche reicht».
+t: Wie stark sind die Schmerzen jetzt höchstens? (Zahl) || ما شدة الألم الآن على الأكثر؟ || zwei ;; 2 ;; höchstens zwei || Höchstens zwei. || في البداية ثمانية، الآن اثنان.

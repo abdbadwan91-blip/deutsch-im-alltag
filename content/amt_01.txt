@@ -1,0 +1,187 @@
+=== amt01 | 1 | jobcenter | Antrag auf Grundsicherungsgeld: Welche Unterlagen? | طلب Grundsicherungsgeld: ما الأوراق المطلوبة؟
+@ في مكتب الاستقبال في جوب سنتر فيزل. السيد حداد يريد أن يقدّم طلباً للحصول على المساعدة (Grundsicherungsgeld، سابقاً Bürgergeld).
+A = Herr Haddad | مُراجع | m
+B = Frau Becker | موظفة الاستقبال | f
+A: Guten Tag. | Ich möchte Grundsicherungsgeld beantragen. | Früher hieß das Bürgergeld, oder? || نهارك سعيد. | أريد أن أقدّم طلباً للحصول على Grundsicherungsgeld. | سابقاً كان اسمه Bürgergeld، صحيح؟
+B: Genau, seit Juli 2026 heißt es Grundsicherungsgeld. | Sind Sie zum ersten Mal bei uns? || بالضبط، منذ يوليو 2026 اسمه Grundsicherungsgeld. | هل هذه أول مرة عندنا؟
+A: Ja. | Ich habe meine Arbeit verloren und mein Geld reicht nicht mehr für die Miete. || نعم. | فقدت عملي ومالي لم يعد يكفي للإيجار.
+B: Dann bekommen Sie von mir den Hauptantrag und eine Liste mit den Unterlagen. | Sie können den Antrag auch online stellen. || إذن ستحصل مني على الطلب الرئيسي وقائمة بالأوراق. | يمكنك أيضاً تقديم الطلب عبر الإنترنت.
+A: Welche Unterlagen brauche ich genau? || ما الأوراق التي أحتاجها بالضبط؟
+B: Ihren Ausweis oder Pass mit Aufenthaltstitel, den Mietvertrag, Kontoauszüge der letzten drei Monate und die Kündigung von Ihrem Arbeitgeber. || هويتك أو جواز سفرك مع الإقامة، وعقد الإيجار، وكشوف الحساب لآخر ثلاثة أشهر، ورسالة الفصل من صاحب العمل.
+A: Und die Nebenkostenabrechnung? || وفاتورة التكاليف الإضافية للسكن؟
+B: Ja, die auch, wenn Sie eine haben. | Und eine Bescheinigung von der Krankenkasse. || نعم، هذه أيضاً، إن كانت عندك. | وشهادة من شركة التأمين الصحي.
+A: Gilt der Antrag ab heute, auch wenn noch Unterlagen fehlen? || هل يُحسب الطلب من اليوم، حتى لو كانت بعض الأوراق ناقصة؟
+B: Ja, wichtig ist, dass Sie heute den Antrag stellen. | Fehlende Unterlagen können Sie nachreichen. || نعم، المهم أن تقدّم الطلب اليوم. | الأوراق الناقصة يمكنك تقديمها لاحقاً.
+A: Gut, dann gebe ich das Formular heute schon ab. | Danke für die Hilfe. || جيد، إذن أسلّم الاستمارة اليوم. | شكراً على المساعدة.
+p: Ich möchte Grundsicherungsgeld beantragen = أريد تقديم طلب Grundsicherungsgeld
+p: Früher hieß das = سابقاً كان اسمه
+p: Sind Sie zum ersten Mal bei uns? = هل هذه أول مرة عندنا؟
+p: Mein Geld reicht nicht mehr für die Miete = مالي لم يعد يكفي للإيجار
+p: den Antrag online stellen = تقديم الطلب عبر الإنترنت
+p: Kontoauszüge der letzten drei Monate = كشوف الحساب لآخر ثلاثة أشهر
+p: Gilt der Antrag ab heute? = هل يُحسب الطلب من اليوم؟
+p: Unterlagen nachreichen = تقديم الأوراق لاحقاً
+v: das Grundsicherungsgeld = مساعدة الإعانة الأساسية (سابقاً Bürgergeld)
+v: beantragen = يقدّم طلباً
+v: der Antrag, Anträge = الطلب
+v: die Unterlagen (Pl.) = الأوراق / المستندات
+v: der Kontoauszug, -auszüge = كشف الحساب البنكي
+v: die Kündigung, -en = الفصل / إنهاء العقد
+v: die Nebenkostenabrechnung = فاتورة التكاليف الإضافية للسكن
+v: nachreichen = يقدّم لاحقاً
+tip: منذ 1 يوليو 2026 تغيّر اسم Bürgergeld إلى Grundsicherungsgeld، وما زال كثير من الناس يقولون Bürgergeld. القاعدة الذهبية: قدّم الطلب في أقرب وقت، والأوراق الناقصة تُسلَّم لاحقاً. احتفظ بنسخة من كل ورقة تسلّمها.
+q: Wie heißt das Bürgergeld seit Juli 2026? || ما اسم Bürgergeld منذ يوليو 2026؟ || Arbeitslosengeld ;; *Grundsicherungsgeld ;; Wohngeld || «seit Juli 2026 heißt es Grundsicherungsgeld».
+q: Warum braucht Herr Haddad Hilfe? || لماذا يحتاج المساعدة؟ || Er ist krank ;; *Er hat seine Arbeit verloren ;; Er hat ein Baby || «Ich habe meine Arbeit verloren».
+q: Welche Kontoauszüge braucht er? || أي كشوف حساب يحتاج؟ || Vom letzten Jahr ;; *Der letzten drei Monate ;; Nur von heute || «Kontoauszüge der letzten drei Monate».
+q: Was bedeutet „nachreichen“? || ما معنى nachreichen؟ || *تقديم لاحقاً ;; إلغاء ;; نسخ || الأوراق الناقصة يمكن تسليمها فيما بعد.
+t: Was soll er heute unbedingt tun? (den … stellen) || ماذا يفعل اليوم بالتأكيد؟ || antrag ;; den antrag stellen ;; antrag stellen || Den Antrag stellen. || «wichtig ist, dass Sie heute den Antrag stellen».
+
+=== amt02 | 1 | jobcenter | Termin absagen: Ich bin krank | إلغاء موعد: أنا مريض
+@ السيدة نور عندها موعد في الجوب سنتر غداً، لكنها مريضة. تتصل بالخط الساخن.
+A = Herr Wagner | موظف خدمة الهاتف | m
+B = Frau Nour | مستفيدة | f
+A: Jobcenter Kreis Wesel, Wagner, guten Tag. || جوب سنتر مقاطعة فيزل، فاغنر، نهارك سعيد.
+B: Guten Tag, mein Name ist Nour Khatib. | Ich habe morgen um 9 Uhr einen Termin bei meiner Arbeitsvermittlerin, aber ich bin krank. || نهارك سعيد، اسمي نور خطيب. | عندي غداً الساعة 9 موعد عند موظفة التوظيف، لكنني مريضة.
+A: Gute Besserung. | Können Sie mir Ihre Kundennummer oder BG-Nummer sagen? || أتمنى لك الشفاء. | هل يمكنك أن تعطيني رقم الزبون أو رقم الأسرة (BG)؟
+B: Moment, die steht auf dem Brief. | Ja, hier: 123D456789. || لحظة، إنه على الرسالة. | نعم، هنا: 123D456789.
+A: Danke. | Waren Sie schon beim Arzt? || شكراً. | هل ذهبتِ إلى الطبيب؟
+B: Ja, heute Morgen. | Ich habe eine Krankschreibung bis Freitag. || نعم، صباح اليوم. | عندي إجازة مرضية حتى الجمعة.
+A: Gut. | Bitte schicken Sie uns eine Kopie der Arbeitsunfähigkeitsbescheinigung, zum Beispiel über jobcenter.digital oder per Post. || جيد. | أرسلي لنا من فضلك نسخة من شهادة عدم القدرة على العمل، مثلاً عبر jobcenter.digital أو بالبريد.
+B: Reicht die normale Krankschreibung, oder braucht das Jobcenter etwas Besonderes? || هل تكفي الإجازة المرضية العادية، أم يحتاج الجوب سنتر شيئاً خاصاً؟
+A: Wichtig ist, dass daraus hervorgeht, dass Sie den Termin nicht wahrnehmen konnten. | Wenn Sie unsicher sind, fragen Sie Ihren Arzt nach einer Bescheinigung für das Jobcenter. || المهم أن يتضح منها أنك لم تستطيعي حضور الموعد. | إن لم تكوني متأكدة، اسألي طبيبك عن شهادة للجوب سنتر.
+B: Okay. | Bekomme ich dann einen neuen Termin? || حسناً. | هل سأحصل على موعد جديد؟
+A: Ja, Ihre Arbeitsvermittlerin schickt Ihnen eine neue Einladung. | Ich notiere Ihre Absage jetzt. || نعم، موظفة التوظيف سترسل لك دعوة جديدة. | سأسجّل إلغاءك الآن.
+p: Ich habe morgen einen Termin = عندي موعد غداً
+p: Können Sie mir Ihre Kundennummer sagen? = هل يمكنك إعطائي رقم الزبون؟
+p: Die steht auf dem Brief = إنه على الرسالة
+p: eine Krankschreibung bis Freitag = إجازة مرضية حتى الجمعة
+p: Schicken Sie uns eine Kopie = أرسلي لنا نسخة
+p: den Termin nicht wahrnehmen = عدم حضور الموعد
+p: eine neue Einladung = دعوة جديدة
+p: Ich notiere Ihre Absage = سأسجّل إلغاءك
+v: die Arbeitsvermittlerin, -nen = موظفة التوظيف (الوسيطة)
+v: die Kundennummer = رقم الزبون
+v: die BG-Nummer = رقم الأسرة / مجموعة الاحتياج (Bedarfsgemeinschaft)
+v: die Einladung, -en = الدعوة (رسالة الموعد)
+v: wahrnehmen = يحضر (موعداً)
+v: die Absage, -n = الإلغاء / الاعتذار
+tip: إذا لم تستطع حضور موعد الجوب سنتر، أبلغ قبل الموعد إن أمكن، وأرسل الدليل. عدم الحضور دون سبب مهم قد يؤثر على المساعدة.
+q: Warum kann Frau Nour nicht kommen? || لماذا لا تستطيع المجيء؟ || Sie hat keine Zeit ;; *Sie ist krank ;; Sie ist im Urlaub || «aber ich bin krank».
+q: Wo steht die Kundennummer? || أين رقم الزبون؟ || Auf dem Pass ;; *Auf dem Brief vom Jobcenter ;; Auf der Krankenkarte || «die steht auf dem Brief».
+q: Was soll sie schicken? || ماذا ترسل؟ || Ein Foto ;; *Eine Kopie der Krankschreibung ;; Ihren Mietvertrag || «eine Kopie der Arbeitsunfähigkeitsbescheinigung».
+q: Was bedeutet „einen Termin wahrnehmen“? || ما معنى einen Termin wahrnehmen؟ || *حضور الموعد ;; نسيان الموعد ;; إلغاء الموعد || wahrnehmen = يحضر.
+t: Bis wann ist sie krankgeschrieben? || حتى متى إجازتها؟ || freitag ;; bis freitag || Bis Freitag. || «eine Krankschreibung bis Freitag».
+
+=== amt03 | 2 | jobcenter | Termin verpasst – was jetzt? | فاتني الموعد – ماذا الآن؟
+@ السيد كريم نسي موعده في الجوب سنتر، ووصلته رسالة. يذهب ليشرح.
+A = Herr Karim | مستفيد | m
+B = Frau Schmitz | موظفة توظيف | f
+A: Guten Tag, Frau Schmitz. | Ich habe einen Brief bekommen, weil ich letzte Woche nicht zum Termin gekommen bin. || نهارك سعيد يا سيدة شميتس. | وصلتني رسالة لأنني لم أحضر الموعد الأسبوع الماضي.
+B: Ja, Herr Karim. | Sie waren am Dienstag eingeladen. | Was war denn los? || نعم يا سيد كريم. | كنت مدعواً يوم الثلاثاء. | ماذا حدث؟
+A: Ehrlich gesagt habe ich den Brief zu spät gesehen. | Er lag unter der Werbung. | Es tut mir wirklich leid. || بصراحة رأيت الرسالة متأخراً. | كانت تحت الإعلانات. | أنا آسف حقاً.
+B: Ich verstehe. | Aber Sie wissen, dass Termine beim Jobcenter verpflichtend sind? || أفهم. | لكنك تعرف أن مواعيد الجوب سنتر إلزامية؟
+A: Ja, das weiß ich. | Was passiert jetzt? || نعم، أعرف ذلك. | ماذا سيحدث الآن؟
+B: In dem Brief werden Sie gefragt, ob Sie einen wichtigen Grund hatten. | Bitte antworten Sie schriftlich, bis zu dem Datum im Brief. || في الرسالة يُسأل إن كان لديك سبب مهم. | أجب من فضلك كتابياً، قبل التاريخ المذكور في الرسالة.
+A: Und wenn mein Grund nicht reicht? || وإذا لم يكن سببي كافياً؟
+B: Dann kann das Folgen für Ihre Leistungen haben. | Das wird im Einzelfall entschieden, ich kann Ihnen heute noch nichts Genaues sagen. || عندها قد تكون لذلك عواقب على مساعدتك. | يُقرَّر ذلك في كل حالة على حدة، لا أستطيع أن أقول لك اليوم شيئاً دقيقاً.
+A: Verstehe. | Wie kann ich so etwas in Zukunft vermeiden? || فهمت. | كيف أتجنّب شيئاً كهذا في المستقبل؟
+B: Schauen Sie jeden Tag in den Briefkasten und tragen Sie Termine sofort ins Handy ein. | Sie können auch jobcenter.digital nutzen, dann sehen Sie Ihre Post online. || افحص صندوق البريد كل يوم وسجّل المواعيد فوراً في الهاتف. | ويمكنك أيضاً استخدام jobcenter.digital، فترى بريدك عبر الإنترنت.
+A: Das mache ich ab jetzt. | Kann ich heute gleich einen neuen Termin bekommen? || سأفعل ذلك من الآن. | هل يمكنني الحصول على موعد جديد اليوم مباشرة؟
+p: nicht zum Termin gekommen = لم يحضر الموعد
+p: Was war denn los? = ماذا حدث؟
+p: zu spät gesehen = رآها متأخراً
+p: Termine sind verpflichtend = المواعيد إلزامية
+p: einen wichtigen Grund haben = لديه سبب مهم
+p: schriftlich antworten = الرد كتابياً
+p: Folgen für Ihre Leistungen = عواقب على المساعدة
+p: im Einzelfall entschieden = يُقرَّر في كل حالة على حدة
+p: Termine ins Handy eintragen = تسجيل المواعيد في الهاتف
+v: verpassen = يفوّت
+v: verpflichtend = إلزامي
+v: der Grund, Gründe = السبب
+v: schriftlich = كتابياً
+v: die Folge, -n = العاقبة / النتيجة
+v: die Leistungen (Pl.) = المساعدات / الخدمات
+v: der Briefkasten, -kästen = صندوق البريد
+tip: إذا وصلتك رسالة «Anhörung» (طلب توضيح) أجب دائماً كتابياً قبل الموعد المحدد، واشرح سببك بصدق، وأرفق أي دليل. يمكنك طلب المساعدة من استشارة المهاجرين.
+q: Warum hat Herr Karim den Termin verpasst? || لماذا فاته الموعد؟ || Er war krank ;; *Er hat den Brief zu spät gesehen ;; Er hatte keine Lust || «Er lag unter der Werbung».
+q: Wie soll er antworten? || كيف يرد؟ || Gar nicht ;; *Schriftlich bis zum Datum im Brief ;; Per WhatsApp || «Bitte antworten Sie schriftlich».
+q: Was kann passieren? || ماذا قد يحدث؟ || Nichts ;; *Es kann Folgen für die Leistungen haben ;; Er muss ins Gefängnis || «Dann kann das Folgen für Ihre Leistungen haben».
+q: Was bedeutet „verpflichtend“? || ما معنى verpflichtend؟ || اختياري ;; *إلزامي ;; مجاني || يجب الحضور.
+t: Wo sieht er seine Post online? || أين يرى بريده عبر الإنترنت؟ || jobcenter.digital ;; jobcenter digital || jobcenter.digital || الخدمة الإلكترونية للجوب سنتر.
+
+=== amt04 | 2 | jobcenter | Das erste Gespräch: Was können Sie? | المقابلة الأولى: ماذا تستطيع أن تعمل؟
+@ أول مقابلة شخصية مع موظف التوظيف في الجوب سنتر. الموظف يسأل عن الخبرات والأهداف (Potenzialanalyse).
+A = Herr Peters | موظف توظيف | m
+B = Frau Samira | مستفيدة | f
+A: Frau Samira, heute möchte ich Sie besser kennenlernen. | Erzählen Sie mir bitte etwas über Ihre Schul- und Berufsausbildung. || سيدة سميرة، اليوم أريد أن أتعرّف عليك أكثر. | حدّثيني من فضلك عن تعليمك المدرسي والمهني.
+B: Ich habe in Syrien Abitur gemacht und danach zwei Jahre Buchhaltung studiert. | Das Studium konnte ich wegen des Krieges nicht abschließen. || حصلت على الثانوية العامة في سوريا، ثم درست المحاسبة سنتين. | لم أستطع إنهاء الدراسة بسبب الحرب.
+A: Haben Sie Zeugnisse dabei? || هل معك شهادات؟
+B: Ja, mein Abiturzeugnis, übersetzt und beglaubigt. | Vom Studium habe ich nur eine Bescheinigung. || نعم، شهادة الثانوية مترجمة ومصدّقة. | ومن الجامعة عندي فقط إفادة.
+A: Sehr gut. | Haben Sie schon in Deutschland gearbeitet? || ممتاز. | هل عملتِ في ألمانيا؟
+B: Ja, ich habe ein Jahr als Minijobberin in einem Supermarkt an der Kasse gearbeitet. || نعم، عملت سنة بعمل صغير (ميني جوب) على صندوق الدفع في سوبرماركت.
+A: Was ist Ihr Ziel? | Wo sehen Sie sich in zwei Jahren? || ما هدفك؟ | أين ترين نفسك بعد سنتين؟
+B: Ich möchte gern im Büro arbeiten, am liebsten in der Buchhaltung. | Aber mein Deutsch muss noch besser werden. || أود أن أعمل في مكتب، والأفضل في المحاسبة. | لكن لغتي الألمانية يجب أن تتحسن بعد.
+A: Das ist ein realistisches Ziel. | Gibt es etwas, das die Arbeit schwierig macht, zum Beispiel Kinderbetreuung oder Gesundheit? || هذا هدف واقعي. | هل هناك شيء يجعل العمل صعباً، مثلاً رعاية الأطفال أو الصحة؟
+B: Mein Sohn ist drei und geht bis 14 Uhr in die Kita. | Deshalb kann ich im Moment nur vormittags arbeiten. || ابني عمره ثلاث سنوات ويذهب إلى الروضة حتى الساعة 14. | لذلك لا أستطيع حالياً أن أعمل إلا قبل الظهر.
+A: Das notiere ich. | Beim nächsten Termin machen wir daraus zusammen Ihren Kooperationsplan. || سأسجّل ذلك. | في الموعد القادم سنعدّ من هذا معاً خطة التعاون الخاصة بك.
+p: Ich möchte Sie besser kennenlernen = أريد أن أتعرّف عليك أكثر
+p: Abitur gemacht = حصلت على الثانوية العامة
+p: das Studium nicht abschließen = عدم إنهاء الدراسة
+p: übersetzt und beglaubigt = مترجمة ومصدّقة
+p: Wo sehen Sie sich in zwei Jahren? = أين ترين نفسك بعد سنتين؟
+p: am liebsten = الأفضل / أكثر ما أحب
+p: ein realistisches Ziel = هدف واقعي
+p: nur vormittags arbeiten = العمل قبل الظهر فقط
+v: die Berufsausbildung = التدريب / التعليم المهني
+v: das Abitur = الثانوية العامة (البكالوريا)
+v: die Buchhaltung = المحاسبة
+v: das Zeugnis, -se = الشهادة
+v: beglaubigt = مصدّق
+v: die Kinderbetreuung = رعاية الأطفال
+v: der Kooperationsplan = خطة التعاون (مع الجوب سنتر)
+tip: في المقابلة الأولى (Potenzialanalyse) تكلّم عن نقاط قوتك وعن العوائق بصدق (أطفال، صحة، لغة). من هذا تُبنى «خطة التعاون» (Kooperationsplan) التي حلّت محل Eingliederungsvereinbarung.
+q: Was hat Frau Samira studiert? || ماذا درست؟ || Medizin ;; *Buchhaltung ;; Informatik || «zwei Jahre Buchhaltung studiert».
+q: Wo hat sie in Deutschland gearbeitet? || أين عملت في ألمانيا؟ || In einem Büro ;; *An der Kasse in einem Supermarkt ;; In einer Kita || «in einem Supermarkt an der Kasse».
+q: Warum kann sie nur vormittags arbeiten? || لماذا تعمل قبل الظهر فقط؟ || Sie lernt nachmittags ;; *Ihr Sohn ist bis 14 Uhr in der Kita ;; Sie ist krank || «geht bis 14 Uhr in die Kita».
+q: Was bedeutet „beglaubigt“? || ما معنى beglaubigt؟ || مترجم ;; *مصدّق رسمياً ;; ممزّق || beglaubigt = مصدّق.
+t: Wo möchte sie gern arbeiten? (im …) || أين تريد أن تعمل؟ || büro ;; im büro ;; buchhaltung ;; in der buchhaltung || Im Büro (in der Buchhaltung). || «Ich möchte gern im Büro arbeiten».
+
+=== amt05 | 3 | jobcenter | Den Kooperationsplan besprechen | مناقشة خطة التعاون
+@ في الموعد الثاني يعدّ موظف التوظيف مع السيدة سميرة خطة التعاون ويتحدثان عن الخطوات.
+A = Herr Peters | موظف توظيف | m
+B = Frau Samira | مستفيدة | f
+A: Frau Samira, wir schreiben heute Ihren Kooperationsplan. | Darin stehen Ihr Ziel und die nächsten Schritte. || سيدة سميرة، نكتب اليوم خطة التعاون الخاصة بك. | فيها هدفك والخطوات القادمة.
+B: Was genau sind meine Pflichten? || ما هي واجباتي بالضبط؟
+A: Als erstes besuchen Sie einen Berufssprachkurs B2. | Und Sie schreiben jeden Monat mindestens vier Bewerbungen für Teilzeitstellen am Vormittag. || أولاً تحضرين دورة لغة مهنية B2. | وتكتبين كل شهر أربعة طلبات عمل على الأقل لوظائف بدوام جزئي قبل الظهر.
+B: Vier Bewerbungen, auch während des Kurses? || أربعة طلبات، حتى أثناء الدورة؟
+A: Wenn der Kurs Vollzeit ist, passen wir das an. | Das ist ein Plan, den wir gemeinsam machen. | Was meinen Sie? || إذا كانت الدورة بدوام كامل، نعدّل ذلك. | هذه خطة نعدّها معاً. | ما رأيك؟
+B: Ich finde das fair. | Was macht das Jobcenter für mich? || أجدها عادلة. | وماذا يفعل الجوب سنتر من أجلي؟
+A: Wir bezahlen den Kurs und Ihre Fahrtkosten. | Außerdem schicke ich Ihnen passende Stellenangebote. || ندفع تكاليف الدورة وتكاليف مواصلاتك. | إضافة إلى ذلك أرسل لك عروض عمل مناسبة.
+B: Und was passiert, wenn ich etwas nicht schaffe, zum Beispiel weil mein Sohn krank ist? || وماذا يحدث إن لم أستطع فعل شيء، مثلاً لأن ابني مريض؟
+A: Dann melden Sie sich bitte sofort bei mir. | Mit einem wichtigen Grund ist das kein Problem. | Ohne Grund kann ich Sie aber auch schriftlich zu den Schritten verpflichten. || عندها تواصلي معي فوراً من فضلك. | مع سبب مهم لا مشكلة. | أما دون سبب فيمكنني أن ألزمك بالخطوات كتابياً.
+B: Verstanden. | Bekomme ich eine Kopie vom Plan? || فهمت. | هل أحصل على نسخة من الخطة؟
+A: Ja, natürlich, Sie bekommen den Plan schriftlich. | In sechs Monaten schauen wir gemeinsam, was gut funktioniert hat. || نعم، طبعاً، ستحصلين على الخطة مكتوبة. | بعد ستة أشهر ننظر معاً ما الذي نجح.
+p: Darin stehen Ihr Ziel und die nächsten Schritte = فيها هدفك والخطوات القادمة
+p: Was sind meine Pflichten? = ما هي واجباتي؟
+p: mindestens vier Bewerbungen = أربعة طلبات على الأقل
+p: Wir passen das an = نعدّل ذلك
+p: Was meinen Sie? = ما رأيك؟
+p: Ich finde das fair = أجدها عادلة
+p: Melden Sie sich sofort bei mir = تواصلي معي فوراً
+p: zu den Schritten verpflichten = الإلزام بالخطوات
+p: Bekomme ich eine Kopie? = هل أحصل على نسخة؟
+v: die Pflicht, -en = الواجب
+v: der Berufssprachkurs, -e = دورة اللغة المهنية
+v: die Bewerbung, -en = طلب العمل
+v: die Teilzeitstelle, -n = وظيفة بدوام جزئي
+v: anpassen = يعدّل / يكيّف
+v: die Fahrtkosten (Pl.) = تكاليف المواصلات
+v: das Stellenangebot, -e = عرض العمل
+v: verpflichten = يُلزم
+tip: «Kooperationsplan» يُعدّ بالاتفاق، ومن حقك أن تقول رأيك: «Ich finde das (nicht) realistisch, weil …». منذ 2026 يمكن للجوب سنتر أن يُلزم بالخطوات كتابياً إن لم تُنفَّذ دون سبب مهم.
+q: Was steht im Kooperationsplan? || ماذا يوجد في خطة التعاون؟ || Nur das Geld ;; *Das Ziel und die nächsten Schritte ;; Die Adresse || «Darin stehen Ihr Ziel und die nächsten Schritte».
+q: Wie viele Bewerbungen pro Monat? || كم طلب عمل شهرياً؟ || Zwei ;; *Mindestens vier ;; Zehn || «mindestens vier Bewerbungen».
+q: Was bezahlt das Jobcenter? || ماذا يدفع الجوب سنتر؟ || Die Miete für ein Jahr ;; *Den Kurs und die Fahrtkosten ;; Ein Auto || «Wir bezahlen den Kurs und Ihre Fahrtkosten».
+q: Was soll sie tun, wenn ihr Sohn krank ist? || ماذا تفعل إذا مرض ابنها؟ || Nichts ;; *Sich sofort beim Vermittler melden ;; Den Plan zerreißen || «Dann melden Sie sich bitte sofort bei mir».
+t: Wann schauen sie wieder gemeinsam auf den Plan? (in sechs …) || متى ينظران مجدداً في الخطة؟ || monaten ;; sechs monaten ;; in sechs monaten || In sechs Monaten. || الخطة تُحدَّث كل ستة أشهر تقريباً.

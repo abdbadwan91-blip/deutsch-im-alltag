@@ -1,0 +1,184 @@
+=== amt46 | 1 | amt | Ein Konto bei der Bank eröffnen | فتح حساب في البنك
+@ السيد طارق يحتاج حساباً بنكياً لكي يحصل على راتبه. يذهب إلى فرع بنك في وسط المدينة.
+A = Herr Tarek | زبون | m
+B = Frau Kaya | موظفة بنك | f
+A: Guten Tag. | Ich möchte ein Girokonto eröffnen. || نهارك سعيد. | أريد أن أفتح حساباً جارياً.
+B: Gern. | Haben Sie einen Termin? || بكل سرور. | هل عندك موعد؟
+A: Nein, leider nicht. | Geht es trotzdem? || لا، للأسف. | هل يمكن مع ذلك؟
+B: Ich habe in zehn Minuten Zeit. | Haben Sie Ihren Ausweis oder Pass und die Meldebescheinigung dabei? || عندي وقت بعد عشر دقائق. | هل معك هويتك أو جوازك وشهادة السكن؟
+A: Ich habe meinen Aufenthaltstitel und die Meldebescheinigung. | Mein Pass ist leider abgelaufen. || معي وثيقة الإقامة وشهادة السكن. | جوازي للأسف منتهي الصلاحية.
+B: Das sollte reichen. | Jeder hat in Deutschland das Recht auf ein Basiskonto, auch ohne festes Einkommen. || هذا ينبغي أن يكفي. | لكل شخص في ألمانيا الحق في حساب أساسي، حتى بدون دخل ثابت.
+A: Was kostet das Konto im Monat? || كم يكلف الحساب في الشهر؟
+B: Das steht in unserem Preisverzeichnis. | Ich gebe Ihnen die Übersicht mit, dann können Sie in Ruhe vergleichen. || ذلك مكتوب في قائمة أسعارنا. | سأعطيك الملخص، فتستطيع أن تقارن بهدوء.
+A: Bekomme ich auch eine Karte? || هل أحصل أيضاً على بطاقة؟
+B: Ja, eine Debitkarte. | Die Karte und die PIN kommen getrennt per Post. || نعم، بطاقة خصم مباشر. | البطاقة والرقم السري يصلان منفصلين بالبريد.
+A: Und meine IBAN? | Mein Chef braucht sie schnell. || ورقم الآيبان؟ | مديري يحتاجه بسرعة.
+B: Die IBAN bekommen Sie heute direkt nach der Eröffnung. || رقم الآيبان تحصل عليه اليوم مباشرة بعد الفتح.
+p: ein Girokonto eröffnen = فتح حساب جارٍ
+p: Geht es trotzdem? = هل يمكن مع ذلك؟
+p: Mein Pass ist abgelaufen = جوازي منتهي الصلاحية
+p: Das sollte reichen = هذا ينبغي أن يكفي
+p: das Recht auf ein Basiskonto = الحق في حساب أساسي
+p: in Ruhe vergleichen = المقارنة بهدوء
+p: getrennt per Post = منفصلين بالبريد
+p: direkt nach der Eröffnung = مباشرة بعد الفتح
+v: das Girokonto, -konten = الحساب الجاري
+v: das Basiskonto = الحساب الأساسي
+v: abgelaufen = منتهي الصلاحية
+v: das Preisverzeichnis = قائمة الأسعار
+v: die Debitkarte = بطاقة الخصم المباشر
+v: die PIN = الرقم السري
+v: die IBAN = رقم الحساب الدولي
+tip: لكل شخص مقيم قانونياً في الاتحاد الأوروبي الحق في «Basiskonto». لا تعطِ رقمك السري لأحد، والبنك لا يسأل عنه أبداً بالهاتف.
+q: Was möchte Herr Tarek eröffnen? || ماذا يريد أن يفتح؟ || Ein Sparbuch ;; *Ein Girokonto ;; Eine Firma || «ein Girokonto».
+q: Was ist mit seinem Pass? || ما مشكلة جوازه؟ || Er ist verloren ;; *Er ist abgelaufen ;; Er ist neu || «abgelaufen».
+q: Wie kommen Karte und PIN? || كيف تصل البطاقة والرقم السري؟ || Zusammen ;; *Getrennt per Post ;; Per E-Mail || «getrennt per Post».
+q: Wann bekommt er die IBAN? || متى يحصل على الآيبان؟ || Nach einer Woche ;; *Heute direkt ;; Nie || «heute direkt».
+t: In wie vielen Minuten hat die Beraterin Zeit? || بعد كم دقيقة؟ || zehn ;; 10 || zehn || «in zehn Minuten».
+
+=== amt47 | 1 | beratung | Eine Begleitung zum Termin | مرافق إلى الموعد
+@ السيدة سهى لديها موعد صعب في مكتب الأجانب. تسأل في مركز التطوع إن كان يمكن لأحد أن يرافقها.
+A = Frau Suha | مُراجعة | f
+B = Herr Klein | منسق متطوعين | m
+A: Hallo. | Ich habe nächste Woche einen Termin bei der Ausländerbehörde. | Ich habe Angst, dass ich nicht alles verstehe. || مرحباً. | عندي موعد الأسبوع القادم في مكتب الأجانب. | أخاف ألّا أفهم كل شيء.
+B: Das verstehe ich gut. | Wir haben ehrenamtliche Begleiter, manche sprechen auch Arabisch. || أفهم ذلك جيداً. | عندنا مرافقون متطوعون، بعضهم يتكلم العربية أيضاً.
+A: Das wäre super! | Was kostet das? || هذا سيكون رائعاً! | كم يكلف؟
+B: Nichts, das ist kostenlos. | Wann genau ist der Termin? || لا شيء، مجاني. | متى بالضبط الموعد؟
+A: Am Mittwoch um 9:30 Uhr. || يوم الأربعاء الساعة 9:30.
+B: Ich frage Frau Haddad, sie hat mittwochs meistens Zeit. | Darf ich ihr Ihre Telefonnummer geben? || سأسأل السيدة حداد، هي غالباً متفرغة أيام الأربعاء. | هل يمكنني أن أعطيها رقم هاتفك؟
+A: Ja, gern. | Muss ich vorher etwas unterschreiben? || نعم، بكل سرور. | هل يجب أن أوقّع شيئاً قبل ذلك؟
+B: Ja, eine kurze Schweigepflichtentbindung, damit die Begleiterin mit der Behörde über Ihren Fall sprechen darf. || نعم، تصريحاً قصيراً بالإعفاء من واجب السرية، لكي يُسمح للمرافِقة بالتكلم مع الدائرة عن حالتك.
+A: Verstehe. | Kann sie auch übersetzen? || فهمت. | هل يمكنها أن تترجم أيضاً؟
+B: Sie kann helfen, aber sie ist keine vereidigte Dolmetscherin. | Bei sehr wichtigen Gesprächen kann die Behörde manchmal einen Dolmetscher organisieren, fragen Sie danach. || تستطيع أن تساعد، لكنها ليست مترجمة محلَّفة. | في المحادثات المهمة جداً قد تنظم الدائرة أحياناً مترجماً، اسألي عن ذلك.
+A: Gut, vielen Dank für Ihre Hilfe. || جيد، شكراً جزيلاً على مساعدتك.
+p: Ich habe Angst, dass ich nicht alles verstehe = أخاف ألّا أفهم كل شيء
+p: Das wäre super! = هذا سيكون رائعاً!
+p: Das ist kostenlos = هذا مجاني
+p: Sie hat mittwochs meistens Zeit = هي غالباً متفرغة أيام الأربعاء
+p: Darf ich ihr Ihre Telefonnummer geben? = هل يمكنني أن أعطيها رقمك؟
+p: über Ihren Fall sprechen = التكلم عن حالتك
+p: fragen Sie danach = اسألي عن ذلك
+v: die Begleitung = المرافقة
+v: ehrenamtlich = تطوعي
+v: der Begleiter, - / die Begleiterin, -nen = المرافق / المرافقة
+v: kostenlos = مجاني
+v: die Schweigepflichtentbindung = التصريح بالإعفاء من واجب السرية
+v: vereidigt = محلَّف
+v: der Dolmetscher, - = المترجم الشفهي
+tip: لا تذهب وحدك إذا كان الموعد صعباً. اسأل في مراكز التطوع أو استشارة المهاجرين عن «Begleitung». وتستطيع دائماً أن تقول: «Können Sie das bitte langsamer sagen?»
+q: Wo hat Frau Suha den Termin? || أين موعدها؟ || Beim Arzt ;; *Bei der Ausländerbehörde ;; Beim Jobcenter || «bei der Ausländerbehörde».
+q: Was kostet die Begleitung? || كم تكلف المرافقة؟ || 20 Euro ;; *Nichts ;; 5 Euro || «kostenlos».
+q: Wann ist der Termin? || متى الموعد؟ || Montag 9 Uhr ;; *Mittwoch 9:30 Uhr ;; Freitag 10 Uhr || «Am Mittwoch um 9:30 Uhr».
+q: Ist Frau Haddad eine vereidigte Dolmetscherin? || هل هي مترجمة محلّفة؟ || Ja ;; *Nein ;; Das weiß man nicht || «sie ist keine vereidigte Dolmetscherin».
+t: Wie heißt die Begleiterin? (Frau …) || ما اسم المرافقة؟ || haddad ;; frau haddad || Frau Haddad. || اسم عائلة.
+
+=== amt48 | 2 | jobcenter | Hotline: Das Geld ist nicht da | الخط الساخن: المال لم يصل
+@ اليوم هو أول الشهر ولم يصل مال الجوب سنتر إلى حساب السيدة عبير. تتصل بالخط الساخن.
+A = Frau Abeer | مستفيدة | f
+B = Herr Pohl | موظف الخط الساخن | m
+A: Guten Morgen. | Heute ist der Erste, aber das Geld vom Jobcenter ist nicht auf meinem Konto. || صباح الخير. | اليوم أول الشهر، لكن مال الجوب سنتر ليس في حسابي.
+B: Ich schaue nach. | Wie ist Ihre Kundennummer oder Ihre BG-Nummer? || سأتحقق. | ما رقم الزبون أو رقم مجموعة الاحتياج؟
+A: Die Nummer steht auf dem Bescheid: 34-B-12. || الرقم مكتوب على القرار: 34-B-12.
+B: Danke. | Ich sehe, dass Ihr Weiterbewilligungsantrag noch nicht bearbeitet ist. || شكراً. | أرى أن طلب التمديد لم يُعالَج بعد.
+A: Aber ich habe ihn vor drei Wochen abgegeben! || لكنني سلمته قبل ثلاثة أسابيع!
+B: Er ist auch angekommen. | Es fehlt aber noch ein Kontoauszug von Oktober. || وقد وصل أيضاً. | لكن ما زال ينقص كشف حساب لشهر تشرين الأول.
+A: Das wusste ich nicht. | Ich habe keinen Brief bekommen. || لم أكن أعرف ذلك. | لم تصلني رسالة.
+B: Das tut mir leid. | Können Sie den Auszug heute im Jobcenter-Postfach online hochladen? || آسف لذلك. | هل يمكنك أن ترفعي الكشف اليوم عبر الإنترنت في صندوق بريد الجوب سنتر؟
+A: Ja, sofort. | Aber ich habe kein Geld für Essen und die Kinder. || نعم، فوراً. | لكن ليس عندي مال للطعام والأطفال.
+B: Ich verstehe. | Ich schreibe eine Notiz an Ihre Sachbearbeiterin, dass es dringend ist. | Wenn Sie heute gar nichts mehr haben, gehen Sie bitte persönlich zum Jobcenter und fragen nach einem Vorschuss. || أفهم. | سأكتب ملاحظة لموظفتك أن الأمر عاجل. | إذا لم يكن عندك أي شيء اليوم، اذهبي من فضلك شخصياً إلى الجوب سنتر واسألي عن سلفة.
+A: Danke, ich lade den Auszug jetzt hoch und komme dann vorbei. || شكراً، سأرفع الكشف الآن ثم أمرّ.
+p: Heute ist der Erste = اليوم أول الشهر
+p: Ich schaue nach = سأتحقق
+p: noch nicht bearbeitet = لم يُعالج بعد
+p: Er ist auch angekommen = وقد وصل أيضاً
+p: Es fehlt noch … = ما زال ينقص …
+p: Das wusste ich nicht = لم أكن أعرف ذلك
+p: online hochladen = رفع عبر الإنترنت
+p: nach einem Vorschuss fragen = السؤال عن سلفة
+v: die Hotline = الخط الساخن
+v: die BG-Nummer = رقم مجموعة الاحتياج
+v: der Weiterbewilligungsantrag = طلب التمديد
+v: der Kontoauszug, -auszüge = كشف الحساب
+v: hochladen = يرفع (ملفاً)
+v: dringend = عاجل
+v: der Vorschuss = السلفة
+tip: إذا لم يصل المال، اتصل فوراً واسأل: «Fehlt noch etwas?» غالباً تنقص ورقة. في الحالات العاجلة جداً اسأل في الجوب سنتر عن «Vorschuss».
+q: Was ist das Problem? || ما المشكلة؟ || Die Wohnung ist kalt ;; *Das Geld ist nicht auf dem Konto ;; Der Bescheid ist falsch || «das Geld … ist nicht auf meinem Konto».
+q: Was fehlt noch? || ماذا ينقص؟ || Der Pass ;; *Ein Kontoauszug von Oktober ;; Ein Foto || «ein Kontoauszug von Oktober».
+q: Wie soll sie den Auszug schicken? || كيف ترسل الكشف؟ || Per Fax ;; *Online hochladen ;; Per Brief in einem Monat || «online hochladen».
+q: Was kann sie in einem Notfall fragen? || ماذا تسأل في الطوارئ؟ || Nach einem Kredit ;; *Nach einem Vorschuss ;; Nach einer Wohnung || «fragen nach einem Vorschuss».
+t: Vor wie vielen Wochen hat sie den Antrag abgegeben? || قبل كم أسبوع؟ || drei ;; 3 || drei || «vor drei Wochen».
+
+=== amt49 | 3 | jobcenter | Teilzeit wegen Kinderbetreuung | دوام جزئي بسبب رعاية الأطفال
+@ السيدة ريم أم وحيدة لطفلين صغيرين. في محادثة متابعة خطة التعاون تريد أن تشرح لماذا تبحث عن عمل بدوام جزئي فقط.
+A = Frau Reem | مستفيدة | f
+B = Herr Lange | مستشار توظيف | m
+A: Herr Lange, ich möchte über meinen Kooperationsplan sprechen. | Ich kann im Moment nur Teilzeit arbeiten. || سيد لانغه، أريد أن أتكلم عن خطة التعاون. | لا أستطيع حالياً أن أعمل إلا بدوام جزئي.
+B: Erzählen Sie mir bitte, wie Ihre Situation ist. || أخبريني من فضلك كيف وضعك.
+A: Ich bin alleinerziehend. | Meine Tochter ist zwei und mein Sohn ist fünf. | Die Kita ist nur von acht bis vierzehn Uhr geöffnet. || أنا أم وحيدة. | ابنتي عمرها سنتان وابني خمس سنوات. | الروضة مفتوحة فقط من الساعة الثامنة حتى الرابعة عشرة.
+B: Das verstehe ich. | Die Betreuung der Kinder ist ein wichtiger Grund, und wir berücksichtigen das natürlich. || أفهم ذلك. | رعاية الأطفال سبب مهم، ونحن نأخذ ذلك بالاعتبار طبعاً.
+A: Ich würde gern etwa 20 Stunden pro Woche arbeiten, am liebsten vormittags. || أود أن أعمل نحو 20 ساعة في الأسبوع، ويُفضَّل في الصباح.
+B: Das ist realistisch. | Haben Sie schon nach einer längeren Betreuung gefragt, zum Beispiel 45 Stunden in der Kita? || هذا واقعي. | هل سألتِ عن رعاية أطول، مثلاً 45 ساعة في الروضة؟
+A: Ja, aber im Moment gibt es keinen freien Platz. | Ich stehe auf der Warteliste. || نعم، لكن حالياً لا يوجد مكان شاغر. | أنا على قائمة الانتظار.
+B: Gut, dann schreiben wir das in den Plan. | Ihr Ziel: eine Teilzeitstelle am Vormittag, und Sie informieren mich, sobald sich die Betreuung ändert. || جيد، إذن نكتب ذلك في الخطة. | هدفك: وظيفة بدوام جزئي في الصباح، وتخبرينني حالما تتغير الرعاية.
+A: Und muss ich trotzdem Bewerbungen schreiben? || وهل يجب مع ذلك أن أكتب طلبات توظيف؟
+B: Ja, aber passend zu Ihren Zeiten. | Sagen wir vier Bewerbungen im Monat. | Ist das für Sie machbar? || نعم، لكن مناسبة لأوقاتك. | لنقل أربعة طلبات في الشهر. | هل هذا ممكن بالنسبة لك؟
+A: Ja, das schaffe ich. | Danke, dass Sie meine Situation verstehen. || نعم، أستطيع ذلك. | شكراً لأنك تفهم وضعي.
+p: im Moment nur Teilzeit = حالياً دوام جزئي فقط
+p: Erzählen Sie mir, wie Ihre Situation ist = أخبريني كيف وضعك
+p: ein wichtiger Grund = سبب مهم
+p: am liebsten vormittags = يُفضَّل في الصباح
+p: Ich stehe auf der Warteliste = أنا على قائمة الانتظار
+p: sobald sich … ändert = حالما يتغير …
+p: passend zu Ihren Zeiten = مناسب لأوقاتك
+p: Ist das für Sie machbar? = هل هذا ممكن لك؟
+v: die Teilzeit = الدوام الجزئي
+v: alleinerziehend = أب/أم وحيد(ة) يربي الأطفال
+v: die Kinderbetreuung = رعاية الأطفال
+v: berücksichtigen = يأخذ بالاعتبار
+v: die Warteliste = قائمة الانتظار
+v: der Kooperationsplan = خطة التعاون
+v: machbar = ممكن / قابل للتنفيذ
+tip: إذا كان لديك أطفال صغار، اشرح وضع الرعاية بوضوح وبأرقام (ساعات الروضة). الجوب سنتر يجب أن يأخذ رعاية الأطفال بالاعتبار، لكن يتوقع منك أيضاً أن تبحث عن حلول.
+q: Wie alt sind die Kinder? || كم أعمار الأطفال؟ || 1 und 3 ;; *2 und 5 ;; 4 und 8 || «zwei … fünf».
+q: Bis wann ist die Kita geöffnet? || حتى متى الروضة مفتوحة؟ || 12 Uhr ;; *14 Uhr ;; 17 Uhr || «bis vierzehn Uhr».
+q: Wie viele Stunden möchte sie arbeiten? || كم ساعة تريد أن تعمل؟ || 10 ;; *20 ;; 40 || «etwa 20 Stunden».
+q: Wie viele Bewerbungen pro Monat? || كم طلب توظيف شهرياً؟ || Zwei ;; *Vier ;; Zehn || «vier Bewerbungen im Monat».
+t: Ergänzen Sie: „Ich bin allein…“ (Mutter oder Vater ohne Partner) || أكمل: أنا أم وحيدة || alleinerziehend ;; ich bin alleinerziehend || Ich bin alleinerziehend. || alleinerziehend = يربي الأطفال وحده.
+
+=== amt50 | 1 | amt | Die Gesundheitskarte ist weg | بطاقة التأمين الصحي ضاعت
+@ فقد السيد سامر محفظته وفيها بطاقة التأمين الصحي. يتصل بشركة التأمين الصحي.
+A = Herr Samer | مؤمَّن | m
+B = Frau Lorenz | موظفة في Krankenkasse | f
+A: Guten Tag. | Ich habe mein Portemonnaie verloren. | Meine Gesundheitskarte war auch drin. || نهارك سعيد. | فقدت محفظتي. | وكانت بطاقة التأمين الصحي فيها أيضاً.
+B: Oh, das ist ärgerlich. | Ich sperre die alte Karte sofort. | Wie ist Ihre Versichertennummer? || أوه، هذا مزعج. | سأوقف البطاقة القديمة فوراً. | ما رقم تأمينك؟
+A: Die weiß ich leider nicht auswendig. || للأسف لا أحفظه.
+B: Kein Problem. | Dann brauche ich Ihren Namen und Ihr Geburtsdatum. || لا مشكلة. | إذن أحتاج اسمك وتاريخ ميلادك.
+A: Samer Haddad, geboren am 12. Juni 1990. || سامر حداد، مولود في 12 حزيران 1990.
+B: Danke. | Haben Sie noch dieselbe Adresse in Wesel? || شكراً. | هل ما زال عندك العنوان نفسه في فيزل؟
+A: Ja, die Adresse ist gleich. || نعم، العنوان كما هو.
+B: Gut. | Wir schicken Ihnen eine neue Karte, das dauert etwa zwei Wochen. | Wir nehmen das Foto, das wir schon haben. || جيد. | سنرسل لك بطاقة جديدة، وهذا يستغرق نحو أسبوعين. | سنستخدم الصورة التي عندنا.
+A: Aber ich habe übermorgen einen Arzttermin. | Was mache ich da? || لكن عندي موعد عند الطبيب بعد غد. | ماذا أفعل عندها؟
+B: Ich schicke Ihrer Praxis eine Ersatzbescheinigung, oder Sie bekommen sie per E-Mail und zeigen sie dort vor. || سأرسل لعيادتك شهادة بديلة، أو تحصل عليها بالبريد الإلكتروني وتعرضها هناك.
+A: Per E-Mail ist gut. | Vielen Dank! || بالبريد الإلكتروني جيد. | شكراً جزيلاً!
+p: Ich habe mein Portemonnaie verloren = فقدت محفظتي
+p: Sie war auch drin = كانت فيها أيضاً
+p: Das ist ärgerlich = هذا مزعج
+p: Ich sperre die Karte = سأوقف البطاقة
+p: Die weiß ich nicht auswendig = لا أحفظه
+p: Die Adresse ist gleich = العنوان كما هو
+p: Das dauert etwa zwei Wochen = يستغرق نحو أسبوعين
+p: dort vorzeigen = عرضه هناك
+v: die Gesundheitskarte = بطاقة التأمين الصحي
+v: das Portemonnaie, -s = المحفظة
+v: sperren = يوقف / يحظر (بطاقة)
+v: die Versichertennummer = رقم التأمين
+v: auswendig = عن ظهر قلب
+v: die Ersatzbescheinigung = شهادة بديلة
+v: übermorgen = بعد غد
+tip: إذا ضاعت البطاقة، اتصل فوراً بشركة التأمين لتوقفها. حتى تصل الجديدة اطلب «Ersatzbescheinigung» لموعد الطبيب. وإذا ضاعت بطاقة البنك، اتصل برقم الطوارئ 116 116.
+q: Was hat Herr Samer verloren? || ماذا فقد؟ || Seinen Schlüssel ;; *Sein Portemonnaie ;; Sein Handy || «mein Portemonnaie».
+q: Was macht die Krankenkasse sofort? || ماذا تفعل الشركة فوراً؟ || Sie schickt Geld ;; *Sie sperrt die alte Karte ;; Sie ruft die Polizei || «Ich sperre die alte Karte».
+q: Wie lange dauert die neue Karte? || كم تستغرق البطاقة الجديدة؟ || Zwei Tage ;; *Etwa zwei Wochen ;; Zwei Monate || «etwa zwei Wochen».
+q: Was bekommt er für den Arzttermin? || ماذا يحصل لموعد الطبيب؟ || Ein Rezept ;; *Eine Ersatzbescheinigung ;; Eine Überweisung || «eine Ersatzbescheinigung».
+t: Wann hat er den Arzttermin? || متى موعده عند الطبيب؟ || übermorgen ;; uebermorgen || übermorgen || übermorgen = بعد غد.

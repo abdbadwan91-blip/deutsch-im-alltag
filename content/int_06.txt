@@ -1,0 +1,190 @@
+=== int26 | 2 | polizei | Allgemeine Verkehrskontrolle | تفتيش مروري عام
+@ السيد سامي يقود سيارته مساءً في فيزل. توقفه دورية شرطة لتفتيش مروري عادي. يبقى هادئاً ومهذباً.
+A = Polizeikommissarin Lang | شرطية | f
+B = Herr Sami | سائق | m
+A: Guten Abend. | Allgemeine Verkehrskontrolle. | Bitte schalten Sie den Motor aus. || مساء الخير. | تفتيش مروري عام. | أطفئ المحرك من فضلك.
+B: Guten Abend. | Ja, natürlich. || مساء الخير. | نعم، طبعاً.
+A: Ihren Führerschein und die Fahrzeugpapiere, bitte. || رخصة القيادة وأوراق السيارة من فضلك.
+B: Die Papiere sind im Handschuhfach. | Darf ich sie herausnehmen? || الأوراق في درج السيارة. | هل يمكنني أن أخرجها؟
+A: Ja, bitte. || نعم، من فضلك.
+B: Hier, bitte: mein Führerschein und der Fahrzeugschein. || تفضّلي: رخصتي ورخصة السيارة.
+A: Danke. | Haben Sie heute Alkohol getrunken? || شكراً. | هل شربت كحولاً اليوم؟
+B: Nein, ich trinke keinen Alkohol. || لا، أنا لا أشرب الكحول.
+A: Gut. | Können Sie mir bitte noch das Warndreieck und den Verbandskasten zeigen? || جيد. | هل يمكنك أن تريني أيضاً مثلث التحذير وحقيبة الإسعافات؟
+B: Ja, die sind im Kofferraum. | Soll ich aussteigen? || نعم، هما في صندوق السيارة. | هل أنزل؟
+A: Ja, bitte, und ziehen Sie die Warnweste an. || نعم، من فضلك، والبس سترة التحذير.
+B: Hier ist alles. | Der Verbandskasten ist neu. || هذا كل شيء. | حقيبة الإسعافات جديدة.
+A: Alles in Ordnung. | Ihr rechtes Rücklicht ist allerdings kaputt. | Bitte lassen Sie es reparieren. | Gute Fahrt! || كل شيء على ما يرام. | لكن الضوء الخلفي الأيمن معطّل. | أصلحه من فضلك. | رحلة موفقة!
+p: Bitte schalten Sie den Motor aus = أطفئ المحرك من فضلك
+p: Ihren Führerschein, bitte = رخصتك من فضلك
+p: Darf ich sie herausnehmen? = هل يمكنني أن أخرجها؟
+p: Haben Sie Alkohol getrunken? = هل شربت كحولاً؟
+p: Soll ich aussteigen? = هل أنزل؟
+p: Ziehen Sie die Warnweste an = البس سترة التحذير
+p: Alles in Ordnung = كل شيء على ما يرام
+p: Lassen Sie es reparieren = أصلحه (عند مختص)
+v: die Verkehrskontrolle = التفتيش المروري
+v: die Fahrzeugpapiere (Pl.) = أوراق السيارة
+v: das Handschuhfach = درج السيارة الأمامي
+v: der Fahrzeugschein = رخصة السيارة (وثيقة التسجيل الجزء I)
+v: das Warndreieck = مثلث التحذير
+v: der Verbandskasten = حقيبة الإسعافات الأولية
+v: die Warnweste = سترة التحذير
+v: das Rücklicht = الضوء الخلفي
+tip: في التفتيش: ابقَ في السيارة، ويداك على المقود، وقل قبل أي حركة ماذا ستفعل («Darf ich …?»). كن هادئاً ومهذباً. إذا لم تفهم شيئاً قل: «Können Sie das bitte wiederholen?»
+q: Was soll Herr Sami zuerst machen? || ماذا يفعل أولاً؟ || Aussteigen ;; *Den Motor ausschalten ;; Hupen || «Bitte schalten Sie den Motor aus».
+q: Wo sind die Papiere? || أين الأوراق؟ || Im Kofferraum ;; *Im Handschuhfach ;; Zu Hause || «im Handschuhfach».
+q: Was will die Polizistin noch sehen? || ماذا تريد أن ترى أيضاً؟ || Das Radio ;; *Warndreieck und Verbandskasten ;; Den Reifen || هذا ما طلبته.
+q: Was ist kaputt? || ما المعطّل؟ || Der Blinker ;; *Das rechte Rücklicht ;; Der Spiegel || «Ihr rechtes Rücklicht ist kaputt».
+t: Was zieht man an, wenn man aussteigt? (die …) || ماذا يلبس عند النزول؟ || warnweste ;; die warnweste || Die Warnweste. || سترة التحذير.
+
+=== int27 | 1 | polizei | Anzeige: Das Fahrrad ist gestohlen | بلاغ: الدراجة مسروقة
+@ سُرقت دراجة السيدة بشرى من أمام المحطة. تذهب إلى مركز الشرطة لتقديم بلاغ.
+A = Herr Polizeihauptmeister Graf | شرطي | m
+B = Frau Bushra | مُبلِّغة | f
+A: Guten Tag. | Wie kann ich Ihnen helfen? || نهارك سعيد. | كيف يمكنني مساعدتك؟
+B: Guten Tag. | Mein Fahrrad wurde gestohlen. | Ich möchte Anzeige erstatten. || نهارك سعيد. | سُرقت دراجتي. | أريد أن أقدم بلاغاً.
+A: Das tut mir leid. | Wann und wo ist das passiert? || آسف لذلك. | متى وأين حدث ذلك؟
+B: Heute zwischen acht und vierzehn Uhr, am Bahnhof Wesel. | Es war abgeschlossen. || اليوم بين الثامنة والرابعة عشرة، في محطة فيزل. | كانت مقفلة.
+A: Wie sieht das Fahrrad aus? || كيف شكل الدراجة؟
+B: Ein schwarzes Damenrad, Marke Gazelle, mit einem braunen Korb vorne. || دراجة نسائية سوداء، ماركة Gazelle، مع سلة بنية في الأمام.
+A: Haben Sie die Rahmennummer oder einen Fahrradpass? || هل عندك رقم الإطار أو جواز الدراجة؟
+B: Ja, ich habe die Rechnung mit der Rahmennummer fotografiert. | Hier auf dem Handy. || نعم، صورت الفاتورة مع رقم الإطار. | هنا على الهاتف.
+A: Sehr gut, das hilft uns sehr. | Ich nehme die Anzeige jetzt auf. | Sie bekommen eine Vorgangsnummer. || ممتاز، هذا يساعدنا كثيراً. | سأسجل البلاغ الآن. | ستحصلين على رقم ملف.
+B: Brauche ich die Nummer für die Versicherung? || هل أحتاج الرقم لشركة التأمين؟
+A: Ja, wenn Sie eine Hausratversicherung mit Fahrraddiebstahl haben, brauchen Sie die Nummer. | Und wenn wir das Rad finden, melden wir uns bei Ihnen. || نعم، إذا كان عندك تأمين على محتويات المنزل يشمل سرقة الدراجات، فأنت تحتاج الرقم. | وإذا وجدنا الدراجة، نتواصل معك.
+p: Wie kann ich Ihnen helfen? = كيف يمكنني مساعدتك؟
+p: Mein Fahrrad wurde gestohlen = سُرقت دراجتي
+p: Anzeige erstatten = تقديم بلاغ
+p: Wann und wo ist das passiert? = متى وأين حدث ذلك؟
+p: Es war abgeschlossen = كانت مقفلة
+p: Wie sieht … aus? = كيف شكل …؟
+p: Das hilft uns sehr = هذا يساعدنا كثيراً
+p: Wir melden uns bei Ihnen = نتواصل معك
+v: die Anzeige, -n = البلاغ
+v: stehlen (gestohlen) = يسرق (مسروق)
+v: abschließen = يقفل
+v: das Damenrad = الدراجة النسائية
+v: der Korb, Körbe = السلة
+v: die Rahmennummer = رقم الإطار (للدراجة)
+v: die Vorgangsnummer = رقم الملف
+v: die Hausratversicherung = تأمين محتويات المنزل
+tip: صوّر رقم إطار دراجتك (Rahmennummer) وفاتورتها الآن! بدونه يصعب جداً على الشرطة أن تعيدها. يمكن في NRW تقديم بلاغات بسيطة أيضاً عبر «Internetwache».
+q: Wo wurde das Fahrrad gestohlen? || أين سُرقت؟ || Vor der Schule ;; *Am Bahnhof Wesel ;; Im Keller || «am Bahnhof Wesel».
+q: Welche Farbe hat das Fahrrad? || ما لون الدراجة؟ || Rot ;; *Schwarz ;; Blau || «Ein schwarzes Damenrad».
+q: Was hat Frau Bushra fotografiert? || ماذا صوّرت؟ || Den Dieb ;; *Die Rechnung mit der Rahmennummer ;; Den Bahnhof || هذا ما قالته.
+q: Wofür braucht sie die Vorgangsnummer? || لماذا تحتاج الرقم؟ || Für die Schule ;; *Für die Versicherung ;; Für den Bus || هذا ما قاله الشرطي.
+t: Was möchte sie erstatten? || ماذا تريد أن تقدّم؟ || anzeige ;; eine anzeige || Anzeige || Anzeige erstatten = تقديم بلاغ.
+
+=== int28 | 2 | polizei | Zeuge eines Unfalls | شاهد على حادث
+@ رأى السيد زياد حادثاً صغيراً عند تقاطع. الشرطة تسأله كشاهد.
+A = Polizeioberkommissar Wolf | شرطي | m
+B = Herr Ziad | شاهد | m
+A: Sie haben den Unfall gesehen? || أنت رأيت الحادث؟
+B: Ja, ich stand hier an der Ampel. || نعم، كنت واقفاً هنا عند الإشارة.
+A: Können Sie mir bitte genau erzählen, was passiert ist? || هل يمكنك أن تحكي لي بالضبط ماذا حدث؟
+B: Der rote Kleinwagen wollte links abbiegen. | Der weiße Lieferwagen kam von rechts und ist bei Rot über die Ampel gefahren. || السيارة الصغيرة الحمراء أرادت أن تنعطف يساراً. | وشاحنة التوصيل البيضاء جاءت من اليمين وعبرت الإشارة وهي حمراء.
+A: Sind Sie sicher, dass die Ampel für den Lieferwagen rot war? || هل أنت متأكد أن الإشارة كانت حمراء للشاحنة؟
+B: Ja, ganz sicher. | Für die Fußgänger auf meiner Seite war es schon grün. || نعم، متأكد تماماً. | للمشاة على جهتي كانت قد أصبحت خضراء.
+A: Wie schnell war der Lieferwagen ungefähr? || كم كانت سرعة الشاحنة تقريباً؟
+B: Das kann ich nicht genau sagen. | Ich schätze, etwas schneller als die anderen Autos. || لا أستطيع أن أقول بالضبط. | أقدّر أنها كانت أسرع قليلاً من السيارات الأخرى.
+A: Danke, das ist eine ehrliche Aussage. | Wurde jemand verletzt? || شكراً، هذه إفادة صادقة. | هل أُصيب أحد؟
+B: Die Fahrerin des Kleinwagens hat über Schmerzen im Nacken geklagt. | Ich habe ihr Wasser gegeben. || سائقة السيارة الصغيرة اشتكت من ألم في الرقبة. | أعطيتها ماء.
+A: Gut. | Ich brauche noch Ihre Personalien. | Vielleicht müssen Sie später noch eine schriftliche Aussage machen. || جيد. | أحتاج أيضاً بياناتك الشخصية. | ربما يجب عليك لاحقاً أن تقدم إفادة مكتوبة.
+p: Ich stand an der Ampel = كنت واقفاً عند الإشارة
+p: Erzählen Sie genau, was passiert ist = احكِ بالضبط ماذا حدث
+p: links abbiegen = الانعطاف يساراً
+p: bei Rot über die Ampel fahren = تجاوز الإشارة الحمراء
+p: Sind Sie sicher, dass …? = هل أنت متأكد أن …؟
+p: Das kann ich nicht genau sagen = لا أستطيع أن أقول بالضبط
+p: Ich schätze, … = أقدّر أن …
+p: über Schmerzen klagen = يشتكي من ألم
+v: der Zeuge, -n = الشاهد
+v: der Unfall, Unfälle = الحادث
+v: die Ampel, -n = الإشارة الضوئية
+v: der Kleinwagen = السيارة الصغيرة
+v: der Lieferwagen = شاحنة التوصيل
+v: der Fußgänger, - = المشاة
+v: die Aussage, -n = الإفادة
+v: die Personalien (Pl.) = البيانات الشخصية
+tip: كشاهد: قل فقط ما رأيته فعلاً. إذا لم تكن متأكداً قل: «Das kann ich nicht genau sagen» — هذا أفضل من التخمين. «Ich schätze …» = أقدّر …
+q: Wo stand Herr Ziad? || أين كان واقفاً؟ || Im Auto ;; *An der Ampel ;; Im Geschäft || «an der Ampel».
+q: Welches Auto ist bei Rot gefahren? || أي سيارة عبرت الإشارة الحمراء؟ || Der rote Kleinwagen ;; *Der weiße Lieferwagen ;; Ein Bus || هذا ما قاله الشاهد.
+q: Weiß er die Geschwindigkeit genau? || هل يعرف السرعة بالضبط؟ || Ja, 80 km/h ;; *Nein, er schätzt nur ;; Ja, 30 km/h || «Das kann ich nicht genau sagen».
+q: Wo hatte die Fahrerin Schmerzen? || أين كان ألمها؟ || Im Bein ;; *Im Nacken ;; Im Bauch || «Schmerzen im Nacken».
+t: Was braucht der Polizist noch von ihm? (seine …) || ماذا يحتاج الشرطي؟ || personalien ;; seine personalien ;; die personalien || Seine Personalien. || البيانات الشخصية.
+
+=== int29 | 3 | polizei | Geblitzt: Der Anhörungsbogen | تم التصوير بالرادار: استمارة الاستماع
+@ وصلت السيد أنور رسالة «Anhörungsbogen» لأنه صُوّر وهو يتجاوز السرعة. يسأل في مكتب النظام العام ماذا يعني ذلك.
+A = Herr Anwar | سائق | m
+B = Frau Seidel | موظفة في Bußgeldstelle | f
+A: Guten Tag. | Ich habe diesen Brief bekommen, einen Anhörungsbogen. | Ich verstehe nicht genau, was ich machen soll. || نهارك سعيد. | وصلتني هذه الرسالة، استمارة استماع. | لا أفهم بالضبط ماذا يجب أن أفعل.
+B: Ich erkläre es Ihnen. | Ihr Auto wurde in einer 50er-Zone mit 68 Kilometern pro Stunde geblitzt. | Wir wollen wissen, wer gefahren ist. || سأشرح لك. | سيارتك صُوّرت في منطقة سرعتها 50 بسرعة 68 كيلومتراً في الساعة. | نريد أن نعرف من كان يقود.
+A: Ich bin selbst gefahren. | Das Foto zeigt mich. || أنا من كان يقود. | الصورة تظهرني.
+B: Dann füllen Sie bitte die Angaben zur Person aus. | Diese Angaben sind Pflicht. || إذن املأ من فضلك البيانات الشخصية. | هذه البيانات إلزامية.
+A: Und muss ich auch etwas zum Vorwurf schreiben? || وهل يجب أن أكتب شيئاً عن التهمة أيضاً؟
+B: Nein, Angaben zur Sache sind freiwillig. | Sie können etwas erklären, müssen aber nicht. || لا، البيانات عن الواقعة طوعية. | يمكنك أن تشرح شيئاً، لكنك لست مجبراً.
+A: Was passiert danach? || ماذا يحدث بعد ذلك؟
+B: Danach bekommen Sie einen Bußgeldbescheid. | Wie hoch das Bußgeld ist und ob es Punkte gibt, steht im Bußgeldkatalog. || بعدها يصلك قرار الغرامة. | قيمة الغرامة وإن كانت هناك نقاط مكتوبة في كتالوج الغرامات.
+A: Bekomme ich ein Fahrverbot? || هل سأُمنع من القيادة؟
+B: Das kann ich Ihnen jetzt nicht verbindlich sagen. | Sie sind aber noch in der Probezeit, oder? | Dann kann es zusätzlich ein Aufbauseminar geben. || لا أستطيع أن أقول لك ذلك الآن بشكل ملزم. | لكنك ما زلت في فترة التجربة للرخصة، صحيح؟ | عندها قد تكون هناك أيضاً دورة تأهيلية.
+A: Oh je. | Ab jetzt fahre ich vorsichtiger. || يا إلهي. | من الآن سأقود بحذر أكثر.
+B: Das ist die beste Entscheidung. | Schicken Sie den Bogen bitte innerhalb der Frist zurück. || هذا أفضل قرار. | أرسل الاستمارة من فضلك ضمن المهلة.
+p: Ich verstehe nicht genau, was ich machen soll = لا أفهم بالضبط ماذا أفعل
+p: Ich erkläre es Ihnen = سأشرح لك
+p: Wir wollen wissen, wer gefahren ist = نريد أن نعرف من كان يقود
+p: Diese Angaben sind Pflicht = هذه البيانات إلزامية
+p: Angaben zur Sache sind freiwillig = البيانات عن الواقعة طوعية
+p: Das kann ich nicht verbindlich sagen = لا أستطيع أن أقول ذلك بشكل ملزم
+p: Ab jetzt fahre ich vorsichtiger = من الآن أقود بحذر أكثر
+p: innerhalb der Frist = ضمن المهلة
+v: blitzen (geblitzt) = يصوّر بالرادار
+v: der Anhörungsbogen = استمارة الاستماع
+v: der Vorwurf, Vorwürfe = التهمة / المؤاخذة
+v: der Bußgeldbescheid = قرار الغرامة
+v: der Bußgeldkatalog = كتالوج الغرامات
+v: der Punkt, -e (in Flensburg) = النقطة (في سجل المخالفات)
+v: das Fahrverbot = المنع من القيادة
+v: das Aufbauseminar = الدورة التأهيلية (للسائقين الجدد)
+tip: في استمارة الاستماع: البيانات الشخصية إلزامية، أما الكلام عن المخالفة فطوعي. الغرامات والنقاط تتغير — تحقق دائماً من الكتالوج الرسمي الحالي. في فترة التجربة (Probezeit) تكون العواقب أشد.
+q: Wie schnell ist Herr Anwar gefahren? || بأي سرعة قاد؟ || 50 km/h ;; *68 km/h ;; 86 km/h || «mit 68 Kilometern pro Stunde».
+q: Welche Angaben sind Pflicht? || أي بيانات إلزامية؟ || Zur Sache ;; *Zur Person ;; Keine || «Angaben zur Person … Pflicht».
+q: Wo steht die Höhe des Bußgelds? || أين قيمة الغرامة؟ || Im Pass ;; *Im Bußgeldkatalog ;; Im Mietvertrag || «im Bußgeldkatalog».
+q: Was kann es in der Probezeit zusätzlich geben? || ماذا قد يكون إضافياً في فترة التجربة؟ || Einen Preis ;; *Ein Aufbauseminar ;; Ein neues Auto || «ein Aufbauseminar».
+t: Wie heißt der Brief, den er bekommen hat? (der …) || ما اسم الرسالة؟ || anhörungsbogen ;; der anhörungsbogen ;; anhoerungsbogen || Der Anhörungsbogen. || استمارة الاستماع.
+
+=== int30 | 2 | polizei | Ausweiskontrolle am Bahnhof | تفتيش الهويات في المحطة
+@ في محطة دويسبورغ الرئيسية تطلب الشرطة الاتحادية من السيد يحيى إبراز هويته. يبقى هادئاً ويسأل بأدب عن السبب.
+A = Bundespolizist Hahn | شرطي اتحادي | m
+B = Herr Yahya | مسافر | m
+A: Guten Tag, Bundespolizei. | Ausweiskontrolle. | Können Sie sich bitte ausweisen? || نهارك سعيد، الشرطة الاتحادية. | تفتيش هويات. | هل يمكنك أن تبرز هويتك من فضلك؟
+B: Guten Tag. | Ja, einen Moment, ich hole meinen Aufenthaltstitel aus der Tasche. || نهارك سعيد. | نعم، لحظة، سأخرج وثيقة إقامتي من الحقيبة.
+A: Danke. | Wohin sind Sie unterwegs? || شكراً. | إلى أين أنت ذاهب؟
+B: Nach Wesel, nach Hause. | Ich war bei meinem Bruder in Köln. | Darf ich fragen, warum Sie gerade mich kontrollieren? || إلى فيزل، إلى البيت. | كنت عند أخي في كولونيا. | هل يمكنني أن أسأل لماذا تفتشني أنا بالذات؟
+A: Wir kontrollieren heute stichprobenartig hier im Bahnhof. | Das betrifft viele Reisende. || نحن نفتش اليوم بشكل عشوائي هنا في المحطة. | وهذا يشمل مسافرين كثيرين.
+B: Verstehe. | Danke für die Erklärung. || فهمت. | شكراً على التوضيح.
+A: Ihr Dokument ist gültig. | Ich gleiche nur kurz die Daten ab. || وثيقتك سارية. | سأطابق البيانات فقط بسرعة.
+B: Kein Problem. | Mein Zug fährt in zehn Minuten. || لا مشكلة. | قطاري يغادر بعد عشر دقائق.
+A: Das schaffen Sie. | So, alles in Ordnung. | Hier ist Ihr Dokument zurück. | Gute Fahrt! || ستلحق به. | هكذا، كل شيء على ما يرام. | تفضّل وثيقتك. | رحلة موفقة!
+B: Danke, Ihnen auch einen schönen Tag. || شكراً، ولك أيضاً يوماً جميلاً.
+p: Können Sie sich ausweisen? = هل يمكنك إبراز هويتك؟
+p: Wohin sind Sie unterwegs? = إلى أين أنت ذاهب؟
+p: Darf ich fragen, warum …? = هل يمكنني أن أسأل لماذا …؟
+p: Das betrifft viele Reisende = هذا يشمل مسافرين كثيرين
+p: Danke für die Erklärung = شكراً على التوضيح
+p: Ich gleiche die Daten ab = أطابق البيانات
+p: Das schaffen Sie = ستلحق / ستنجح
+p: Ihnen auch einen schönen Tag = ولك أيضاً يوماً جميلاً
+v: die Bundespolizei = الشرطة الاتحادية
+v: die Ausweiskontrolle = تفتيش الهويات
+v: sich ausweisen = يبرز هويته
+v: unterwegs = في الطريق
+v: stichprobenartig = بشكل عشوائي (عينات)
+v: der Reisende, -n = المسافر
+v: gültig = ساري المفعول
+tip: كأجنبي يجب أن تحمل جوازك أو وثيقة إقامتك وأن تبرزها عند الطلب. ابقَ هادئاً، ويمكنك أن تسأل بأدب: «Darf ich fragen, warum?» إذا شعرت بمعاملة غير عادلة، دوّن اسم الشرطي أو رقمه واطلب استشارة لاحقاً.
+q: Wer kontrolliert Herrn Yahya? || من يفتشه؟ || Der Zoll ;; *Die Bundespolizei ;; Das Ordnungsamt || «Bundespolizei».
+q: Woher kommt er? || من أين جاء؟ || Aus Düsseldorf ;; *Aus Köln, von seinem Bruder ;; Aus Essen || «bei meinem Bruder in Köln».
+q: Warum wird er kontrolliert? || لماذا يُفتَّش؟ || Er hat etwas gestohlen ;; *Stichprobenartige Kontrolle ;; Sein Ticket fehlt || «stichprobenartig».
+q: Ist sein Dokument gültig? || هل وثيقته سارية؟ || Nein ;; *Ja ;; Das weiß man nicht || «Ihr Dokument ist gültig».
+t: Wann fährt sein Zug? (in … Minuten) || متى قطاره؟ || zehn ;; 10 ;; in zehn minuten || in zehn Minuten || «in zehn Minuten».

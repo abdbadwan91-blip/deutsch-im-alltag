@@ -1,0 +1,192 @@
+=== int36 | 2 | amt | Es fehlen Unterlagen | أوراق ناقصة
+@ السيد مهند في موعد لتمديد إقامته في مكتب الأجانب. الموظفة تلاحظ أن بعض الأوراق ناقصة.
+A = Frau Brandes | موظفة في مكتب الأجانب | f
+B = Herr Muhannad | مُراجع | m
+A: Guten Tag, Herr Muhannad. | Ich schaue mir Ihre Unterlagen an. || نهارك سعيد يا سيد مهند. | سأنظر في أوراقك.
+B: Gern. | Ich hoffe, alles ist vollständig. || بكل سرور. | أتمنى أن يكون كل شيء كاملاً.
+A: Leider fehlen noch zwei Dinge: | Ihre aktuelle Gehaltsabrechnung und der Nachweis über Ihre Krankenversicherung. || للأسف ما زال ينقص شيئان: | كشف راتبك الحالي وإثبات تأمينك الصحي.
+B: Oh, die Gehaltsabrechnung habe ich auf dem Handy. | Kann ich sie Ihnen zeigen? || أوه، كشف الراتب عندي على الهاتف. | هل يمكنني أن أريك إياه؟
+A: Zeigen reicht leider nicht, wir brauchen eine Kopie für die Akte. | Sie können sie mir aber per E-Mail schicken. || العرض للأسف لا يكفي، نحتاج نسخة للملف. | لكن يمكنك أن ترسلها لي بالبريد الإلكتروني.
+B: Das mache ich sofort. | Und die Bescheinigung von der Krankenkasse? || سأفعل ذلك فوراً. | وشهادة شركة التأمين الصحي؟
+A: Die können Sie bei Ihrer Krankenkasse anfordern, oft geht das online in der App. || يمكنك أن تطلبها من شركة التأمين، وغالباً يمكن ذلك عبر الإنترنت في التطبيق.
+B: Bis wann muss ich sie nachreichen? | Meine Aufenthaltserlaubnis läuft nächste Woche ab. || حتى متى يجب أن أقدمها لاحقاً؟ | إقامتي تنتهي الأسبوع القادم.
+A: Bitte innerhalb von 14 Tagen. | Weil Sie den Antrag rechtzeitig gestellt haben, bekommen Sie heute eine Fiktionsbescheinigung. || من فضلك خلال 14 يوماً. | لأنك قدمت الطلب في الوقت المناسب، ستحصل اليوم على شهادة الاستمرار المؤقت.
+B: Darf ich damit weiter arbeiten? || هل يُسمح لي بها أن أستمر في العمل؟
+A: Ja, die bisherige Erlaubnis gilt weiter, bis wir entschieden haben. | Das steht auch auf der Bescheinigung. || نعم، التصريح السابق يبقى سارياً حتى نقرر. | وهذا مكتوب أيضاً على الشهادة.
+B: Vielen Dank, dann schicke ich alles so schnell wie möglich. || شكراً جزيلاً، إذن سأرسل كل شيء بأسرع ما يمكن.
+p: Ich schaue mir … an = سأنظر في …
+p: Ich hoffe, alles ist vollständig = أتمنى أن يكون كل شيء كاملاً
+p: Leider fehlen noch zwei Dinge = للأسف ينقص شيئان
+p: Zeigen reicht leider nicht = العرض للأسف لا يكفي
+p: Bis wann muss ich sie nachreichen? = حتى متى أقدمها لاحقاً؟
+p: Meine Erlaubnis läuft ab = إقامتي تنتهي
+p: rechtzeitig gestellt = قُدّم في الوقت المناسب
+p: so schnell wie möglich = بأسرع ما يمكن
+v: vollständig = كامل
+v: die Akte, -n = الملف
+v: anfordern = يطلب
+v: nachreichen = يقدّم لاحقاً
+v: ablaufen = ينتهي (صلاحية)
+v: die Fiktionsbescheinigung = شهادة الاستمرار المؤقت
+v: bisherig = السابق / الحالي حتى الآن
+tip: قدّم طلب التمديد دائماً قبل انتهاء الإقامة! إذا قدمته في الوقت المناسب تحصل عادة على «Fiktionsbescheinigung». واسأل دائماً: «Bis wann muss ich das nachreichen?»
+q: Was fehlt? || ماذا ينقص؟ || Pass und Foto ;; *Gehaltsabrechnung und Krankenversicherungsnachweis ;; Mietvertrag || هذا ما قالته الموظفة.
+q: Reicht es, die Abrechnung auf dem Handy zu zeigen? || هل يكفي العرض على الهاتف؟ || Ja ;; *Nein, man braucht eine Kopie ;; Nur mit Stempel || «Zeigen reicht leider nicht».
+q: Bis wann muss er die Papiere nachreichen? || حتى متى؟ || 3 Tage ;; *14 Tage ;; 3 Monate || «innerhalb von 14 Tagen».
+q: Darf er mit der Fiktionsbescheinigung arbeiten? || هل يعمل بها؟ || Nein ;; *Ja, die bisherige Erlaubnis gilt weiter ;; Nur Minijob || هذا ما قالته.
+t: Was bekommt er heute? (eine …) || ماذا يحصل اليوم؟ || fiktionsbescheinigung ;; eine fiktionsbescheinigung || Eine Fiktionsbescheinigung. || شهادة الاستمرار المؤقت.
+
+=== int37 | 2 | amt | Einen Reiseausweis beantragen | طلب وثيقة سفر
+@ السيدة جنى لاجئة معترف بها وتريد زيارة أختها في هولندا. تطلب «وثيقة السفر للاجئين» في مكتب الأجانب.
+A = Frau Jana | مُراجعة | f
+B = Herr Lorenz | موظف في مكتب الأجانب | m
+A: Guten Tag. | Ich möchte einen Reiseausweis beantragen. | Ich möchte meine Schwester in den Niederlanden besuchen. || نهارك سعيد. | أريد أن أطلب وثيقة سفر. | أريد أن أزور أختي في هولندا.
+B: Guten Tag. | Sie sind als Flüchtling anerkannt? || نهارك سعيد. | أنت معترف بك كلاجئة؟
+A: Ja, hier ist mein Aufenthaltstitel. || نعم، هذه وثيقة إقامتي.
+B: Gut. | Dann bekommen Sie den blauen Reiseausweis für Flüchtlinge. | Haben Sie ein biometrisches Passfoto dabei? || جيد. | إذن تحصلين على وثيقة السفر الزرقاء للاجئين. | هل معك صورة شخصية بيومترية؟
+A: Ja, hier. || نعم، تفضّل.
+B: Ich nehme jetzt noch Ihre Fingerabdrücke. | Bitte legen Sie den linken Zeigefinger auf das Gerät. || سآخذ الآن بصمات أصابعك. | ضعي من فضلك سبابتك اليسرى على الجهاز.
+A: So? || هكذا؟
+B: Ja, genau, und jetzt den rechten. | Die Gebühr bezahlen Sie bitte an der Kasse im Erdgeschoss. || نعم، بالضبط، والآن اليمنى. | الرسوم ادفعيها من فضلك عند الصندوق في الطابق الأرضي.
+A: Wie lange dauert es, bis der Ausweis fertig ist? || كم يستغرق حتى تجهز الوثيقة؟
+B: Ungefähr vier bis sechs Wochen. | Sie bekommen eine SMS, wenn Sie ihn abholen können. || تقريباً من أربعة إلى ستة أسابيع. | ستصلك رسالة نصية عندما يمكنك استلامها.
+A: Darf ich damit auch in mein Herkunftsland reisen? || هل يُسمح لي بها أن أسافر إلى بلدي الأصلي؟
+B: Nein, das ist ausdrücklich ausgeschlossen und steht auch im Ausweis. | Eine Reise dorthin kann Ihren Schutzstatus gefährden. | Lassen Sie sich im Zweifel beraten. || لا، هذا مستثنى صراحة ومكتوب في الوثيقة أيضاً. | السفر إلى هناك قد يعرّض وضع الحماية للخطر. | عند الشك اطلبي استشارة.
+p: Ich möchte … besuchen = أريد أن أزور …
+p: Sie sind als Flüchtling anerkannt? = أنت معترف بك كلاجئ؟
+p: Haben Sie … dabei? = هل معك …؟
+p: Bitte legen Sie … auf das Gerät = ضع … على الجهاز
+p: Wie lange dauert es, bis …? = كم يستغرق حتى …؟
+p: wenn Sie ihn abholen können = عندما يمكنك استلامها
+p: Das ist ausdrücklich ausgeschlossen = هذا مستثنى صراحة
+p: Lassen Sie sich im Zweifel beraten = عند الشك اطلب استشارة
+v: der Reiseausweis = وثيقة السفر
+v: die Niederlande = هولندا
+v: biometrisch = بيومتري
+v: der Fingerabdruck, -abdrücke = بصمة الإصبع
+v: der Zeigefinger = السبابة
+v: die Gebühr, -en = الرسوم
+v: das Herkunftsland = البلد الأصلي
+v: der Schutzstatus = وضع الحماية
+tip: معلومة مهمة: وثيقة السفر للاجئين لا تصلح للسفر إلى البلد الأصلي، والسفر إليه قد يعرّض الحماية للخطر. اسأل دائماً استشارة قبل أي سفر غير واضح.
+q: Wen möchte Frau Jana besuchen? || من تريد أن تزور؟ || Ihre Mutter ;; *Ihre Schwester ;; Ihre Freundin || «meine Schwester».
+q: Welche Farbe hat der Reiseausweis für Flüchtlinge? || ما لون الوثيقة؟ || Rot ;; *Blau ;; Grün || «den blauen Reiseausweis».
+q: Wie lange dauert es? || كم يستغرق؟ || Ein Tag ;; *Vier bis sechs Wochen ;; Ein Jahr || هذا ما قاله الموظف.
+q: Darf sie in ihr Herkunftsland reisen? || هل تسافر إلى بلدها؟ || Ja ;; *Nein ;; Nur kurz || «ausdrücklich ausgeschlossen».
+t: Wo bezahlt sie die Gebühr? (an der …) || أين تدفع الرسوم؟ || kasse ;; an der kasse || An der Kasse. || الصندوق.
+
+=== int38 | 2 | familie | Die Geburt beim Standesamt anmelden | تسجيل الولادة في مكتب الأحوال المدنية
+@ وُلدت ابنة السيد محمود قبل أربعة أيام. يذهب إلى مكتب الأحوال المدنية لتسجيل الولادة.
+A = Herr Mahmoud | أب | m
+B = Frau Zimmermann | موظفة في Standesamt | f
+A: Guten Tag. | Meine Tochter ist am Montag geboren. | Ich möchte die Geburt anmelden. || نهارك سعيد. | ابنتي وُلدت يوم الإثنين. | أريد أن أسجل الولادة.
+B: Herzlichen Glückwunsch! | Das Krankenhaus hat uns die Geburt schon gemeldet. | Ich brauche jetzt noch Ihre Unterlagen. || مبروك! | المستشفى أبلغنا بالولادة. | أحتاج الآن أوراقكم.
+A: Ich habe unsere Pässe, die Aufenthaltstitel und unsere Heiratsurkunde dabei. || معي جوازاتنا، ووثائق الإقامة، وعقد زواجنا.
+B: Ist die Heiratsurkunde übersetzt? || هل عقد الزواج مترجم؟
+A: Ja, von einem vereidigten Übersetzer. || نعم، من مترجم محلّف.
+B: Sehr gut. | Welchen Vornamen bekommt Ihre Tochter? || ممتاز. | ما الاسم الأول لابنتك؟
+A: Sie heißt Rima. | R-I-M-A. || اسمها ريما. | R-I-M-A.
+B: Ein schöner Name. | Und welchen Familiennamen soll sie tragen? || اسم جميل. | وأي اسم عائلة ستحمل؟
+A: Meinen Familiennamen, Al-Hassan, mit Bindestrich. || اسم عائلتي، Al-Hassan، مع شرطة.
+B: Gut, ich trage das so ein. | Sie bekommen mehrere Geburtsurkunden, eine davon für das Kindergeld und eine für die Krankenkasse. || جيد، سأسجله هكذا. | ستحصلون على عدة شهادات ميلاد، واحدة لمخصصات الأطفال وواحدة لشركة التأمين الصحي.
+A: Muss ich die Tochter auch beim Bürgerbüro anmelden? || هل يجب أن أسجل ابنتي في مكتب المواطنين أيضاً؟
+B: Nein, das machen wir automatisch. | Aber denken Sie an die Ausländerbehörde, wegen eines Aufenthaltstitels für Ihre Tochter. || لا، نحن نفعل ذلك تلقائياً. | لكن لا تنسَ مكتب الأجانب، من أجل وثيقة إقامة لابنتك.
+p: Meine Tochter ist am Montag geboren = ابنتي وُلدت يوم الإثنين
+p: die Geburt anmelden = تسجيل الولادة
+p: Herzlichen Glückwunsch! = مبروك!
+p: Ist … übersetzt? = هل … مترجم؟
+p: Welchen Vornamen bekommt sie? = ما الاسم الأول لها؟
+p: mit Bindestrich = مع شرطة
+p: Ich trage das so ein = سأسجله هكذا
+p: Denken Sie an … = لا تنسَ …
+v: das Standesamt = مكتب الأحوال المدنية
+v: die Geburt = الولادة
+v: die Heiratsurkunde = عقد الزواج / وثيقة الزواج
+v: der vereidigte Übersetzer = المترجم المحلّف
+v: der Vorname, -n = الاسم الأول
+v: der Familienname = اسم العائلة
+v: die Geburtsurkunde = شهادة الميلاد
+v: eintragen = يسجّل
+tip: الولادة تُسجّل خلال أسبوع في مكتب الأحوال المدنية (غالباً بمساعدة المستشفى). أحضر الأوراق المترجمة. بعدها: مخصصات الأطفال، التأمين الصحي، ومكتب الأجانب.
+q: Wann ist die Tochter geboren? || متى وُلدت؟ || Am Freitag ;; *Am Montag ;; Gestern || «am Montag».
+q: Wer hat die Geburt schon gemeldet? || من أبلغ عن الولادة؟ || Der Vater ;; *Das Krankenhaus ;; Die Hebamme || «Das Krankenhaus hat uns die Geburt schon gemeldet».
+q: Wie heißt die Tochter? || ما اسمها؟ || Rana ;; *Rima ;; Rasha || «Sie heißt Rima».
+q: Wohin muss der Vater noch gehen? || إلى أين يجب أن يذهب أيضاً؟ || Zum Bürgerbüro ;; *Zur Ausländerbehörde ;; Zur Schule || «denken Sie an die Ausländerbehörde».
+t: Buchstabieren Sie den Namen der Tochter. || تهجّى الاسم || rima ;; r-i-m-a || R-I-M-A || Rima.
+
+=== int39 | 3 | amt | Heiraten in Deutschland: die Anmeldung | الزواج في ألمانيا: التسجيل
+@ السيد أيمن وخطيبته الألمانية يريدان الزواج في مكتب الأحوال المدنية. يسألان عن الأوراق المطلوبة.
+A = Herr Ayman | خطيب | m
+B = Frau Hesse | موظفة في Standesamt | f
+A: Guten Tag. | Meine Verlobte und ich möchten heiraten. | Was müssen wir dafür tun? || نهارك سعيد. | خطيبتي وأنا نريد أن نتزوج. | ماذا يجب أن نفعل لذلك؟
+B: Herzlichen Glückwunsch! | Zuerst melden Sie die Eheschließung bei uns an. | Ihre Verlobte ist Deutsche, Sie haben die syrische Staatsangehörigkeit, richtig? || مبروك! | أولاً تسجلان الزواج عندنا. | خطيبتك ألمانية، وأنت تحمل الجنسية السورية، صحيح؟
+A: Ja, genau. || نعم، بالضبط.
+B: Dann ist es etwas aufwendiger. | Sie brauchen in der Regel ein Ehefähigkeitszeugnis oder eine Befreiung davon. | Die Befreiung beantragen wir für Sie beim Oberlandesgericht. || إذن الأمر أكثر تعقيداً قليلاً. | تحتاج عادة شهادة أهلية للزواج أو إعفاء منها. | الإعفاء نطلبه لك من المحكمة الإقليمية العليا.
+A: Was heißt Ehefähigkeitszeugnis? || ماذا تعني «شهادة أهلية الزواج»؟
+B: Ein Dokument aus Ihrem Heimatland, das bestätigt, dass Sie heiraten dürfen, also zum Beispiel nicht schon verheiratet sind. | Wenn Ihr Land so etwas nicht ausstellt, kommt die Befreiung in Frage. || وثيقة من بلدك تؤكد أنه يُسمح لك بالزواج، مثلاً أنك لست متزوجاً بالفعل. | إذا كان بلدك لا يصدر شيئاً كهذا، فالإعفاء هو الحل.
+A: Welche Unterlagen brauche ich noch? || ما الأوراق الأخرى التي أحتاجها؟
+B: Ihren Pass, die Geburtsurkunde mit Übersetzung und eine Meldebescheinigung mit Familienstand. | Ich gebe Ihnen eine Liste mit, weil es je nach Fall Unterschiede gibt. || جوازك، وشهادة الميلاد مع ترجمة، وشهادة السكن مع الحالة الاجتماعية. | سأعطيك قائمة، لأنه توجد فروق حسب الحالة.
+A: Wie lange dauert das alles? || كم يستغرق كل ذلك؟
+B: Mit Befreiung oft einige Monate. | Planen Sie deshalb Ihren Hochzeitstermin nicht zu knapp. || مع الإعفاء غالباً بضعة أشهر. | لذلك لا تحددا موعد الزفاف قريباً جداً.
+A: Danke für den Hinweis. | Dann sammeln wir zuerst alle Dokumente. || شكراً على التنبيه. | إذن نجمع أولاً كل الوثائق.
+p: Was müssen wir dafür tun? = ماذا يجب أن نفعل لذلك؟
+p: die Eheschließung anmelden = تسجيل الزواج
+p: Das ist etwas aufwendiger = هذا أكثر تعقيداً قليلاً
+p: Was heißt …? = ماذا تعني …؟
+p: das bestätigt, dass … = يؤكد أن …
+p: kommt in Frage = هو الحل / ممكن
+p: je nach Fall = حسب الحالة
+p: nicht zu knapp planen = لا تخطط بوقت ضيق
+v: die Verlobte = الخطيبة
+v: die Eheschließung = عقد الزواج
+v: die Staatsangehörigkeit = الجنسية
+v: aufwendig = معقد / يتطلب جهداً
+v: das Ehefähigkeitszeugnis = شهادة أهلية الزواج
+v: das Oberlandesgericht = المحكمة الإقليمية العليا
+v: der Familienstand = الحالة الاجتماعية
+v: knapp = ضيق / قليل
+tip: الزواج مع جنسية أجنبية يحتاج أوراقاً كثيرة ووقتاً. اسأل مكتب الأحوال المدنية عن قائمتك الخاصة («je nach Fall»)، ولا تحدد موعد الحفل قبل أن تكتمل الأوراق.
+q: Welche Staatsangehörigkeit hat Herr Ayman? || ما جنسيته؟ || Deutsch ;; *Syrisch ;; Irakisch || «die syrische Staatsangehörigkeit».
+q: Was bestätigt das Ehefähigkeitszeugnis? || ماذا تؤكد الشهادة؟ || Das Einkommen ;; *Dass man heiraten darf ;; Die Adresse || هذا ما شرحته.
+q: Wer entscheidet über die Befreiung? || من يقرر الإعفاء؟ || Das Jobcenter ;; *Das Oberlandesgericht ;; Die Botschaft || «beim Oberlandesgericht».
+q: Wie lange dauert es mit Befreiung oft? || كم يستغرق؟ || Eine Woche ;; *Einige Monate ;; Zwei Tage || «oft einige Monate».
+t: Wie nennt man die Frau, die man heiraten will? (die …) || ماذا تسمى؟ || verlobte ;; die verlobte || Die Verlobte. || الخطيبة.
+
+=== int40 | 3 | jobcenter | Anhörung wegen eines verpassten Termins | الاستماع بسبب موعد فائت
+@ وصلت السيد رامي رسالة «Anhörung» من الجوب سنتر لأنه لم يحضر موعداً. يذهب إلى الاستشارة ليفهم ويكتب الرد.
+A = Herr Rami | مستفيد | m
+B = Frau Krüger | مستشارة اجتماعية | f
+A: Ich habe diesen Brief vom Jobcenter bekommen: „Anhörung“. | Ich habe Angst, dass sie mir das Geld kürzen. || وصلتني هذه الرسالة من الجوب سنتر: «استماع». | أخاف أن يخفّضوا مالي.
+B: Lassen Sie uns das zusammen anschauen. | Eine Anhörung bedeutet: Sie dürfen erklären, warum Sie nicht gekommen sind, bevor das Jobcenter entscheidet. || دعنا ننظر فيها معاً. | الاستماع يعني: يُسمح لك أن تشرح لماذا لم تأتِ، قبل أن يقرر الجوب سنتر.
+A: Ich war an dem Tag im Krankenhaus mit meinem Sohn. | Er hatte einen Asthmaanfall. || كنت في ذلك اليوم في المستشفى مع ابني. | كانت عنده نوبة ربو.
+B: Das ist ein wichtiger Grund. | Haben Sie einen Nachweis, zum Beispiel eine Bescheinigung vom Krankenhaus? || هذا سبب مهم. | هل عندك إثبات، مثلاً شهادة من المستشفى؟
+A: Ja, ich habe den Entlassungsbrief. || نعم، عندي تقرير الخروج.
+B: Sehr gut. | Wir schreiben jetzt eine kurze Antwort: | Datum, was passiert ist, und den Nachweis als Anlage. || ممتاز. | سنكتب الآن رداً قصيراً: | التاريخ، وما حدث، والإثبات كمرفق.
+A: Muss ich dem Jobcenter auch die Krankheit meines Sohnes genau erklären? || هل يجب أن أشرح للجوب سنتر مرض ابني بالتفصيل؟
+B: Nein, so viel Detail ist nicht nötig. | Es reicht, dass ein medizinischer Notfall Ihres Kindes vorlag und Sie es belegen können. || لا، هذا القدر من التفاصيل ليس ضرورياً. | يكفي أنه كانت هناك حالة طبية طارئة لطفلك وأنك تستطيع إثباتها.
+A: Und warum habe ich nicht angerufen? | Ich habe es ehrlich gesagt vergessen. || ولماذا لم أتصل؟ | بصراحة نسيت.
+B: Schreiben Sie das ehrlich: dass Sie in der Notsituation nicht daran gedacht haben. | Und bitten Sie um einen neuen Termin. || اكتب ذلك بصدق: أنك في الموقف الطارئ لم تفكر في ذلك. | واطلب موعداً جديداً.
+A: Bis wann muss die Antwort dort sein? || حتى متى يجب أن يصل الرد؟
+B: Die Frist steht im Brief: zwei Wochen. | Schicken Sie die Antwort aber am besten heute noch über das Online-Postfach. || المهلة مكتوبة في الرسالة: أسبوعان. | لكن الأفضل أن ترسل الرد اليوم عبر صندوق البريد الإلكتروني.
+p: Ich habe Angst, dass … = أخاف أن …
+p: Lassen Sie uns das zusammen anschauen = دعنا ننظر فيها معاً
+p: bevor das Jobcenter entscheidet = قبل أن يقرر الجوب سنتر
+p: Das ist ein wichtiger Grund = هذا سبب مهم
+p: als Anlage = كمرفق
+p: So viel Detail ist nicht nötig = هذا القدر من التفاصيل ليس ضرورياً
+p: ehrlich gesagt = بصراحة
+p: um einen neuen Termin bitten = طلب موعد جديد
+v: die Anhörung = الاستماع (فرصة للتوضيح)
+v: kürzen = يخفّض
+v: der Asthmaanfall = نوبة الربو
+v: der Nachweis, -e = الإثبات
+v: der Entlassungsbrief = تقرير الخروج من المستشفى
+v: die Anlage, -n = المرفق
+v: die Notsituation = الموقف الطارئ
+v: das Online-Postfach = صندوق البريد الإلكتروني (في البوابة)
+tip: «Anhörung» ليست عقوبة بعد، بل فرصة للتوضيح. أجب دائماً ضمن المهلة، بإيجاز وصدق، وأرفق الإثباتات. واحتفظ بنسخة. القواعد والعواقب الدقيقة تتغير — اطلب استشارة.
+q: Warum hat Herr Rami den Termin verpasst? || لماذا فاته الموعد؟ || Er hat verschlafen ;; *Er war mit seinem Sohn im Krankenhaus ;; Er war im Urlaub || هذا ما قاله.
+q: Was ist eine Anhörung? || ما الاستماع؟ || Eine Strafe ;; *Eine Möglichkeit, sich zu erklären ;; Ein Termin beim Arzt || هذا ما شرحته المستشارة.
+q: Welchen Nachweis hat er? || أي إثبات عنده؟ || Ein Foto ;; *Den Entlassungsbrief ;; Nichts || «den Entlassungsbrief».
+q: Wie lange ist die Frist? || كم المهلة؟ || Drei Tage ;; *Zwei Wochen ;; Ein Monat || «zwei Wochen».
+t: Was soll er am Ende der Antwort erbitten? (einen neuen …) || ماذا يطلب؟ || termin ;; einen neuen termin || Einen neuen Termin. || موعد جديد.

@@ -1,0 +1,183 @@
+=== med16 | 1 | arzt | Versichertenkarte vergessen | نسيت بطاقة التأمين
+@ السيد عثمان وصل إلى موعده، لكنه نسي بطاقة التأمين الصحي في البيت.
+A = Frau Lange | موظفة الاستقبال | f
+B = Herr Osman | مريض | m
+A: Guten Morgen. | Darf ich bitte Ihre Versichertenkarte haben? || صباح الخير. | هل يمكنني أن آخذ بطاقة التأمين من فضلك؟
+B: Oh nein, die liegt noch zu Hause auf dem Tisch. | Das tut mir leid. || أوه لا، ما زالت في البيت على الطاولة. | أنا آسف.
+A: Das ist nicht so schlimm. | Waren Sie dieses Quartal schon bei uns? || هذا ليس سيئاً جداً. | هل كنت عندنا في هذا الربع من السنة؟
+B: Nein, heute ist das erste Mal in diesem Quartal. || لا، اليوم أول مرة في هذا الربع.
+A: Dann brauchen wir die Karte innerhalb von zehn Tagen. | Sonst müssen wir Ihnen die Behandlung privat in Rechnung stellen. || إذن نحتاج البطاقة خلال عشرة أيام. | وإلا سنضطر إلى أن نرسل لك فاتورة العلاج على حسابك الخاص.
+B: Ich kann sie heute Nachmittag vorbeibringen. | Geht das? || أستطيع أن أحضرها اليوم بعد الظهر. | هل هذا ممكن؟
+A: Ja, natürlich. | Bis 18 Uhr sind wir da. || نعم، طبعاً. | نحن هنا حتى الساعة 18.
+B: Kann ich trotzdem heute zum Arzt? || هل أستطيع مع ذلك أن أدخل إلى الطبيب اليوم؟
+A: Ja, nehmen Sie bitte noch kurz im Wartezimmer Platz. | Sie werden aufgerufen. || نعم، تفضّل اجلس قليلاً في غرفة الانتظار. | سيتم مناداتك.
+B: Danke, das ist sehr nett von Ihnen. || شكراً، هذا لطف كبير منكِ.
+p: Darf ich Ihre Versichertenkarte haben? = هل يمكنني أن آخذ بطاقة التأمين؟
+p: Das ist nicht so schlimm = ليس سيئاً جداً
+p: dieses Quartal = هذا الربع من السنة
+p: innerhalb von zehn Tagen = خلال عشرة أيام
+p: privat in Rechnung stellen = إرسال فاتورة على الحساب الخاص
+p: Ich kann sie vorbeibringen = أستطيع أن أحضرها
+p: nehmen Sie Platz = تفضّل اجلس
+p: Sie werden aufgerufen = سيتم مناداتك
+v: die Versichertenkarte, -n = بطاقة التأمين الصحي
+v: das Quartal, -e = ربع السنة (ثلاثة أشهر)
+v: die Behandlung, -en = العلاج
+v: die Rechnung, -en = الفاتورة
+v: vorbeibringen = يحضر (شيئاً إلى مكان ما)
+v: aufrufen = ينادي (باسم)
+tip: في العيادات الألمانية تُقرأ البطاقة مرة كل ربع سنة (Quartal). القاعدة الدقيقة للمهلة قد تختلف من عيادة لأخرى، فاسأل: «Bis wann muss ich die Karte bringen?»
+q: Wo ist die Karte von Herrn Osman? || أين بطاقة السيد عثمان؟ || Im Auto ;; *Zu Hause auf dem Tisch ;; Verloren || «die liegt noch zu Hause auf dem Tisch».
+q: Was passiert, wenn er die Karte nicht bringt? || ماذا يحدث إن لم يحضر البطاقة؟ || Nichts ;; *Er bekommt eine private Rechnung ;; Er muss zur Polizei || «privat in Rechnung stellen».
+q: Darf er heute zum Arzt? || هل يُسمح له بالدخول اليوم؟ || *Ja ;; Nein ;; Nur morgen || «Ja, nehmen Sie bitte noch kurz im Wartezimmer Platz».
+q: Was bedeutet „Quartal“? || ما معنى Quartal؟ || أسبوع ;; *ثلاثة أشهر ;; سنة || das Quartal = ربع سنة.
+t: Bis wie viel Uhr ist die Praxis heute da? || حتى أي ساعة العيادة مفتوحة اليوم؟ || 18 ;; 18 uhr ;; bis 18 uhr ;; achtzehn uhr || Bis 18 Uhr. || «Bis 18 Uhr sind wir da».
+
+=== med17 | 1 | arzt | Zahnschmerzen | ألم الأسنان
+@ السيد جابر عنده ألم شديد في الأسنان ويتصل بعيادة الأسنان صباحاً.
+A = Herr Jaber | مريض | m
+B = Frau Peters | موظفة في عيادة الأسنان | f
+A: Guten Morgen, ich habe seit gestern starke Zahnschmerzen. | Kann ich heute noch kommen? || صباح الخير، عندي منذ أمس ألم شديد في الأسنان. | هل أستطيع المجيء اليوم؟
+B: Ist es ein Notfall? | Ist Ihre Wange geschwollen? || هل هي حالة طارئة؟ | هل خدك منتفخ؟
+A: Ja, ein bisschen, auf der rechten Seite. | Ich konnte die ganze Nacht nicht schlafen. || نعم، قليلاً، في الجهة اليمنى. | لم أستطع النوم طوال الليل.
+B: Dann kommen Sie bitte zur Schmerzsprechstunde um 8:30 Uhr. | Sie müssen eventuell etwas warten. || إذن تعال من فضلك إلى ساعة الألم الطارئ الساعة 8:30. | قد تضطر للانتظار قليلاً.
+A: Kein Problem. | Soll ich vorher eine Tablette nehmen? || لا مشكلة. | هل آخذ حبة قبل ذلك؟
+B: Das dürfen Sie, aber sagen Sie dem Zahnarzt bitte, was Sie genommen haben. || يُسمح لك، لكن أخبر طبيب الأسنان من فضلك بما أخذت.
+A: Mache ich. | Tut es weh, wenn er den Zahn behandelt? || سأفعل. | هل يؤلم عندما يعالج السن؟
+B: Sie bekommen vorher eine Betäubung. | Dann spüren Sie fast nichts. || ستحصل قبلها على تخدير. | عندها لا تشعر بشيء تقريباً.
+A: Gut zu wissen. | Ich bin ein bisschen nervös. || جيد أن أعرف ذلك. | أنا متوتر قليلاً.
+B: Das verstehe ich. | Bringen Sie bitte Ihre Karte mit, bis gleich! || أفهم ذلك. | أحضر بطاقتك من فضلك، أراك بعد قليل!
+p: seit gestern starke Zahnschmerzen = ألم أسنان شديد منذ أمس
+p: Kann ich heute noch kommen? = هل أستطيع المجيء اليوم؟
+p: Ist Ihre Wange geschwollen? = هل خدك منتفخ؟
+p: die ganze Nacht nicht schlafen = عدم النوم طوال الليل
+p: zur Schmerzsprechstunde = إلى ساعة استقبال حالات الألم
+p: Sie bekommen eine Betäubung = ستحصل على تخدير
+p: Gut zu wissen = جيد أن أعرف
+p: bis gleich = أراك بعد قليل
+v: der Zahn, Zähne = السن
+v: der Zahnarzt, -ärzte = طبيب الأسنان
+v: der Notfall, -fälle = الحالة الطارئة
+v: die Wange, -n = الخد
+v: geschwollen = منتفخ / متورم
+v: die Betäubung = التخدير
+v: nervös = متوتر
+tip: كثير من عيادات الأسنان عندها «Schmerzsprechstunde» صباحاً لحالات الألم دون موعد. في عطلة نهاية الأسبوع ابحث عن «zahnärztlicher Notdienst» في منطقتك.
+q: Was ist bei Herrn Jaber geschwollen? || ما المنتفخ عند السيد جابر؟ || Das Auge ;; *Die Wange ;; Der Fuß || «Ist Ihre Wange geschwollen?» – «Ja, ein bisschen».
+q: Wann soll er kommen? || متى يأتي؟ || Morgen ;; *Heute um 8:30 Uhr ;; Nächste Woche || «zur Schmerzsprechstunde um 8:30 Uhr».
+q: Warum spürt er bei der Behandlung fast nichts? || لماذا لا يشعر بشيء تقريباً؟ || Er schläft ;; *Er bekommt eine Betäubung ;; Der Zahn ist tot || «Sie bekommen vorher eine Betäubung».
+q: Was bedeutet „bis gleich“? || ما معنى bis gleich؟ || إلى الغد ;; *أراك بعد قليل ;; إلى الأبد || bis gleich = إلى اللقاء بعد وقت قصير.
+t: Auf welcher Seite ist die Wange geschwollen? || في أي جهة الخد منتفخ؟ || rechts ;; rechte seite ;; auf der rechten seite ;; rechten || Auf der rechten Seite. || rechts = يمين.
+
+=== med18 | 2 | arzt | Zahnreinigung und Kosten | تنظيف الأسنان والتكاليف
+@ بعد الفحص الدوري يقترح طبيب الأسنان تنظيفاً احترافياً، والسيدة كريم تسأل عن التكاليف.
+A = Dr. Lehmann | طبيب الأسنان | m
+B = Frau Karim | مريضة | f
+A: Ihre Zähne sehen insgesamt gut aus, Frau Karim. | Ich sehe aber etwas Zahnstein und Ihr Zahnfleisch blutet leicht. || أسنانك تبدو جيدة عموماً يا سيدة كريم. | لكنني أرى بعض الجير، ولثّتك تنزف قليلاً.
+B: Ja, beim Zähneputzen blutet es manchmal. | Ist das gefährlich? || نعم، أحياناً تنزف عند تنظيف الأسنان. | هل هذا خطير؟
+A: Es ist ein Zeichen für eine leichte Entzündung. | Den Zahnstein entferne ich heute. || هذه علامة على التهاب خفيف. | سأزيل الجير اليوم.
+B: Kostet das etwas? || هل يكلف ذلك شيئاً؟
+A: Die normale Zahnsteinentfernung zahlt die Krankenkasse. | Ich empfehle Ihnen aber zusätzlich eine professionelle Zahnreinigung. || إزالة الجير العادية تدفعها شركة التأمين. | لكنني أنصحك إضافة إلى ذلك بتنظيف احترافي للأسنان.
+B: Und die müsste ich selbst bezahlen? || وهذا يجب أن أدفعه بنفسي؟
+A: Meistens ja, oder teilweise. | Manche Krankenkassen geben einen Zuschuss. | Fragen Sie am besten bei Ihrer Kasse nach. || غالباً نعم، أو جزئياً. | بعض شركات التأمين تعطي دعماً مالياً. | الأفضل أن تسألي شركة التأمين.
+B: Können Sie mir einen Kostenvoranschlag geben? || هل يمكنك أن تعطيني تقديراً مسبقاً للتكاليف؟
+A: Natürlich, den bekommen Sie vorne am Empfang. | Und benutzen Sie bitte jeden Abend Zahnseide. || طبعاً، تحصلين عليه في الأمام عند الاستقبال. | واستعملي من فضلك خيط الأسنان كل مساء.
+B: Ehrlich gesagt mache ich das fast nie. || بصراحة لا أفعل ذلك تقريباً أبداً.
+A: Dann ist jetzt ein guter Zeitpunkt, damit anzufangen. || إذن الآن وقت مناسب للبدء بذلك.
+p: Die Zähne sehen gut aus = الأسنان تبدو جيدة
+p: Das Zahnfleisch blutet = اللثة تنزف
+p: ein Zeichen für eine Entzündung = علامة على التهاب
+p: Kostet das etwas? = هل يكلف ذلك شيئاً؟
+p: Die Krankenkasse zahlt das = شركة التأمين تدفع ذلك
+p: selbst bezahlen = الدفع على الحساب الخاص
+p: einen Zuschuss geben = إعطاء دعم مالي
+p: Fragen Sie bei Ihrer Kasse nach = اسألي شركة التأمين
+p: ein guter Zeitpunkt = وقت مناسب
+v: der Zahnstein = جير الأسنان
+v: das Zahnfleisch = اللثة
+v: die Entzündung, -en = الالتهاب
+v: die Zahnreinigung, -en = تنظيف الأسنان
+v: der Zuschuss, Zuschüsse = الدعم المالي / المساهمة
+v: der Kostenvoranschlag, -schläge = التقدير المسبق للتكاليف
+v: die Zahnseide = خيط الأسنان
+tip: قبل أي علاج قد تدفع جزءاً منه، اسأل: «Was kostet das?» و«Zahlt das die Krankenkasse?» واطلب «Kostenvoranschlag» مكتوباً.
+q: Was blutet bei Frau Karim? || ما الذي ينزف؟ || Die Nase ;; *Das Zahnfleisch ;; Die Lippe || «Ihr Zahnfleisch blutet leicht».
+q: Was zahlt die Krankenkasse? || ماذا تدفع شركة التأمين؟ || *Die normale Zahnsteinentfernung ;; Alles ;; Nichts || «Die normale Zahnsteinentfernung zahlt die Krankenkasse».
+q: Was ist ein „Kostenvoranschlag“? || ما هو Kostenvoranschlag؟ || فاتورة نهائية ;; *تقدير مسبق للتكاليف ;; وصفة دواء || يُعطى قبل العلاج.
+q: Was soll sie jeden Abend benutzen? || ماذا تستعمل كل مساء؟ || Mundwasser ;; *Zahnseide ;; Kaugummi || «benutzen Sie bitte jeden Abend Zahnseide».
+t: Wo bekommt sie den Kostenvoranschlag? (am …) || أين تحصل على التقدير؟ || empfang ;; am empfang ;; vorne am empfang || Am Empfang. || der Empfang = الاستقبال.
+
+=== med19 | 1 | arzt | Beim Kinderarzt: Fieber | عند طبيب الأطفال: حرارة
+@ السيدة رحمن مع ابنها آدم (4 سنوات) عند طبيبة الأطفال لأنه محموم منذ يومين.
+A = Dr. Schmitt | طبيبة الأطفال | f
+B = Frau Rahman | أم آدم | f
+A: Hallo Adam! | Frau Rahman, was ist denn los mit ihm? || أهلاً آدم! | سيدة رحمن، ما به؟
+B: Er hat seit zwei Tagen Fieber, bis 39,5. | Er isst kaum und ist sehr müde. || عنده حرارة منذ يومين، تصل إلى 39.5. | بالكاد يأكل ومتعب جداً.
+A: Trinkt er genug? | Hat er nasse Windeln oder geht er normal auf die Toilette? || هل يشرب بما يكفي؟ | هل حفاضه مبلل أو يذهب إلى الحمام بشكل طبيعي؟
+B: Er trinkt, aber weniger als sonst. | Auf die Toilette geht er noch. || يشرب، لكن أقل من العادة. | ما زال يذهب إلى الحمام.
+A: Hat er über Ohrenschmerzen geklagt? || هل اشتكى من ألم في الأذن؟
+B: Ja, heute Nacht hat er geweint und sich ans rechte Ohr gefasst. || نعم، الليلة بكى ولمس أذنه اليمنى.
+A: Ich schaue mal ins Ohr. | Adam, ganz still halten, das dauert nur eine Sekunde. || سأنظر في الأذن. | آدم، ابقَ ساكناً تماماً، هذا يستغرق ثانية فقط.
+A: Das Trommelfell ist gerötet. | Er hat eine Mittelohrentzündung. || طبلة الأذن محمرّة. | عنده التهاب في الأذن الوسطى.
+B: Braucht er ein Antibiotikum? || هل يحتاج مضاداً حيوياً؟
+A: Zuerst geben wir Fiebersaft und Nasentropfen. | Wenn es in zwei Tagen nicht besser ist, kommen Sie wieder, dann entscheiden wir neu. || في البداية نعطيه شراب خافض للحرارة وقطرات أنف. | إذا لم يتحسن خلال يومين، عودي، وعندها نقرر من جديد.
+B: Und kann er morgen in die Kita? || وهل يستطيع الذهاب غداً إلى الروضة؟
+A: Nein, erst wenn er einen Tag fieberfrei ist. || لا، فقط عندما يبقى يوماً كاملاً بلا حرارة.
+p: Was ist denn los mit ihm? = ما به؟
+p: Er isst kaum = بالكاد يأكل
+p: weniger als sonst = أقل من العادة
+p: über Ohrenschmerzen klagen = يشتكي من ألم الأذن
+p: ganz still halten = البقاء ساكناً تماماً
+p: Das Trommelfell ist gerötet = طبلة الأذن محمرّة
+p: dann entscheiden wir neu = عندها نقرر من جديد
+p: einen Tag fieberfrei = يوماً كاملاً بلا حرارة
+v: der Kinderarzt / die Kinderärztin = طبيب / طبيبة الأطفال
+v: die Windel, -n = الحفاض
+v: klagen über = يشتكي من
+v: das Trommelfell = طبلة الأذن
+v: die Mittelohrentzündung = التهاب الأذن الوسطى
+v: der Fiebersaft = شراب خافض للحرارة
+v: die Kita, -s = الروضة / الحضانة
+tip: عند طبيب الأطفال تتحدث أنت عن الطفل: «Er hat …» / «Sie hat …». جهّز: منذ متى؟ كم الحرارة؟ هل يشرب؟ هل يأكل؟ ماذا أعطيته من دواء؟
+q: Seit wann hat Adam Fieber? || منذ متى عنده حرارة؟ || Seit heute ;; *Seit zwei Tagen ;; Seit einer Woche || «seit zwei Tagen Fieber».
+q: Was hat Adam? || ماذا عند آدم؟ || Eine Erkältung ohne Probleme ;; *Eine Mittelohrentzündung ;; Zahnschmerzen || «Er hat eine Mittelohrentzündung».
+q: Was bekommt Adam zuerst? || ماذا يأخذ في البداية؟ || *Fiebersaft und Nasentropfen ;; Sofort Antibiotikum ;; Nichts || ثم يقرر الطبيب بعد يومين.
+q: Wann darf er wieder in die Kita? || متى يعود إلى الروضة؟ || Morgen ;; *Wenn er einen Tag fieberfrei ist ;; Nach einem Monat || «erst wenn er einen Tag fieberfrei ist».
+t: An welches Ohr hat Adam sich gefasst? || أي أذن لمسها؟ || rechte ;; rechts ;; das rechte ohr ;; rechte ohr || Ans rechte Ohr. || rechts = يمين.
+
+=== med20 | 2 | arzt | Vorsorgeuntersuchung beim Kinderarzt | الفحص الوقائي عند طبيب الأطفال
+@ ليلى (سنتان) في فحص الوقاية الدوري (U-Untersuchung). والدها يحضر معها.
+A = Dr. Schmitt | طبيبة الأطفال | f
+B = Herr Darwish | والد ليلى | m
+A: Guten Tag, Herr Darwish. | Heute ist bei Leila die U7, also die Vorsorge mit zwei Jahren. | Haben Sie das gelbe Heft dabei? || نهارك سعيد يا سيد درويش. | اليوم عند ليلى الفحص U7، أي فحص الوقاية في عمر السنتين. | هل معك الدفتر الأصفر؟
+B: Ja, hier ist es. | Und der Impfpass auch. || نعم، ها هو. | ودفتر التطعيم أيضاً.
+A: Danke. | Wie viele Wörter spricht Leila schon ungefähr? || شكراً. | كم كلمة تتكلم ليلى تقريباً؟
+B: Auf Arabisch ziemlich viele, auf Deutsch ein paar, zum Beispiel „Ball“ und „Hallo“. || بالعربية كثيراً، وبالألمانية بعض الكلمات، مثلاً «Ball» و«Hallo».
+A: Das ist völlig in Ordnung. | Kinder, die zwei Sprachen lernen, mischen am Anfang oft. | Sprechen Sie zu Hause ruhig weiter Arabisch. || هذا طبيعي تماماً. | الأطفال الذين يتعلمون لغتين يخلطون غالباً في البداية. | استمروا في التحدث بالعربية في البيت بلا قلق.
+B: Das beruhigt mich. | Ich hatte Angst, dass sie durcheinanderkommt. || هذا يطمئنني. | كنت أخاف أن تختلط عليها الأمور.
+A: Nein, das ist sogar ein Vorteil. | Kann sie schon Treppen steigen und einen Ball werfen? || لا، بل هذه ميزة. | هل تستطيع صعود الدرج ورمي الكرة؟
+B: Ja, beides. | Nur nachts schläft sie noch schlecht. || نعم، الاثنين. | فقط في الليل ما زالت تنام بشكل سيئ.
+A: Das ist in diesem Alter häufig. | Ein festes Abendritual kann helfen, zum Beispiel immer dieselbe Geschichte vorlesen. || هذا شائع في هذا العمر. | روتين ثابت في المساء قد يساعد، مثلاً قراءة نفس القصة دائماً.
+B: Das probieren wir. | Wann ist die nächste Untersuchung? || سنجرّب ذلك. | متى الفحص القادم؟
+A: Die U7a ist mit etwa drei Jahren. | Am Empfang bekommen Sie eine Erinnerung. || الـU7a في عمر ثلاث سنوات تقريباً. | ستحصل على تذكير من الاستقبال.
+p: die Vorsorge mit zwei Jahren = فحص الوقاية في عمر سنتين
+p: das gelbe Heft = الدفتر الأصفر (دفتر فحوص الطفل)
+p: Das ist völlig in Ordnung = هذا طبيعي تماماً
+p: Sprechen Sie ruhig weiter Arabisch = استمروا بالعربية بلا قلق
+p: Das beruhigt mich = هذا يطمئنني
+p: Das ist sogar ein Vorteil = بل هذه ميزة
+p: in diesem Alter häufig = شائع في هذا العمر
+p: ein festes Abendritual = روتين ثابت في المساء
+v: die Vorsorgeuntersuchung, -en = الفحص الوقائي
+v: das Heft, -e = الدفتر
+v: mischen = يخلط
+v: durcheinanderkommen = يختلط عليه الأمر
+v: der Vorteil, -e = الميزة / الفائدة
+v: Treppen steigen = يصعد الدرج
+v: vorlesen = يقرأ بصوت عالٍ (لشخص)
+tip: الفحوص U1 إلى U9 للأطفال مسجلة في «das gelbe Heft». احمله إلى كل فحص. وطبيب الأطفال غالباً يشجع على التحدث بلغة الأم في البيت.
+q: Was ist das „gelbe Heft“? || ما هو الدفتر الأصفر؟ || Ein Schulbuch ;; *Das Heft für die Vorsorgeuntersuchungen ;; Ein Rezept || فيه نتائج الفحوص U.
+q: Was sagt die Ärztin zu zwei Sprachen? || ماذا تقول الطبيبة عن اللغتين؟ || Nur Deutsch sprechen ;; *Das ist ein Vorteil ;; Das ist gefährlich || «das ist sogar ein Vorteil».
+q: Welches Problem hat Leila? || ما مشكلة ليلى؟ || Sie läuft nicht ;; *Sie schläft nachts schlecht ;; Sie isst nicht || «Nur nachts schläft sie noch schlecht».
+q: Was bedeutet „Das beruhigt mich“? || ما معنى Das beruhigt mich؟ || *هذا يطمئنني ;; هذا يغضبني ;; هذا يتعبني || beruhigen = يهدّئ / يطمئن.
+t: Wie alt ist Leila? (Zahl) || كم عمر ليلى؟ || zwei ;; 2 ;; zwei jahre ;; 2 jahre || Zwei Jahre. || «die Vorsorge mit zwei Jahren».

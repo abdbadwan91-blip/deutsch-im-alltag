@@ -1,0 +1,184 @@
+=== amt36 | 1 | familie | Das Kind in der Schule anmelden | تسجيل الطفل في المدرسة
+@ ابن السيدة منال سيدخل الصف الأول. تذهب إلى المدرسة الابتدائية لتسجيله.
+A = Frau Manal | أم | f
+B = Herr Weiß | مدير المدرسة الابتدائية | m
+A: Guten Tag. | Mein Sohn Yusuf wird im Sommer sechs. | Ich möchte ihn für die erste Klasse anmelden. || نهارك سعيد. | ابني يوسف سيصبح عمره ست سنوات في الصيف. | أريد أن أسجّله في الصف الأول.
+B: Herzlich willkommen. | Haben Sie den Brief von der Stadt mitgebracht? || أهلاً وسهلاً. | هل أحضرتِ الرسالة من البلدية؟
+A: Ja, hier. | Und seine Geburtsurkunde und meinen Ausweis. || نعم، تفضّل. | وشهادة ميلاده وهويتي.
+B: Sehr gut. | War Yusuf in einer Kita? || ممتاز. | هل كان يوسف في روضة؟
+A: Ja, zwei Jahre, in der Kita Sonnenschein. | Er spricht gut Deutsch und Arabisch. || نعم، سنتين، في روضة Sonnenschein. | يتكلم الألمانية والعربية جيداً.
+B: Wunderbar. | Vor dem Schulanfang gibt es noch die Schuleingangsuntersuchung beim Gesundheitsamt. | Sie bekommen dafür eine Einladung. || رائع. | قبل بدء المدرسة يوجد أيضاً فحص دخول المدرسة في مكتب الصحة. | ستحصلين على دعوة لذلك.
+A: Gibt es an der Schule eine Nachmittagsbetreuung? | Ich arbeite bis 15 Uhr. || هل في المدرسة رعاية بعد الظهر؟ | أعمل حتى الساعة 15.
+B: Ja, wir haben den Offenen Ganztag bis 16 Uhr. | Dafür gibt es ein extra Formular und einen Elternbeitrag, der vom Einkommen abhängt. || نعم، عندنا الدوام الكامل المفتوح حتى الساعة 16. | لذلك توجد استمارة إضافية ومساهمة من الأهل تتوقف على الدخل.
+A: Gibt es auch islamischen Religionsunterricht? || هل يوجد أيضاً درس دين إسلامي؟
+B: An unserer Schule leider noch nicht. | Die Kinder können dann am Fach „Praktische Philosophie“ oder einer anderen Betreuung teilnehmen. || في مدرستنا للأسف ليس بعد. | يمكن للأطفال عندها المشاركة في مادة «الفلسفة العملية» أو رعاية أخرى.
+A: Gut, danke für die Informationen. || جيد، شكراً على المعلومات.
+p: Er wird im Sommer sechs = سيصبح عمره ست سنوات في الصيف
+p: für die erste Klasse anmelden = التسجيل في الصف الأول
+p: Herzlich willkommen = أهلاً وسهلاً
+p: vor dem Schulanfang = قبل بدء المدرسة
+p: Sie bekommen dafür eine Einladung = ستحصلين على دعوة لذلك
+p: eine Nachmittagsbetreuung = رعاية بعد الظهر
+p: Das hängt vom Einkommen ab = يتوقف على الدخل
+p: danke für die Informationen = شكراً على المعلومات
+v: die Grundschule, -n = المدرسة الابتدائية
+v: der Schulanfang = بداية المدرسة
+v: die Schuleingangsuntersuchung = فحص دخول المدرسة
+v: das Gesundheitsamt = مكتب الصحة
+v: der Offene Ganztag (OGS) = الدوام الكامل المفتوح (رعاية بعد الظهر)
+v: der Elternbeitrag = مساهمة الأهل
+v: der Religionsunterricht = درس الدين
+tip: في NRW تصل رسالة من البلدية قبل التسجيل في المدرسة. «OGS» = رعاية بعد الظهر في المدرسة الابتدائية. سجّل فيها مبكراً لأن الأماكن محدودة.
+q: Wie alt wird Yusuf im Sommer? || كم سيصبح عمر يوسف؟ || Fünf ;; *Sechs ;; Sieben || «wird im Sommer sechs».
+q: Wo ist die Schuleingangsuntersuchung? || أين فحص دخول المدرسة؟ || In der Schule ;; *Beim Gesundheitsamt ;; Beim Kinderarzt || «beim Gesundheitsamt».
+q: Bis wann ist der Offene Ganztag? || حتى متى الدوام الكامل المفتوح؟ || 13 Uhr ;; *16 Uhr ;; 18 Uhr || «bis 16 Uhr».
+q: Welche Sprachen spricht Yusuf? || أي لغات يتكلم؟ || Nur Arabisch ;; *Deutsch und Arabisch ;; Englisch || «Er spricht gut Deutsch und Arabisch».
+t: Wie heißt seine Kita? || ما اسم روضته؟ || sonnenschein ;; kita sonnenschein || Kita Sonnenschein. || الاسم يعني «ضوء الشمس».
+
+=== amt37 | 2 | amt | Befreiung vom Rundfunkbeitrag | الإعفاء من رسوم البث الإذاعي
+@ وصلت السيد هادي رسالة يطالب فيها «Beitragsservice» بالدفع. هو يحصل على Grundsicherungsgeld. يسأل في استشارة المهاجرين.
+A = Herr Hadi | مُراجع | m
+B = Frau Okafor | مستشارة | f
+A: Ich habe einen Brief vom Beitragsservice bekommen. | Ich soll Rundfunkbeitrag bezahlen, aber ich habe nicht mal einen Fernseher! || وصلتني رسالة من Beitragsservice. | يطلبون أن أدفع رسوم البث، لكن ليس عندي حتى تلفاز!
+B: Das verstehen viele nicht. | Der Rundfunkbeitrag wird pro Wohnung bezahlt, egal ob man einen Fernseher hat oder nicht. || كثيرون لا يفهمون ذلك. | رسوم البث تُدفع عن كل شقة، سواء كان عند المرء تلفاز أم لا.
+A: Aber ich bekomme Grundsicherungsgeld. | Muss ich trotzdem zahlen? || لكنني أحصل على Grundsicherungsgeld. | هل يجب أن أدفع مع ذلك؟
+B: Nein, mit dieser Leistung können Sie sich befreien lassen. | Dafür müssen Sie aber einen Antrag stellen, das passiert nicht automatisch. || لا، مع هذه المساعدة يمكنك أن تُعفى. | لكن يجب أن تقدّم طلباً لذلك، فهذا لا يحدث تلقائياً.
+A: Was brauche ich für den Antrag? || ماذا أحتاج للطلب؟
+B: Den Antrag auf Befreiung und eine Kopie von Ihrem aktuellen Bescheid vom Jobcenter. | Das geht auch online. || طلب الإعفاء ونسخة من قرار الجوب سنتر الحالي. | ويمكن ذلك أيضاً عبر الإنترنت.
+A: Und die Rechnung, die schon gekommen ist? || والفاتورة التي وصلت؟
+B: Die Befreiung gilt in der Regel ab dem Beginn des Bescheids, wenn Sie den Antrag schnell stellen. | Stellen Sie ihn deshalb sofort. || الإعفاء يسري عادة من بداية القرار، إذا قدّمت الطلب بسرعة. | لذلك قدّمه فوراً.
+A: Und mein Mitbewohner? | Wir wohnen zu zweit. || وشريكي في السكن؟ | نحن نسكن اثنين.
+B: Pro Wohnung zahlt nur eine Person. | Wenn Sie befreit sind, gilt das unter Umständen auch für Ihre Mitbewohner, das steht auf dem Formular. || عن كل شقة يدفع شخص واحد فقط. | إذا أُعفيت، قد يسري ذلك أيضاً على شريكك في السكن حسب الظروف، وهذا مكتوب على الاستمارة.
+A: Gut, dann füllen wir das gleich zusammen aus. || جيد، إذن نملؤها الآن معاً.
+p: Ich habe nicht mal einen Fernseher = ليس عندي حتى تلفاز
+p: pro Wohnung bezahlt = يُدفع عن كل شقة
+p: egal ob … oder nicht = سواء … أم لا
+p: Muss ich trotzdem zahlen? = هل أدفع مع ذلك؟
+p: sich befreien lassen = الحصول على إعفاء
+p: Das passiert nicht automatisch = هذا لا يحدث تلقائياً
+p: Wir wohnen zu zweit = نسكن اثنين
+p: unter Umständen = حسب الظروف / ربما
+v: der Rundfunkbeitrag = رسوم البث الإذاعي والتلفزيوني
+v: der Beitragsservice = جهة تحصيل رسوم البث
+v: der Fernseher, - = التلفاز
+v: die Befreiung = الإعفاء
+v: der Mitbewohner, - = شريك السكن
+v: befreit = معفى
+tip: رسوم البث تُدفع عن كل شقة، لا عن كل جهاز. من يحصل على Grundsicherungsgeld أو بعض المساعدات الأخرى يمكنه طلب الإعفاء — لكن عليه أن يقدّم الطلب بنفسه.
+q: Wofür wird der Rundfunkbeitrag bezahlt? || عن ماذا تُدفع الرسوم؟ || Pro Fernseher ;; *Pro Wohnung ;; Pro Person || «pro Wohnung».
+q: Kann Herr Hadi befreit werden? || هل يمكن إعفاؤه؟ || Nein ;; *Ja, mit Antrag ;; Ja, automatisch || «Dafür müssen Sie aber einen Antrag stellen».
+q: Was braucht er für den Antrag? || ماذا يحتاج؟ || Seinen Führerschein ;; *Den Bescheid vom Jobcenter ;; Eine Rechnung vom Fernseher || «eine Kopie von Ihrem aktuellen Bescheid».
+q: Was bedeutet „egal ob“? || ما معنى egal ob؟ || *سواء ;; لأن ;; إذا فقط || egal ob … oder nicht = سواء … أم لا.
+t: Mit wie vielen Personen wohnt er? (zu …) || كم شخصاً يسكنون؟ || zweit ;; zu zweit ;; zwei ;; 2 || Zu zweit. || zu zweit = اثنان معاً.
+
+=== amt38 | 1 | sozial | Bei der Tafel | في «Tafel» (بنك الطعام)
+@ السيدة رنا تذهب لأول مرة إلى «Tafel» حيث يُوزَّع الطعام بسعر رمزي للناس ذوي الدخل المحدود.
+A = Frau Rana | زائرة جديدة | f
+B = Herr Ludwig | متطوع | m
+A: Hallo, ich bin zum ersten Mal hier. | Wie funktioniert das? || مرحباً، أنا هنا لأول مرة. | كيف يعمل هذا؟
+B: Herzlich willkommen! | Zuerst brauchen Sie einen Kundenausweis. | Haben Sie einen Nachweis über Ihr Einkommen dabei? || أهلاً وسهلاً! | أولاً تحتاجين بطاقة زبون. | هل معك إثبات لدخلك؟
+A: Ja, meinen Bescheid vom Jobcenter. || نعم، قرار الجوب سنتر.
+B: Perfekt. | Wie viele Personen leben in Ihrem Haushalt? || ممتاز. | كم شخصاً يعيشون في بيتك؟
+A: Vier: mein Mann, zwei Kinder und ich. || أربعة: زوجي، وطفلان، وأنا.
+B: Gut. | Die Ausgabe ist jeden Dienstag und Freitag ab 14 Uhr. | Sie bekommen eine Nummer und warten, bis Sie dran sind. || جيد. | التوزيع كل ثلاثاء وجمعة ابتداءً من الساعة 14. | تحصلين على رقم وتنتظرين حتى يأتي دورك.
+A: Kostet das etwas? || هل يكلف شيئاً؟
+B: Nur einen kleinen Beitrag, ein bis zwei Euro pro Einkauf. | Bringen Sie bitte eigene Taschen mit. || فقط مساهمة صغيرة، يورو أو يوروان عن كل مرة. | أحضري من فضلك أكياساً خاصة بك.
+A: Kann ich mir aussuchen, was ich nehme? || هل أستطيع أن أختار ما آخذه؟
+B: Teilweise. | Es gibt das, was die Supermärkte gespendet haben. | Wenn Sie kein Schweinefleisch essen, sagen Sie es einfach bei der Ausgabe. || جزئياً. | يوجد ما تبرعت به المتاجر. | إذا كنتِ لا تأكلين لحم الخنزير، قولي ذلك ببساطة عند التوزيع.
+A: Danke, das ist sehr nett. || شكراً، هذا لطيف جداً.
+p: Wie funktioniert das? = كيف يعمل هذا؟
+p: einen Nachweis über Ihr Einkommen = إثبات للدخل
+p: Wie viele Personen leben in Ihrem Haushalt? = كم شخصاً في بيتك؟
+p: bis Sie dran sind = حتى يأتي دورك
+p: ein bis zwei Euro pro Einkauf = يورو أو يوروان كل مرة
+p: eigene Taschen mitbringen = إحضار أكياس خاصة
+p: Kann ich mir aussuchen …? = هل أستطيع أن أختار …؟
+p: was die Supermärkte gespendet haben = ما تبرعت به المتاجر
+v: die Tafel = بنك الطعام (Tafel)
+v: der Kundenausweis = بطاقة الزبون
+v: die Ausgabe = التوزيع
+v: der Beitrag, Beiträge = المساهمة / الرسم
+v: die Tasche, -n = الكيس / الحقيبة
+v: spenden = يتبرع
+v: das Schweinefleisch = لحم الخنزير
+v: der Ehrenamtliche / der Freiwillige = المتطوع
+tip: «Ich bin dran» = جاء دوري. «Wer ist dran?» = دور من؟ عبارة تسمعها في كل طابور. الـTafel يعمل بها متطوعون، والقواعد تختلف من مدينة لأخرى.
+q: Was braucht Frau Rana zuerst? || ماذا تحتاج أولاً؟ || Einen Termin ;; *Einen Kundenausweis ;; Ein Rezept || «Zuerst brauchen Sie einen Kundenausweis».
+q: Wann ist die Ausgabe? || متى التوزيع؟ || Jeden Tag ;; *Dienstag und Freitag ab 14 Uhr ;; Nur samstags || هذا ما قاله المتطوع.
+q: Was soll sie mitbringen? || ماذا تحضر؟ || *Eigene Taschen ;; Einen Stuhl ;; Essen || «Bringen Sie bitte eigene Taschen mit».
+q: Was bedeutet „bis Sie dran sind“? || ما معنى الجملة؟ || *حتى يأتي دورك ;; حتى تصلي ;; حتى تنتهي || dran sein = يأتي الدور.
+t: Wie viele Personen leben in ihrem Haushalt? || كم شخصاً في بيتها؟ || vier ;; 4 || Vier. || «Vier: mein Mann, zwei Kinder und ich».
+
+=== amt39 | 3 | sozial | Grundsicherung im Alter für die Mutter | الإعانة الأساسية في الشيخوخة للأم
+@ والدة السيد أحمد (70 سنة) جاءت إلى ألمانيا وليس لها دخل. يسأل في مكتب الشؤون الاجتماعية (Sozialamt).
+A = Herr Ahmad | ابن | m
+B = Frau Kraft | موظفة في Sozialamt | f
+A: Guten Tag. | Meine Mutter ist 70 und lebt seit einem Jahr bei uns. | Sie hat keine Rente. | Gibt es Hilfe für sie? || نهارك سعيد. | أمي عمرها 70 سنة وتعيش عندنا منذ سنة. | ليس لها معاش تقاعدي. | هل توجد مساعدة لها؟
+B: Dafür gibt es die Grundsicherung im Alter, das ist hier beim Sozialamt. | Welchen Aufenthaltstitel hat Ihre Mutter? || لذلك توجد «الإعانة الأساسية في الشيخوخة»، وهي هنا في Sozialamt. | ما نوع إقامة والدتك؟
+A: Sie hat eine Aufenthaltserlaubnis als Flüchtling. || عندها إقامة كلاجئة.
+B: Gut, dann kann sie grundsätzlich einen Antrag stellen. | Wir müssen aber auch prüfen, ob Sie als Sohn unterhaltspflichtig sind. || جيد، إذن يمكنها من حيث المبدأ تقديم طلب. | لكن يجب أن نتحقق أيضاً إن كنت كابن ملزماً بالنفقة عليها.
+A: Muss ich dann für sie zahlen? | Ich verdiene nicht viel. || هل يجب أن أدفع لها عندها؟ | أنا لا أكسب كثيراً.
+B: Kinder müssen in der Regel erst ab einem sehr hohen Einkommen zahlen. | Bei einem normalen Einkommen ist das meistens kein Thema. || الأبناء ملزمون عادة فقط ابتداءً من دخل مرتفع جداً. | مع دخل عادي لا يُطرح هذا الموضوع غالباً.
+A: Das beruhigt mich. | Welche Unterlagen brauchen Sie? || هذا يطمئنني. | ما الأوراق التي تحتاجونها؟
+B: Den Pass und Aufenthaltstitel Ihrer Mutter, Kontoauszüge und Angaben zur Wohnsituation, also ob sie Miete an Sie zahlt. || جواز ووثيقة إقامة والدتك، وكشوف الحساب، ومعلومات عن وضع السكن، أي إن كانت تدفع لك إيجاراً.
+A: Sie wohnt in unserem Gästezimmer. | Ist das ein Problem? || هي تسكن في غرفة الضيوف عندنا. | هل هذه مشكلة؟
+B: Nein. | Wir können eventuell einen Anteil der Miete berücksichtigen. | Können Sie mit Ihrer Mutter zusammen zum Termin kommen? | Sie muss selbst unterschreiben. || لا. | قد نأخذ جزءاً من الإيجار بالاعتبار. | هل يمكنك المجيء مع والدتك إلى الموعد؟ | يجب أن توقّع هي بنفسها.
+A: Ja, natürlich, ich übersetze für sie. || نعم، طبعاً، سأترجم لها.
+p: Sie hat keine Rente = ليس لها معاش تقاعدي
+p: Gibt es Hilfe für sie? = هل توجد مساعدة لها؟
+p: grundsätzlich einen Antrag stellen = تقديم طلب من حيث المبدأ
+p: ob Sie unterhaltspflichtig sind = إن كنت ملزماً بالنفقة
+p: Ich verdiene nicht viel = لا أكسب كثيراً
+p: Das ist kein Thema = هذا لا يُطرح / ليس مشكلة
+p: Angaben zur Wohnsituation = معلومات عن وضع السكن
+p: einen Anteil der Miete berücksichtigen = أخذ جزء من الإيجار بالاعتبار
+v: die Grundsicherung im Alter = الإعانة الأساسية في الشيخوخة
+v: das Sozialamt = مكتب الشؤون الاجتماعية
+v: die Rente, -n = المعاش التقاعدي
+v: unterhaltspflichtig = ملزم بالنفقة
+v: verdienen = يكسب
+v: die Angabe, -n = المعلومة / البيان
+v: der Anteil, -e = الحصة / الجزء
+tip: الإعانة للمسنين وذوي العجز الدائم تُطلب من «Sozialamt» لا من الجوب سنتر. الأبناء لا يدفعون عادة إلا إذا كان دخلهم مرتفعاً جداً، لكن اسأل عن وضعك.
+q: Wie alt ist die Mutter? || كم عمر الأم؟ || 60 ;; *70 ;; 80 || «Meine Mutter ist 70».
+q: Wo beantragt man Grundsicherung im Alter? || أين تُطلب؟ || Beim Jobcenter ;; *Beim Sozialamt ;; Bei der Bank || «beim Sozialamt».
+q: Muss Herr Ahmad wahrscheinlich zahlen? || هل سيدفع على الأرجح؟ || Ja, viel ;; *Wahrscheinlich nicht, bei normalem Einkommen ;; Ja, die Hälfte || «meistens kein Thema».
+q: Wer muss den Antrag unterschreiben? || من يوقّع الطلب؟ || Der Sohn ;; *Die Mutter selbst ;; Die Beraterin || «Sie muss selbst unterschreiben».
+t: Wo wohnt die Mutter? (im …) || أين تسكن الأم؟ || gästezimmer ;; im gästezimmer || Im Gästezimmer. || das Gästezimmer = غرفة الضيوف.
+
+=== amt40 | 1 | sozial | In der Kleiderkammer | في مخزن الملابس الخيري
+@ الشتاء قادم، وأطفال السيد مازن يحتاجون معاطف. يذهب إلى مخزن الملابس الخيري التابع للصليب الأحمر.
+A = Herr Mazen | أب | m
+B = Frau Berg | متطوعة | f
+A: Guten Tag. | Meine Kinder brauchen Winterjacken und Schuhe. | Kann man hier etwas bekommen? || نهارك سعيد. | أطفالي يحتاجون معاطف شتوية وأحذية. | هل يمكن الحصول على شيء هنا؟
+B: Ja, gern. | Wie alt sind die Kinder und welche Größen brauchen sie ungefähr? || نعم، بكل سرور. | كم أعمار الأطفال وما المقاسات التي يحتاجونها تقريباً؟
+A: Meine Tochter ist acht, Größe 128. | Mein Sohn ist fünf, Größe 110, und Schuhgröße 29. || ابنتي عمرها ثماني سنوات، مقاس 128. | وابني خمس سنوات، مقاس 110، ومقاس حذائه 29.
+B: Schauen Sie mal hier im Regal für Kinder. | Die Jacken sind nach Größe sortiert. || انظر هنا في رف الأطفال. | المعاطف مرتبة حسب المقاس.
+A: Die blaue hier ist schön. | Darf meine Tochter sie anprobieren? || هذا الأزرق جميل. | هل يمكن لابنتي أن تجربه؟
+B: Natürlich, da hinten ist ein Spiegel. || طبعاً، هناك في الخلف مرآة.
+A: Sie passt perfekt! | Was kostet das? || إنه مناسب تماماً! | كم يكلف؟
+B: Bei uns ist alles gespendet. | Wir nehmen nur einen kleinen symbolischen Betrag, zum Beispiel 50 Cent pro Teil. || عندنا كل شيء متبرَّع به. | نأخذ فقط مبلغاً رمزياً صغيراً، مثلاً 50 سنتاً لكل قطعة.
+A: Das ist sehr fair. | Kann ich auch etwas spenden? | Wir haben Babykleidung, die wir nicht mehr brauchen. || هذا عادل جداً. | هل أستطيع أن أتبرع بشيء؟ | عندنا ملابس رضّع لم نعد نحتاجها.
+B: Sehr gern! | Bitte sauber und in einer Tüte, Annahme ist montags und mittwochs. || بكل سرور! | من فضلك نظيفة وفي كيس، والاستلام يومي الإثنين والأربعاء.
+A: Super, dann bringe ich sie nächste Woche. || ممتاز، إذن أحضرها الأسبوع القادم.
+p: Kann man hier etwas bekommen? = هل يمكن الحصول على شيء هنا؟
+p: welche Größen sie brauchen = ما المقاسات التي يحتاجونها
+p: nach Größe sortiert = مرتبة حسب المقاس
+p: Darf sie sie anprobieren? = هل يمكنها أن تجربه؟
+p: Sie passt perfekt = مناسب تماماً
+p: ein symbolischer Betrag = مبلغ رمزي
+p: Kann ich auch etwas spenden? = هل أستطيع أن أتبرع بشيء؟
+p: die wir nicht mehr brauchen = لم نعد نحتاجها
+v: die Kleiderkammer = مخزن الملابس الخيري
+v: die Winterjacke, -n = المعطف الشتوي
+v: die Größe, -n = المقاس
+v: die Schuhgröße = مقاس الحذاء
+v: anprobieren = يجرّب (ملابس)
+v: der Spiegel, - = المرآة
+v: die Annahme = الاستلام (للتبرعات)
+tip: «Welche Größe?» = أي مقاس؟ مقاسات ملابس الأطفال في ألمانيا تُقاس بالطول بالسنتيمتر (110، 128…). الكلمة الأساسية للتجربة: «anprobieren».
+q: Was brauchen die Kinder? || ماذا يحتاج الأطفال؟ || Spielzeug ;; *Winterjacken und Schuhe ;; Schulbücher || «Winterjacken und Schuhe».
+q: Welche Größe hat die Tochter? || ما مقاس الابنة؟ || 110 ;; *128 ;; 29 || «Größe 128».
+q: Was kostet ein Teil ungefähr? || كم تكلف القطعة تقريباً؟ || 10 Euro ;; *50 Cent ;; Nichts, nie || «50 Cent pro Teil».
+q: Was möchte Herr Mazen spenden? || بماذا يريد أن يتبرع؟ || Möbel ;; *Babykleidung ;; Geld || «Wir haben Babykleidung».
+t: Welche Schuhgröße hat der Sohn? || ما مقاس حذاء الابن؟ || 29 ;; neunundzwanzig || 29 || «Schuhgröße 29».

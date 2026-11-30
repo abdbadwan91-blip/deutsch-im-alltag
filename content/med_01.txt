@@ -1,0 +1,194 @@
+=== med01 | 2 | arzt | Schmerzen im unteren Rücken | ألم أسفل الظهر عند طبيب العائلة
+@ عيادة طبيب العائلة في فيزل. السيد حداد يعاني منذ أيام من ألم في أسفل ظهره، والطبيبة تسأله الأسئلة المعتادة.
+A = Dr. Schulz | طبيبة العائلة | f
+B = Herr Haddad | مريض | m
+A: Guten Morgen, Herr Haddad. | Was führt Sie zu mir? || صباح الخير يا سيد حداد. | ما الذي أتى بك إليّ؟
+B: Ich habe seit fünf Tagen starke Schmerzen im unteren Rücken. | Es wird einfach nicht besser. || عندي منذ خمسة أيام ألم شديد في أسفل الظهر. | الأمر لا يتحسّن أبداً.
+A: Wie hat das angefangen? | Haben Sie etwas Schweres gehoben? || كيف بدأ ذلك؟ | هل رفعت شيئاً ثقيلاً؟
+B: Ja, ich habe beim Umzug einem Freund geholfen. | Beim Tragen einer Waschmaschine hat es plötzlich gestochen. || نعم، ساعدت صديقاً في نقل أغراضه. | أثناء حمل غسالة شعرت فجأة بوخزة.
+A: Können Sie mir zeigen, wo es genau wehtut? | Strahlt der Schmerz ins Bein aus? || هل يمكنك أن تريني أين يؤلمك بالضبط؟ | هل يمتد الألم إلى الساق؟
+B: Hier, ungefähr in der Mitte, etwas mehr links. | Manchmal zieht es bis ins linke Bein, aber nur bis zum Knie. || هنا، تقريباً في الوسط، أكثر قليلاً إلى اليسار. | أحياناً يشدّ حتى الساق اليسرى، لكن فقط حتى الركبة.
+A: Haben Sie Taubheitsgefühle oder Kribbeln im Fuß? | Gibt es Probleme beim Wasserlassen? || هل تشعر بتنميل أو وخز في القدم؟ | هل توجد مشاكل عند التبوّل؟
+B: Nein, das nicht. | Aber morgens komme ich kaum aus dem Bett, und Sitzen ist sehr unangenehm. || لا، ليس ذلك. | لكنني في الصباح بالكاد أستطيع النهوض من السرير، والجلوس مزعج جداً.
+A: Wie stark sind die Schmerzen auf einer Skala von null bis zehn? || ما شدة الألم على مقياس من صفر إلى عشرة؟
+B: Im Moment ungefähr sechs. | Wenn ich mich bücke, eher acht. || حالياً حوالي ستة. | عندما أنحني، أقرب إلى ثمانية.
+A: Gut, dann untersuche ich Sie jetzt. | Bitte machen Sie den Oberkörper frei und legen Sie sich auf die Liege. || حسناً، سأفحصك الآن. | من فضلك اخلع ملابس الجزء العلوي واستلقِ على السرير.
+p: Was führt Sie zu mir? = ما الذي أتى بك إليّ؟ (سؤال الطبيب الأول)
+p: Schmerzen im unteren Rücken = ألم في أسفل الظهر
+p: Es wird einfach nicht besser = الأمر لا يتحسّن أبداً
+p: etwas Schweres gehoben = رفع شيئاً ثقيلاً
+p: wo es genau wehtut = أين يؤلم بالضبط
+p: Strahlt der Schmerz ins Bein aus? = هل يمتد الألم إلى الساق؟
+p: es zieht bis ins Bein = الألم يشدّ حتى الساق
+p: Taubheitsgefühle oder Kribbeln = تنميل أو وخز
+p: auf einer Skala von null bis zehn = على مقياس من صفر إلى عشرة
+p: Machen Sie den Oberkörper frei = اخلع ملابس الجزء العلوي
+p: legen Sie sich auf die Liege = استلقِ على سرير الفحص
+v: der Rücken, - = الظهر
+v: der Schmerz, -en = الألم
+v: heben (hat gehoben) = يرفع
+v: ausstrahlen = يمتد / ينتشر (الألم)
+v: das Taubheitsgefühl, -e = الخدر / التنميل
+v: sich bücken = ينحني
+v: die Liege, -n = سرير الفحص
+v: der Oberkörper, - = الجزء العلوي من الجسم
+tip: الطبيب يسأل عادة: منذ متى؟ كيف بدأ؟ أين بالضبط؟ هل يمتد؟ ما شدته من 0 إلى 10؟ جهّز هذه الإجابات قبل الموعد. عبارات مفيدة: «Es sticht» (يخز)، «Es zieht» (يشدّ)، «Es brennt» (يحرق)، «Es drückt» (يضغط).
+q: Seit wann hat Herr Haddad Schmerzen? || منذ متى يعاني السيد حداد من الألم؟ || Seit zwei Tagen ;; *Seit fünf Tagen ;; Seit fünf Wochen || قال: «seit fünf Tagen».
+q: Wie ist der Schmerz entstanden? || كيف بدأ الألم؟ || Beim Fußballspielen ;; *Beim Tragen einer Waschmaschine ;; Im Schlaf || ساعد صديقه في الانتقال وحمل غسالة.
+q: Was bedeutet „Der Schmerz strahlt ins Bein aus“? || ما معنى هذه الجملة؟ || *الألم يمتد إلى الساق ;; الساق مكسورة ;; الألم توقف || ausstrahlen = يمتد / ينتشر.
+q: Wann sind die Schmerzen am stärksten? || متى يكون الألم أشد؟ || Beim Liegen ;; *Wenn er sich bückt ;; Beim Gehen || «Wenn ich mich bücke, eher acht.»
+t: Wie fragt die Ärztin nach der Stärke? Ergänze: „Wie stark sind die Schmerzen auf einer … von null bis zehn?“ || أكمل الكلمة الناقصة || skala ;; einer skala || Skala || die Skala = المقياس. سؤال يتكرر كثيراً عند الطبيب.
+
+=== med02 | 2 | arzt | Die Ärztin erklärt die Rückenschmerzen | الطبيبة تشرح سبب ألم الظهر
+@ بعد الفحص تشرح الطبيبة للسيد حداد ما عنده وماذا عليه أن يفعل.
+A = Dr. Schulz | طبيبة العائلة | f
+B = Herr Haddad | مريض | m
+A: Sie können sich wieder anziehen. | Die gute Nachricht ist: Ich sehe keine Hinweise auf etwas Gefährliches. || يمكنك أن ترتدي ملابسك. | الخبر الجيد: لا أرى أي مؤشرات على شيء خطير.
+B: Was ist es denn genau? | Ist das ein Bandscheibenvorfall? || ما هو بالضبط إذن؟ | هل هو انزلاق غضروفي؟
+A: Das glaube ich nicht. | Ihre Muskeln sind stark verspannt, wahrscheinlich durch das schwere Heben. || لا أظن ذلك. | عضلاتك متشنجة جداً، على الأرجح بسبب رفع الأشياء الثقيلة.
+B: Muss ich ein Röntgenbild oder ein MRT machen? || هل يجب أن أعمل صورة أشعة أو رنيناً مغناطيسياً؟
+A: Im Moment nicht. | Bei solchen Rückenschmerzen ist das am Anfang meistens nicht nötig. || ليس الآن. | مع آلام الظهر من هذا النوع لا يكون ذلك ضرورياً غالباً في البداية.
+B: Und was soll ich jetzt machen? | Soll ich mich ins Bett legen? || وماذا يجب أن أفعل الآن؟ | هل أبقى في السرير؟
+A: Nein, bitte nicht nur liegen. | Bleiben Sie in Bewegung, gehen Sie spazieren und machen Sie Wärme auf den Rücken. || لا، من فضلك لا تبقَ مستلقياً فقط. | ابقَ متحركاً، تمشَّ، وضع شيئاً دافئاً على ظهرك.
+B: Darf ich in dieser Zeit arbeiten? | Ich arbeite im Lager und muss viel heben. || هل يُسمح لي بالعمل خلال هذه الفترة؟ | أنا أعمل في مستودع وعليّ أن أرفع كثيراً.
+A: Schweres Heben sollten Sie jetzt vermeiden. | Ich schreibe Sie bis Freitag krank. || يجب أن تتجنب رفع الأشياء الثقيلة الآن. | سأعطيك إجازة مرضية حتى يوم الجمعة.
+B: Und wenn es nicht besser wird? || وإذا لم يتحسّن الأمر؟
+A: Dann kommen Sie bitte wieder. | Wenn Ihr Bein taub wird oder Sie plötzlich Probleme mit Blase oder Darm haben, gehen Sie sofort ins Krankenhaus. || عندها عُد إليّ من فضلك. | إذا أصبحت ساقك مخدّرة أو ظهرت فجأة مشاكل في المثانة أو الأمعاء، اذهب فوراً إلى المستشفى.
+p: Sie können sich wieder anziehen = يمكنك أن ترتدي ملابسك
+p: keine Hinweise auf etwas Gefährliches = لا مؤشرات على شيء خطير
+p: Die Muskeln sind verspannt = العضلات متشنجة
+p: Bleiben Sie in Bewegung = ابقَ متحركاً
+p: Wärme auf den Rücken = تدفئة الظهر
+p: Schweres Heben vermeiden = تجنّب رفع الأشياء الثقيلة
+p: Ich schreibe Sie krank = سأعطيك إجازة مرضية
+p: Wenn es nicht besser wird = إذا لم يتحسّن الأمر
+p: Dann kommen Sie bitte wieder = عندها عُد من فضلك
+v: der Bandscheibenvorfall, -fälle = الانزلاق الغضروفي (الديسك)
+v: verspannt = متشنج / مشدود
+v: das Röntgenbild, -er = صورة الأشعة
+v: das MRT = التصوير بالرنين المغناطيسي
+v: die Bewegung, -en = الحركة
+v: vermeiden = يتجنب
+v: krankschreiben = يعطي إجازة مرضية
+v: die Blase, -n = المثانة
+tip: إذا لم تفهم شرح الطبيب قل: «Können Sie das bitte einfacher erklären?» أو «Was bedeutet das genau?». ولا تخجل أن تطلب منه أن يكتب الاسم: «Können Sie mir das bitte aufschreiben?»
+q: Was hat Herr Haddad laut Ärztin? || ماذا عند السيد حداد حسب الطبيبة؟ || Einen Bandscheibenvorfall ;; *Verspannte Muskeln ;; Einen Knochenbruch || «Ihre Muskeln sind stark verspannt».
+q: Was empfiehlt die Ärztin? || ماذا تنصح الطبيبة؟ || Nur im Bett liegen ;; *In Bewegung bleiben und Wärme ;; Sofort ein MRT || «Bleiben Sie in Bewegung … Wärme auf den Rücken».
+q: Was bedeutet „Ich schreibe Sie krank“? || ما معنى هذه الجملة؟ || أكتب لك وصفة دواء ;; *أعطيك إجازة مرضية ;; أحوّلك إلى المستشفى || krankschreiben = إعطاء شهادة عدم القدرة على العمل.
+q: Wann soll er sofort ins Krankenhaus? || متى يجب أن يذهب فوراً إلى المستشفى؟ || Wenn der Rücken warm ist ;; *Wenn das Bein taub wird ;; Wenn er müde ist || هذه علامات إنذار يذكرها الأطباء دائماً.
+t: Bis wann ist Herr Haddad krankgeschrieben? || حتى متى إجازته المرضية؟ (اكتب بالألمانية) || bis freitag ;; freitag || Bis Freitag. || «Ich schreibe Sie bis Freitag krank.»
+
+=== med03 | 2 | arzt | Überweisung zum Orthopäden | تحويل إلى طبيب العظام
+@ بعد أسبوعين ما زال ألم الظهر موجوداً. السيد حداد يعود إلى طبيبة العائلة ويطلب تحويلاً.
+A = Herr Haddad | مريض | m
+B = Dr. Schulz | طبيبة العائلة | f
+A: Frau Doktor, die Schmerzen sind leider immer noch da. | Ich habe alles gemacht, was Sie gesagt haben. || دكتورة، الألم للأسف ما زال موجوداً. | فعلت كل ما قلتِه.
+B: Das tut mir leid. | Sind sie besser, gleich oder schlimmer geworden? || آسفة لذلك. | هل أصبح أفضل، أم بقي كما هو، أم أسوأ؟
+A: Ein bisschen besser, aber nach der Arbeit ist es wieder sehr schlimm. || أفضل قليلاً، لكن بعد العمل يعود سيئاً جداً.
+B: Dann überweise ich Sie zum Orthopäden. | Der kann sich das genauer ansehen. || إذن سأحوّلك إلى طبيب العظام. | يمكنه أن يفحص ذلك بدقة أكبر.
+A: Brauche ich dafür eine Überweisung? | Oder kann ich auch direkt hingehen? || هل أحتاج لذلك إلى ورقة تحويل؟ | أم أستطيع الذهاب مباشرة؟
+B: Mit Überweisung bekommen Sie oft schneller einen Termin. | Ich schreibe auf die Überweisung, dass es dringend ist. || مع التحويل تحصل غالباً على موعد أسرع. | سأكتب على التحويل أن الأمر مستعجل.
+A: Kennen Sie einen Orthopäden hier in Wesel? || هل تعرفين طبيب عظام هنا في فيزل؟
+B: Am Empfang bekommen Sie eine Liste. | Wenn Sie lange keinen Termin finden, rufen Sie die 116 117 an, die Terminservicestelle hilft Ihnen. || ستحصل على قائمة من الاستقبال. | إذا لم تجد موعداً لفترة طويلة، اتصل بالرقم 116 117، فمركز خدمة المواعيد سيساعدك.
+A: Was soll ich zum Termin mitnehmen? || ماذا يجب أن آخذ معي إلى الموعد؟
+B: Ihre Gesundheitskarte, die Überweisung und eine Liste Ihrer Medikamente. || بطاقتك الصحية، وورقة التحويل، وقائمة بأدويتك.
+A: Vielen Dank, Frau Doktor. | Bis zum nächsten Mal. || شكراً جزيلاً يا دكتورة. | إلى المرة القادمة.
+p: Die Schmerzen sind immer noch da = الألم ما زال موجوداً
+p: besser, gleich oder schlimmer = أفضل، كما هو، أم أسوأ
+p: Ich überweise Sie zum Orthopäden = سأحوّلك إلى طبيب العظام
+p: sich das genauer ansehen = يفحص الأمر بدقة أكبر
+p: Brauche ich dafür eine Überweisung? = هل أحتاج لذلك تحويلاً؟
+p: dass es dringend ist = أن الأمر مستعجل
+p: die Terminservicestelle = مركز خدمة المواعيد
+p: eine Liste Ihrer Medikamente = قائمة بأدويتك
+v: der Orthopäde, -n = طبيب العظام
+v: die Überweisung, -en = التحويل (إلى طبيب مختص)
+v: überweisen = يحوّل
+v: dringend = مستعجل / عاجل
+v: der Empfang = الاستقبال
+v: die Gesundheitskarte, -n = البطاقة الصحية (بطاقة التأمين)
+v: das Medikament, -e = الدواء
+tip: في ألمانيا يبدأ المريض عادة عند طبيب العائلة (Hausarzt). الرقم 116 117 للطبيب المناوب ولمركز خدمة المواعيد. اسأل دائماً: «Ist das dringend?» حتى يُكتب ذلك على التحويل.
+q: Wie geht es Herrn Haddad jetzt? || كيف حال السيد حداد الآن؟ || Viel schlimmer ;; *Ein bisschen besser ;; Ganz gesund || «Ein bisschen besser, aber nach der Arbeit …»
+q: Wohin überweist ihn die Ärztin? || إلى أين تحوّله الطبيبة؟ || Zum Zahnarzt ;; *Zum Orthopäden ;; Ins Krankenhaus || der Orthopäde = طبيب العظام.
+q: Wobei hilft die 116 117? || بماذا يساعد الرقم 116 117؟ || *Bei der Terminsuche ;; Bei Unfällen auf der Autobahn ;; Bei Polizeifragen || مركز خدمة المواعيد يساعد على إيجاد موعد عند طبيب مختص.
+q: Was soll er NICHT unbedingt mitnehmen? || ما الشيء غير المطلوب؟ || Die Gesundheitskarte ;; Die Überweisung ;; *Den Reisepass || الطبيبة ذكرت البطاقة الصحية والتحويل وقائمة الأدوية.
+t: Wie heißt das Papier vom Hausarzt für den Facharzt? (die …) || ما اسم الورقة من طبيب العائلة إلى المختص؟ || überweisung ;; die überweisung || die Überweisung || Überweisung = تحويل.
+
+=== med04 | 3 | arzt | Beim Orthopäden: das MRT-Ergebnis | عند طبيب العظام: نتيجة الرنين المغناطيسي
+@ عيادة طبيب العظام. السيد حداد عمل رنيناً مغناطيسياً للظهر، والطبيب يشرح النتيجة والعلاج.
+A = Dr. Berger | طبيب العظام | m
+B = Herr Haddad | مريض | m
+A: Herr Haddad, ich habe mir Ihre MRT-Bilder angesehen. | Sie haben eine leichte Vorwölbung der Bandscheibe zwischen dem vierten und fünften Lendenwirbel. || سيد حداد، اطّلعت على صور الرنين المغناطيسي. | عندك بروز خفيف في الغضروف بين الفقرة القطنية الرابعة والخامسة.
+B: Ist das schlimm? | Muss ich operiert werden? || هل هذا خطير؟ | هل يجب أن أُجري عملية؟
+A: Nein, eine Operation ist in Ihrem Fall nicht nötig. | So eine Vorwölbung haben viele Menschen, auch ohne Schmerzen. || لا، العملية ليست ضرورية في حالتك. | كثير من الناس عندهم بروز كهذا، حتى بدون ألم.
+B: Warum tut es dann so weh? || لماذا يؤلم إذن إلى هذه الدرجة؟
+A: Die Bandscheibe drückt etwas auf einen Nerv. | Deshalb zieht der Schmerz manchmal ins Bein. || الغضروف يضغط قليلاً على عصب. | لذلك يمتد الألم أحياناً إلى الساق.
+B: Was kann ich dagegen tun? || ماذا يمكنني أن أفعل ضد ذلك؟
+A: Ich verschreibe Ihnen Physiotherapie, zuerst sechs Termine. | Dazu bekommen Sie ein Schmerzmittel für die nächsten Tage. || سأصف لك علاجاً طبيعياً، في البداية ست جلسات. | وإضافة لذلك ستحصل على مسكّن للأيام القادمة.
+B: Wie lange dauert es, bis es wieder gut ist? || كم يستغرق حتى يصبح الوضع جيداً مرة أخرى؟
+A: Das ist unterschiedlich, oft einige Wochen. | Wichtig ist, dass Sie die Übungen auch zu Hause regelmäßig machen. || هذا يختلف، غالباً بضعة أسابيع. | المهم أن تمارس التمارين في البيت أيضاً بانتظام.
+B: Und meine Arbeit im Lager? | Ich habe Angst, dass es wieder passiert. || وعملي في المستودع؟ | أخاف أن يتكرر ذلك.
+A: Lernen Sie in der Physiotherapie, richtig zu heben: aus den Knien, mit geradem Rücken. | Sprechen Sie auch mit Ihrem Arbeitgeber über Hilfsmittel. || تعلّم في العلاج الطبيعي كيف ترفع بشكل صحيح: من الركبتين، والظهر مستقيم. | وتحدّث أيضاً مع صاحب العمل عن أدوات مساعدة.
+p: ich habe mir die Bilder angesehen = اطّلعت على الصور
+p: Muss ich operiert werden? = هل يجب أن أخضع لعملية؟
+p: in Ihrem Fall = في حالتك
+p: drückt auf einen Nerv = يضغط على عصب
+p: Was kann ich dagegen tun? = ماذا يمكنني أن أفعل ضد ذلك؟
+p: Ich verschreibe Ihnen Physiotherapie = أصف لك علاجاً طبيعياً
+p: die Übungen regelmäßig machen = ممارسة التمارين بانتظام
+p: aus den Knien heben = الرفع بثني الركبتين
+p: mit geradem Rücken = بظهر مستقيم
+v: die Bandscheibe, -n = الغضروف بين الفقرات
+v: die Vorwölbung, -en = البروز / النتوء
+v: der Lendenwirbel, - = الفقرة القطنية
+v: der Nerv, -en = العصب
+v: verschreiben = يصف (دواء / علاجاً)
+v: die Physiotherapie = العلاج الطبيعي
+v: das Schmerzmittel, - = المسكّن
+v: das Hilfsmittel, - = الأداة المساعدة
+tip: اسأل الطبيب دائماً ثلاثة أسئلة: «Ist das schlimm?» – «Was kann ich selbst tun?» – «Wann soll ich wiederkommen?». وإن أعطاك نتيجة مكتوبة (Befund) اطلب نسخة: «Kann ich eine Kopie vom Befund bekommen?»
+q: Was zeigt das MRT? || ماذا أظهر الرنين المغناطيسي؟ || Einen Knochenbruch ;; *Eine leichte Vorwölbung der Bandscheibe ;; Nichts || «eine leichte Vorwölbung der Bandscheibe».
+q: Braucht Herr Haddad eine Operation? || هل يحتاج إلى عملية؟ || Ja, sofort ;; *Nein, nicht nötig ;; Ja, in sechs Wochen || «eine Operation ist in Ihrem Fall nicht nötig».
+q: Wie soll man richtig heben? || كيف يجب الرفع بشكل صحيح؟ || Mit rundem Rücken ;; *Aus den Knien, mit geradem Rücken ;; Nur mit einer Hand || هذه نصيحة مهمة لكل من يعمل في المستودع.
+q: Was bedeutet „Ich verschreibe Ihnen …“? || ما معنى «Ich verschreibe Ihnen»؟ || *أصف لك ;; أكتب لك رسالة ;; أحجز لك موعداً || verschreiben = يصف دواء أو علاجاً.
+t: Wie viele Physiotherapie-Termine bekommt er zuerst? || كم جلسة علاج طبيعي في البداية؟ (بالألمانية) || sechs ;; 6 ;; sechs termine || Sechs Termine. || «zuerst sechs Termine».
+
+=== med05 | 2 | arzt | Erste Stunde Physiotherapie | أول جلسة علاج طبيعي
+@ في عيادة العلاج الطبيعي. المعالجة تسأل عن الألم وتشرح التمارين.
+A = Frau Kowalski | معالجة فيزيائية | f
+B = Herr Haddad | مريض | m
+A: Hallo, Herr Haddad, ich bin Frau Kowalski. | Haben Sie Ihr Rezept dabei? || مرحباً سيد حداد، أنا السيدة كوفالسكي. | هل معك الوصفة؟
+B: Ja, hier, vom Orthopäden. | Sechs Termine Krankengymnastik. || نعم، تفضّلي، من طبيب العظام. | ست جلسات علاج حركي.
+A: Prima. | Wie geht es Ihrem Rücken heute? || ممتاز. | كيف حال ظهرك اليوم؟
+B: Heute ist es okay. | Nur beim Aufstehen vom Stuhl spüre ich einen Stich. || اليوم جيد. | فقط عند النهوض من الكرسي أشعر بوخزة.
+A: Dann fangen wir langsam an. | Legen Sie sich bitte auf den Rücken und stellen Sie die Beine auf. || إذن نبدأ ببطء. | استلقِ من فضلك على ظهرك واثنِ ساقيك.
+B: So richtig? || هكذا صحيح؟
+A: Genau. | Jetzt drücken Sie den unteren Rücken leicht auf die Matte und halten Sie das fünf Sekunden. || بالضبط. | الآن اضغط أسفل ظهرك برفق على الفرشة وابقَ هكذا خمس ثوانٍ.
+B: Das ist anstrengender, als ich dachte. || هذا متعب أكثر مما ظننت.
+A: Das ist normal. | Wenn es wehtut, sagen Sie bitte sofort Bescheid. || هذا طبيعي. | إذا آلمك، أخبرني فوراً من فضلك.
+B: Nein, es geht. | Wie oft soll ich das zu Hause machen? || لا، لا بأس. | كم مرة يجب أن أفعل هذا في البيت؟
+A: Am besten jeden Tag, zweimal zehn Wiederholungen. | Ich gebe Ihnen ein Blatt mit den Übungen mit. || الأفضل كل يوم، مرتين، عشر مرات في كل مرة. | سأعطيك ورقة فيها التمارين.
+p: Haben Sie Ihr Rezept dabei? = هل معك الوصفة؟
+p: beim Aufstehen = عند النهوض
+p: einen Stich spüren = الشعور بوخزة
+p: Legen Sie sich auf den Rücken = استلقِ على ظهرك
+p: stellen Sie die Beine auf = اثنِ ساقيك (القدمان على الأرض)
+p: halten Sie das fünf Sekunden = ابقَ هكذا خمس ثوانٍ
+p: anstrengender, als ich dachte = أكثر تعباً مما ظننت
+p: sagen Sie bitte sofort Bescheid = أخبرني فوراً من فضلك
+p: Es geht = لا بأس / مقبول
+p: zweimal zehn Wiederholungen = مرتان، عشر تكرارات في كل مرة
+v: die Krankengymnastik = العلاج الحركي / الطبيعي
+v: das Rezept, -e = الوصفة الطبية
+v: der Stich, -e = الوخزة
+v: die Matte, -n = الفرشة (للتمارين)
+v: die Wiederholung, -en = التكرار
+v: die Übung, -en = التمرين
+v: anstrengend = متعب
+tip: في العلاج الطبيعي ستسمع كثيراً أوامر بصيغة الأمر المهذّب: «Legen Sie sich …»، «Heben Sie …»، «Atmen Sie aus». وإن آلمك تمرين قل فوراً: «Das tut weh» أو «Das ist zu viel».
+q: Was hat Herr Haddad dabei? || ماذا أحضر معه السيد حداد؟ || Eine Überweisung ;; *Ein Rezept ;; Ein MRT-Bild || «Haben Sie Ihr Rezept dabei?» – «Ja, hier».
+q: Wann spürt er einen Stich? || متى يشعر بوخزة؟ || Beim Schlafen ;; *Beim Aufstehen vom Stuhl ;; Beim Essen || «beim Aufstehen vom Stuhl».
+q: Was soll er sagen, wenn es wehtut? || ماذا يفعل إذا آلمه؟ || Nichts ;; *Sofort Bescheid sagen ;; Schneller machen || «sagen Sie bitte sofort Bescheid».
+q: Wie oft soll er zu Hause üben? || كم مرة يتمرن في البيت؟ || Einmal pro Woche ;; *Jeden Tag ;; Nur bei Schmerzen || «Am besten jeden Tag».
+t: Was bekommt er mit den Übungen mit? (ein …) || ماذا يأخذ معه وفيه التمارين؟ || blatt ;; ein blatt || ein Blatt || das Blatt = الورقة.

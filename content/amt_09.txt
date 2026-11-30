@@ -1,0 +1,183 @@
+=== amt41 | 3 | sozial | Mietschulden: Hilfe bei der Fachstelle Wohnen | ديون الإيجار: مساعدة في مكتب السكن
+@ السيد كريم تأخر في دفع الإيجار شهرين بعد أن فقد عمله. وصلته رسالة تحذير من المالك. يذهب إلى مكتب منع فقدان السكن في البلدية.
+A = Herr Karim | مستأجر | m
+B = Frau Neumann | موظفة في Fachstelle Wohnen | f
+A: Guten Tag. | Ich habe zwei Monatsmieten nicht bezahlt und mein Vermieter droht mit der Kündigung. | Ich habe große Angst, die Wohnung zu verlieren. || نهارك سعيد. | لم أدفع إيجار شهرين والمالك يهدّد بفسخ العقد. | أنا خائف جداً من أن أفقد الشقة.
+B: Gut, dass Sie sofort gekommen sind. | Je früher, desto besser. | Darf ich den Brief sehen? || جيد أنك أتيت فوراً. | كلما كان أبكر كان أفضل. | هل يمكنني أن أرى الرسالة؟
+A: Hier, das ist eine Mahnung mit einer Frist bis zum 15. || تفضّلي، هذا إنذار بمهلة حتى يوم 15.
+B: Warum konnten Sie die Miete nicht zahlen? || لماذا لم تستطع دفع الإيجار؟
+A: Ich habe meinen Job verloren und das Geld vom Jobcenter ist noch nicht da. | Der Antrag läuft noch. || فقدت عملي ومال الجوب سنتر لم يصل بعد. | الطلب ما زال قيد المعالجة.
+B: Das ist eine typische Situation. | Ich rufe heute noch beim Jobcenter an, damit Ihr Antrag schneller bearbeitet wird. || هذا وضع نموذجي. | سأتصل اليوم بالجوب سنتر لكي يُعالَج طلبك بشكل أسرع.
+A: Und die Schulden? | Das Jobcenter zahlt doch nur die laufende Miete, oder? || والديون؟ | الجوب سنتر يدفع فقط الإيجار الحالي، أليس كذلك؟
+B: Mietschulden können in bestimmten Fällen als Darlehen übernommen werden, wenn sonst Wohnungslosigkeit droht. | Das muss man aber extra beantragen. || ديون الإيجار يمكن في حالات معينة أن تُتحمَّل كقرض، إذا كان التشرّد يهدّد بغير ذلك. | لكن يجب طلب ذلك بشكل منفصل.
+A: Soll ich auch mit dem Vermieter sprechen? || هل يجب أن أتكلم أيضاً مع المالك؟
+B: Ja, unbedingt. | Schreiben Sie ihm, dass Sie Hilfe beantragt haben, und bieten Sie eine Ratenzahlung an. | Wir können den Brief gleich zusammen schreiben. || نعم، بالتأكيد. | اكتب له أنك طلبت مساعدة، واعرض عليه الدفع بالتقسيط. | يمكننا أن نكتب الرسالة الآن معاً.
+A: Vielen Dank, ich fühle mich schon etwas besser. || شكراً جزيلاً، أشعر بتحسّن قليلاً.
+p: Er droht mit der Kündigung = يهدّد بفسخ العقد
+p: Je früher, desto besser = كلما كان أبكر كان أفضل
+p: eine Mahnung mit einer Frist = إنذار بمهلة
+p: Der Antrag läuft noch = الطلب ما زال قيد المعالجة
+p: damit Ihr Antrag schneller bearbeitet wird = لكي يُعالج طلبك أسرع
+p: als Darlehen übernehmen = تحمّل كقرض
+p: wenn Wohnungslosigkeit droht = إذا كان التشرّد يهدد
+p: eine Ratenzahlung anbieten = عرض الدفع بالتقسيط
+v: die Mietschulden (Pl.) = ديون الإيجار
+v: die Monatsmiete, -n = إيجار الشهر
+v: der Vermieter, - = المؤجّر / المالك
+v: die Mahnung, -en = الإنذار / التذكير بالدفع
+v: das Darlehen, - = القرض
+v: die Wohnungslosigkeit = التشرّد / فقدان السكن
+v: die Fachstelle = المكتب المختص
+tip: عند ديون الإيجار لا تنتظر! اذهب فوراً إلى مكتب السكن في البلدية أو إلى استشارة. «Je früher, desto besser» عبارة مفيدة جداً. القواعد الدقيقة تتوقف على حالتك.
+q: Wie viele Mieten hat Herr Karim nicht bezahlt? || كم إيجاراً لم يدفع؟ || Eine ;; *Zwei ;; Drei || «zwei Monatsmieten».
+q: Warum konnte er nicht zahlen? || لماذا لم يستطع الدفع؟ || Er war im Urlaub ;; *Er hat den Job verloren und das Geld vom Jobcenter fehlt ;; Er hat es vergessen || هذا ما شرحه.
+q: Wie können Mietschulden übernommen werden? || كيف يمكن تحمّل الديون؟ || Als Geschenk ;; *Als Darlehen ;; Gar nicht || «als Darlehen».
+q: Was soll er dem Vermieter anbieten? || ماذا يعرض على المالك؟ || Eine neue Wohnung ;; *Eine Ratenzahlung ;; Einen Anwalt || «bieten Sie eine Ratenzahlung an».
+t: Ergänzen Sie: „Je früher, desto …“ || أكمل || besser || besser || كلما كان أبكر كان أفضل.
+
+=== amt42 | 2 | jobcenter | Nach der Kündigung: bei der Agentur für Arbeit | بعد إنهاء العقد: في وكالة العمل
+@ تلقّت السيدة ليلى إنهاءً لعقد عملها. ستعمل حتى نهاية الشهر القادم. تتصل بوكالة العمل.
+A = Frau Laila | موظفة | f
+B = Herr Brandt | موظف في Agentur für Arbeit | m
+A: Guten Tag. | Ich habe gestern meine Kündigung bekommen. | Was muss ich jetzt machen? || نهارك سعيد. | وصلني أمس إنهاء عقد العمل. | ماذا يجب أن أفعل الآن؟
+B: Zuerst müssen Sie sich arbeitsuchend melden. | Wann endet Ihr Arbeitsverhältnis? || أولاً يجب أن تسجّلي نفسك كباحثة عن عمل. | متى تنتهي علاقة العمل؟
+A: Am Ende des nächsten Monats. || في نهاية الشهر القادم.
+B: Dann ist es weniger als drei Monate. | In diesem Fall müssen Sie sich innerhalb von drei Tagen melden, nachdem Sie von der Kündigung erfahren haben. || إذن هي أقل من ثلاثة أشهر. | في هذه الحالة يجب أن تسجّلي خلال ثلاثة أيام من معرفتك بالإنهاء.
+A: Zum Glück rufe ich schon heute an! | Und was passiert, wenn man zu spät ist? || لحسن الحظ أنا أتصل اليوم! | وماذا يحدث إذا تأخر المرء؟
+B: Dann kann es eine Sperrzeit geben, also Sie bekommen für eine Zeit kein Arbeitslosengeld. || عندها قد تكون هناك فترة حظر، أي لا تحصلين على إعانة البطالة لفترة.
+A: Verstehe. | Muss ich mich später noch einmal melden? || فهمت. | هل يجب أن أسجّل مرة أخرى لاحقاً؟
+B: Ja. | Spätestens am ersten Tag ohne Arbeit müssen Sie sich zusätzlich arbeitslos melden. | Das geht online oder persönlich. || نعم. | على الأكثر في أول يوم بلا عمل يجب أن تسجّلي نفسك أيضاً كعاطلة عن العمل. | ذلك ممكن عبر الإنترنت أو شخصياً.
+A: Welche Unterlagen brauche ich? || ما الأوراق التي أحتاجها؟
+B: Ihre Kündigung, den Arbeitsvertrag und später die Arbeitsbescheinigung von Ihrem Arbeitgeber. | Ich schicke Ihnen einen Termin bei Ihrer Vermittlerin. || إنهاء العقد، وعقد العمل، ولاحقاً شهادة العمل من صاحب العمل. | سأرسل لك موعداً عند مستشارة التوظيف الخاصة بك.
+A: Danke, dann bin ich beruhigt. || شكراً، الآن أنا مطمئنة.
+p: Ich habe meine Kündigung bekommen = وصلني إنهاء العقد
+p: sich arbeitsuchend melden = التسجيل كباحث عن عمل
+p: Wann endet Ihr Arbeitsverhältnis? = متى تنتهي علاقة العمل؟
+p: innerhalb von drei Tagen = خلال ثلاثة أيام
+p: nachdem Sie davon erfahren haben = بعد أن عرفتِ بذلك
+p: wenn man zu spät ist = إذا تأخر المرء
+p: sich arbeitslos melden = التسجيل كعاطل عن العمل
+p: Dann bin ich beruhigt = الآن أنا مطمئن
+v: die Agentur für Arbeit = وكالة العمل
+v: arbeitsuchend = باحث عن عمل
+v: arbeitslos = عاطل عن العمل
+v: das Arbeitsverhältnis = علاقة العمل
+v: die Sperrzeit = فترة الحظر (من الإعانة)
+v: das Arbeitslosengeld = إعانة البطالة
+v: die Arbeitsbescheinigung = شهادة العمل (من صاحب العمل)
+tip: قاعدة مهمة: سجّل كباحث عن عمل قبل 3 أشهر من انتهاء العمل، أو خلال 3 أيام إذا عرفت متأخراً. وفي أول يوم بلا عمل سجّل كعاطل. «arbeitsuchend» و«arbeitslos» خطوتان مختلفتان.
+q: Was hat Frau Laila gestern bekommen? || ماذا وصلها أمس؟ || Einen neuen Job ;; *Ihre Kündigung ;; Einen Bescheid || «meine Kündigung».
+q: Innerhalb von wie vielen Tagen muss sie sich melden? || خلال كم يوم يجب أن تسجّل؟ || Eine Woche ;; *Drei Tage ;; Drei Monate || «innerhalb von drei Tagen».
+q: Was ist eine Sperrzeit? || ما هي فترة الحظر؟ || Ein Urlaub ;; *Eine Zeit ohne Arbeitslosengeld ;; Eine Probezeit || «für eine Zeit kein Arbeitslosengeld».
+q: Wann muss sie sich arbeitslos melden? || متى تسجّل كعاطلة؟ || Sofort heute ;; *Spätestens am ersten Tag ohne Arbeit ;; Nach drei Monaten || هذا ما قاله الموظف.
+t: Welche Bescheinigung kommt vom Arbeitgeber? || أي شهادة تأتي من صاحب العمل؟ || arbeitsbescheinigung ;; die arbeitsbescheinigung || Die Arbeitsbescheinigung. || شهادة العمل.
+
+=== amt43 | 3 | familie | Kinderzuschlag beantragen | طلب علاوة الأطفال
+@ السيد عمر يعمل بدوام كامل لكن الراتب بالكاد يكفي لعائلته المكونة من خمسة أفراد. زميله أخبره عن «Kinderzuschlag». يسأل في استشارة العائلة.
+A = Herr Omar | أب | m
+B = Frau Schulte | مستشارة عائلية | f
+A: Ich arbeite Vollzeit, aber mit drei Kindern reicht das Geld kaum. | Ein Kollege hat mir vom Kinderzuschlag erzählt. | Was ist das genau? || أعمل بدوام كامل، لكن مع ثلاثة أطفال المال بالكاد يكفي. | زميل أخبرني عن علاوة الأطفال. | ما هي بالضبط؟
+B: Der Kinderzuschlag ist für Eltern, die genug für sich selbst verdienen, aber nicht genug für die ganze Familie. | Er wird zusätzlich zum Kindergeld gezahlt. || علاوة الأطفال للأهل الذين يكسبون ما يكفي لأنفسهم، لكن ليس ما يكفي للعائلة كلها. | وتُدفع بالإضافة إلى مخصصات الأطفال.
+A: Wo beantragt man ihn? || أين تُطلب؟
+B: Bei der Familienkasse, genau wie das Kindergeld. | Am einfachsten geht es online. || في صندوق الأسرة، تماماً مثل مخصصات الأطفال. | الأسهل عبر الإنترنت.
+A: Wie viel bekommt man? || كم يحصل المرء؟
+B: Das hängt vom Einkommen, von der Miete und vom Alter der Kinder ab. | Auf der Website der Familienkasse gibt es einen KiZ-Lotsen, da können Sie das vorher prüfen. || يتوقف ذلك على الدخل والإيجار وأعمار الأطفال. | في موقع صندوق الأسرة توجد أداة «KiZ-Lotse»، يمكنك أن تتحقق بها مسبقاً.
+A: Gibt es noch andere Vorteile? || هل توجد مزايا أخرى؟
+B: Ja, wer Kinderzuschlag bekommt, kann auch Leistungen für Bildung und Teilhabe bekommen, zum Beispiel das Schulbedarfspaket. | Und man kann von den Kita-Gebühren befreit werden. || نعم، من يحصل على علاوة الأطفال يمكنه أيضاً الحصول على مساعدات التعليم والمشاركة، مثل حزمة المستلزمات المدرسية. | ويمكن الإعفاء من رسوم الروضة.
+A: Und brauche ich viele Unterlagen? || وهل أحتاج أوراقاً كثيرة؟
+B: Vor allem Ihre Gehaltsabrechnungen der letzten sechs Monate, den Mietvertrag und Nachweise über die Nebenkosten. || بشكل خاص كشوف رواتبك للأشهر الستة الأخيرة، وعقد الإيجار، وإثباتات التكاليف الإضافية.
+A: Super, dann probiere ich heute Abend den KiZ-Lotsen aus. || ممتاز، إذن سأجرب أداة KiZ-Lotse هذا المساء.
+p: Das Geld reicht kaum = المال بالكاد يكفي
+p: Was ist das genau? = ما هو بالضبط؟
+p: genug für sich selbst verdienen = يكسب ما يكفي لنفسه
+p: zusätzlich zum Kindergeld = بالإضافة إلى مخصصات الأطفال
+p: Am einfachsten geht es online = الأسهل عبر الإنترنت
+p: das vorher prüfen = التحقق من ذلك مسبقاً
+p: Gibt es noch andere Vorteile? = هل توجد مزايا أخرى؟
+p: die Gehaltsabrechnungen der letzten sechs Monate = كشوف الراتب للأشهر الستة الأخيرة
+v: der Kinderzuschlag (KiZ) = علاوة الأطفال
+v: die Familienkasse = صندوق الأسرة
+v: Vollzeit = دوام كامل
+v: der Vorteil, -e = الميزة
+v: die Bildung und Teilhabe = التعليم والمشاركة
+v: die Kita-Gebühren (Pl.) = رسوم الروضة
+v: die Gehaltsabrechnung, -en = كشف الراتب
+tip: لا نذكر مبالغ لأنها تتغير. استخدم أداة «KiZ-Lotse» على موقع Familienkasse لتعرف إن كان لك حق. الكلمة المهمة: «zusätzlich» = بالإضافة.
+q: Für wen ist der Kinderzuschlag? || لمن العلاوة؟ || Für Studenten ;; *Für Eltern mit kleinem Einkommen ;; Für Rentner || هذا ما شرحته المستشارة.
+q: Wo beantragt man ihn? || أين تُطلب؟ || Beim Jobcenter ;; *Bei der Familienkasse ;; Bei der Schule || «Bei der Familienkasse».
+q: Wovon hängt die Höhe ab? || على ماذا يتوقف المبلغ؟ || Nur vom Namen ;; *Einkommen, Miete und Alter der Kinder ;; Vom Wetter || هذا ما قالته.
+q: Welche Gehaltsabrechnungen braucht man? || أي كشوف راتب؟ || Vom letzten Jahr ;; *Der letzten sechs Monate ;; Nur eine || «der letzten sechs Monate».
+t: Wie heißt das Online-Tool? (KiZ-…) || ما اسم الأداة؟ || lotse ;; kiz-lotse ;; kiz lotse || KiZ-Lotse. || der Lotse = المرشد.
+
+=== amt44 | 1 | amt | Die Sozialversicherungsnummer | رقم التأمين الاجتماعي
+@ السيدة نادية ستبدأ عملاً جديداً. صاحب العمل يطلب رقم التأمين الاجتماعي ولا تعرف أين هو. تتصل بشركة التأمين الصحي.
+A = Frau Nadia | عاملة جديدة | f
+B = Herr Vogel | موظف في Krankenkasse | m
+A: Guten Tag. | Ich fange nächste Woche einen neuen Job an. | Mein Chef braucht meine Sozialversicherungsnummer. | Wo finde ich die? || نهارك سعيد. | سأبدأ الأسبوع القادم عملاً جديداً. | مديري يحتاج رقم التأمين الاجتماعي. | أين أجده؟
+B: Haben Sie schon einmal in Deutschland gearbeitet? || هل عملتِ في ألمانيا من قبل؟
+A: Ja, einen Minijob vor zwei Jahren. || نعم، عملاً صغيراً (Minijob) قبل سنتين.
+B: Dann haben Sie schon eine Nummer. | Sie haben damals einen Brief von der Rentenversicherung bekommen. || إذن لديك رقم بالفعل. | وصلتك آنذاك رسالة من مؤسسة التأمين التقاعدي.
+A: Den Brief finde ich leider nicht mehr. || للأسف لم أعد أجد الرسالة.
+B: Kein Problem. | Ich kann Ihnen die Nummer nach einer Prüfung Ihrer Daten sagen. | Ihr Geburtsdatum, bitte? || لا مشكلة. | يمكنني أن أخبرك بالرقم بعد التحقق من بياناتك. | تاريخ ميلادك من فضلك؟
+A: Der 3. März 1994. || 3 آذار 1994.
+B: Danke. | Ich schicke Ihnen die Nummer zur Sicherheit per Post. | Sie kommt in zwei bis drei Tagen. || شكراً. | سأرسل لك الرقم بالبريد للأمان. | سيصل خلال يومين أو ثلاثة.
+A: Ist das schnell genug für meinen Chef? || هل هذا سريع بما يكفي لمديري؟
+B: Ja, das ist normal. | Sagen Sie ihm einfach, dass die Nummer unterwegs ist. || نعم، هذا عادي. | قولي له ببساطة إن الرقم في الطريق.
+A: Danke schön! || شكراً جزيلاً!
+p: Ich fange einen neuen Job an = سأبدأ عملاً جديداً
+p: Wo finde ich die? = أين أجده؟
+p: Haben Sie schon einmal … gearbeitet? = هل عملتِ من قبل …؟
+p: Den Brief finde ich nicht mehr = لم أعد أجد الرسالة
+p: nach einer Prüfung Ihrer Daten = بعد التحقق من بياناتك
+p: zur Sicherheit = للأمان
+p: Die Nummer ist unterwegs = الرقم في الطريق
+p: Ist das schnell genug? = هل هذا سريع بما يكفي؟
+v: die Sozialversicherungsnummer = رقم التأمين الاجتماعي
+v: die Rentenversicherung = التأمين التقاعدي
+v: der Minijob, -s = عمل صغير (بدخل محدود)
+v: das Geburtsdatum = تاريخ الميلاد
+v: die Prüfung = التحقق / الفحص
+v: unterwegs = في الطريق
+tip: رقم التأمين الاجتماعي يبقى معك مدى الحياة. احفظ الرسالة جيداً! يمكن أن تسأل عنه شركة التأمين الصحي أو مؤسسة التأمين التقاعدي.
+q: Wann fängt Frau Nadia an? || متى تبدأ؟ || Morgen ;; *Nächste Woche ;; Nächsten Monat || «nächste Woche».
+q: Wer hat ihr damals den Brief geschickt? || من أرسل الرسالة آنذاك؟ || Das Jobcenter ;; *Die Rentenversicherung ;; Der Chef || «von der Rentenversicherung».
+q: Wie bekommt sie die Nummer jetzt? || كيف تحصل على الرقم الآن؟ || Per SMS ;; *Per Post ;; Persönlich || «per Post».
+q: Was bedeutet „unterwegs“? || ما معنى unterwegs؟ || *في الطريق ;; ضائع ;; جاهز || unterwegs = في الطريق.
+t: Wann ist Frau Nadia geboren? (Jahr) || في أي سنة وُلدت؟ || 1994 ;; neunzehnhundertvierundneunzig || 1994 || «Der 3. März 1994».
+
+=== amt45 | 2 | amt | Steuer-ID und Steuererklärung | رقم الضريبة والإقرار الضريبي
+@ السيد باسل عمل سنة كاملة. زميله قال إنه قد يسترد مالاً من مكتب الضرائب. يذهب إلى جمعية مساعدة ضريبية (Lohnsteuerhilfeverein).
+A = Herr Basel | عامل | m
+B = Frau Hoffmann | مستشارة ضريبية | f
+A: Guten Tag. | Ein Kollege hat gesagt, ich soll eine Steuererklärung machen. | Lohnt sich das für mich? || نهارك سعيد. | قال زميل إنه يجب أن أقدم إقراراً ضريبياً. | هل يستحق ذلك بالنسبة لي؟
+B: Oft lohnt es sich, ja. | Fahren Sie mit dem Auto zur Arbeit? | Wie weit ist das? || غالباً يستحق، نعم. | هل تذهب بالسيارة إلى العمل؟ | كم المسافة؟
+A: Ja, 25 Kilometer jeden Tag, von Wesel nach Duisburg. || نعم، 25 كيلومتراً كل يوم، من فيزل إلى دويسبورغ.
+B: Das ist gut, die Fahrtkosten können Sie absetzen. | Haben Sie auch Arbeitskleidung oder Fortbildungen selbst bezahlt? || هذا جيد، تكاليف الطريق يمكنك خصمها. | هل دفعت أيضاً بنفسك ثمن ملابس عمل أو دورات تدريبية؟
+A: Ja, Sicherheitsschuhe. | Die Quittung habe ich noch. || نعم، أحذية سلامة. | الإيصال ما زال عندي.
+B: Sehr gut, bringen Sie alle Quittungen mit. | Ich brauche außerdem Ihre Steuer-ID und die Lohnsteuerbescheinigung von Ihrem Arbeitgeber. || ممتاز، أحضر كل الإيصالات. | أحتاج أيضاً رقمك الضريبي وشهادة ضريبة الأجر من صاحب العمل.
+A: Wo finde ich meine Steuer-ID? || أين أجد رقمي الضريبي؟
+B: Sie steht auf Ihrer Lohnabrechnung und auf der Lohnsteuerbescheinigung. | Sie können sie auch beim Bundeszentralamt für Steuern neu anfordern. || هو مكتوب على كشف راتبك وعلى شهادة ضريبة الأجر. | ويمكنك أيضاً طلبه من جديد من المكتب الاتحادي المركزي للضرائب.
+A: Bis wann muss ich die Steuererklärung abgeben? || حتى متى يجب أن أسلّم الإقرار؟
+B: Wenn Sie freiwillig abgeben, haben Sie bis zu vier Jahre Zeit. | Die genauen Fristen prüfen wir für Sie, und die Mitgliedschaft im Verein kostet einen Beitrag, der vom Einkommen abhängt. || إذا كنت تسلّمه طوعياً، فلديك حتى أربع سنوات. | المهل الدقيقة نتحقق منها لك، والعضوية في الجمعية تكلف رسماً يتوقف على الدخل.
+A: Gut, dann mache ich einen Termin. || جيد، إذن أحجز موعداً.
+p: Lohnt sich das für mich? = هل يستحق ذلك بالنسبة لي؟
+p: Wie weit ist das? = كم المسافة؟
+p: die Fahrtkosten absetzen = خصم تكاليف الطريق
+p: Die Quittung habe ich noch = الإيصال ما زال عندي
+p: Sie steht auf Ihrer Lohnabrechnung = مكتوب على كشف راتبك
+p: neu anfordern = طلب من جديد
+p: Bis wann muss ich … abgeben? = حتى متى يجب أن أسلّم …؟
+p: freiwillig abgeben = تسليم طوعي
+v: die Steuererklärung, -en = الإقرار الضريبي
+v: die Steuer-ID = الرقم الضريبي
+v: das Finanzamt = مكتب الضرائب
+v: absetzen = يخصم (من الضريبة)
+v: die Quittung, -en = الإيصال
+v: die Lohnsteuerbescheinigung = شهادة ضريبة الأجر
+v: der Lohnsteuerhilfeverein = جمعية مساعدة ضريبة الأجر
+tip: كثير من العمّال يستردون مالاً من الإقرار الضريبي. احتفظ بكل الإيصالات! «Lohnt sich das?» = هل يستحق؟ عبارة مفيدة في كل مكان. المهل تختلف حسب الحالة، فاسأل مستشاراً.
+q: Wie weit fährt Herr Basel zur Arbeit? || كم يسافر إلى العمل؟ || 5 km ;; *25 km ;; 50 km || «25 Kilometer».
+q: Was hat er selbst bezahlt? || ماذا دفع بنفسه؟ || Eine Uhr ;; *Sicherheitsschuhe ;; Ein Handy || «Sicherheitsschuhe».
+q: Wo steht die Steuer-ID? || أين يُكتب الرقم الضريبي؟ || Im Pass ;; *Auf der Lohnabrechnung ;; Auf dem Führerschein || «auf Ihrer Lohnabrechnung».
+q: Was bedeutet „absetzen“ hier? || ما معنى absetzen هنا؟ || *يخصم من الضريبة ;; يضع ;; يلغي || Fahrtkosten absetzen = خصم تكاليف الطريق.
+t: Was soll er alles mitbringen? (alle …) || ماذا يحضر كلها؟ || quittungen ;; alle quittungen || Alle Quittungen. || die Quittung = الإيصال.

@@ -1,0 +1,183 @@
+=== med26 | 1 | apotheke | Etwas gegen Husten | دواء للسعال دون وصفة
+@ السيدة فاطمة تذهب إلى الصيدلية لتشتري شيئاً للسعال دون وصفة طبية.
+A = Frau Fatima | زبونة | f
+B = Herr Brandt | صيدلاني | m
+A: Hallo, ich hätte gern etwas gegen Husten. || مرحباً، أريد شيئاً للسعال.
+B: Gern. | Ist es ein trockener Reizhusten oder haben Sie Schleim? || بكل سرور. | هل هو سعال جاف مهيّج أم عندك بلغم؟
+A: Ich habe viel Schleim, besonders morgens. || عندي بلغم كثير، خاصة في الصباح.
+B: Dann empfehle ich Ihnen einen Schleimlöser. | Den gibt es als Brausetablette oder als Saft. || إذن أنصحك بمذيب للبلغم. | يوجد كأقراص فوارة أو كشراب.
+A: Lieber als Saft, bitte. | Darf ich ihn nehmen, wenn ich stille? || الأفضل شراباً من فضلك. | هل يمكنني أخذه وأنا أُرضع؟
+B: Gut, dass Sie fragen. | Dann gebe ich Ihnen lieber einen pflanzlichen Saft mit Efeu, der ist dafür geeignet. || جيد أنك سألتِ. | إذن الأفضل أن أعطيك شراباً عشبياً من اللبلاب، فهو مناسب لذلك.
+A: Wie viel kostet er? || كم سعره؟
+B: 8,95 Euro. | Wenn der Husten nach einer Woche nicht besser ist oder Sie Fieber bekommen, gehen Sie bitte zum Arzt. || 8.95 يورو. | إذا لم يتحسن السعال بعد أسبوع أو أصابتك حرارة، اذهبي إلى الطبيب من فضلك.
+A: Mache ich. | Haben Sie auch Halsbonbons? || سأفعل. | هل عندكم حلوى للحلق أيضاً؟
+B: Ja, hier vorne. | Die mit Salbei sind sehr beliebt. || نعم، هنا في الأمام. | التي بالمريمية محبوبة جداً.
+A: Dann nehme ich die auch. | Danke! || إذن آخذها أيضاً. | شكراً!
+p: Ich hätte gern etwas gegen Husten = أريد شيئاً للسعال
+p: ein trockener Reizhusten = سعال جاف مهيّج
+p: Haben Sie Schleim? = هل عندك بلغم؟
+p: Ich empfehle Ihnen = أنصحك بـ
+p: als Brausetablette oder als Saft = كقرص فوار أو كشراب
+p: wenn ich stille = وأنا أُرضع
+p: Gut, dass Sie fragen = جيد أنك سألتِ
+p: der ist dafür geeignet = هو مناسب لذلك
+v: der Reizhusten = السعال المهيّج
+v: der Schleimlöser, - = مذيب البلغم
+v: die Brausetablette, -n = القرص الفوار
+v: der Saft, Säfte = الشراب / العصير
+v: stillen = يُرضع (رضاعة طبيعية)
+v: pflanzlich = عشبي / نباتي
+v: das Halsbonbon, -s = حلوى الحلق
+tip: في الصيدلية اذكر دائماً إن كنتِ حاملاً أو تُرضعين أو تأخذ أدوية أخرى. الصيدلي في ألمانيا يقدّم نصيحة مجانية مفيدة جداً.
+q: Was für einen Husten hat Frau Fatima? || أي نوع سعال عندها؟ || Trocken ;; *Mit viel Schleim ;; Keinen || «Ich habe viel Schleim».
+q: Warum bekommt sie einen pflanzlichen Saft? || لماذا تحصل على شراب عشبي؟ || Er ist billiger ;; *Weil sie stillt ;; Weil sie Kinder hat || «Darf ich ihn nehmen, wenn ich stille?»
+q: Wann soll sie zum Arzt gehen? || متى تذهب إلى الطبيب؟ || Sofort ;; *Wenn es nach einer Woche nicht besser ist ;; Nie || أو إذا أصابتها حرارة.
+q: Was bedeutet „Ich hätte gern …“? || ما معنى Ich hätte gern؟ || *أريد (بأدب) ;; كان عندي ;; أحب جداً || صيغة مهذبة للطلب.
+t: Was kauft sie zusätzlich? || ماذا تشتري إضافة؟ || halsbonbons ;; bonbons ;; die halsbonbons || Halsbonbons. || «Haben Sie auch Halsbonbons?»
+
+=== med27 | 2 | apotheke | Medikament nicht vertragen | لم أتحمّل الدواء
+@ السيد رشيد بدأ دواءً جديداً للضغط، ومنذ ذلك يسعل. يعود إلى الصيدلية ليسأل.
+A = Herr Rashid | زبون | m
+B = Frau Vogel | صيدلانية | f
+A: Guten Tag, ich habe vor zwei Wochen dieses Blutdruckmittel bekommen. | Seitdem habe ich einen trockenen Husten. || نهارك سعيد، أخذت قبل أسبوعين دواء الضغط هذا. | ومنذ ذلك عندي سعال جاف.
+B: Darf ich mal sehen? | Ja, trockener Husten ist bei diesem Wirkstoff eine bekannte Nebenwirkung. || هل يمكنني أن أرى؟ | نعم، السعال الجاف أثر جانبي معروف لهذه المادة الفعالة.
+A: Soll ich die Tabletten einfach weglassen? || هل أتوقف عن الحبوب ببساطة؟
+B: Nein, bitte setzen Sie sie nicht selbst ab. | Sprechen Sie zuerst mit Ihrem Arzt. || لا، من فضلك لا توقفها بنفسك. | تحدّث أولاً مع طبيبك.
+A: Und was kann der Arzt machen? || وماذا يمكن للطبيب أن يفعل؟
+B: Es gibt andere Mittel gegen hohen Blutdruck, die diesen Husten meistens nicht machen. | Der Arzt kann Ihnen wahrscheinlich ein anderes verschreiben. || هناك أدوية أخرى للضغط المرتفع لا تسبب هذا السعال غالباً. | الطبيب يستطيع على الأرجح أن يصف لك دواء آخر.
+A: Nehme ich noch etwas anderes, das ein Problem sein könnte? | Ich nehme auch manchmal Ibuprofen gegen Rückenschmerzen. || هل آخذ شيئاً آخر قد يسبب مشكلة؟ | آخذ أحياناً أيضاً إيبوبروفين لألم الظهر.
+B: Gut, dass Sie das erwähnen. | Ibuprofen kann den Blutdruck erhöhen, wenn man es oft nimmt. | Sagen Sie das bitte auch Ihrem Arzt. || جيد أنك ذكرت ذلك. | الإيبوبروفين قد يرفع الضغط إذا أُخذ كثيراً. | أخبر طبيبك بذلك أيضاً من فضلك.
+A: Ich schreibe mir das auf. | Können Sie mir einen Medikationsplan ausdrucken? || سأكتب ذلك. | هل يمكنك أن تطبعي لي خطة الأدوية؟
+B: Den macht normalerweise Ihr Hausarzt. | Ich kann Ihnen aber eine Liste Ihrer Medikamente geben, die Sie hier gekauft haben. || هذه يعدّها عادة طبيب العائلة. | لكن يمكنني أن أعطيك قائمة بالأدوية التي اشتريتها هنا.
+A: Das wäre super, danke. || هذا سيكون رائعاً، شكراً.
+p: Seitdem habe ich einen trockenen Husten = منذ ذلك عندي سعال جاف
+p: eine bekannte Nebenwirkung = أثر جانبي معروف
+p: einfach weglassen = التوقف عنه ببساطة
+p: Setzen Sie sie nicht selbst ab = لا توقفها بنفسك
+p: Sprechen Sie zuerst mit Ihrem Arzt = تحدّث أولاً مع طبيبك
+p: Gut, dass Sie das erwähnen = جيد أنك ذكرت ذلك
+p: den Blutdruck erhöhen = يرفع الضغط
+p: einen Medikationsplan ausdrucken = طباعة خطة الأدوية
+v: vertragen = يتحمّل (دواء / طعاماً)
+v: der Wirkstoff, -e = المادة الفعالة
+v: absetzen = يوقف (دواء)
+v: weglassen = يترك / يحذف
+v: erwähnen = يذكر
+v: erhöhen = يرفع / يزيد
+v: der Medikationsplan = خطة / قائمة الأدوية
+tip: «Ich vertrage das Medikament nicht» = لا أتحمّل الدواء. لا توقف دواءً مزمناً بنفسك دون أن تسأل الطبيب.
+q: Welche Nebenwirkung hat Herr Rashid? || ما الأثر الجانبي عنده؟ || Kopfschmerzen ;; *Trockenen Husten ;; Durchfall || «Seitdem habe ich einen trockenen Husten».
+q: Was sagt die Apothekerin zum Absetzen? || ماذا تقول عن التوقف؟ || Sofort aufhören ;; *Nicht selbst absetzen, zuerst mit dem Arzt sprechen ;; Die Dosis verdoppeln || «bitte setzen Sie sie nicht selbst ab».
+q: Was kann Ibuprofen machen, wenn man es oft nimmt? || ماذا قد يفعل الإيبوبروفين؟ || *Den Blutdruck erhöhen ;; Husten heilen ;; Müde machen || «Ibuprofen kann den Blutdruck erhöhen».
+q: Was bedeutet „Ich vertrage das nicht“? || ما معنى Ich vertrage das nicht؟ || *لا أتحمّله ;; لا أفهمه ;; لا أحبه || vertragen = يتحمّل.
+t: Wogegen nimmt er manchmal Ibuprofen? || لماذا يأخذ الإيبوبروفين أحياناً؟ || rückenschmerzen ;; gegen rückenschmerzen ;; rücken || Gegen Rückenschmerzen. || «gegen Rückenschmerzen».
+
+=== med28 | 2 | arzt | Heuschnupfen und Allergietest | حساسية الربيع واختبار الحساسية
+@ في الربيع، السيد عمرو يعاني كل سنة من العطس وحكة العينين، ويسأل الطبيب.
+A = Herr Amr | مريض | m
+B = Dr. Hoffmann | طبيب العائلة | m
+A: Jedes Jahr im Frühling geht es wieder los. | Ich muss ständig niesen und meine Augen jucken. || كل سنة في الربيع تبدأ القصة من جديد. | أعطس باستمرار وعيناي تحكّانني.
+B: Ist es draußen schlimmer als drinnen? || هل هو أسوأ في الخارج منه في الداخل؟
+A: Ja, deutlich. | Besonders wenn ich mit dem Fahrrad zur Arbeit fahre. || نعم، بشكل واضح. | خاصة عندما أذهب بالدراجة إلى العمل.
+B: Das klingt nach Heuschnupfen, also einer Pollenallergie. | Hatten Sie das schon in Ihrer Heimat? || هذا يبدو كحساسية الربيع، أي حساسية من حبوب اللقاح. | هل كان عندك ذلك في بلدك؟
+A: Nein, erst seit ich in Deutschland bin. | Komisch, oder? || لا، فقط منذ أن جئت إلى ألمانيا. | غريب، أليس كذلك؟
+B: Das passiert öfter, hier blühen andere Pflanzen. | Ich überweise Sie zum Hautarzt oder HNO-Arzt für einen Allergietest. || هذا يحدث أحياناً، هنا تزهر نباتات أخرى. | سأحوّلك إلى طبيب الجلد أو طبيب الأنف والأذن والحنجرة لاختبار الحساسية.
+A: Was kann ich bis dahin nehmen? || ماذا أستطيع أن آخذ حتى ذلك الحين؟
+B: Tabletten gegen Allergie gibt es in der Apotheke, manche machen etwas müde. | Nehmen Sie sie am besten abends. || حبوب الحساسية موجودة في الصيدلية، بعضها يسبب نعاساً قليلاً. | الأفضل أن تأخذها مساءً.
+A: Gibt es noch andere Tipps? || هل هناك نصائح أخرى؟
+B: Abends die Haare waschen, die Kleidung nicht im Schlafzimmer ausziehen und eher kurz lüften. || غسل الشعر مساءً، وعدم خلع الملابس في غرفة النوم، والتهوية لوقت قصير.
+A: Das probiere ich. | Danke, Herr Doktor. || سأجرّب ذلك. | شكراً يا دكتور.
+p: Es geht wieder los = تبدأ القصة من جديد
+p: ständig niesen = العطس باستمرار
+p: Meine Augen jucken = عيناي تحكّانني
+p: draußen schlimmer als drinnen = أسوأ في الخارج منه في الداخل
+p: erst seit ich in Deutschland bin = فقط منذ أن جئت إلى ألمانيا
+p: für einen Allergietest = لاختبار حساسية
+p: bis dahin = حتى ذلك الحين
+p: manche machen müde = بعضها يسبب النعاس
+v: der Heuschnupfen = حساسية الربيع (حمّى القش)
+v: die Pollen (Pl.) = حبوب اللقاح
+v: niesen = يعطس
+v: jucken = يحكّ
+v: blühen = يزهر
+v: der HNO-Arzt = طبيب الأنف والأذن والحنجرة
+v: lüften = يهوّي (الغرفة)
+tip: «Meine Augen jucken» = عيناي تحكّانني. كثير من القادمين الجدد تظهر عندهم حساسية الربيع في ألمانيا بعد سنوات قليلة.
+q: Wann hat Herr Amr Probleme? || متى تظهر عنده المشاكل؟ || Im Winter ;; *Im Frühling ;; Nur nachts || «Jedes Jahr im Frühling».
+q: Was ist Heuschnupfen? || ما هو Heuschnupfen؟ || Eine Erkältung ;; *Eine Pollenallergie ;; Eine Grippe || «also einer Pollenallergie».
+q: Wann soll er die Tabletten am besten nehmen? || متى يأخذ الحبوب؟ || Morgens ;; *Abends ;; Beim Fahrradfahren || «manche machen etwas müde. Nehmen Sie sie am besten abends».
+q: Was ist ein guter Tipp? || ما النصيحة الجيدة؟ || Lange lüften ;; *Abends die Haare waschen ;; Mehr draußen sein || «Abends die Haare waschen».
+t: Womit fährt er zur Arbeit? (mit dem …) || بماذا يذهب إلى العمل؟ || fahrrad ;; mit dem fahrrad ;; rad || Mit dem Fahrrad. || das Fahrrad = الدراجة.
+
+=== med29 | 2 | arzt | Hautausschlag beim Hautarzt | طفح جلدي عند طبيبة الجلدية
+@ السيدة جميلة عندها منذ أسبوع طفح أحمر على اليدين وتذهب إلى طبيبة الجلدية.
+A = Dr. Franke | طبيبة جلدية | f
+B = Frau Jamila | مريضة | f
+A: Zeigen Sie mir bitte mal die Stellen. | Seit wann haben Sie den Ausschlag? || أريني الأماكن من فضلك. | منذ متى عندك الطفح؟
+B: Seit etwa einer Woche. | Es juckt sehr stark, vor allem nachts. || منذ أسبوع تقريباً. | يحك بشدة، خصوصاً في الليل.
+A: Haben Sie in letzter Zeit etwas Neues benutzt? | Ein neues Waschmittel, eine Creme oder Handschuhe? || هل استعملتِ مؤخراً شيئاً جديداً؟ | مسحوق غسيل جديد، أو كريماً، أو قفازات؟
+B: Hmm, ich arbeite seit zwei Wochen als Reinigungskraft. | Dort benutze ich viele Putzmittel. || همم، أعمل منذ أسبوعين عاملة تنظيف. | هناك أستعمل مواد تنظيف كثيرة.
+A: Tragen Sie dabei Handschuhe? || هل ترتدين قفازات أثناء ذلك؟
+B: Nicht immer, manchmal vergesse ich es. || ليس دائماً، أحياناً أنسى.
+A: Das ist wahrscheinlich ein Kontaktekzem. | Die Haut reagiert auf die Reinigungsmittel. || هذا على الأرجح أكزيما تلامسية. | الجلد يتفاعل مع مواد التنظيف.
+B: Geht das wieder weg? || هل يزول ذلك؟
+A: Ja, mit einer Creme und wenn Sie die Haut schützen. | Tragen Sie immer Handschuhe, am besten mit Baumwollhandschuhen darunter. || نعم، مع كريم وإذا حميتِ الجلد. | ارتدي القفازات دائماً، والأفضل قفازات قطنية تحتها.
+B: Muss ich meinem Arbeitgeber etwas sagen? || هل يجب أن أقول شيئاً لصاحب العمل؟
+A: Ja, das wäre gut. | Er muss Ihnen passende Schutzhandschuhe geben. || نعم، سيكون ذلك جيداً. | يجب أن يعطيك قفازات حماية مناسبة.
+p: Zeigen Sie mir die Stellen = أريني الأماكن
+p: Seit wann haben Sie den Ausschlag? = منذ متى عندك الطفح؟
+p: Es juckt sehr stark = يحك بشدة
+p: in letzter Zeit = مؤخراً
+p: Die Haut reagiert auf = الجلد يتفاعل مع
+p: Geht das wieder weg? = هل يزول ذلك؟
+p: die Haut schützen = حماية الجلد
+p: passende Schutzhandschuhe = قفازات حماية مناسبة
+v: der Hautausschlag = الطفح الجلدي
+v: die Stelle, -n = المكان / الموضع
+v: das Waschmittel, - = مسحوق الغسيل
+v: die Reinigungskraft, -kräfte = عامل / عاملة تنظيف
+v: das Putzmittel, - = مادة التنظيف
+v: das Ekzem, -e = الأكزيما
+v: die Baumwolle = القطن
+tip: إذا كان المرض بسبب العمل، أخبر الطبيب بنوع عملك. «Ich arbeite als …» معلومة مهمة جداً للتشخيص.
+q: Wann juckt es am stärksten? || متى يحك أكثر؟ || Morgens ;; *Nachts ;; Bei der Arbeit || «vor allem nachts».
+q: Was ist wahrscheinlich die Ursache? || ما السبب على الأرجح؟ || Essen ;; *Putzmittel bei der Arbeit ;; Die Sonne || «Die Haut reagiert auf die Reinigungsmittel».
+q: Was soll sie immer tragen? || ماذا ترتدي دائماً؟ || Eine Maske ;; *Handschuhe ;; Eine Brille || «Tragen Sie immer Handschuhe».
+q: Was bedeutet „Geht das wieder weg?“ || ما معنى الجملة؟ || *هل يزول ذلك؟ ;; هل تذهبين؟ ;; هل هذا بعيد؟ || weggehen = يزول / يذهب.
+t: Als was arbeitet Frau Jamila? (als …) || بماذا تعمل؟ || reinigungskraft ;; als reinigungskraft ;; putzfrau || Als Reinigungskraft. || die Reinigungskraft = عاملة تنظيف.
+
+=== med30 | 2 | arzt | Beim Augenarzt | عند طبيب العيون
+@ السيد طارق لم يعد يرى جيداً من بعيد، خاصة عند القيادة ليلاً.
+A = Dr. Roth | طبيب عيون | m
+B = Herr Tarek | مريض | m
+A: Was führt Sie zu uns, Herr Tarek? || ما الذي أتى بك إلينا يا سيد طارق؟
+B: Ich sehe in der Ferne nicht mehr so scharf. | Besonders abends beim Autofahren sind die Schilder verschwommen. || لم أعد أرى بوضوح من بعيد. | خاصة مساءً أثناء القيادة تكون اللافتات ضبابية.
+A: Tragen Sie bisher eine Brille? || هل تلبس نظارة حتى الآن؟
+B: Nein, noch nie. || لا، أبداً.
+A: Gut, dann machen wir einen Sehtest. | Bitte lesen Sie die Buchstaben in der dritten Reihe vor. || حسناً، إذن نعمل فحص نظر. | من فضلك اقرأ الحروف في السطر الثالث.
+B: E … F … P … | Die nächste Reihe kann ich nicht mehr richtig lesen. || E … F … P … | السطر التالي لا أستطيع قراءته جيداً.
+A: Sie sind leicht kurzsichtig. | Für das Autofahren sollten Sie eine Brille tragen. || عندك قصر نظر خفيف. | يجب أن تلبس نظارة للقيادة.
+B: Ich mache gerade meinen Führerschein. | Muss ich einen Sehtest für die Fahrschule machen? || أنا أعمل الآن رخصة القيادة. | هل يجب أن أعمل فحص نظر للمدرسة؟
+A: Ja, für den Antrag brauchen Sie einen Sehtest. | Den kann man beim Optiker oder bei uns machen. | Wenn Sie eine Brille brauchen, wird das im Führerschein eingetragen. || نعم، للطلب تحتاج فحص نظر. | يمكن إجراؤه عند محل النظارات أو عندنا. | إذا احتجت نظارة، يُسجَّل ذلك في الرخصة.
+B: Okay. | Bekomme ich ein Rezept für die Brille? || حسناً. | هل أحصل على وصفة للنظارة؟
+A: Ja, ich schreibe Ihnen die Werte auf. | Damit gehen Sie zum Optiker. || نعم، سأكتب لك القيم. | تذهب بها إلى محل النظارات.
+p: in der Ferne nicht scharf sehen = عدم الرؤية بوضوح من بعيد
+p: Die Schilder sind verschwommen = اللافتات ضبابية
+p: einen Sehtest machen = إجراء فحص نظر
+p: lesen Sie die Buchstaben vor = اقرأ الحروف بصوت عالٍ
+p: Sie sind leicht kurzsichtig = عندك قصر نظر خفيف
+p: im Führerschein eingetragen = مسجَّل في الرخصة
+p: Ich schreibe Ihnen die Werte auf = سأكتب لك القيم
+v: der Augenarzt, -ärzte = طبيب العيون
+v: scharf = واضح / حاد
+v: verschwommen = ضبابي / غير واضح
+v: die Brille, -n = النظارة
+v: der Sehtest, -s = فحص النظر
+v: kurzsichtig = قصير النظر
+v: der Optiker, - = أخصائي / محل النظارات
+tip: لطلب رخصة القيادة تحتاج فحص نظر (Sehtest) وإسعافات أولية (Erste-Hilfe-Kurs). فحص النظر البسيط يُجرى غالباً عند محل النظارات.
+q: Wann sieht Herr Tarek besonders schlecht? || متى يرى بشكل أسوأ؟ || Morgens beim Lesen ;; *Abends beim Autofahren ;; Am Computer || «abends beim Autofahren».
+q: Was hat er? || ماذا عنده؟ || Er ist weitsichtig ;; *Er ist leicht kurzsichtig ;; Er ist blind || «Sie sind leicht kurzsichtig».
+q: Wo kann man den Sehtest für den Führerschein machen? || أين يُجرى فحص النظر للرخصة؟ || Nur im Krankenhaus ;; *Beim Optiker oder beim Augenarzt ;; In der Fahrschule || «beim Optiker oder bei uns».
+q: Was bedeutet „verschwommen“? || ما معنى verschwommen؟ || لامع ;; *ضبابي ;; ملوّن || غير واضح.
+t: Was soll er beim Autofahren tragen? (eine …) || ماذا يلبس أثناء القيادة؟ || brille ;; eine brille || Eine Brille. || die Brille = النظارة.

@@ -1,0 +1,186 @@
+=== int11 | 3 | bewerbung | Die Lücke im Lebenslauf | الفجوة في السيرة الذاتية
+@ في سيرة السيد خالد الذاتية فجوة مدتها أربع سنوات (الهروب واللجوء وتعلّم اللغة). مدير قسم في شركة إنتاج يسأل عنها.
+A = Herr Fuchs | مدير قسم | m
+B = Herr Khaled | متقدم | m
+A: Herr Khaled, in Ihrem Lebenslauf sehe ich zwischen 2019 und 2023 keine Arbeitsstelle. | Was haben Sie in dieser Zeit gemacht? || سيد خالد، في سيرتك الذاتية لا أرى عملاً بين 2019 و2023. | ماذا فعلت في هذه الفترة؟
+B: Das ist eine berechtigte Frage. | 2019 musste ich mein Land verlassen. | Danach war ich ein Jahr unterwegs und kam 2020 nach Deutschland. || هذا سؤال مشروع. | في 2019 اضطررت لمغادرة بلدي. | بعدها كنت سنة في الطريق ووصلت إلى ألمانيا في 2020.
+A: Verstehe. | Und nach Ihrer Ankunft? || فهمت. | وبعد وصولك؟
+B: Ich habe mich auf die Sprache konzentriert. | Ich habe den Integrationskurs und danach einen Berufssprachkurs B2 abgeschlossen. | Nebenbei habe ich ehrenamtlich in einer Fahrradwerkstatt geholfen. || ركزت على اللغة. | أنهيت دورة الاندماج ثم دورة اللغة المهنية B2. | وإلى جانب ذلك ساعدت تطوعياً في ورشة دراجات.
+A: Was haben Sie in der Fahrradwerkstatt gelernt? || ماذا تعلمت في ورشة الدراجات؟
+B: Viel Fachwortschatz und Teamarbeit. | Ich habe Räder repariert und neue Leute angelernt. | Das hat mir gezeigt, dass ich gern handwerklich arbeite. || مفردات مهنية كثيرة والعمل الجماعي. | أصلحت دراجات ودرّبت أشخاصاً جدداً. | وهذا أظهر لي أنني أحب العمل اليدوي.
+A: Das ist eine gute Erklärung. | Am besten schreiben Sie das auch so in Ihren Lebenslauf, dann sieht man keine Lücke mehr. || هذا شرح جيد. | الأفضل أن تكتب ذلك هكذا في سيرتك الذاتية، فلا تُرى فجوة بعد ذلك.
+B: Danke für den Tipp. | Das mache ich. || شكراً على النصيحة. | سأفعل ذلك.
+A: Ihre Situation war nicht leicht. | Wie gehen Sie heute mit schwierigen Situationen um? || وضعك لم يكن سهلاً. | كيف تتعامل اليوم مع المواقف الصعبة؟
+B: Ich habe gelernt, geduldig zu bleiben und Schritt für Schritt Lösungen zu suchen. | Das hilft mir auch bei der Arbeit. || تعلمت أن أبقى صبوراً وأن أبحث عن الحلول خطوة خطوة. | وهذا يساعدني أيضاً في العمل.
+p: Das ist eine berechtigte Frage = هذا سؤال مشروع
+p: Ich musste mein Land verlassen = اضطررت لمغادرة بلدي
+p: Ich habe mich auf … konzentriert = ركزت على …
+p: nebenbei = إلى جانب ذلك
+p: Das hat mir gezeigt, dass … = هذا أظهر لي أن …
+p: Danke für den Tipp = شكراً على النصيحة
+p: Wie gehen Sie mit … um? = كيف تتعامل مع …؟
+p: Schritt für Schritt = خطوة خطوة
+v: der Lebenslauf = السيرة الذاتية
+v: die Lücke, -n = الفجوة
+v: die Ankunft = الوصول
+v: ehrenamtlich = تطوعياً
+v: die Fahrradwerkstatt = ورشة الدراجات
+v: anlernen = يدرّب (شخصاً جديداً)
+v: handwerklich = يدوي / حِرَفي
+v: geduldig = صبور
+tip: لا تخفِ الفجوات. اذكرها بهدوء وباختصار، ثم تحدث عن ما تعلمته: اللغة، الدورات، العمل التطوعي. لا يجب أن تحكي تفاصيل خاصة عن الهروب إذا لم ترد.
+q: Wann kam Herr Khaled nach Deutschland? || متى وصل؟ || 2019 ;; *2020 ;; 2023 || «kam 2020 nach Deutschland».
+q: Welchen Kurs hat er nach dem Integrationskurs gemacht? || أي دورة بعد دورة الاندماج؟ || Einen Computerkurs ;; *Einen Berufssprachkurs B2 ;; Einen Führerscheinkurs || هذا ما قاله.
+q: Wo hat er ehrenamtlich geholfen? || أين تطوع؟ || In einer Küche ;; *In einer Fahrradwerkstatt ;; In einem Kindergarten || «in einer Fahrradwerkstatt».
+q: Was empfiehlt Herr Fuchs? || ماذا ينصح؟ || Die Lücke löschen ;; *Das so in den Lebenslauf schreiben ;; Nichts sagen || هذا ما نصحه.
+t: Ergänzen Sie: „Schritt für …“ || أكمل || schritt || Schritt || خطوة خطوة.
+
+=== int12 | 3 | bewerbung | Eine unzulässige Frage | سؤال غير مسموح به
+@ السيدة سلمى في مقابلة لوظيفة صيدلانية مساعدة (PTA). صاحب الصيدلية يسأل فجأة عن تخطيطها العائلي. تجيب بأدب وثقة.
+A = Herr Brenner | صاحب الصيدلية | m
+B = Frau Salma | متقدمة | f
+A: Ihre Qualifikationen gefallen mir sehr. | Sagen Sie mal, Sie sind ja verheiratet. | Planen Sie in nächster Zeit Kinder? || مؤهلاتك تعجبني كثيراً. | قولي لي، أنت متزوجة. | هل تخططين لإنجاب أطفال قريباً؟
+B: Ich verstehe, dass Sie für Ihr Team planen möchten. | Aber diese Frage ist im Vorstellungsgespräch eigentlich nicht zulässig. || أفهم أنك تريد التخطيط لفريقك. | لكن هذا السؤال في الحقيقة غير مسموح به في مقابلة العمل.
+A: Oh, entschuldigen Sie. | Das war nicht böse gemeint. || أوه، عذراً. | لم أقصد سوءاً.
+B: Das glaube ich Ihnen. | Ich kann Ihnen aber sagen: | Ich möchte mich langfristig in dieser Apotheke engagieren. || أصدّقك. | لكن أستطيع أن أقول لك: | أريد أن ألتزم على المدى الطويل في هذه الصيدلية.
+A: Das freut mich. | Dann zurück zu den fachlichen Fragen. | Wie würden Sie einen Kunden beraten, der ein Mittel gegen Erkältung möchte? || هذا يسعدني. | إذن نعود إلى الأسئلة المهنية. | كيف ستنصحين زبوناً يريد دواء للزكام؟
+B: Ich frage zuerst nach den Symptomen, nach anderen Medikamenten und ob er Vorerkrankungen hat, zum Beispiel hohen Blutdruck. | Bei Unsicherheit ziehe ich den Apotheker hinzu. || أسأل أولاً عن الأعراض، وعن أدوية أخرى، وإن كان لديه أمراض سابقة، مثلاً ضغط دم مرتفع. | وعند عدم التأكد أستعين بالصيدلي.
+A: Genau so machen wir das. | Und sprechen Sie mit Kunden auch Arabisch? || هكذا بالضبط نفعل. | وهل تتكلمين مع الزبائن بالعربية أيضاً؟
+B: Ja, wenn es hilft. | Viele ältere Kunden verstehen die Einnahmehinweise dann besser. || نعم، إذا كان ذلك يساعد. | كثير من الزبائن المسنين يفهمون عندها تعليمات الاستخدام بشكل أفضل.
+A: Das ist ein echter Vorteil für uns. | Ich melde mich bis Mittwoch. || هذه ميزة حقيقية لنا. | سأتواصل معك حتى الأربعاء.
+B: Vielen Dank für das offene Gespräch. || شكراً جزيلاً على الحديث الصريح.
+p: Ihre Qualifikationen gefallen mir = مؤهلاتك تعجبني
+p: Ich verstehe, dass Sie … möchten = أفهم أنك تريد …
+p: Diese Frage ist nicht zulässig = هذا السؤال غير مسموح به
+p: Das war nicht böse gemeint = لم أقصد سوءاً
+p: Das glaube ich Ihnen = أصدّقك
+p: mich langfristig engagieren = الالتزام على المدى الطويل
+p: Bei Unsicherheit = عند عدم التأكد
+p: Vielen Dank für das offene Gespräch = شكراً على الحديث الصريح
+v: unzulässig / nicht zulässig = غير مسموح به
+v: die PTA (pharmazeutisch-technische Assistentin) = مساعدة صيدلانية فنية
+v: langfristig = على المدى الطويل
+v: die Vorerkrankung, -en = مرض سابق
+v: hinzuziehen = يستعين بـ
+v: der Einnahmehinweis, -e = تعليمات تناول الدواء
+v: der Vorteil, -e = الميزة
+tip: أسئلة عن الحمل أو تخطيط الأطفال أو الدين غالباً غير مسموح بها في المقابلة. يمكنك أن ترفض بأدب: «Diese Frage ist eigentlich nicht zulässig», ثم تعيد الحديث إلى العمل. ابقَ هادئاً ومهذباً.
+q: Was fragt Herr Brenner? || ماذا يسأل؟ || Nach ihrem Gehalt ;; *Ob sie Kinder plant ;; Nach ihrem Auto || «Planen Sie in nächster Zeit Kinder?»
+q: Wie reagiert Frau Salma? || كيف تتصرف؟ || Sie wird laut ;; *Sie sagt höflich, dass die Frage nicht zulässig ist ;; Sie geht || هذا ما فعلته.
+q: Was fragt sie zuerst bei einem erkälteten Kunden? || بماذا تسأل أولاً؟ || Nach dem Namen ;; *Nach Symptomen und Medikamenten ;; Nach dem Geld || هذا ما قالته.
+q: Was ist ein Vorteil für die Apotheke? || ما الميزة؟ || Ihr Auto ;; *Sie spricht Arabisch ;; Sie wohnt nah || «Das ist ein echter Vorteil für uns».
+t: Ergänzen Sie: „Das war nicht böse …“ || أكمل || gemeint || gemeint || لم أقصد سوءاً.
+
+=== int13 | 3 | arbeit | Gehaltsverhandlung nach der Zusage | التفاوض على الراتب بعد القبول
+@ تلقى السيد عماد عرض عمل كفني تدفئة. يتصل بصاحب العمل ليتحدث عن الراتب قبل التوقيع.
+A = Herr Imad | فني | m
+B = Frau Hartmann | مديرة الشركة | f
+A: Frau Hartmann, vielen Dank für das Angebot. | Ich freue mich sehr darüber. | Bevor ich unterschreibe, möchte ich gern noch über das Gehalt sprechen. || سيدة هارتمان، شكراً جزيلاً على العرض. | أنا سعيد جداً به. | قبل أن أوقّع، أود أن أتحدث عن الراتب.
+B: Natürlich, gern. | Was ist Ihre Frage? || طبعاً، بكل سرور. | ما سؤالك؟
+A: Im Vertrag steht der Lohn für einen Helfer. | Ich habe aber fünf Jahre Berufserfahrung und meine Ausbildung ist jetzt voll anerkannt. || في العقد مكتوب أجر مساعد. | لكن عندي خمس سنوات خبرة مهنية وشهادتي الآن معترف بها بالكامل.
+B: Das stimmt, Ihre Anerkennung ist gestern gekommen, oder? || هذا صحيح، اعترافك وصل أمس، أليس كذلك؟
+A: Genau. | Deshalb würde ich mir eine Einstufung als Facharbeiter wünschen, so wie bei den anderen Gesellen. || بالضبط. | لذلك أتمنى أن أُصنَّف كعامل مختص، مثل الحرفيين الآخرين.
+B: Das ist nachvollziehbar. | Ich kann Ihnen den Facharbeiterlohn anbieten, aber erst nach der Probezeit. || هذا مفهوم. | أستطيع أن أعرض عليك أجر العامل المختص، لكن فقط بعد فترة التجربة.
+A: Könnten wir einen Kompromiss finden? | Zum Beispiel den Facharbeiterlohn ab dem ersten Tag, und dafür übernehme ich ab und zu Bereitschaftsdienst. || هل يمكننا أن نجد حلاً وسطاً؟ | مثلاً أجر العامل المختص من اليوم الأول، ومقابل ذلك أقوم أحياناً بخدمة المناوبة.
+B: Hm, das ist ein interessanter Vorschlag. | Bereitschaft brauchen wir tatsächlich im Winter. || همم، هذا اقتراح مثير للاهتمام. | المناوبة نحتاجها فعلاً في الشتاء.
+A: Und wird der Bereitschaftsdienst extra bezahlt? || وهل تُدفع المناوبة بشكل إضافي؟
+B: Ja, mit einer Pauschale pro Woche. | Gut, wir machen es so. | Ich schicke Ihnen morgen einen neuen Vertrag. || نعم، بمبلغ مقطوع عن كل أسبوع. | حسناً، سنفعلها هكذا. | سأرسل لك غداً عقداً جديداً.
+A: Vielen Dank, das freut mich sehr! || شكراً جزيلاً، هذا يسعدني جداً!
+p: Vielen Dank für das Angebot = شكراً على العرض
+p: Bevor ich unterschreibe = قبل أن أوقّع
+p: Ich würde mir … wünschen = أتمنى …
+p: Das ist nachvollziehbar = هذا مفهوم
+p: erst nach der Probezeit = فقط بعد فترة التجربة
+p: Könnten wir einen Kompromiss finden? = هل نجد حلاً وسطاً؟
+p: ab und zu = أحياناً
+p: Wir machen es so = سنفعلها هكذا
+v: die Gehaltsverhandlung = التفاوض على الراتب
+v: der Lohn = الأجر
+v: die Berufserfahrung = الخبرة المهنية
+v: die Einstufung = التصنيف
+v: der Facharbeiter, - = العامل المختص
+v: die Probezeit = فترة التجربة
+v: der Bereitschaftsdienst = خدمة المناوبة
+v: die Pauschale = المبلغ المقطوع
+tip: التفاوض على الراتب طبيعي في ألمانيا. كن مهذباً، قدّم أسباباً (خبرة، اعتراف)، واعرض حلاً وسطاً. اقرأ العقد جيداً قبل التوقيع واسأل عن أي شيء غير واضح.
+q: Was steht zuerst im Vertrag? || ماذا مكتوب في العقد أولاً؟ || Facharbeiterlohn ;; *Lohn für einen Helfer ;; Kein Lohn || «der Lohn für einen Helfer».
+q: Warum möchte Herr Imad mehr? || لماذا يريد أكثر؟ || Er hat Kinder ;; *Erfahrung und volle Anerkennung ;; Er wohnt weit weg || هذا ما قاله.
+q: Welchen Kompromiss schlägt er vor? || أي حل وسط؟ || Weniger Urlaub ;; *Mehr Lohn und dafür Bereitschaftsdienst ;; Homeoffice || هذا ما اقترحه.
+q: Wie wird Bereitschaft bezahlt? || كيف تُدفع المناوبة؟ || Gar nicht ;; *Mit einer Pauschale pro Woche ;; Pro Stunde doppelt || «mit einer Pauschale pro Woche».
+t: Wann schickt Frau Hartmann den neuen Vertrag? || متى ترسل العقد؟ || morgen || morgen || «Ich schicke Ihnen morgen einen neuen Vertrag».
+
+=== int14 | 1 | arbeit | Probearbeiten im Gartenbau | العمل التجريبي في البستنة
+@ السيد حسن في يومه التجريبي في شركة حدائق. رئيس العمال يشرح له المهام.
+A = Herr Peters | رئيس العمال | m
+B = Herr Hassan | عامل تجريبي | m
+A: Moin! | Du bist heute zum Probearbeiten hier, oder? || صباح الخير (تحية الشمال)! | أنت هنا اليوم للعمل التجريبي، صحيح؟
+B: Ja, guten Morgen! | Ich bin Hassan. || نعم، صباح الخير! | أنا حسن.
+A: Ich bin Jan. | Hier sind Handschuhe und Gehörschutz. | Ohne die arbeiten wir nicht. || أنا يان. | هذه قفازات وواقيات للأذنين. | بدونها لا نعمل.
+B: Alles klar. | Was machen wir heute? || تمام. | ماذا نفعل اليوم؟
+A: Zuerst schneiden wir die Hecke bei einem Kunden, dann mähen wir den Rasen. | Am Nachmittag pflanzen wir Bäume. || أولاً نقص السياج النباتي عند زبون، ثم نجزّ العشب. | وبعد الظهر نزرع أشجاراً.
+B: Mit dem Rasenmäher kenne ich mich aus. | Die Heckenschere habe ich noch nie benutzt. || أعرف التعامل مع جزازة العشب. | أما مقص السياج فلم أستخدمه من قبل.
+A: Kein Problem, ich zeige es dir. | Halt sie immer mit beiden Händen und nie über Schulterhöhe. || لا مشكلة، سأريك. | أمسكه دائماً بكلتا يديك وأبداً فوق مستوى الكتف.
+B: Okay, mit beiden Händen, nicht zu hoch. | Und wo kommen die Äste hin? || حسناً، بكلتا اليدين، ليس عالياً جداً. | وأين توضع الأغصان؟
+A: Die kommen auf den Anhänger. | Pause machen wir um neun und um zwölf. || توضع على المقطورة. | نأخذ استراحة الساعة التاسعة والساعة الثانية عشرة.
+B: Gut. | Sag mir bitte, wenn ich etwas falsch mache. || جيد. | قل لي من فضلك إذا فعلت شيئاً خطأ.
+A: Mach ich. | Aber du siehst aus, als ob du anpacken kannst! || سأفعل. | لكن يبدو أنك تستطيع أن تعمل بجد!
+p: Ohne die arbeiten wir nicht = بدونها لا نعمل
+p: Was machen wir heute? = ماذا نفعل اليوم؟
+p: Damit kenne ich mich aus = أعرف التعامل مع ذلك
+p: Ich habe … noch nie benutzt = لم أستخدم … من قبل
+p: Ich zeige es dir = سأريك
+p: Wo kommen die Äste hin? = أين توضع الأغصان؟
+p: Sag mir, wenn ich etwas falsch mache = قل لي إذا أخطأت
+p: Du kannst anpacken = تستطيع أن تعمل بجد
+v: der Gartenbau = البستنة
+v: die Handschuhe (Pl.) = القفازات
+v: der Gehörschutz = واقي الأذنين
+v: die Hecke, -n = السياج النباتي
+v: mähen = يجزّ (العشب)
+v: der Rasenmäher = جزازة العشب
+v: die Heckenschere = مقص السياج
+v: der Anhänger, - = المقطورة
+tip: «Moin» تحية شمالية تُستخدم في كل وقت من اليوم. في اليوم التجريبي قل بصراحة ما لا تعرفه واطلب الملاحظات: «Sag mir bitte, wenn ich etwas falsch mache». هذا يُظهر الجدية.
+q: Was bekommt Hassan zuerst? || ماذا يحصل أولاً؟ || Geld ;; *Handschuhe und Gehörschutz ;; Einen Vertrag || هذا ما أعطاه يان.
+q: Was hat Hassan noch nie benutzt? || ماذا لم يستخدم من قبل؟ || Den Rasenmäher ;; *Die Heckenschere ;; Den Besen || «Die Heckenschere habe ich noch nie benutzt».
+q: Wie hält man die Heckenschere? || كيف يُمسك المقص؟ || Mit einer Hand ;; *Mit beiden Händen, nicht über Schulterhöhe ;; Über dem Kopf || هذا ما شرحه.
+q: Wohin kommen die Äste? || أين توضع الأغصان؟ || In die Tonne ;; *Auf den Anhänger ;; Auf die Straße || «auf den Anhänger».
+t: Was sagt man im Norden zur Begrüßung? || ما التحية في الشمال؟ || moin ;; moin moin || Moin! || تحية في كل وقت.
+
+=== int15 | 2 | bewerbung | Bewerbung um einen Ausbildungsplatz | التقدم لمقعد تدريب مهني
+@ مصطفى (19 سنة) يتقدم لتدريب مهني كميكانيكي سيارات. مقابلة مع مدير الورشة.
+A = Herr Kowalski | مدير الورشة | m
+B = Mustafa | متقدم | m
+A: Hallo Mustafa. | Warum möchtest du Kfz-Mechatroniker werden? || مرحباً مصطفى. | لماذا تريد أن تصبح ميكانيكي سيارات؟
+B: Ich interessiere mich schon lange für Autos. | Mit meinem Onkel habe ich oft an seinem Auto geschraubt. || أنا مهتم بالسيارات منذ زمن طويل. | مع عمي كثيراً ما أصلحت سيارته.
+A: Was machst du gerade? || ماذا تفعل حالياً؟
+B: Ich mache im Sommer meinen Hauptschulabschluss nach Klasse 10 am Berufskolleg. || سأحصل في الصيف على شهادة المدرسة الأساسية بعد الصف العاشر في الكلية المهنية.
+A: Wie sind deine Noten in Mathe und Physik? || كيف علاماتك في الرياضيات والفيزياء؟
+B: In Mathe habe ich eine Zwei, in Physik eine Drei. | Deutsch ist noch schwer, aber ich verbessere mich jedes Halbjahr. || في الرياضيات علامتي اثنان (جيد)، وفي الفيزياء ثلاثة (مقبول جيد). | الألمانية ما زالت صعبة، لكنني أتحسن كل فصل دراسي.
+A: Die Ausbildung dauert dreieinhalb Jahre. | Du bist im Betrieb und an bestimmten Tagen in der Berufsschule. | Weißt du, was das heißt? || التدريب يستغرق ثلاث سنوات ونصفاً. | تكون في الشركة وفي أيام محددة في المدرسة المهنية. | هل تعرف ماذا يعني ذلك؟
+B: Ja, das ist die duale Ausbildung. | Theorie in der Schule, Praxis in der Werkstatt. || نعم، هذا هو التدريب المزدوج. | النظرية في المدرسة، والتطبيق في الورشة.
+A: Genau. | Hast du schon ein Praktikum gemacht? || بالضبط. | هل قمت بتدريب عملي من قبل؟
+B: Ja, zwei Wochen in einer Werkstatt in Voerde. | Dort habe ich Reifen gewechselt und beim Ölwechsel geholfen. || نعم، أسبوعين في ورشة في فوردي. | هناك بدّلت إطارات وساعدت في تغيير الزيت.
+A: Super. | Komm doch eine Woche zum Praktikum zu uns, dann sehen wir weiter. || رائع. | تعال أسبوعاً للتدريب العملي عندنا، ثم نرى.
+p: Ich interessiere mich für … = أنا مهتم بـ …
+p: an einem Auto schrauben = يصلح سيارة (بالعامية)
+p: Wie sind deine Noten? = كيف علاماتك؟
+p: Ich verbessere mich = أتحسن
+p: Die Ausbildung dauert … = التدريب يستغرق …
+p: Weißt du, was das heißt? = هل تعرف ماذا يعني ذلك؟
+p: Theorie in der Schule, Praxis in der Werkstatt = النظرية في المدرسة والتطبيق في الورشة
+p: dann sehen wir weiter = ثم نرى
+v: der Ausbildungsplatz = مقعد التدريب المهني
+v: der Kfz-Mechatroniker = ميكانيكي السيارات
+v: der Hauptschulabschluss = شهادة المدرسة الأساسية
+v: das Berufskolleg = الكلية المهنية
+v: die Note, -n = العلامة
+v: die duale Ausbildung = التدريب المزدوج
+v: die Berufsschule = المدرسة المهنية
+v: der Reifen, - = الإطار
+tip: العلامات في ألمانيا: 1 = ممتاز، 6 = راسب. التدريب المزدوج (Ausbildung) يمنحك راتب تدريب ومهنة معترفاً بها. التدريب العملي (Praktikum) قبله يزيد فرصك كثيراً.
+q: Wer hat Mustafa für Autos begeistert? || من شجعه على السيارات؟ || Sein Vater ;; *Sein Onkel ;; Sein Lehrer || «mit meinem Onkel».
+q: Welche Note hat er in Mathe? || ما علامته في الرياضيات؟ || Eins ;; *Zwei ;; Vier || «eine Zwei».
+q: Wie lange dauert die Ausbildung? || كم يستغرق التدريب؟ || Zwei Jahre ;; *Dreieinhalb Jahre ;; Fünf Jahre || «dreieinhalb Jahre».
+q: Was ist die duale Ausbildung? || ما التدريب المزدوج؟ || Nur Schule ;; *Theorie in der Schule und Praxis im Betrieb ;; Zwei Berufe || هذا ما شرحه مصطفى.
+t: Wie lange war sein Praktikum in Voerde? || كم كان تدريبه؟ || zwei wochen ;; 2 wochen || Zwei Wochen. || «zwei Wochen».

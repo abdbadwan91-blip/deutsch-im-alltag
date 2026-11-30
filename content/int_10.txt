@@ -1,0 +1,191 @@
+=== int46 | 3 | fuehrerschein | Den ausländischen Führerschein umschreiben | تحويل الرخصة الأجنبية
+@ السيد قصي يقود في ألمانيا برخصته السورية. صديقه قال له إن ذلك قد لا يكون مسموحاً. يسأل في مكتب رخص القيادة.
+A = Herr Qusai | سائق | m
+B = Herr Bauer | موظف في Führerscheinstelle | m
+A: Guten Tag. | Ich habe einen syrischen Führerschein. | Darf ich damit hier noch fahren? || نهارك سعيد. | عندي رخصة سورية. | هل يُسمح لي أن أقود بها هنا؟
+B: Seit wann wohnen Sie in Deutschland? || منذ متى تسكن في ألمانيا؟
+A: Seit acht Monaten. || منذ ثمانية أشهر.
+B: Dann leider nicht mehr. | Ein Führerschein aus einem Nicht-EU-Land gilt in der Regel nur sechs Monate nach der Anmeldung des Wohnsitzes. || إذن للأسف لم يعد مسموحاً. | رخصة من دولة خارج الاتحاد الأوروبي تسري عادة فقط ستة أشهر بعد تسجيل السكن.
+A: Oh, das wusste ich nicht! | Ich bin also ohne gültige Fahrerlaubnis gefahren? || أوه، لم أكن أعرف ذلك! | إذن كنت أقود بدون رخصة سارية؟
+B: Ja, und das ist eine Straftat. | Bitte fahren Sie ab sofort nicht mehr, bis Sie den deutschen Führerschein haben. || نعم، وهذه جريمة يعاقب عليها القانون. | من فضلك لا تقد من الآن حتى تحصل على الرخصة الألمانية.
+A: Verstanden. | Was muss ich tun, um ihn umzuschreiben? || فهمت. | ماذا يجب أن أفعل لتحويلها؟
+B: Sie stellen einen Antrag bei uns mit einer Übersetzung Ihres Führerscheins, einem Sehtest, einem Erste-Hilfe-Kurs und einem biometrischen Foto. | Bei Syrien müssen Sie in der Regel die theoretische und die praktische Prüfung machen. || تقدم طلباً عندنا مع ترجمة لرخصتك، وفحص نظر، ودورة إسعافات أولية، وصورة بيومترية. | بالنسبة لسوريا يجب عادة أن تقوم بالامتحان النظري والعملي.
+A: Muss ich wieder alle Fahrstunden machen? || هل يجب أن آخذ كل دروس القيادة من جديد؟
+B: Pflichtstunden wie bei Anfängern gibt es dann normalerweise nicht. | Aber Sie melden sich über eine Fahrschule zur Prüfung an, und ein paar Stunden sind sehr sinnvoll, wegen der deutschen Regeln. || الحصص الإلزامية مثل المبتدئين لا توجد عادة في هذه الحالة. | لكنك تسجل للامتحان عبر مدرسة قيادة، وبعض الحصص مفيدة جداً بسبب القواعد الألمانية.
+A: Kann ich die Theorieprüfung auf Arabisch machen? || هل يمكنني أن أقوم بالامتحان النظري بالعربية؟
+B: Die Prüfung wird in mehreren Fremdsprachen angeboten, fragen Sie bei der Fahrschule, welche aktuell möglich sind. | Ihre Regeln gelten für Ihren Fall – die genaue Liste bekommen Sie schriftlich von mir. || الامتحان يُقدَّم بعدة لغات أجنبية، اسأل مدرسة القيادة أيها متاح حالياً. | القواعد تختلف حسب الحالة — القائمة الدقيقة ستحصل عليها مني كتابياً.
+p: Darf ich damit hier noch fahren? = هل يُسمح لي أن أقود بها هنا؟
+p: Seit wann wohnen Sie in Deutschland? = منذ متى تسكن في ألمانيا؟
+p: Das wusste ich nicht! = لم أكن أعرف ذلك!
+p: ab sofort = من الآن
+p: einen Führerschein umschreiben = تحويل الرخصة
+p: in der Regel = عادة
+p: Ein paar Stunden sind sinnvoll = بعض الحصص مفيدة
+p: Fragen Sie, welche aktuell möglich sind = اسأل أيها متاح حالياً
+v: die Führerscheinstelle = مكتب رخص القيادة
+v: die Fahrerlaubnis = رخصة القيادة (الإذن)
+v: gültig = ساري المفعول
+v: die Straftat = الجريمة / المخالفة الجنائية
+v: der Sehtest = فحص النظر
+v: der Erste-Hilfe-Kurs = دورة الإسعافات الأولية
+v: die theoretische Prüfung = الامتحان النظري
+v: die praktische Prüfung = الامتحان العملي
+tip: مهم جداً: رخصة من خارج الاتحاد الأوروبي تسري عادة 6 أشهر فقط بعد السكن في ألمانيا. القيادة بعدها بدون رخصة ألمانية جريمة. اسأل مكتب الرخص مبكراً — التفاصيل تختلف حسب البلد.
+q: Seit wann wohnt Herr Qusai in Deutschland? || منذ متى يسكن؟ || Drei Monate ;; *Acht Monate ;; Zwei Jahre || «Seit acht Monaten».
+q: Wie lange gilt ein Nicht-EU-Führerschein in der Regel? || كم تسري الرخصة؟ || Ein Monat ;; *Sechs Monate ;; Für immer || «nur sechs Monate».
+q: Welche Prüfungen muss er bei Syrien in der Regel machen? || أي امتحانات؟ || Keine ;; *Theorie und Praxis ;; Nur Sehtest || هذا ما قاله الموظف.
+q: Was soll er ab sofort tun? || ماذا يفعل من الآن؟ || Weiter fahren ;; *Nicht mehr fahren ;; Nur nachts fahren || «fahren Sie ab sofort nicht mehr».
+t: Welchen Kurs braucht er neben dem Sehtest? (Erste-…) || أي دورة؟ || erste-hilfe-kurs ;; erste hilfe kurs ;; erste-hilfe || Erste-Hilfe-Kurs || الإسعافات الأولية.
+
+=== int47 | 1 | fuehrerschein | Anmeldung in der Fahrschule | التسجيل في مدرسة القيادة
+@ السيدة حنين تريد أن تتعلم القيادة. تذهب إلى مدرسة قيادة في فيزل لتسأل عن كل شيء.
+A = Frau Hanin | متعلمة جديدة | f
+B = Herr Kessler | معلم قيادة | m
+A: Hallo! | Ich möchte den Führerschein Klasse B machen. | Wie läuft das ab? || مرحباً! | أريد أن آخذ رخصة الفئة B. | كيف تسير الأمور؟
+B: Herzlich willkommen! | Zuerst melden Sie sich bei uns an und stellen den Antrag beim Straßenverkehrsamt. | Dafür brauchen Sie einen Sehtest, einen Erste-Hilfe-Kurs und ein biometrisches Foto. || أهلاً وسهلاً! | أولاً تسجلين عندنا وتقدمين الطلب في مكتب المرور. | لذلك تحتاجين فحص نظر، ودورة إسعافات أولية، وصورة بيومترية.
+A: Wo mache ich den Sehtest? || أين أقوم بفحص النظر؟
+B: Bei einem Optiker, das dauert nur ein paar Minuten. || عند أخصائي النظارات، وهذا يستغرق بضع دقائق فقط.
+A: Und wie ist der Unterricht? || وكيف الدروس؟
+B: Es gibt Theorieunterricht hier bei uns, zweimal pro Woche abends. | Dazu lernen Sie mit einer App für die Theorieprüfung. || يوجد درس نظري هنا عندنا، مرتين في الأسبوع مساءً. | وإلى جانب ذلك تتعلمين بتطبيق للامتحان النظري.
+A: Wie viele Fahrstunden brauche ich? || كم حصة قيادة أحتاج؟
+B: Es gibt Pflichtstunden, zum Beispiel auf der Autobahn und in der Nacht. | Wie viele normale Übungsstunden Sie dazu brauchen, ist bei jedem verschieden. || توجد حصص إلزامية، مثلاً على الطريق السريع وفي الليل. | وكم حصة تدريب عادية تحتاجين إضافة لذلك، يختلف من شخص لآخر.
+A: Was kostet das ungefähr? || كم يكلف ذلك تقريباً؟
+B: Das hängt von den Fahrstunden ab. | Ich gebe Ihnen unsere Preisliste mit. | Viele Fahrschulen bieten auch Ratenzahlung an. || يتوقف على عدد حصص القيادة. | سأعطيك قائمة أسعارنا. | وكثير من مدارس القيادة تعرض الدفع بالتقسيط.
+A: Kann ich auch mit Automatik lernen? || هل يمكنني أن أتعلم على سيارة أوتوماتيك؟
+B: Ja. | Bei uns gibt es die Möglichkeit, hauptsächlich mit Automatik zu fahren und trotzdem auch Schaltwagen fahren zu dürfen. | Die Details erkläre ich Ihnen gern beim nächsten Termin. || نعم. | عندنا إمكانية أن تقودي بشكل أساسي سيارة أوتوماتيك ومع ذلك يُسمح لك بقيادة سيارة يدوية. | سأشرح لك التفاصيل بكل سرور في الموعد القادم.
+p: Wie läuft das ab? = كيف تسير الأمور؟
+p: einen Antrag stellen = تقديم طلب
+p: Das dauert nur ein paar Minuten = يستغرق بضع دقائق فقط
+p: zweimal pro Woche abends = مرتين في الأسبوع مساءً
+p: Das ist bei jedem verschieden = يختلف من شخص لآخر
+p: Was kostet das ungefähr? = كم يكلف تقريباً؟
+p: Das hängt von … ab = يتوقف على …
+p: Ratenzahlung anbieten = عرض الدفع بالتقسيط
+v: die Fahrschule = مدرسة القيادة
+v: das Straßenverkehrsamt = مكتب المرور
+v: der Optiker = أخصائي النظارات
+v: der Theorieunterricht = الدرس النظري
+v: die Fahrstunde, -n = حصة القيادة
+v: die Pflichtstunde, -n = الحصة الإلزامية
+v: die Automatik = ناقل الحركة الأوتوماتيكي
+v: der Schaltwagen = السيارة اليدوية
+tip: ابدأ مبكراً بفحص النظر ودورة الإسعافات الأولية لأن الطلب يستغرق وقتاً. قارن أسعار عدة مدارس قيادة. انظر أيضاً قائمة «مدرسة القيادة» في التطبيق لكل ما يقوله المعلم.
+q: Welche Klasse möchte Frau Hanin machen? || أي فئة؟ || A ;; *B ;; C || «Klasse B».
+q: Wo macht man den Sehtest? || أين فحص النظر؟ || Beim Hausarzt ;; *Beim Optiker ;; In der Fahrschule || «Bei einem Optiker».
+q: Wie oft ist Theorieunterricht? || كم مرة الدرس النظري؟ || Jeden Tag ;; *Zweimal pro Woche ;; Einmal im Monat || «zweimal pro Woche».
+q: Wovon hängen die Kosten ab? || على ماذا تتوقف التكاليف؟ || Vom Wetter ;; *Von den Fahrstunden ;; Vom Alter || «von den Fahrstunden».
+t: Wie heißt ein Auto mit Kupplung und Gangschaltung? (der …) || ما اسم السيارة اليدوية؟ || schaltwagen ;; der schaltwagen || Der Schaltwagen. || السيارة اليدوية.
+
+=== int48 | 1 | amt | Anmeldung zum Einbürgerungstest | التسجيل لامتحان التجنّس
+@ السيد طلال يريد التسجيل في امتحان التجنس «Leben in Deutschland». يذهب إلى مدرسة تعليم الكبار (VHS).
+A = Herr Talal | مُراجع | m
+B = Frau Schäfer | موظفة في VHS | f
+A: Guten Tag. | Ich möchte mich zum Einbürgerungstest anmelden. || نهارك سعيد. | أريد أن أسجل في امتحان التجنس.
+B: Gern. | Haben Sie schon den Test „Leben in Deutschland“ im Integrationskurs gemacht? || بكل سرور. | هل قمت بامتحان «الحياة في ألمانيا» في دورة الاندماج؟
+A: Ja, aber ich weiß nicht, ob das reicht. || نعم، لكنني لا أعرف إن كان ذلك يكفي.
+B: Wenn Sie den Test „Leben in Deutschland“ bestanden haben, wird er in der Regel als Nachweis anerkannt. | Haben Sie das Zertifikat? || إذا نجحت في امتحان «الحياة في ألمانيا»، فإنه يُعترف به عادة كإثبات. | هل عندك الشهادة؟
+A: Hmm, ich habe nur die Teilnahmebestätigung vom Kurs. || همم، عندي فقط تأكيد المشاركة في الدورة.
+B: Dann machen Sie am besten den Einbürgerungstest. | Er hat 33 Fragen, und Sie brauchen mindestens 17 richtige Antworten. || إذن الأفضل أن تقوم بامتحان التجنس. | فيه 33 سؤالاً، وتحتاج على الأقل 17 إجابة صحيحة.
+A: Wie kann ich mich vorbereiten? || كيف أستعد؟
+B: Alle möglichen Fragen sind online beim BAMF veröffentlicht. | Es gibt auch Apps zum Üben. || كل الأسئلة الممكنة منشورة على الإنترنت عند المكتب الاتحادي للهجرة واللاجئين. | وتوجد أيضاً تطبيقات للتدريب.
+A: Was kostet der Test? || كم يكلف الامتحان؟
+B: Die aktuelle Gebühr steht auf unserem Anmeldeformular. | Sie bezahlen sie bei der Anmeldung. || الرسوم الحالية مكتوبة على استمارة التسجيل. | تدفعها عند التسجيل.
+A: Und der nächste Termin? || والموعد القادم؟
+B: Am 14. des nächsten Monats um 10 Uhr. | Bringen Sie bitte Ihren Pass oder Aufenthaltstitel mit. || في 14 من الشهر القادم الساعة 10. | أحضر من فضلك جوازك أو وثيقة إقامتك.
+p: Ich möchte mich zum … anmelden = أريد أن أسجل في …
+p: Ich weiß nicht, ob das reicht = لا أعرف إن كان ذلك يكفي
+p: als Nachweis anerkannt = يُعترف به كإثبات
+p: mindestens 17 richtige Antworten = على الأقل 17 إجابة صحيحة
+p: Wie kann ich mich vorbereiten? = كيف أستعد؟
+p: online veröffentlicht = منشور على الإنترنت
+p: Sie bezahlen sie bei der Anmeldung = تدفعها عند التسجيل
+v: die Einbürgerung = التجنس
+v: der Einbürgerungstest = امتحان التجنس
+v: die VHS (Volkshochschule) = مدرسة تعليم الكبار
+v: das Zertifikat = الشهادة
+v: die Teilnahmebestätigung = تأكيد المشاركة
+v: sich vorbereiten = يستعد
+v: das BAMF = المكتب الاتحادي للهجرة واللاجئين
+v: das Anmeldeformular = استمارة التسجيل
+tip: الأسئلة الرسمية لامتحان التجنس منشورة على موقع BAMF — تدرّب عليها كلها. احتفظ بكل الشهادات الأصلية (B1، Leben in Deutschland) في ملف واحد.
+q: Wo meldet sich Herr Talal an? || أين يسجل؟ || Beim Jobcenter ;; *Bei der VHS ;; Bei der Polizei || المقدمة: VHS.
+q: Was hat er vom Kurs? || ماذا عنده من الدورة؟ || Das Zertifikat ;; *Nur die Teilnahmebestätigung ;; Nichts || هذا ما قاله.
+q: Wie viele Fragen hat der Test? || كم سؤالاً؟ || 17 ;; *33 ;; 50 || «33 Fragen».
+q: Wo sind alle Fragen veröffentlicht? || أين الأسئلة منشورة؟ || In der Zeitung ;; *Online beim BAMF ;; Nirgends || «online beim BAMF».
+t: Wie viele richtige Antworten braucht man mindestens? || كم إجابة صحيحة على الأقل؟ || 17 ;; siebzehn || 17 || «mindestens 17».
+
+=== int49 | 2 | polizei | Notruf: Streit im Treppenhaus | اتصال طوارئ: شجار في درج العمارة
+@ يسمع السيد صالح صراخاً قوياً وضرباً في الشقة المجاورة. يخاف أن يكون أحد في خطر. يتصل بالرقم 110.
+A = Polizeinotruf | الشرطة (110) | f
+B = Herr Saleh | جار | m
+A: Polizeinotruf. | Wo genau ist der Notfallort? || طوارئ الشرطة. | أين مكان الطارئ بالضبط؟
+B: In Wesel, Feldstraße 12, zweiter Stock. | Ich bin der Nachbar. || في فيزل، شارع فيلد 12، الطابق الثاني. | أنا الجار.
+A: Was ist passiert? || ماذا حدث؟
+B: In der Wohnung neben mir schreit eine Frau um Hilfe. | Ich höre, wie Möbel umfallen, und ein Mann brüllt. || في الشقة المجاورة لي تصرخ امرأة طالبة النجدة. | أسمع أثاثاً يسقط، ورجلاً يصرخ بشدة.
+A: Sind Kinder in der Wohnung? || هل يوجد أطفال في الشقة؟
+B: Ich glaube ja, ein kleines Kind weint auch. || أعتقد ذلك، طفل صغير يبكي أيضاً.
+A: Ein Streifenwagen ist unterwegs. | Bitte gehen Sie nicht selbst in die Wohnung. | Bleiben Sie in Sicherheit. || سيارة دورية في الطريق. | من فضلك لا تدخل الشقة بنفسك. | ابقَ في أمان.
+B: Okay. | Soll ich unten die Haustür öffnen? || حسناً. | هل أفتح باب العمارة في الأسفل؟
+A: Ja, das wäre gut, wenn es für Sie sicher ist. | Wie ist Ihr Name und Ihre Telefonnummer? || نعم، سيكون ذلك جيداً، إذا كان آمناً لك. | ما اسمك ورقم هاتفك؟
+B: Saleh, 0176 23456789. || صالح، 0176 23456789.
+A: Danke, Herr Saleh. | Bleiben Sie in der Nähe des Telefons, falls wir Fragen haben. | Sie haben richtig gehandelt. || شكراً يا سيد صالح. | ابقَ قريباً من الهاتف إذا كانت لدينا أسئلة. | لقد تصرفت بشكل صحيح.
+p: Wo genau ist der Notfallort? = أين مكان الطارئ بالضبط؟
+p: Was ist passiert? = ماذا حدث؟
+p: Eine Frau schreit um Hilfe = امرأة تصرخ طالبة النجدة
+p: Ein Streifenwagen ist unterwegs = سيارة دورية في الطريق
+p: Bleiben Sie in Sicherheit = ابقَ في أمان
+p: wenn es für Sie sicher ist = إذا كان آمناً لك
+p: falls wir Fragen haben = إذا كانت لدينا أسئلة
+p: Sie haben richtig gehandelt = تصرفت بشكل صحيح
+v: der Notruf = اتصال الطوارئ
+v: der Notfallort = مكان الطارئ
+v: der Stock / das Stockwerk = الطابق
+v: schreien = يصرخ
+v: brüllen = يصرخ بشدة / يزمجر
+v: der Streifenwagen = سيارة الدورية
+v: das Treppenhaus = درج العمارة
+v: die häusliche Gewalt = العنف المنزلي
+tip: عند الاتصال بالطوارئ أجب على «الأسئلة الخمسة»: أين؟ ماذا حدث؟ كم شخصاً؟ من يتصل؟ انتظر الأسئلة. لا تعرّض نفسك للخطر. خط مساعدة العنف ضد المرأة: 116 016 (بعدة لغات).
+q: Wo ist der Notfallort? || أين المكان؟ || Bahnhofstraße 5 ;; *Feldstraße 12, zweiter Stock ;; Marktplatz || هذا ما قاله صالح.
+q: Wer schreit um Hilfe? || من تصرخ؟ || Ein Kind ;; *Eine Frau ;; Ein Hund || «schreit eine Frau um Hilfe».
+q: Was soll Herr Saleh nicht tun? || ماذا لا يفعل؟ || Anrufen ;; *Selbst in die Wohnung gehen ;; Die Haustür öffnen || «gehen Sie nicht selbst in die Wohnung».
+q: Was ist ein Streifenwagen? || ما Streifenwagen؟ || Ein Krankenwagen ;; *Ein Polizeiauto ;; Ein Taxi || سيارة دورية الشرطة.
+t: Welche Nummer ruft man für die Polizei? || أي رقم للشرطة؟ || 110 || 110 || 110 = الشرطة، 112 = الإسعاف والإطفاء.
+
+=== int50 | 3 | schule | Beurlaubung vor den Ferien | إجازة قبل العطلة المدرسية
+@ السيد حسام يريد السفر مع عائلته لحضور عرس في تركيا، وتذاكر الطيران أرخص قبل العطلة بأسبوع. يسأل مديرة المدرسة إن كان يمكن إعطاء ابنه إجازة.
+A = Herr Hussam | أب | m
+B = Frau Dr. Nowak | مديرة المدرسة | f
+A: Frau Dr. Nowak, ich habe eine Bitte. | Wir möchten zu einer Hochzeit in der Türkei fliegen. | Könnte mein Sohn die letzte Woche vor den Sommerferien frei bekommen? || سيدة نوفاك، عندي طلب. | نريد أن نسافر إلى عرس في تركيا. | هل يمكن أن يحصل ابني على إجازة في الأسبوع الأخير قبل العطلة الصيفية؟
+B: Ich verstehe den Wunsch, Herr Hussam. | Aber direkt vor und nach den Ferien darf die Schule in NRW grundsätzlich nicht beurlauben. || أفهم الرغبة يا سيد حسام. | لكن مباشرة قبل العطلة وبعدها لا يُسمح للمدرسة في NRW من حيث المبدأ بإعطاء إجازة.
+A: Auch nicht für eine Familienfeier? | Es ist die Hochzeit meines Bruders. || ولا حتى لاحتفال عائلي؟ | إنه عرس أخي.
+B: Das ist ein schöner Anlass, aber leider ist das kein Ausnahmegrund vor den Ferien. | Ausnahmen gibt es nur in ganz besonderen Härtefällen, und die müssen nachgewiesen werden. || هذه مناسبة جميلة، لكن للأسف ليست سبباً استثنائياً قبل العطلة. | الاستثناءات توجد فقط في حالات قاسية خاصة جداً، ويجب إثباتها.
+A: Und was passiert, wenn wir trotzdem fliegen? || وماذا يحدث إذا سافرنا مع ذلك؟
+B: Dann fehlt Ihr Sohn unentschuldigt. | Die Schule muss das melden, und es kann ein Bußgeld geben. | Ich rate Ihnen wirklich davon ab. || عندها يكون ابنك غائباً بدون عذر. | يجب على المدرسة أن تبلغ عن ذلك، وقد تكون هناك غرامة. | أنصحك حقاً بعدم فعل ذلك.
+A: Verstehe. | Gibt es eine andere Lösung? || فهمت. | هل يوجد حل آخر؟
+B: Vielleicht kann Ihr Sohn mit seiner Mutter in den Ferien nachfliegen? | Oder Sie fliegen allein vor und die Familie kommt am ersten Ferientag. || ربما يمكن لابنك أن يلحق بكم مع أمه في العطلة؟ | أو تسافر أنت وحدك قبلهم وتأتي العائلة في أول يوم من العطلة.
+A: Die Hochzeit ist leider am Samstag vor den Ferien. || العرس للأسف يوم السبت قبل العطلة.
+B: Ein Samstag ist ja schulfrei. | Wenn Sie am Freitagnachmittag nach dem Unterricht fliegen, verpasst er nichts. || السبت يوم بلا مدرسة. | إذا سافرتم يوم الجمعة بعد الظهر بعد الدروس، فلن يفوته شيء.
+A: Stimmt, daran habe ich nicht gedacht! | Dann buchen wir einen Flug am Freitagabend. || صحيح، لم أفكر في ذلك! | إذن نحجز رحلة مساء الجمعة.
+p: Ich habe eine Bitte = عندي طلب
+p: Könnte er frei bekommen? = هل يمكن أن يحصل على إجازة؟
+p: Ich verstehe den Wunsch = أفهم الرغبة
+p: ein schöner Anlass = مناسبة جميلة
+p: kein Ausnahmegrund = ليس سبباً استثنائياً
+p: Ich rate Ihnen davon ab = أنصحك بعدم فعل ذلك
+p: Gibt es eine andere Lösung? = هل يوجد حل آخر؟
+p: Daran habe ich nicht gedacht = لم أفكر في ذلك
+v: die Beurlaubung = الإجازة (من المدرسة)
+v: die Sommerferien (Pl.) = العطلة الصيفية
+v: die Familienfeier = الاحتفال العائلي
+v: der Härtefall, -fälle = الحالة القاسية
+v: unentschuldigt = بدون عذر
+v: das Bußgeld = الغرامة
+v: nachfliegen = يلحق بالطائرة لاحقاً
+v: schulfrei = بلا مدرسة
+tip: في ألمانيا التعليم إلزامي. السفر قبل العطلة أو بعدها بدون إذن قد يؤدي إلى غرامة. اسأل المدرسة مبكراً وابحث عن حل مع المدرسة، لا ضدها.
+q: Warum möchte die Familie fliegen? || لماذا السفر؟ || Urlaub am Meer ;; *Hochzeit des Bruders ;; Arzttermin || «die Hochzeit meines Bruders».
+q: Darf die Schule direkt vor den Ferien beurlauben? || هل تعطي المدرسة إجازة قبل العطلة؟ || Ja, immer ;; *Grundsätzlich nicht ;; Nur im Winter || «grundsätzlich nicht».
+q: Was kann passieren, wenn man trotzdem fliegt? || ماذا قد يحدث؟ || Nichts ;; *Ein Bußgeld ;; Eine Belohnung || «es kann ein Bußgeld geben».
+q: Welche Lösung finden sie am Ende? || ما الحل؟ || Nicht zur Hochzeit fliegen ;; *Freitagabend nach dem Unterricht fliegen ;; Eine Woche früher fliegen || هذا ما قرره الأب.
+t: An welchem Tag ist die Hochzeit? || في أي يوم العرس؟ || samstag ;; am samstag || Am Samstag. || «am Samstag vor den Ferien».

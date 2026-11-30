@@ -1,0 +1,189 @@
+=== int41 | 3 | amt | Widerspruch zur Niederschrift | تقديم الاعتراض شفهياً للتسجيل
+@ السيد حمزة يرى أن قرار بدل السكن خاطئ. لا يعرف كيف يكتب الاعتراض، فيذهب إلى البلدية ليقدّمه شفهياً ويُسجَّل.
+A = Herr Hamza | مُراجع | m
+B = Frau Peters | موظفة في Wohngeldstelle | f
+A: Guten Tag. | Ich möchte gegen meinen Wohngeldbescheid Widerspruch einlegen. | Ich kann aber keinen guten Brief auf Deutsch schreiben. || نهارك سعيد. | أريد أن أعترض على قرار بدل السكن. | لكنني لا أستطيع أن أكتب رسالة جيدة بالألمانية.
+B: Das ist kein Problem. | Sie können den Widerspruch hier bei mir zur Niederschrift erklären. | Ich schreibe auf, was Sie sagen, und Sie unterschreiben. || هذه ليست مشكلة. | يمكنك أن تقدّم الاعتراض هنا عندي شفهياً للتسجيل. | أكتب ما تقوله، وأنت توقّع.
+A: Sehr gut, danke. | Der Bescheid ist vom 3. November. || ممتاز، شكراً. | القرار بتاريخ 3 تشرين الثاني.
+B: Dann ist die Frist von einem Monat noch nicht vorbei. | Was ist Ihrer Meinung nach falsch? || إذن مهلة الشهر لم تنتهِ بعد. | ما الخاطئ برأيك؟
+A: Sie haben mit fünf Personen gerechnet. | Aber seit September wohnt auch meine Schwiegermutter bei uns, also sind wir sechs. || حسبتم خمسة أشخاص. | لكن منذ أيلول تسكن عندنا حماتي أيضاً، إذن نحن ستة.
+B: Haben Sie uns das damals mitgeteilt? || هل أبلغتنا بذلك آنذاك؟
+A: Ich dachte, die Stadt weiß das durch die Anmeldung. || ظننت أن البلدية تعرف ذلك من تسجيل السكن.
+B: Leider nicht automatisch. | Ich schreibe: „Seit September lebt eine weitere Person im Haushalt, die Anmeldung liegt bei.“ | Haben Sie die Meldebescheinigung dabei? || للأسف ليس تلقائياً. | سأكتب: «منذ أيلول يعيش شخص إضافي في البيت، وشهادة السكن مرفقة». | هل معك شهادة السكن؟
+A: Ja, hier. | Und hat ihr Einkommen einen Einfluss? | Sie bekommt eine kleine Rente. || نعم، تفضّلي. | وهل لدخلها تأثير؟ | هي تحصل على معاش صغير.
+B: Ja, das muss auch angegeben werden. | Bitte reichen Sie den Rentenbescheid nach. | Lesen Sie jetzt die Niederschrift durch und unterschreiben Sie, wenn alles stimmt. || نعم، يجب ذكر ذلك أيضاً. | قدّم من فضلك قرار المعاش لاحقاً. | اقرأ الآن التسجيل ووقّع إذا كان كل شيء صحيحاً.
+A: Alles richtig. | Kann ich eine Kopie bekommen? || كل شيء صحيح. | هل يمكنني الحصول على نسخة؟
+B: Selbstverständlich, mit Eingangsstempel. || طبعاً، مع ختم الاستلام.
+p: Widerspruch einlegen = تقديم اعتراض
+p: zur Niederschrift erklären = التصريح شفهياً للتسجيل
+p: Die Frist ist noch nicht vorbei = المهلة لم تنتهِ بعد
+p: Was ist Ihrer Meinung nach falsch? = ما الخاطئ برأيك؟
+p: Haben Sie uns das mitgeteilt? = هل أبلغتنا بذلك؟
+p: Die Anmeldung liegt bei = شهادة السكن مرفقة
+p: einen Einfluss haben = يكون له تأثير
+p: wenn alles stimmt = إذا كان كل شيء صحيحاً
+v: die Niederschrift = التسجيل الكتابي (لكلام شفهي)
+v: der Wohngeldbescheid = قرار بدل السكن
+v: die Schwiegermutter = الحماة
+v: der Haushalt = البيت / الأسرة المعيشية
+v: beiliegen = يكون مرفقاً
+v: der Rentenbescheid = قرار المعاش
+v: der Eingangsstempel = ختم الاستلام
+tip: إذا لم تستطع كتابة الاعتراض، يمكنك في كثير من الدوائر تقديمه شفهياً «zur Niederschrift». انتبه للمهلة (غالباً شهر، مكتوبة في القرار)، وخذ دائماً نسخة مختومة.
+q: Gegen welchen Bescheid legt Herr Hamza Widerspruch ein? || على أي قرار يعترض؟ || Jobcenter ;; *Wohngeld ;; Kindergeld || «gegen meinen Wohngeldbescheid».
+q: Mit wie vielen Personen hat die Stadt gerechnet? || كم شخصاً حسبت البلدية؟ || Vier ;; *Fünf ;; Sechs || «mit fünf Personen».
+q: Wer wohnt seit September bei ihm? || من يسكن عنده منذ أيلول؟ || Sein Bruder ;; *Seine Schwiegermutter ;; Ein Freund || «meine Schwiegermutter».
+q: Was muss er nachreichen? || ماذا يقدم لاحقاً؟ || Den Pass ;; *Den Rentenbescheid ;; Den Mietvertrag || «den Rentenbescheid».
+t: Welchen Stempel hat die Kopie? (mit …) || أي ختم؟ || eingangsstempel ;; mit eingangsstempel || Mit Eingangsstempel. || ختم الاستلام.
+
+=== int42 | 1 | amt | Ein Paket beim Zoll abholen | استلام طرد من الجمارك
+@ أرسلت والدة السيدة ريم طرداً من خارج الاتحاد الأوروبي. يجب أن تستلمه من مكتب الجمارك.
+A = Frau Reem | مُستلِمة | f
+B = Herr Ziegler | موظف جمارك | m
+A: Guten Tag. | Ich habe diese Benachrichtigung bekommen. | Mein Paket ist hier beim Zoll. || نهارك سعيد. | وصلني هذا الإشعار. | طردي هنا عند الجمارك.
+B: Guten Tag. | Ihren Ausweis bitte. | Danke, hier ist Ihr Paket. | Wissen Sie, was drin ist? || نهارك سعيد. | هويتك من فضلك. | شكراً، هذا طردك. | هل تعرفين ماذا بداخله؟
+A: Ja, meine Mutter hat mir Kleidung für die Kinder, Gewürze und Süßigkeiten geschickt. || نعم، أمي أرسلت لي ملابس للأطفال، وتوابل، وحلويات.
+B: Ist es ein Geschenk oder haben Sie etwas gekauft? || هل هو هدية أم اشتريتِ شيئاً؟
+A: Es ist ein Geschenk. | Ich habe nichts bezahlt. || إنه هدية. | لم أدفع شيئاً.
+B: Bitte öffnen Sie das Paket hier vor mir. || افتحي الطرد من فضلك هنا أمامي.
+A: Natürlich. | Hier sind die Sachen. || طبعاً. | هذه الأشياء.
+B: Danke. | Für private Geschenke bis zu einem bestimmten Wert fallen keine Abgaben an. | Das hier liegt darunter. || شكراً. | للهدايا الخاصة حتى قيمة معينة لا تُدفع رسوم. | وهذا أقل من ذلك.
+A: Also muss ich nichts bezahlen? || إذن لا يجب أن أدفع شيئاً؟
+B: Genau. | Aber Achtung: Fleisch- und Milchprodukte aus Nicht-EU-Ländern dürfen grundsätzlich nicht verschickt werden. | Sagen Sie das Ihrer Mutter beim nächsten Mal. || بالضبط. | لكن انتبهي: منتجات اللحوم والحليب من دول خارج الاتحاد الأوروبي ممنوع إرسالها من حيث المبدأ. | قولي ذلك لأمك في المرة القادمة.
+p: Ich habe diese Benachrichtigung bekommen = وصلني هذا الإشعار
+p: Wissen Sie, was drin ist? = هل تعرف ماذا بداخله؟
+p: Ist es ein Geschenk? = هل هو هدية؟
+p: Bitte öffnen Sie das Paket = افتح الطرد من فضلك
+p: Es fallen keine Abgaben an = لا تُدفع رسوم
+p: Das liegt darunter = هذا أقل من ذلك
+p: Muss ich nichts bezahlen? = ألا يجب أن أدفع شيئاً؟
+p: beim nächsten Mal = في المرة القادمة
+v: der Zoll = الجمارك
+v: die Benachrichtigung = الإشعار
+v: das Gewürz, -e = التوابل
+v: die Süßigkeiten (Pl.) = الحلويات
+v: das Geschenk, -e = الهدية
+v: die Abgabe, -n = الرسم / الضريبة
+v: der Wert = القيمة
+v: die Milchprodukte (Pl.) = منتجات الحليب
+tip: الطرود من خارج الاتحاد الأوروبي قد تبقى في الجمارك. أحضر الإشعار والهوية، وإذا أمكن إثبات القيمة. حدود القيمة والقواعد تتغير — تحقق على موقع zoll.de.
+q: Woher kommt das Paket? || من أين الطرد؟ || Aus Frankreich ;; *Von der Mutter, außerhalb der EU ;; Aus einem Online-Shop || المقدمة: من خارج الاتحاد الأوروبي.
+q: Was ist im Paket? || ماذا في الطرد؟ || Elektronik ;; *Kleidung, Gewürze und Süßigkeiten ;; Medikamente || هذا ما قالته.
+q: Muss Frau Reem etwas bezahlen? || هل تدفع؟ || Ja, viel ;; *Nein ;; Ja, 10 Euro || «Genau» = لا تدفع.
+q: Was darf man grundsätzlich nicht schicken? || ماذا ممنوع؟ || Kleidung ;; *Fleisch- und Milchprodukte ;; Bücher || هذا ما قاله الموظف.
+t: Was soll sie vor dem Beamten machen? (das Paket …) || ماذا تفعل أمامه؟ || öffnen ;; das paket öffnen ;; oeffnen || öffnen || «Bitte öffnen Sie das Paket».
+
+=== int43 | 2 | wohnung | Beim Ordnungsamt: Lärm in der Nacht | في مكتب النظام العام: ضجيج في الليل
+@ منذ أسابيع يقيم جار السيدة رحاب حفلات صاخبة في الليل. الحديث معه لم يساعد. تتصل بمكتب النظام العام.
+A = Frau Rehab | جارة | f
+B = Herr Brinkmann | موظف في Ordnungsamt | m
+A: Guten Tag, ich möchte mich über Lärm beschweren. | Mein Nachbar feiert fast jedes Wochenende bis drei Uhr morgens. || نهارك سعيد، أريد أن أشتكي من الضجيج. | جاري يحتفل تقريباً كل عطلة أسبوع حتى الساعة الثالثة صباحاً.
+B: Das ist sehr unangenehm. | Haben Sie schon mit ihm gesprochen? || هذا مزعج جداً. | هل تكلمتِ معه؟
+A: Ja, zweimal, freundlich. | Er hat sich entschuldigt, aber es ist wieder passiert. || نعم، مرتين، بلطف. | اعتذر، لكن ذلك تكرر.
+B: Haben Sie auch den Vermieter informiert? || هل أبلغتِ المؤجر أيضاً؟
+A: Ja, per E-Mail, aber er hat nicht geantwortet. || نعم، بالبريد الإلكتروني، لكنه لم يرد.
+B: Ich empfehle Ihnen, ein Lärmprotokoll zu führen: | Datum, Uhrzeit, was für ein Lärm und wie lange. | Wenn möglich, mit Zeugen aus dem Haus. || أنصحك أن تكتبي سجلاً للضجيج: | التاريخ، والوقت، ونوع الضجيج، وكم استمر. | وإذا أمكن مع شهود من العمارة.
+A: Und was mache ich, wenn es mitten in der Nacht laut ist? || وماذا أفعل إذا كان الصوت عالياً في منتصف الليل؟
+B: Bei akuter nächtlicher Ruhestörung können Sie die Polizei unter der 110 rufen, wenn wir nicht erreichbar sind. | Das ist kein Missbrauch des Notrufs. || عند الإزعاج الليلي الحاد يمكنك الاتصال بالشرطة على 110 إذا لم نكن متاحين. | وهذا ليس إساءة لاستخدام رقم الطوارئ.
+A: Gut zu wissen. | Ab wann gilt die Nachtruhe? || جيد أن أعرف. | من متى يبدأ وقت الهدوء الليلي؟
+B: Grundsätzlich ab 22 Uhr. | Genaue Ruhezeiten stehen auch in Ihrer Hausordnung. || من حيث المبدأ من الساعة 22. | وأوقات الهدوء الدقيقة مكتوبة أيضاً في نظام العمارة.
+A: Danke, dann fange ich heute mit dem Protokoll an. || شكراً، إذن أبدأ اليوم بالسجل.
+p: sich über Lärm beschweren = الشكوى من الضجيج
+p: bis drei Uhr morgens = حتى الثالثة صباحاً
+p: Haben Sie schon mit ihm gesprochen? = هل تكلمت معه؟
+p: Es ist wieder passiert = تكرر ذلك
+p: ein Lärmprotokoll führen = كتابة سجل للضجيج
+p: mitten in der Nacht = في منتصف الليل
+p: wenn wir nicht erreichbar sind = إذا لم نكن متاحين
+p: Ab wann gilt …? = من متى يسري …؟
+v: das Ordnungsamt = مكتب النظام العام
+v: der Lärm = الضجيج
+v: feiern = يحتفل
+v: unangenehm = مزعج
+v: das Lärmprotokoll = سجل الضجيج
+v: die Ruhestörung = إزعاج الهدوء
+v: die Nachtruhe = الهدوء الليلي
+v: die Hausordnung = نظام العمارة
+tip: الترتيب الصحيح: تكلم مع الجار بلطف ← أبلغ المؤجر ← اكتب سجل الضجيج ← مكتب النظام العام. في الإزعاج الليلي الحاد يمكن الاتصال بالشرطة. ابقَ دائماً مهذباً.
+q: Bis wann feiert der Nachbar? || حتى متى يحتفل؟ || Mitternacht ;; *Drei Uhr morgens ;; Sechs Uhr || «bis drei Uhr morgens».
+q: Wie oft hat Frau Rehab mit ihm gesprochen? || كم مرة تكلمت معه؟ || Nie ;; *Zweimal ;; Zehnmal || «Ja, zweimal».
+q: Was soll sie führen? || ماذا تكتب؟ || Ein Tagebuch über sich ;; *Ein Lärmprotokoll ;; Eine Liste mit Nachbarn || «ein Lärmprotokoll».
+q: Ab wann gilt grundsätzlich die Nachtruhe? || من متى؟ || 20 Uhr ;; *22 Uhr ;; 24 Uhr || «ab 22 Uhr».
+t: Welche Nummer kann sie bei akuter Ruhestörung nachts rufen? || أي رقم؟ || 110 || 110 || الشرطة.
+
+=== int44 | 1 | amt | Im Fundbüro | في مكتب المفقودات
+@ نسيت السيدة نور حقيبتها في الحافلة. تذهب إلى مكتب المفقودات في البلدية.
+A = Frau Nour | زائرة | f
+B = Herr Fink | موظف في Fundbüro | m
+A: Guten Tag. | Ich habe gestern meine Tasche im Bus vergessen. | Wurde sie vielleicht abgegeben? || نهارك سعيد. | نسيت أمس حقيبتي في الحافلة. | هل سلّمها أحد ربما؟
+B: Guten Tag. | Welche Buslinie war das, und um wie viel Uhr? || نهارك سعيد. | أي خط حافلة كان، وفي أي ساعة؟
+A: Die Linie 81, gegen 17 Uhr, Richtung Bahnhof. || الخط 81، نحو الساعة 17، باتجاه المحطة.
+B: Wie sieht die Tasche aus? || كيف شكل الحقيبة؟
+A: Es ist eine braune Lederhandtasche mit einem goldenen Reißverschluss. || هي حقيبة يد جلدية بنية مع سحّاب ذهبي.
+B: Was war drin? || ماذا كان فيها؟
+A: Mein Geldbeutel mit etwa 30 Euro, eine Sonnenbrille und mein Schlüssel mit einem roten Anhänger. || محفظتي مع نحو 30 يورو، ونظارة شمسية، ومفتاحي مع ميدالية حمراء.
+B: Einen Moment, ich schaue im Regal nach. | Ist das Ihre Tasche? || لحظة، سأبحث في الرف. | هل هذه حقيبتك؟
+A: Ja! | Das ist sie! | Ich bin so erleichtert. || نعم! | هذه هي! | أنا مرتاحة جداً.
+B: Ein Fahrgast hat sie beim Busfahrer abgegeben. | Bitte unterschreiben Sie hier. | Es gibt eine kleine Gebühr. || راكب سلّمها لسائق الحافلة. | وقّعي هنا من فضلك. | توجد رسوم صغيرة.
+A: Kein Problem. | Kann ich dem Finder danken? || لا مشكلة. | هل يمكنني أن أشكر من وجدها؟
+B: Er wollte anonym bleiben, aber ich kann Ihren Dank weitergeben. || أراد أن يبقى مجهولاً، لكن يمكنني أن أنقل شكرك.
+p: Ich habe … vergessen = نسيت …
+p: Wurde sie abgegeben? = هل سلّمها أحد؟
+p: Um wie viel Uhr? = في أي ساعة؟
+p: Wie sieht die Tasche aus? = كيف شكل الحقيبة؟
+p: Was war drin? = ماذا كان فيها؟
+p: Ich schaue im Regal nach = أبحث في الرف
+p: Ich bin so erleichtert = أنا مرتاح جداً
+p: Ihren Dank weitergeben = نقل شكرك
+v: das Fundbüro = مكتب المفقودات
+v: die Buslinie = خط الحافلة
+v: die Lederhandtasche = حقيبة اليد الجلدية
+v: der Reißverschluss = السحّاب
+v: der Geldbeutel = المحفظة
+v: der Anhänger = الميدالية / المعلّقة
+v: der Fahrgast, -gäste = الراكب
+v: der Finder = من يجد الشيء
+tip: الأشياء المفقودة في الحافلة أو القطار تذهب غالباً أولاً إلى شركة النقل، ثم إلى مكتب المفقودات في البلدية. صف الشيء بدقة: اللون، المادة، المحتوى.
+q: Wo hat Frau Nour die Tasche vergessen? || أين نسيت الحقيبة؟ || Im Zug ;; *Im Bus ;; Im Café || «im Bus».
+q: Welche Farbe hat die Tasche? || ما لونها؟ || Schwarz ;; *Braun ;; Rot || «braune Lederhandtasche».
+q: Wie viel Geld war im Geldbeutel? || كم المال؟ || 10 Euro ;; *Etwa 30 Euro ;; 100 Euro || «etwa 30 Euro».
+q: Wer hat die Tasche abgegeben? || من سلّمها؟ || Die Polizei ;; *Ein Fahrgast beim Busfahrer ;; Ihr Nachbar || هذا ما قاله الموظف.
+t: Welche Buslinie war es? || أي خط؟ || 81 ;; linie 81 || 81 || «Die Linie 81».
+
+=== int45 | 2 | fuehrerschein | Ein Auto zulassen | تسجيل سيارة
+@ اشترى السيد عادل سيارة مستعملة. يذهب إلى مكتب تسجيل السيارات لتسجيلها باسمه.
+A = Herr Adel | مالك السيارة | m
+B = Frau Hübner | موظفة في Zulassungsstelle | f
+A: Guten Tag. | Ich habe ein gebrauchtes Auto gekauft und möchte es auf mich zulassen. || نهارك سعيد. | اشتريت سيارة مستعملة وأريد أن أسجلها باسمي.
+B: Gern. | Haben Sie die Zulassungsbescheinigung Teil eins und Teil zwei dabei? || بكل سرور. | هل معك شهادة التسجيل الجزء الأول والجزء الثاني؟
+A: Ja, beide, und den Kaufvertrag. || نعم، كلاهما، وعقد الشراء.
+B: Gut. | Ich brauche noch Ihre eVB-Nummer von der Versicherung. || جيد. | أحتاج أيضاً رقم تأكيد التأمين الإلكتروني (eVB) من شركة التأمين.
+A: Die habe ich hier auf dem Handy. | Und eine Bescheinigung für das SEPA-Lastschriftmandat für die Kfz-Steuer. || عندي هنا على الهاتف. | وتفويض الخصم المباشر لضريبة السيارة.
+B: Prima. | Ist die Hauptuntersuchung noch gültig? || ممتاز. | هل الفحص الفني الدوري ما زال سارياً؟
+A: Ja, der TÜV ist bis nächstes Jahr im Mai. || نعم، الفحص (TÜV) حتى أيار من السنة القادمة.
+B: Möchten Sie ein Wunschkennzeichen? || هل تريد لوحة أرقام مختارة؟
+A: Wenn das geht, gern mit meinen Initialen: WES-AA. || إذا كان ممكناً، فمع الحروف الأولى من اسمي: WES-AA.
+B: Ich schaue nach, ob es frei ist. | Ja, WES-AA mit der Nummer 2019 ist frei. | Die Schilder lassen Sie bitte nebenan beim Schilderdienst prägen. || سأتحقق إن كانت متاحة. | نعم، WES-AA مع الرقم 2019 متاحة. | اللوحات اصنعها من فضلك بجانبنا عند خدمة اللوحات.
+A: Und danach komme ich wieder hierher? || وبعدها أعود إلى هنا؟
+B: Genau, dann bekommen Sie die Plaketten auf die Schilder und Ihre Papiere. | Danach dürfen Sie losfahren. || بالضبط، عندها تحصل على الملصقات على اللوحات وأوراقك. | بعد ذلك يُسمح لك أن تنطلق.
+p: auf mich zulassen = تسجيلها باسمي
+p: Haben Sie … dabei? = هل معك …؟
+p: Ist … noch gültig? = هل … ما زال سارياً؟
+p: Wenn das geht = إذا كان ممكناً
+p: Ich schaue nach, ob es frei ist = سأتحقق إن كانت متاحة
+p: Danach dürfen Sie losfahren = بعدها يُسمح لك أن تنطلق
+v: zulassen = يسجّل (سيارة)
+v: gebraucht = مستعمل
+v: die Zulassungsbescheinigung = شهادة تسجيل السيارة
+v: der Kaufvertrag = عقد الشراء
+v: die eVB-Nummer = رقم تأكيد التأمين الإلكتروني
+v: die Kfz-Steuer = ضريبة السيارة
+v: die Hauptuntersuchung (HU) / der TÜV = الفحص الفني الدوري
+v: das Kennzeichen = لوحة الأرقام
+v: die Plakette, -n = الملصق (على اللوحة)
+tip: قبل التسجيل تحتاج: الجزأين من شهادة التسجيل، رقم eVB من التأمين، تفويض الخصم لضريبة السيارة، والهوية. «WES» هي رمز مدينة فيزل على اللوحات.
+q: Was hat Herr Adel gekauft? || ماذا اشترى؟ || Ein neues Auto ;; *Ein gebrauchtes Auto ;; Ein Motorrad || «ein gebrauchtes Auto».
+q: Woher kommt die eVB-Nummer? || من أين رقم eVB؟ || Vom TÜV ;; *Von der Versicherung ;; Von der Bank || «von der Versicherung».
+q: Bis wann ist der TÜV gültig? || حتى متى الفحص؟ || Dieses Jahr ;; *Nächstes Jahr im Mai ;; Gar nicht || هذا ما قاله.
+q: Wo lässt er die Schilder machen? || أين يصنع اللوحات؟ || In der Werkstatt ;; *Nebenan beim Schilderdienst ;; Zu Hause || «nebenan beim Schilderdienst».
+t: Welches Wunschkennzeichen bekommt er? (Buchstaben, z. B. WES-…) || أي لوحة؟ || wes-aa ;; wes-aa 2019 ;; wes aa || WES-AA 2019 || الحروف الأولى من اسمه.

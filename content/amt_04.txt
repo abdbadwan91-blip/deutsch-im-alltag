@@ -1,0 +1,186 @@
+=== amt16 | 2 | jobcenter | Erstausstattung für die Wohnung | التجهيز الأول للشقة
+@ عائلة حسين انتقلت من سكن اللاجئين إلى أول شقة. ليس عندهم أثاث. تسأل السيدة حسين في الجوب سنتر.
+A = Frau Hussein | مستفيدة | f
+B = Herr Schulte | موظف قسم المساعدات المالية | m
+A: Wir sind gerade aus der Unterkunft in unsere erste eigene Wohnung gezogen. | Wir haben keine Möbel, nicht einmal Betten. || انتقلنا للتو من سكن اللاجئين إلى أول شقة خاصة بنا. | ليس عندنا أثاث، ولا حتى أسرّة.
+B: Dann können Sie einen Antrag auf Erstausstattung für die Wohnung stellen. || إذن يمكنك تقديم طلب «التجهيز الأول» للشقة.
+A: Was gehört dazu? || ماذا يشمل ذلك؟
+B: Zum Beispiel Betten, ein Tisch, Stühle, ein Schrank, Küchengeräte wie Herd oder Kühlschrank, wenn sie fehlen. || مثلاً الأسرّة، طاولة، كراسٍ، خزانة، وأجهزة المطبخ كالموقد أو الثلاجة إن لم تكن موجودة.
+A: Muss ich vorher alles kaufen und dann die Rechnungen bringen? || هل يجب أن أشتري كل شيء أولاً ثم أحضر الفواتير؟
+B: Nein, bitte nicht vorher kaufen! | Erst stellen Sie den Antrag, dann prüfen wir und Sie bekommen einen Bescheid. || لا، من فضلك لا تشتري قبل ذلك! | أولاً تقدّمين الطلب، ثم نتحقق وتحصلين على قرار.
+A: Kommt dann jemand in die Wohnung? || هل يأتي أحد إلى الشقة؟
+B: Manchmal macht ein Kollege einen Hausbesuch, um zu sehen, was fehlt. | Das ist ganz normal. || أحياناً يقوم زميل بزيارة منزلية ليرى ما الناقص. | هذا طبيعي تماماً.
+A: Und bis dahin? | Die Kinder schlafen auf dem Boden. || وحتى ذلك الحين؟ | الأطفال ينامون على الأرض.
+B: Fragen Sie auch im Sozialkaufhaus oder bei der Kleiderkammer nach. | Dort gibt es gebrauchte Möbel sehr günstig. || اسألي أيضاً في المتجر الاجتماعي أو في مخزن الملابس الخيري. | هناك أثاث مستعمل رخيص جداً.
+A: Danke, das mache ich gleich morgen. || شكراً، سأفعل ذلك غداً مباشرة.
+p: in unsere erste eigene Wohnung gezogen = انتقلنا إلى أول شقة خاصة بنا
+p: nicht einmal Betten = ولا حتى أسرّة
+p: Was gehört dazu? = ماذا يشمل ذلك؟
+p: Bitte nicht vorher kaufen! = من فضلك لا تشتري قبل ذلك!
+p: einen Hausbesuch machen = القيام بزيارة منزلية
+p: um zu sehen, was fehlt = ليرى ما الناقص
+p: bis dahin = حتى ذلك الحين
+p: gebrauchte Möbel sehr günstig = أثاث مستعمل رخيص جداً
+v: die Unterkunft, -künfte = السكن (الجماعي)
+v: die Möbel (Pl.) = الأثاث
+v: der Schrank, Schränke = الخزانة
+v: der Herd, -e = الموقد / الطباخ
+v: der Kühlschrank = الثلاجة
+v: der Hausbesuch, -e = الزيارة المنزلية
+v: das Sozialkaufhaus = المتجر الاجتماعي (بأسعار رخيصة)
+v: gebraucht = مستعمل
+tip: القاعدة المهمة: لا تشترِ قبل الحصول على القرار، وإلا قد لا تُعوَّض. أولاً «Antrag»، ثم «Bescheid»، ثم الشراء.
+q: Was fehlt der Familie? || ماذا ينقص العائلة؟ || Kleidung ;; *Möbel ;; Ein Auto || «Wir haben keine Möbel».
+q: Soll sie vorher kaufen? || هل تشتري قبل ذلك؟ || Ja ;; *Nein, erst Antrag stellen ;; Egal || «bitte nicht vorher kaufen!»
+q: Warum kommt vielleicht jemand in die Wohnung? || لماذا قد يأتي أحد؟ || Zur Kontrolle der Sauberkeit ;; *Um zu sehen, was fehlt ;; Zum Kaffee || «um zu sehen, was fehlt».
+q: Wo gibt es günstige gebrauchte Möbel? || أين أثاث مستعمل رخيص؟ || *Im Sozialkaufhaus ;; Im Rathaus ;; Beim Arzt || «im Sozialkaufhaus».
+t: Wo schlafen die Kinder im Moment? (auf dem …) || أين ينام الأطفال الآن؟ || boden ;; auf dem boden || Auf dem Boden. || der Boden = الأرض.
+
+=== amt17 | 2 | sozial | Bildung und Teilhabe: Klassenfahrt | التعليم والمشاركة: رحلة مدرسية
+@ ابن السيد رامي سيذهب في رحلة مدرسية تكلّف 180 يورو. يسأل في المكتب عن مساعدة «التعليم والمشاركة».
+A = Herr Rami | أب | m
+B = Frau Kühn | موظفة قسم التعليم والمشاركة | f
+A: Mein Sohn fährt im Mai mit der Klasse für fünf Tage an die Nordsee. | Die Fahrt kostet 180 Euro. | Bekomme ich dafür Hilfe? || ابني سيسافر في مايو مع صفه لخمسة أيام إلى بحر الشمال. | الرحلة تكلّف 180 يورو. | هل أحصل على مساعدة لذلك؟
+B: Ja, über das Bildungs- und Teilhabepaket. | Bekommen Sie Grundsicherungsgeld, Wohngeld oder Kinderzuschlag? || نعم، عبر حزمة التعليم والمشاركة. | هل تحصل على Grundsicherungsgeld أو Wohngeld أو Kinderzuschlag؟
+A: Wir bekommen Wohngeld. || نحن نحصل على Wohngeld.
+B: Dann ist die Klassenfahrt möglich. | Ich brauche eine Bestätigung der Schule mit den Kosten und Ihren aktuellen Wohngeldbescheid. || إذن الرحلة المدرسية ممكنة. | أحتاج تأكيداً من المدرسة مع التكاليف، وقرار Wohngeld الحالي.
+A: Muss ich das Geld erst selbst bezahlen? || هل يجب أن أدفع المال بنفسي أولاً؟
+B: Nein, meistens überweisen wir direkt an die Schule. | Geben Sie den Antrag deshalb früh genug ab. || لا، غالباً نحوّل مباشرة إلى المدرسة. | لذلك سلّم الطلب مبكراً بما يكفي.
+A: Gibt es noch andere Leistungen aus dem Paket? || هل هناك خدمات أخرى من الحزمة؟
+B: Ja, zum Beispiel Geld für Schulbedarf, Mittagessen in der Schule, Nachhilfe und einen Zuschuss für den Sportverein. || نعم، مثلاً مال للأدوات المدرسية، وغداء في المدرسة، ودروس تقوية، ودعم لنادي الرياضة.
+A: Sportverein? | Mein Sohn möchte so gern Fußball spielen! || نادي الرياضة؟ | ابني يريد كثيراً أن يلعب كرة القدم!
+B: Dafür gibt es einen monatlichen Betrag für die Mitgliedschaft. | Lassen Sie sich vom Verein eine Bestätigung geben. || لذلك يوجد مبلغ شهري للاشتراك. | اطلب من النادي تأكيداً.
+A: Das ist wunderbar, danke! || هذا رائع، شكراً!
+p: mit der Klasse an die Nordsee = مع الصف إلى بحر الشمال
+p: Bekomme ich dafür Hilfe? = هل أحصل على مساعدة لذلك؟
+p: über das Bildungs- und Teilhabepaket = عبر حزمة التعليم والمشاركة
+p: eine Bestätigung der Schule mit den Kosten = تأكيد من المدرسة مع التكاليف
+p: direkt an die Schule überweisen = التحويل مباشرة إلى المدرسة
+p: früh genug = مبكراً بما يكفي
+p: einen Zuschuss für den Sportverein = دعم لنادي الرياضة
+p: Lassen Sie sich eine Bestätigung geben = اطلب تأكيداً
+v: die Klassenfahrt, -en = الرحلة المدرسية
+v: die Teilhabe = المشاركة (الاجتماعية)
+v: der Schulbedarf = الأدوات المدرسية
+v: die Nachhilfe = دروس التقوية
+v: der Sportverein, -e = النادي الرياضي
+v: die Mitgliedschaft = العضوية / الاشتراك
+v: das Wohngeld = دعم الإيجار
+tip: حزمة «Bildung und Teilhabe» (BuT) متاحة لأطفال العائلات التي تحصل على Grundsicherungsgeld أو Wohngeld أو Kinderzuschlag. أين تقدّم الطلب يختلف حسب المدينة، اسأل في البلدية أو الجوب سنتر.
+q: Wohin fährt der Sohn? || إلى أين يسافر الابن؟ || In die Berge ;; *An die Nordsee ;; Nach Berlin || «an die Nordsee».
+q: Welche Leistung bekommt die Familie? || أي مساعدة تحصل عليها العائلة؟ || Grundsicherungsgeld ;; *Wohngeld ;; Keine || «Wir bekommen Wohngeld».
+q: An wen wird meistens überwiesen? || لمن يُحوَّل المال غالباً؟ || An den Vater ;; *An die Schule ;; An den Lehrer privat || «direkt an die Schule».
+q: Was gehört NICHT zum Paket? || ما الذي لا ينتمي للحزمة؟ || Nachhilfe ;; Mittagessen ;; *Urlaub der Familie || الحزمة للأطفال: مدرسة، غداء، تقوية، نادي.
+t: Wie viel kostet die Klassenfahrt? || كم تكلّف الرحلة؟ || 180 ;; 180 euro ;; hundertachtzig || 180 Euro. || «Die Fahrt kostet 180 Euro».
+
+=== amt18 | 2 | jobcenter | Urlaub: Ortsabwesenheit melden | العطلة: الإبلاغ عن الغياب عن مكان الإقامة
+@ السيد فادي يريد أن يزور أخاه في هامبورغ لأسبوعين. يسأل موظف التوظيف إن كان ذلك ممكناً.
+A = Herr Fadi | مستفيد | m
+B = Herr Peters | موظف توظيف | m
+A: Herr Peters, mein Bruder heiratet im August in Hamburg. | Ich möchte zwei Wochen dort bleiben. | Darf ich das? || سيد بيترز، أخي سيتزوج في أغسطس في هامبورغ. | أريد أن أبقى هناك أسبوعين. | هل يُسمح لي بذلك؟
+B: Herzlichen Glückwunsch an Ihren Bruder! | Grundsätzlich ja, aber Sie müssen die Ortsabwesenheit vorher beantragen. || تهانينا لأخيك! | من حيث المبدأ نعم، لكن يجب أن تطلب الإذن بالغياب مسبقاً.
+A: Was heißt Ortsabwesenheit genau? || ماذا تعني Ortsabwesenheit بالضبط؟
+B: Wenn Sie nicht an Ihrem Wohnort sind und wir Sie nicht erreichen können. | Sie müssen ja normalerweise für Termine und Stellenangebote erreichbar sein. || عندما لا تكون في مكان سكنك ولا نستطيع الوصول إليك. | فأنت عادة يجب أن تكون متاحاً للمواعيد وعروض العمل.
+A: Wie lange vorher muss ich das sagen? || قبل كم من الوقت يجب أن أقول ذلك؟
+B: So früh wie möglich, am besten ein paar Wochen vorher. | Schreiben Sie die genauen Daten auf: von wann bis wann. || في أقرب وقت ممكن، الأفضل قبل بضعة أسابيع. | اكتب التواريخ بالضبط: من متى إلى متى.
+A: Vom 3. bis zum 17. August. || من 3 إلى 17 أغسطس.
+B: Gut. | Haben Sie in dieser Zeit einen Termin oder eine Maßnahme? || جيد. | هل عندك في هذه الفترة موعد أو إجراء؟
+A: Nein, mein Kurs hat Sommerpause. || لا، دورتي في عطلة صيفية.
+B: Perfekt. | Dann spricht nichts dagegen. | Sie bekommen die Zustimmung schriftlich. || ممتاز. | إذن لا يوجد ما يمنع. | ستحصل على الموافقة مكتوبة.
+A: Danke! | Ohne Zustimmung fahre ich auch nicht. || شكراً! | دون موافقة لن أسافر.
+p: mein Bruder heiratet = أخي سيتزوج
+p: Darf ich das? = هل يُسمح لي بذلك؟
+p: Grundsätzlich ja = من حيث المبدأ نعم
+p: die Ortsabwesenheit vorher beantragen = طلب الإذن بالغياب مسبقاً
+p: für Termine erreichbar sein = أن يكون متاحاً للمواعيد
+p: So früh wie möglich = في أقرب وقت ممكن
+p: von wann bis wann = من متى إلى متى
+p: Dann spricht nichts dagegen = إذن لا يوجد ما يمنع
+v: heiraten = يتزوج
+v: die Ortsabwesenheit = الغياب عن مكان الإقامة
+v: der Wohnort = مكان السكن
+v: erreichbar = يمكن الوصول إليه / متاح
+v: die Sommerpause = العطلة الصيفية
+v: die Zustimmung = الموافقة
+tip: قبل أي سفر خارج منطقتك وأنت تحصل على المساعدة، اطلب الموافقة مسبقاً وكتابياً. السفر دون موافقة قد يسبب مشاكل في المساعدة.
+q: Warum will Herr Fadi nach Hamburg? || لماذا يريد الذهاب إلى هامبورغ؟ || Für einen Job ;; *Die Hochzeit seines Bruders ;; Zum Arzt || «mein Bruder heiratet».
+q: Was muss er vorher tun? || ماذا يفعل مسبقاً؟ || Nichts ;; *Die Ortsabwesenheit beantragen ;; Ein Ticket schicken || «vorher beantragen».
+q: Warum ist die Zeit kein Problem? || لماذا لا مشكلة في التوقيت؟ || Er ist krank ;; *Sein Kurs hat Sommerpause ;; Er hat Arbeit || «mein Kurs hat Sommerpause».
+q: Was bedeutet „erreichbar“? || ما معنى erreichbar؟ || *يمكن التواصل معه ;; غني ;; مشغول || erreichen = يصل إلى.
+t: Wie lange will er in Hamburg bleiben? || كم يريد أن يبقى؟ || zwei wochen ;; 2 wochen || Zwei Wochen. || «zwei Wochen dort bleiben».
+
+=== amt19 | 2 | jobcenter | Ein Stellenangebot vom Jobcenter | عرض عمل من الجوب سنتر
+@ وصل السيد سليم عرض عمل (Vermittlungsvorschlag) كعامل مستودع بنظام الورديات. عنده أسئلة.
+A = Herr Salim | مستفيد | m
+B = Frau Schmitz | موظفة توظيف | f
+A: Frau Schmitz, ich habe einen Vermittlungsvorschlag bekommen, Lagerhelfer im Schichtdienst. | Muss ich mich da bewerben? || سيدة شميتس، وصلني اقتراح عمل كمساعد مستودع بنظام الورديات. | هل يجب أن أقدّم عليه؟
+B: Ja, bitte bewerben Sie sich innerhalb der Frist im Brief. | Und schicken Sie uns die Rückmeldung zurück. || نعم، من فضلك قدّم خلال المهلة المذكورة في الرسالة. | وأرسل لنا قسيمة الرد.
+A: Ich habe nur ein Problem: | Die Nachtschicht endet um sechs Uhr, und um diese Zeit fährt kein Bus nach Hause. || عندي مشكلة واحدة فقط: | الوردية الليلية تنتهي الساعة السادسة، وفي هذا الوقت لا يوجد باص إلى البيت.
+B: Das ist ein berechtigter Punkt. | Fragen Sie im Gespräch, ob es Fahrgemeinschaften gibt oder ob Sie nur Früh- und Spätschicht machen können. || هذه نقطة مشروعة. | اسأل في المقابلة إن كانت هناك مشاركة في السيارات أو إن كان يمكنك العمل بالورديتين الصباحية والمسائية فقط.
+A: Und wenn das nicht geht? || وإذا لم يكن ذلك ممكناً؟
+B: Dann schreiben Sie das auf die Rückmeldung. | Wir können vielleicht auch ein Fahrrad oder Fahrtkosten fördern. || عندها تكتب ذلك على قسيمة الرد. | ربما نستطيع أيضاً أن ندعم دراجة أو تكاليف المواصلات.
+A: Wie viel verdient man da ungefähr? || كم يكسب المرء هناك تقريباً؟
+B: Das steht im Angebot nicht genau. | Fragen Sie im Gespräch freundlich nach dem Stundenlohn und den Zuschlägen für Nachtarbeit. || هذا غير مكتوب بالضبط في العرض. | اسأل في المقابلة بلطف عن الأجر بالساعة والإضافات على العمل الليلي.
+A: Ist es nicht unhöflich, nach Geld zu fragen? || أليس من غير اللائق أن أسأل عن المال؟
+B: Nein, in Deutschland ist das normal, besonders am Ende des Gesprächs. | Viel Glück! || لا، في ألمانيا هذا طبيعي، خاصة في نهاية المقابلة. | حظاً موفقاً!
+p: Muss ich mich da bewerben? = هل يجب أن أقدّم عليه؟
+p: innerhalb der Frist = خلال المهلة
+p: die Rückmeldung zurückschicken = إعادة إرسال قسيمة الرد
+p: Ein berechtigter Punkt = نقطة مشروعة
+p: ob es Fahrgemeinschaften gibt = إن كانت هناك مشاركة في السيارات
+p: Wie viel verdient man da? = كم يكسب المرء هناك؟
+p: nach dem Stundenlohn fragen = السؤال عن الأجر بالساعة
+p: Ist es nicht unhöflich? = أليس ذلك غير لائق؟
+v: der Vermittlungsvorschlag = اقتراح عمل (من الجوب سنتر)
+v: der Lagerhelfer, - = مساعد المستودع
+v: der Schichtdienst = نظام الورديات
+v: die Nachtschicht = الوردية الليلية
+v: die Fahrgemeinschaft = مشاركة السيارة
+v: fördern = يدعم
+v: der Stundenlohn = الأجر بالساعة
+v: der Zuschlag, Zuschläge = الإضافة (على الأجر)
+tip: إذا كان في عرض العمل مشكلة (مواصلات، أطفال)، لا ترفض بصمت: قدّم واذكر المشكلة واقترح حلاً. السؤال عن الأجر في نهاية المقابلة أمر طبيعي.
+q: Was für eine Stelle ist das? || أي وظيفة؟ || Koch ;; *Lagerhelfer im Schichtdienst ;; Busfahrer || «Lagerhelfer im Schichtdienst».
+q: Was ist das Problem von Herrn Salim? || ما مشكلته؟ || Er hat keine Lust ;; *Nach der Nachtschicht fährt kein Bus ;; Er ist krank || «um diese Zeit fährt kein Bus».
+q: Was kann das Jobcenter vielleicht fördern? || ماذا قد يدعم الجوب سنتر؟ || Ein Auto ;; *Ein Fahrrad oder Fahrtkosten ;; Ein Taxi jeden Tag || «ein Fahrrad oder Fahrtkosten».
+q: Ist es unhöflich, nach dem Lohn zu fragen? || هل السؤال عن الأجر غير لائق؟ || Ja ;; *Nein, das ist normal ;; Nur am Anfang || «in Deutschland ist das normal».
+t: Um wie viel Uhr endet die Nachtschicht? || متى تنتهي الوردية الليلية؟ || sechs ;; 6 ;; um sechs ;; sechs uhr ;; um sechs uhr ;; 6 uhr || Um sechs Uhr. || «Die Nachtschicht endet um sechs Uhr».
+
+=== amt20 | 3 | beratung | Anerkennung des ausländischen Abschlusses | معادلة الشهادة الأجنبية
+@ السيد ماهر كان ممرضاً في سوريا. في مركز استشارة الاعتراف بالشهادات يسأل كيف تُعادل شهادته.
+A = Herr Maher | مستفيد | m
+B = Frau Dr. Krause | مستشارة الاعتراف بالشهادات | f
+A: Ich habe in Syrien eine Ausbildung als Krankenpfleger gemacht und acht Jahre gearbeitet. | Kann ich hier in diesem Beruf arbeiten? || درست التمريض في سوريا وعملت ثماني سنوات. | هل أستطيع العمل في هذه المهنة هنا؟
+B: Pflege ist ein reglementierter Beruf. | Das heißt, Sie brauchen eine Anerkennung, bevor Sie als Pflegefachmann arbeiten dürfen. || التمريض مهنة منظّمة قانونياً. | هذا يعني أنك تحتاج معادلة قبل أن يُسمح لك بالعمل كممرض متخصص.
+A: Wo stelle ich den Antrag? || أين أقدّم الطلب؟
+B: In NRW ist dafür die Bezirksregierung zuständig. | Ich helfe Ihnen, die richtigen Unterlagen zusammenzustellen. || في ولاية NRW الجهة المسؤولة هي حكومة المقاطعة الإدارية. | سأساعدك في جمع الأوراق الصحيحة.
+A: Welche Unterlagen brauche ich? || ما الأوراق التي أحتاجها؟
+B: Ihr Diplom und die Fächerliste, also welche Fächer Sie mit wie vielen Stunden hatten. | Außerdem Arbeitszeugnisse, alles übersetzt von einem vereidigten Übersetzer. || شهادتك وقائمة المواد، أي ما هي المواد وكم ساعة درستها. | إضافة إلى شهادات الخبرة، وكل ذلك مترجم من مترجم محلّف.
+A: Und wenn nicht alles gleich ist wie in Deutschland? || وإذا لم يكن كل شيء مماثلاً لما في ألمانيا؟
+B: Dann bekommen Sie einen Bescheid mit den Unterschieden. | Sie können diese durch eine Anpassungsmaßnahme oder eine Kenntnisprüfung ausgleichen. || عندها تحصل على قرار فيه الفروق. | يمكنك تعويضها بدورة تكميلية أو بامتحان معرفة.
+A: Brauche ich dafür auch ein bestimmtes Sprachniveau? || هل أحتاج أيضاً مستوى لغة معيناً؟
+B: Für die Pflege wird in der Regel B2 verlangt, oft als Fachsprachprüfung. | Wie gut ist Ihr Deutsch im Moment? || للتمريض يُطلب عادة B2، غالباً كامتحان لغة مهنية. | ما مستوى ألمانيتك حالياً؟
+A: Ich habe B1, und ich lerne weiter. | Bis dahin könnte ich als Pflegehelfer arbeiten, oder? || عندي B1، وأتابع التعلم. | حتى ذلك الحين يمكنني العمل كمساعد تمريض، أليس كذلك؟
+B: Ja, das ist eine sehr gute Idee. | So sammeln Sie Erfahrung und Fachwörter. || نعم، هذه فكرة جيدة جداً. | هكذا تجمع الخبرة والمصطلحات.
+p: eine Ausbildung als Krankenpfleger = تدريب/دراسة التمريض
+p: ein reglementierter Beruf = مهنة منظّمة قانونياً
+p: Wo stelle ich den Antrag? = أين أقدّم الطلب؟
+p: ist dafür zuständig = هو المسؤول عن ذلك
+p: die richtigen Unterlagen zusammenstellen = جمع الأوراق الصحيحة
+p: von einem vereidigten Übersetzer = من مترجم محلّف
+p: die Unterschiede ausgleichen = تعويض الفروق
+p: in der Regel = عادة / كقاعدة
+v: die Anerkennung = الاعتراف / المعادلة
+v: der Abschluss, Abschlüsse = الشهادة / المؤهل
+v: reglementiert = منظّم قانونياً
+v: zuständig = مسؤول / مختص
+v: die Fächerliste = قائمة المواد الدراسية
+v: das Arbeitszeugnis, -se = شهادة الخبرة
+v: vereidigt = محلّف
+v: die Kenntnisprüfung = امتحان المعرفة
+tip: موقع «Anerkennung in Deutschland» ومراكز الاستشارة المجانية تساعد في معادلة الشهادات. الجهة المسؤولة تختلف حسب المهنة والولاية.
+q: Was war Herr Maher in Syrien? || ماذا كان في سوريا؟ || Arzt ;; *Krankenpfleger ;; Lehrer || «Ausbildung als Krankenpfleger».
+q: Wer ist in NRW zuständig? || من المسؤول في NRW؟ || Das Jobcenter ;; *Die Bezirksregierung ;; Die Polizei || «In NRW ist dafür die Bezirksregierung zuständig».
+q: Welches Sprachniveau wird für die Pflege meistens verlangt? || أي مستوى لغة يُطلب؟ || A2 ;; B1 ;; *B2 || «in der Regel B2».
+q: Was kann er bis zur Anerkennung machen? || ماذا يعمل حتى المعادلة؟ || Nichts ;; *Als Pflegehelfer arbeiten ;; Als Arzt arbeiten || «als Pflegehelfer arbeiten».
+t: Wie viele Jahre hat er in Syrien gearbeitet? || كم سنة عمل؟ || acht ;; 8 ;; acht jahre || Acht Jahre. || «acht Jahre gearbeitet».

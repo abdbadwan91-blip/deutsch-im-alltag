@@ -84,13 +84,15 @@
   // ---------- Router ----------
   function route() {
     Player.stop(); closePop();
-    const h = location.hash.replace(/^#\/?/, "");
-    const [p, id] = h.split("/");
+    const h = location.hash.replace(/^#\/?/, "").split("?")[0];
+    const [p, id, sub] = h.split("/");
     if (p === "d" && DA.byId[id]) renderDialogue(DA.byId[id]);
+    else if (p === "list" && colMeta(id)) renderCollection(colMeta(id));
+    else if (p === "list" && DA.lists[id]) renderList(id, sub);
     else if (p === "words") renderWords();
     else if (p === "help") renderHelp();
     else renderHome();
-    window.scrollTo(0, 0);
+    if (!(p === "list" && sub)) window.scrollTo(0, 0);
   }
   window.addEventListener("hashchange", route);
   $("#brand").onclick = () => (location.hash = "#/");
@@ -109,7 +111,7 @@
     <section class="hero">
       <div>
         <h1>أهلاً بك! لنتدرّب على المحادثة الألمانية ${ic("sparkles")}</h1>
-        <p>${total} حواراً واقعياً في ${DA.levels.filter((l) => !l.locked).length} مستويات: التعارف، المواعيد، الدوائر الرسمية، الطبيب، مقابلات العمل، ومواجهة العنصرية. انقر على أي كلمة لترى ترجمتها، وظلّل عبارة لترجمتها كاملة.</p>
+        <p>${total} حواراً واقعياً في ثلاثة مستويات (B1.1 – B1+)، مع قائمتين خاصتين: تعليم السياقة (${listCount("fahrschule")} جملة وكلمة) ولغة الشارع (${listCount("umgang")} عبارة). انقر على أي كلمة لترى ترجمتها، وظلّل عبارة لترجمتها كاملة.</p>
         <div class="actions">
           ${last ? `<a class="btn primary" href="#/d/${last.id}">${ic("play")} تابع: ${esc(last.title_ar)}</a>` : `<a class="btn primary" href="#/d/${DA.dialogues[0].id}">${ic("play")} ابدأ بأول حوار</a>`}
           <a class="btn" href="#/help">${ic("info")} طريقة الاستخدام</a>
@@ -125,7 +127,7 @@
       </div>
     </section>
     <div class="filters">
-      <label class="search">${ic("search")}<input id="q" placeholder="ابحث عن موضوع أو كلمة… (مثلاً: Termin، طبيب)" value="${esc(filter.q)}"></label>
+      <label class="search">${ic("search")}<input id="q" placeholder="ابحث في كل الحوارات والقوائم… (مثلاً: Rücken، Kohle، Vorfahrt، طبيب)" value="${esc(filter.q)}"></label>
     </div>
     <div class="chips" id="chips">
       <button class="chip ${filter.topic ? "" : "on"}" data-t="">${ic("layers")} كل المواضيع</button>
@@ -133,6 +135,7 @@
     </div>
     <div id="levels"></div>`;
     $("#q").oninput = (e) => { filter.q = e.target.value; drawLevels(); };
+    if (filter.q || filter.topic) setTimeout(() => { const q = $("#q"); if (q && filter.q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }, 0);
     $$("#chips .chip").forEach((c) => (c.onclick = () => { filter.topic = c.dataset.t; $$("#chips .chip").forEach((x) => x.classList.toggle("on", x === c)); drawLevels(); }));
     drawLevels();
   }
@@ -145,17 +148,192 @@
   }
   function drawLevels() {
     const box = $("#levels");
-    box.innerHTML = DA.levels.map((L) => {
+    const filtering = !!(filter.q.trim() || filter.topic);
+    const base = (d) => !d.col;
+    let html = "";
+    if (!filtering) html += sectionsHTML();
+    else html += searchResultsHTML();
+    html += `<h2 class="grp-h">${ic("layers")} ${filtering ? "نتائج في الحوارات الأساسية" : "الحوارات الأساسية حسب المستوى"} <small>${DA.dialogues.filter(base).length} حواراً</small></h2>`;
+    const lv = DA.levels.map((L) => {
       if (L.locked) return `<section class="level"><div class="level-h"><span class="lbadge" style="background:${L.color}">${L.badge}</span><div><h2>${L.title}</h2><p>${L.sub}</p></div></div>
         <div class="grid"><div class="card locked"><div class="top"><div class="tico" style="background:${L.color}">${ic("graduation-cap")}</div><div><h3>التحضير لامتحان B2</h3><div class="de-t">Prüfungsvorbereitung B2</div></div></div><div class="meta"><span class="tag">${ic("clock")} قريباً</span></div></div></div></section>`;
-      const ds = DA.dialogues.filter((d) => d.level === L.id && matches(d));
+      const ds = DA.dialogues.filter((d) => base(d) && d.level === L.id && matches(d));
       if (!ds.length) return "";
-      const all = DA.dialogues.filter((d) => d.level === L.id); const dn = all.filter((d) => store.done[d.id]).length;
+      const all = DA.dialogues.filter((d) => base(d) && d.level === L.id); const dn = all.filter((d) => store.done[d.id]).length;
       return `<section class="level"><div class="level-h"><span class="lbadge" style="background:${L.color}">${L.badge}</span><div><h2>${L.title}</h2><p>${L.sub}</p></div>
         <div class="lp">${dn}/${all.length} مكتمل<div class="bar"><i style="width:${(dn / all.length) * 100}%"></i></div></div></div>
         <div class="grid">${ds.map(cardHTML).join("")}</div></section>`;
-    }).join("") || `<div class="empty">لا توجد نتائج.</div>`;
+    }).join("");
+    html += lv || `<div class="empty">لا توجد نتائج في الحوارات الأساسية.</div>`;
+    box.innerHTML = html;
     $$(".card[data-id]").forEach((c) => (c.onclick = () => (location.hash = "#/d/" + c.dataset.id)));
+    $$(".card[data-go]").forEach((c) => (c.onclick = () => (location.hash = c.dataset.go)));
+  }
+
+  // ---------- Sammlungen & Listen ----------
+  const colMeta = (id) => (DA.collections || []).find((c) => c.id === id);
+  const listMeta = (id) => (DA.listMeta || []).find((c) => c.id === id);
+  const listItems = (id) => (DA.lists[id] || []).flatMap((c) => c.items.map((it) => Object.assign({ cat: c }, it)));
+  const listCount = (id) => listItems(id).length;
+  function sectionsHTML() {
+    const tiles = (DA.collections || []).map((c) => {
+      const all = DA.dialogues.filter((d) => d.col === c.id), dn = all.filter((d) => store.done[d.id]).length;
+      return `<article class="card tile" data-go="#/list/${c.id}" tabindex="0" style="--tc:${c.color}">
+        <div class="top"><div class="tico" style="background:${c.color}">${ic(c.icon)}</div><div><h3>${esc(c.ar)}</h3><div class="de-t" lang="de">${esc(c.de)}</div></div></div>
+        <p class="tsub">${esc(c.sub)}</p>
+        <div class="meta"><span class="tag">${ic("message-circle")} ${all.length} حواراً</span><span class="tag">B1.1 · B1.2 · B1+</span>${dn ? `<span class="tag ok">${ic("circle-check-big")} ${dn}/${all.length}</span>` : ""}</div>
+        <div class="bar"><i style="width:${all.length ? (dn / all.length) * 100 : 0}%"></i></div></article>`;
+    }).join("");
+    const lists = (DA.listMeta || []).filter((l) => DA.lists[l.id]).map((l) => `<article class="card tile list" data-go="#/list/${l.id}" tabindex="0" style="--tc:${l.color}">
+        <div class="top"><div class="tico" style="background:${l.color}">${ic(l.icon)}</div><div><h3>${esc(l.ar)}</h3><div class="de-t" lang="de">${esc(l.de)}</div></div></div>
+        <p class="tsub">${esc(l.sub)}</p>
+        <div class="meta"><span class="tag">${ic("book-open")} ${listCount(l.id)} عبارة وكلمة</span><span class="tag">${ic("layers")} ${DA.lists[l.id].length} قسماً</span></div></article>`).join("");
+    return `<h2 class="grp-h">${ic("layout-grid")} الأقسام <small>150 حواراً جديداً + قائمتان</small></h2>
+      <div class="grid tiles">${tiles}</div><div class="grid tiles two">${lists}</div>`;
+  }
+  function searchResultsHTML() {
+    let out = "";
+    (DA.collections || []).forEach((c) => {
+      const ds = DA.dialogues.filter((d) => d.col === c.id && matches(d));
+      if (ds.length) out += `<section class="level"><div class="level-h"><div class="tico" style="background:${c.color}">${ic(c.icon)}</div><div><h2>${esc(c.ar)}</h2><p>${ds.length} نتيجة</p></div></div><div class="grid">${ds.slice(0, 24).map(cardHTML).join("")}</div>${ds.length > 24 ? `<p class="more">… و${ds.length - 24} نتائج أخرى — <a href="#/list/${c.id}">افتح القسم</a></p>` : ""}</section>`;
+    });
+    const q = filter.q.trim().toLowerCase();
+    if (q && !filter.topic) {
+      (DA.listMeta || []).forEach((l) => {
+        const hits = listItems(l.id).filter((it) => [it.de, it.std || "", it.ar, it.note || ""].join(" ").toLowerCase().includes(q));
+        if (hits.length) out += `<section class="level"><div class="level-h"><div class="tico" style="background:${l.color}">${ic(l.icon)}</div><div><h2>${esc(l.ar)}</h2><p>${hits.length} نتيجة</p></div></div>
+          <div class="plist">${hits.slice(0, 12).map((it) => `<a class="pitem hit" href="#/list/${l.id}/${it.i}"><span class="ib">${ic(it.cat.icon || l.icon)}</span><div class="txt"><div class="g" lang="de">${esc(it.de)}</div>${it.std && it.std !== it.de ? `<div class="std" lang="de">= ${esc(it.std)}</div>` : ""}<div class="a">${esc(it.ar)}</div></div></a>`).join("")}</div>
+          ${hits.length > 12 ? `<p class="more">… و${hits.length - 12} نتائج أخرى — <a href="#/list/${l.id}?q=${encodeURIComponent(filter.q.trim())}">اعرضها كلها في القائمة</a></p>` : ""}</section>`;
+      });
+    }
+    return out;
+  }
+  function renderCollection(c) {
+    document.title = c.de + " – Deutsch im Alltag";
+    const all = DA.dialogues.filter((d) => d.col === c.id), dn = all.filter((d) => store.done[d.id]).length;
+    const st = { lv: 0, q: "" };
+    view.innerHTML = `<section class="dhead">
+      <button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button>
+      <div class="row"><div class="tico" style="background:${c.color};width:52px;height:52px">${ic(c.icon)}</div>
+      <div style="flex:1"><h1>${esc(c.ar)}</h1><div class="de-t" lang="de">${esc(c.de)}</div><p class="tsub">${esc(c.sub)}</p></div></div>
+      <div class="lp">${dn}/${all.length} مكتمل<div class="bar"><i style="width:${(dn / all.length) * 100}%"></i></div></div>
+      ${c.id === "med" ? `<div class="alert soft">${ic("info")}<div>هذه حوارات لتعلّم اللغة فقط، وليست نصيحة طبية. عند أي مشكلة صحية استشر طبيبك أو اتصل بـ 116117، وفي الطوارئ 112.</div></div>` : ""}
+      ${c.id === "amt" ? `<div class="alert soft">${ic("info")}<div>تدريب لغوي: القوانين والمبالغ تتغير (مثلاً Grundsicherungsgeld منذ 1 تموز 2026). تحقق دائماً من الجهة المختصة أو من استشارة مجانية.</div></div>` : ""}
+    </section>
+    <div class="filters"><label class="search">${ic("search")}<input id="cq" placeholder="ابحث في هذا القسم…"></label></div>
+    <div class="chips" id="lvchips"><button class="chip on" data-l="0">${ic("layers")} كل المستويات</button>${DA.levels.filter((L) => !L.locked).map((L) => `<button class="chip" data-l="${L.id}"><span class="dot" style="background:${L.color}"></span> ${L.badge}</button>`).join("")}</div>
+    <div class="grid" id="cgrid"></div>`;
+    const draw = () => {
+      const q = st.q.trim().toLowerCase();
+      const ds = all.filter((d) => (!st.lv || d.level === st.lv) && (!q || [d.title, d.title_ar, d.setting_ar, ...d.lines.map((l) => l[1] + " " + l[2])].join(" ").toLowerCase().includes(q)));
+      $("#cgrid").innerHTML = ds.map(cardHTML).join("") || `<div class="empty">لا توجد نتائج.</div>`;
+      $$("#cgrid .card[data-id]").forEach((x) => (x.onclick = () => (location.hash = "#/d/" + x.dataset.id)));
+    };
+    $("#cq").oninput = (e) => { st.q = e.target.value; draw(); };
+    $$("#lvchips .chip").forEach((b) => (b.onclick = () => { st.lv = +b.dataset.l; $$("#lvchips .chip").forEach((x) => x.classList.toggle("on", x === b)); draw(); }));
+    draw();
+  }
+
+  // ---------- Wortlisten (Fahrschule / Umgangssprache) ----------
+  const FLAGS = { r: ["إقليمي (NRW/الرور/الراين)", "reg"], j: ["لغة الشباب", "yth"], x: ["خشن", "rgh"], o: ["للفهم فقط", "off"] };
+  const WHO = { L: ["المدرّب", "#b45309"], S: ["المتعلّم", "#2563eb"], P: ["الفاحص", "#7c3aed"] };
+  function listPseudo(id) {
+    const items = listItems(id);
+    const m = listMeta(id);
+    if (!DA._pseudo) DA._pseudo = {};
+    if (!DA._pseudo[id]) DA._pseudo[id] = { id, isList: true, title: m.de, title_ar: m.ar, speakers: { A: { name: m.de, role: m.ar } },
+      lines: items.map((it) => ["A", it.de.replace(/ \| /g, " "), it.ar.replace(/ \| /g, " ")]),
+      phrases: items.map((it) => [it.de, it.ar]), vocab: [], items };
+    return DA._pseudo[id];
+  }
+  function itemHTML(id, it) {
+    const tk = DA.tokenizeLine(["A", it.de, it.ar]); let wi = 0;
+    const de = tk.parts.map((p) => (p.t === "w" ? `<span class="w" data-l="${it.i}" data-w="${wi++}">${esc(p.text)}</span>` : esc(p.text))).join("");
+    const flags = Object.keys(FLAGS).filter((f) => it[f]).map((f) => `<span class="flag ${FLAGS[f][1]}">${FLAGS[f][0]}</span>`).join("");
+    const who = it.who ? `<span class="who-b" style="background:${WHO[it.who][1]}">${WHO[it.who][0]}</span>` : "";
+    return `<div class="ln litem ${it.o ? "off" : ""}" data-i="${it.i}" id="it-${it.i}">
+      <div class="bub">
+        <div class="lrow"><p class="de" lang="de" dir="ltr">${who}${de}</p>
+          <span class="tools"><button class="ib play" title="استمع">${ic("volume-2")}</button><button class="ib sv" title="احفظ في كلماتي">${ic(isSaved(it.de) ? "bookmark-check" : "bookmark")}</button></span></div>
+        ${it.std && it.std !== it.de ? `<div class="std" lang="de" dir="ltr"><small>Standard:</small> ${esc(it.std)}</div>` : ""}
+        <div class="ar-m">${esc(it.ar)}</div>
+        ${it.note || flags ? `<div class="note">${flags}${it.note ? `<span>${esc(it.note)}</span>` : ""}</div>` : ""}
+      </div></div>`;
+  }
+  function renderList(id, sub) {
+    const m = listMeta(id); const cats = DA.lists[id]; const d = listPseudo(id);
+    cur = d; selMode = false; anchor = null;
+    document.title = m.de + " – Deutsch im Alltag";
+    const qs = new URLSearchParams((location.hash.split("?")[1]) || "");
+    const st = { cat: "", flag: "", q: qs.get("q") || "" };
+    const isU = id === "umgang";
+    view.innerHTML = `<section class="dhead">
+      <button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button>
+      <div class="row"><div class="tico" style="background:${m.color};width:52px;height:52px">${ic(m.icon)}</div>
+      <div style="flex:1"><h1>${esc(m.ar)}</h1><div class="de-t" lang="de">${esc(m.de)}</div><p class="tsub">${esc(m.sub)}</p>
+      <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${ic("book-open")} ${d.items.length} عبارة وكلمة</span><span class="tag">${ic("layers")} ${cats.length} قسماً</span></div></div></div>
+      ${isU ? `<div class="alert soft">${ic("triangle-alert")}<div>هذه القائمة لكي <b>تفهم</b> ما يقوله الناس في الشارع. العبارات المعلَّمة <span class="flag rgh">خشن</span> لا تستخدمها في الدوائر أو المقابلات أو مع المدير، والمعلَّمة <span class="flag off">للفهم فقط</span> إهانات أو تهديدات — لا تقلها أبداً. <span class="flag reg">إقليمي</span> = لهجة الرور/النيدرراين/الراين (فيزل وما حولها).</div></div>`
+        : `<div class="alert soft">${ic("info")}<div><span class="who-b" style="background:${WHO.L[1]}">المدرّب</span> ما يقوله معلم القيادة، <span class="who-b" style="background:${WHO.S[1]}">المتعلّم</span> ما تقوله أنت، <span class="who-b" style="background:${WHO.P[1]}">الفاحص</span> ما يقوله الفاحص في الامتحان. القواعد قد تتغير — المرجع النهائي هو مدرسة القيادة.</div></div>`}
+    </section>
+    <div class="toolbar" role="toolbar">
+      <select id="rate" title="سرعة القراءة"><option value="0.75">بطيء 0.75×</option><option value="0.9">0.9×</option><option value="1">عادي 1×</option><option value="1.15">1.15×</option></select>
+      <button class="btn sm ${selMode ? "on" : ""}" id="btn-sel" title="انقر على كلمة البداية ثم كلمة النهاية">${ic("text-select")}<span class="lbl">تحديد عبارة</span></button>
+      <button class="btn sm" id="btn-print">${ic("printer")}<span class="lbl">طباعة</span></button>
+      <button class="btn sm" id="btn-voice" title="إعدادات الصوت">${ic("settings")}</button>
+    </div>
+    <div class="filters"><label class="search">${ic("search")}<input id="lq" placeholder="ابحث بالألمانية أو العربية…" value="${esc(st.q)}"></label></div>
+    <div class="chips" id="catchips"><button class="chip on" data-c="">${ic("layers")} كل الأقسام</button>${cats.map((c) => `<button class="chip" data-c="${c.id}">${ic(c.icon)} ${esc(c.title_ar)} <small>${c.items.length}</small></button>`).join("")}</div>
+    ${isU ? `<div class="chips" id="flagchips"><button class="chip on" data-f="">${ic("list-filter")} الكل</button>${Object.entries(FLAGS).map(([f, v]) => `<button class="chip" data-f="${f}"><span class="flag ${v[1]}">${v[0]}</span></button>`).join("")}<button class="chip" data-f="-">بدون علامة (عادي)</button></div>` : ""}
+    <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ظلّل عبارة لترجمتها • ${ic("volume-2")} للاستماع</div>
+    <div id="lbody" class="selzone"></div>`;
+    const draw = () => {
+      const q = st.q.trim().toLowerCase();
+      const ok = (it) => (!q || [it.de, it.std || "", it.ar, it.note || ""].join(" ").toLowerCase().includes(q)) && (!st.flag || (st.flag === "-" ? !Object.keys(FLAGS).some((f) => it[f]) : it[st.flag]));
+      let n = 0;
+      const html = cats.filter((c) => !st.cat || c.id === st.cat).map((c) => {
+        const its = c.items.filter(ok); n += its.length; if (!its.length) return "";
+        return `<section class="sec lcat" id="cat-${c.id}"><h2>${ic(c.icon)} ${esc(c.title_ar)} <small class="de" lang="de" dir="ltr">${esc(c.title)}</small><span class="cnt">${its.length}</span></h2>${c.intro_ar ? `<p class="intro">${esc(c.intro_ar)}</p>` : ""}<div class="litems">${its.map((it) => itemHTML(id, it)).join("")}</div></section>`;
+      }).join("");
+      $("#lbody").innerHTML = html || `<div class="empty">لا توجد نتائج.</div>`;
+      $$("#lbody .litem").forEach((el) => {
+        const i = +el.dataset.i; const it = d.items[i];
+        $(".play", el).onclick = (e) => { e.stopPropagation(); Player.playing = false; Player.playLine(d, i); };
+        $(".sv", el).onclick = (e) => { e.stopPropagation(); toggleSave({ de: it.de, key: it.de, ar: it.ar, info: it.std && it.std !== it.de ? "= " + it.std : "" }); $(".sv", el).innerHTML = ic(isSaved(it.de) ? "bookmark-check" : "bookmark"); };
+      });
+      $$("#lbody .w").forEach((w) => w.addEventListener("click", onWordClick));
+      return n;
+    };
+    const r = $("#rate"); r.value = String(store.settings.rate); if (!r.value) r.value = "1";
+    r.onchange = () => { store.settings.rate = parseFloat(r.value); save(); Player.audio.playbackRate = store.settings.rate; };
+    $("#btn-sel").onclick = () => { selMode = !selMode; anchor = null; $$(".w.anchor").forEach((e) => e.classList.remove("anchor")); $("#btn-sel").classList.toggle("on", selMode); toast(selMode ? "وضع تحديد العبارة: انقر على أول كلمة ثم على آخر كلمة." : "تم إيقاف وضع تحديد العبارة."); };
+    $("#btn-voice").onclick = openVoiceDialog;
+    $("#btn-print").onclick = () => openListPrint(id, st);
+    $("#lq").oninput = (e) => { st.q = e.target.value; draw(); };
+    $$("#catchips .chip").forEach((b) => (b.onclick = () => { st.cat = b.dataset.c; $$("#catchips .chip").forEach((x) => x.classList.toggle("on", x === b)); draw(); }));
+    $$("#flagchips .chip").forEach((b) => (b.onclick = () => { st.flag = b.dataset.f; $$("#flagchips .chip").forEach((x) => x.classList.toggle("on", x === b)); draw(); }));
+    draw();
+    if (sub != null && sub !== "" && d.items[+sub]) {
+      const el = $("#it-" + (+sub));
+      if (el) setTimeout(() => { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 2200); }, 60);
+    } else window.scrollTo(0, 0);
+  }
+  function openListPrint(id, st) {
+    const m = listMeta(id), cats = DA.lists[id];
+    const box = document.createElement("div"); box.className = "modal";
+    box.innerHTML = `<div class="box"><h3>${ic("printer")} طباعة القائمة</h3>
+      <label>القسم: <select id="lp-cat" style="width:100%;padding:8px;border-radius:10px;border:1px solid #e2e8f0;font:inherit"><option value="">كل الأقسام (${listCount(id)})</option>${cats.map((c) => `<option value="${c.id}" ${st.cat === c.id ? "selected" : ""}>${esc(c.title_ar)} (${c.items.length})</option>`).join("")}</select></label>
+      <label><input type="checkbox" id="lp-ar" checked> الترجمة العربية</label>
+      <label><input type="checkbox" id="lp-n" checked> الملاحظات</label>
+      <div class="acts"><button class="btn" id="lp-x">إلغاء</button><button class="btn primary" id="lp-go">${ic("printer")} طباعة / حفظ PDF</button></div></div>`;
+    document.body.appendChild(box);
+    box.onclick = (e) => { if (e.target === box) box.remove(); };
+    $("#lp-x", box).onclick = () => box.remove();
+    $("#lp-go", box).onclick = () => {
+      const c = $("#lp-cat", box).value, ar = $("#lp-ar", box).checked, nt = $("#lp-n", box).checked; box.remove();
+      $("#print-root").innerHTML = `<div class="brand"><span>Deutsch im Alltag · ${esc(m.de)}</span><span>${esc(m.ar)}</span></div><h1>${esc(m.ar)}</h1><div class="sub">${esc(m.de)}</div>` +
+        cats.filter((x) => !c || x.id === c).map((x) => `<h2>${esc(x.title)} – ${esc(x.title_ar)}</h2><table>${x.items.map((it) => `<tr><td class="g">${it.who ? "[" + WHO[it.who][0] + "] " : ""}${esc(it.de)}${it.std && it.std !== it.de ? `<br><small>= ${esc(it.std)}</small>` : ""}</td>${ar ? `<td>${esc(it.ar)}</td>` : ""}${nt ? `<td><small>${esc([Object.keys(FLAGS).filter((f) => it[f]).map((f) => FLAGS[f][0]).join("، "), it.note || ""].filter(Boolean).join(" — "))}</small></td>` : ""}</tr>`).join("")}</table>`).join("");
+      setTimeout(() => window.print(), 60);
+    };
   }
   function cardHTML(d) {
     const T = DA.topics[d.topic]; const s = store.scores[d.id];
@@ -177,7 +355,7 @@
     const spk = d.speakers;
     view.innerHTML = `
     <section class="dhead">
-      <button class="back" onclick="location.hash='#/'">${ic("arrow-right")} كل الحوارات</button>
+      <button class="back" onclick="location.hash='${d.col ? "#/list/" + d.col : "#/"}'">${ic("arrow-right")} ${d.col && colMeta(d.col) ? esc(colMeta(d.col).ar) : "كل الحوارات"}</button>
       <div class="row"><div class="tico" style="background:${T.color};width:52px;height:52px">${ic(T.icon)}</div>
         <div style="flex:1"><h1>${esc(d.title_ar)}</h1><div class="de-t" lang="de">${esc(d.title)}</div>
         <div class="meta" style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap"><span class="lbadge" style="background:${L.color};font-size:12px">${L.badge}</span><span class="tag">${ic(T.icon)} ${T.ar}</span>${store.done[d.id] ? `<span class="tag ok">${ic("circle-check-big")} مكتمل</span>` : ""}</div></div></div>
@@ -196,7 +374,7 @@
     </div>
     <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ظلّل كلمتين أو أكثر (أو استخدم «تحديد عبارة») لترجمة العبارة • ${ic("volume-2")} لسماع الجملة</div>
     <div class="secnav"><a class="chip" href="javascript:void 0" data-go="sec-dlg">${ic("message-circle")} الحوار</a><a class="chip" data-go="sec-ph" href="javascript:void 0">${ic("star")} عبارات مفيدة</a><a class="chip" data-go="sec-vo" href="javascript:void 0">${ic("book-open")} المفردات</a><a class="chip" data-go="sec-q" href="javascript:void 0">${ic("list-checks")} الأسئلة</a></div>
-    <section class="dlg" id="sec-dlg">${d.lines.map((l, i) => lineHTML(d, l, i)).join("")}</section>
+    <section class="dlg selzone" id="sec-dlg">${d.lines.map((l, i) => lineHTML(d, l, i)).join("")}</section>
     <section class="sec" id="sec-tip"><h2>${ic("lightbulb")} نصيحة</h2><div class="tip">${ic("info")}<div>${esc(d.tip)}</div></div></section>
     <section class="sec" id="sec-ph"><h2>${ic("star")} عبارات مفيدة من الحوار</h2><div class="plist">${d.phrases.map(([g, a], i) => `<div class="pitem"><button class="ib" data-say="${esc(g)}" title="استمع">${ic("volume-2")}</button><div class="txt"><div class="g" lang="de">${esc(g)}</div><div class="a">${esc(a)}</div></div></div>`).join("")}</div></section>
     <section class="sec" id="sec-vo"><h2>${ic("book-open")} المفردات</h2><table class="vocab">${d.vocab.map(([g, a]) => `<tr><td class="g" lang="de">${artColor(g)}</td><td>${esc(a)}</td><td style="width:1%"><button class="ib" data-save-v="${esc(g)}|${esc(a)}" title="احفظ في كلماتي">${ic(isSaved(g) ? "bookmark-check" : "bookmark")}</button></td></tr>`).join("")}</table></section>
@@ -278,6 +456,7 @@
       <div class="type">${g ? DA.TYPE_AR[g.type] || "" : ""}</div>
       <div class="mean">${g ? esc(g.ar) : "لا توجد ترجمة لهذه الكلمة في القاموس بعد"}</div>
       ${g && g.info ? `<div class="info">${esc(g.info)}</div>` : ""}
+      ${g && g.guess ? `<div class="info">${ic("info")} ${g.part ? "معنى جزء من الكلمة المركّبة" : "معنى تقريبي من الأصل"}: <b lang="de" dir="ltr">${esc(g.base)}</b></div>` : ""}
       <div class="ctx"><small>معنى الجملة كاملة:</small>${esc(tk.arSents[sIdx])}</div>
       <div class="acts"><button class="btn sm" id="p-say">${ic("volume-2")} انطق الكلمة</button><button class="btn sm" id="p-line">${ic("play")} الجملة</button>${g ? `<button class="btn sm" id="p-save">${ic(isSaved(word) ? "bookmark-check" : "bookmark")} ${isSaved(word) ? "محفوظة" : "احفظ"}</button>` : ""}</div>`, w.getBoundingClientRect());
     w.classList.add("act");
@@ -317,10 +496,10 @@
   // Native Textauswahl → Phrasenübersetzung
   let selT;
   function handleSelection() {
-    if (!cur || !$("#sec-dlg")) return;
+    const zone = $(".selzone"); if (!cur || !zone) return;
     const s = window.getSelection(); if (!s || s.isCollapsed || !s.rangeCount) return;
     const range = s.getRangeAt(0);
-    const ws = $$("#sec-dlg .w").filter((w) => range.intersectsNode(w) && w.textContent.trim());
+    const ws = $$(".selzone .w").filter((w) => range.intersectsNode(w) && w.textContent.trim());
     if (ws.length < 2) return;
     const li = +ws[0].dataset.l; const same = ws.filter((w) => +w.dataset.l === li);
     if (ws.some((w) => +w.dataset.l !== li)) { // mehrere Zeilen: ganze Zeilen übersetzen
@@ -346,7 +525,7 @@
   function renderWords() {
     document.title = "كلماتي – Deutsch im Alltag";
     view.innerHTML = `<section class="page"><button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button><h1>${ic("bookmark")} كلماتي المحفوظة</h1>
-      ${store.words.length ? `<div class="plist">${store.words.map((w, i) => `<div class="pitem"><button class="ib" data-say="${esc(w.key || w.de)}">${ic("volume-2")}</button><div class="txt"><div class="g" lang="de">${artColor(w.de)}</div><div class="a">${esc(w.ar)}</div>${w.from && DA.byId[w.from] ? `<a href="#/d/${w.from}" style="font-size:12px;color:#64748b">من: ${esc(DA.byId[w.from].title_ar)}</a>` : ""}</div><button class="ib" data-del="${i}" title="حذف">${ic("x")}</button></div>`).join("")}</div>
+      ${store.words.length ? `<div class="plist">${store.words.map((w, i) => `<div class="pitem"><button class="ib" data-say="${esc(w.key || w.de)}">${ic("volume-2")}</button><div class="txt"><div class="g" lang="de">${artColor(w.de)}</div><div class="a">${esc(w.ar)}</div>${w.from && DA.byId[w.from] ? `<a href="#/d/${w.from}" style="font-size:12px;color:#64748b">من: ${esc(DA.byId[w.from].title_ar)}</a>` : "" + (w.from && DA.lists[w.from] && (DA.listMeta || []).find((x) => x.id === w.from) ? `<a href="#/list/${w.from}" style="font-size:12px;color:#64748b">من: ${esc((DA.listMeta || []).find((x) => x.id === w.from).ar)}</a>` : "")}</div><button class="ib" data-del="${i}" title="حذف">${ic("x")}</button></div>`).join("")}</div>
       <div style="margin-top:14px"><button class="btn" id="print-words">${ic("printer")} طباعة القائمة</button></div>` : `<div class="empty">${ic("bookmark")}<br>لم تحفظ أي كلمة بعد. انقر على كلمة في أي حوار ثم اضغط «احفظ».</div>`}</section>`;
     $$("[data-say]").forEach((b) => (b.onclick = () => speakText(b.dataset.say)));
     $$("[data-del]").forEach((b) => (b.onclick = () => { store.words.splice(+b.dataset.del, 1); save(); renderWords(); }));
@@ -364,6 +543,7 @@
         <div class="pitem">${ic("volume-2")}<div class="txt"><b>الاستماع</b><div class="a">كل جملة مسجّلة بصوت ألماني مدمج (يعمل دون إنترنت). يمكنك تغيير السرعة. نطق الكلمات المفردة يستخدم صوت المتصفح الألماني إن وُجد.</div></div></div>
         <div class="pitem">${ic("eye")}<div class="txt"><b>الترجمة الكاملة</b><div class="a">زر «الترجمة الكاملة» يُظهر الترجمة العربية لكل الجمل. حاول أولاً أن تفهم دون ترجمة!</div></div></div>
         <div class="pitem">${ic("printer")}<div class="txt"><b>الطباعة</b><div class="a">اطبع أي حوار مع المفردات والأسئلة (ومفتاح الإجابات اختيارياً)، أو احفظه PDF.</div></div></div>
+        <div class="pitem">${ic("layout-grid")}<div class="txt"><b>الأقسام</b><div class="a">في الصفحة الرئيسية خمسة أقسام: عند الطبيب (50)، الجوب سنتر والمساعدات والدوائر (50)، المقابلات والمراجعات الرسمية (50)، وقائمتا «تعليم السياقة» و«لغة الشارع». البحث يشمل كل الحوارات والقوائم.</div></div></div>
         <div class="pitem">${ic("list-checks")}<div class="txt"><b>الأسئلة</b><div class="a">بعد كل حوار أسئلة اختيار من متعدد وإجابات قصيرة مع شرح. تقدّمك يُحفظ على هذا الجهاز.</div></div></div>
       </div>
       <h1 style="margin-top:24px">${ic("phone")} أرقام مهمة في ألمانيا</h1>
@@ -429,7 +609,7 @@
       }
     });
   }
-  function nextLink(d) { const i = DA.dialogues.indexOf(d); const n = DA.dialogues[i + 1]; return n ? `<a class="btn primary" href="#/d/${n.id}">${ic("chevron-left")} الحوار التالي: ${esc(n.title_ar)}</a>` : ""; }
+  function nextLink(d) { const arr = DA.dialogues.filter((x) => (x.col || "") === (d.col || "")); const i = arr.indexOf(d); const n = arr[i + 1]; return n ? `<a class="btn primary" href="#/d/${n.id}">${ic("chevron-left")} الحوار التالي: ${esc(n.title_ar)}</a>` : ""; }
 
   // ---------- Drucken ----------
   function openPrintDialog(d) {

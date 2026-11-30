@@ -1,0 +1,185 @@
+=== amt06 | 2 | jobcenter | Berufssprachkurs beantragen | طلب دورة لغة مهنية
+@ السيد عمر عنده شهادة B1 ويريد أن يصل إلى B2 ليعمل كفني. يسأل موظفة التوظيف.
+A = Herr Omar | مستفيد | m
+B = Frau Schmitz | موظفة توظيف | f
+A: Frau Schmitz, ich habe letzten Monat meine B1-Prüfung bestanden. | Hier ist das Zertifikat. || سيدة شميتس، نجحت الشهر الماضي في امتحان B1. | هذه الشهادة.
+B: Herzlichen Glückwunsch, Herr Omar! | Das ist ein großer Schritt. || تهانينا يا سيد عمر! | هذه خطوة كبيرة.
+A: Danke. | Für meinen Beruf als Elektroniker brauche ich aber besseres Deutsch. | Kann ich einen B2-Kurs machen? || شكراً. | لكن لمهنتي كفني إلكترونيات أحتاج ألمانية أفضل. | هل أستطيع أن أعمل دورة B2؟
+B: Ja, dafür gibt es die Berufssprachkurse. | Ich stelle Ihnen eine Berechtigung aus, damit können Sie sich bei einem Kursträger anmelden. || نعم، لذلك توجد دورات اللغة المهنية. | سأصدر لك إذن مشاركة، وبه تستطيع التسجيل عند جهة تقدّم الدورات.
+A: Muss ich den Kurs selbst bezahlen? || هل يجب أن أدفع الدورة بنفسي؟
+B: Nein, für Sie als Kunde des Jobcenters ist er kostenlos. | Die Fahrtkosten können Sie auch beantragen. || لا، بالنسبة لك كزبون للجوب سنتر هي مجانية. | ويمكنك أيضاً طلب تكاليف المواصلات.
+A: Gibt es auch Kurse am Abend? | Dann könnte ich tagsüber einen Minijob machen. || هل توجد دورات مسائية أيضاً؟ | عندها أستطيع العمل بعمل صغير في النهار.
+B: Manche Träger bieten Abendkurse an, fragen Sie direkt nach. | Wichtig ist, dass Sie regelmäßig teilnehmen. || بعض الجهات تقدّم دورات مسائية، اسأل مباشرة. | المهم أن تحضر بانتظام.
+A: Was passiert, wenn ich mal fehle? || ماذا يحدث إذا غبت مرة؟
+B: Wenn Sie krank sind, brauchen Sie eine Krankschreibung. | Unentschuldigte Fehlzeiten meldet der Kursträger dem Jobcenter. || إذا كنت مريضاً، تحتاج إجازة مرضية. | أيام الغياب دون عذر تبلغ عنها جهة الدورة إلى الجوب سنتر.
+A: Alles klar. | Ich suche mir heute noch einen Kurs. || تمام. | سأبحث اليوم عن دورة.
+p: die Prüfung bestanden = نجح في الامتحان
+p: Herzlichen Glückwunsch! = تهانينا!
+p: Das ist ein großer Schritt = هذه خطوة كبيرة
+p: eine Berechtigung ausstellen = إصدار إذن / أهلية
+p: sich bei einem Kursträger anmelden = التسجيل عند جهة الدورة
+p: Muss ich den Kurs selbst bezahlen? = هل أدفع الدورة بنفسي؟
+p: regelmäßig teilnehmen = الحضور بانتظام
+p: Was passiert, wenn ich mal fehle? = ماذا يحدث إذا غبت مرة؟
+v: bestehen (hat bestanden) = ينجح (في امتحان)
+v: das Zertifikat, -e = الشهادة
+v: die Berechtigung, -en = الإذن / الأهلية
+v: der Kursträger, - = الجهة التي تقدّم الدورة
+v: kostenlos = مجاني
+v: tagsüber = في النهار
+v: unentschuldigt = دون عذر
+v: die Fehlzeit, -en = فترة الغياب
+tip: دورات اللغة المهنية (Berufssprachkurse) تمولها الدولة عبر BAMF. الجوب سنتر يعطيك «Berechtigung». احتفظ بشهادة كل مستوى (Zertifikat) في ملف واحد.
+q: Was hat Herr Omar bestanden? || بماذا نجح؟ || Die Führerscheinprüfung ;; *Die B1-Prüfung ;; Den Einbürgerungstest || «meine B1-Prüfung bestanden».
+q: Was ist sein Beruf? || ما مهنته؟ || Koch ;; *Elektroniker ;; Fahrer || «als Elektroniker».
+q: Was kostet der Kurs für ihn? || كم تكلفه الدورة؟ || 500 Euro ;; *Nichts ;; Die Hälfte || «für Sie … ist er kostenlos».
+q: Wer meldet unentschuldigte Fehlzeiten? || من يبلغ عن الغياب دون عذر؟ || Der Arzt ;; *Der Kursträger ;; Die Polizei || «meldet der Kursträger dem Jobcenter».
+t: Welches Niveau will er machen? || أي مستوى يريد؟ || b2 ;; b 2 ;; einen b2-kurs || B2 || «Kann ich einen B2-Kurs machen?»
+
+=== amt07 | 2 | jobcenter | Eine Maßnahme: Bewerbungstraining | دورة تأهيل: تدريب على التقديم للوظائف
+@ وصلت السيد يحيى رسالة من الجوب سنتر: عليه أن يحضر «إجراءً» (Maßnahme) للتدريب على طلبات العمل. يسأل عن التفاصيل.
+A = Herr Yahya | مستفيد | m
+B = Herr Peters | موظف توظيف | m
+A: Herr Peters, ich habe eine Zuweisung zu einer Maßnahme bekommen. | Was ist das genau? || سيد بيترز، وصلني تكليف بحضور «إجراء». | ما هو بالضبط؟
+B: Das ist ein Bewerbungstraining, sechs Wochen lang, jeden Vormittag. | Dort lernen Sie, wie man einen Lebenslauf schreibt und sich im Vorstellungsgespräch präsentiert. || هو تدريب على طلبات العمل، لمدة ستة أسابيع، كل يوم قبل الظهر. | هناك تتعلم كيف تكتب سيرة ذاتية وكيف تقدّم نفسك في مقابلة العمل.
+A: Ich habe aber schon einen Lebenslauf. || لكن عندي سيرة ذاتية.
+B: Das ist gut. | Bringen Sie ihn mit, dann wird er dort verbessert. | Außerdem bekommen Sie Hilfe bei Online-Bewerbungen. || هذا جيد. | أحضرها معك، فتُحسَّن هناك. | إضافة إلى ذلك تحصل على مساعدة في التقديم عبر الإنترنت.
+A: Muss ich da wirklich hin? | Ich suche ja schon selbst. || هل يجب أن أذهب فعلاً؟ | أنا أبحث بنفسي أصلاً.
+B: Die Teilnahme ist Teil Ihres Kooperationsplans. | Aber sagen Sie mir ehrlich: Gibt es einen Grund, warum es nicht passt? || المشاركة جزء من خطة التعاون الخاصة بك. | لكن قل لي بصراحة: هل هناك سبب يجعلها غير مناسبة؟
+A: Ich habe nächste Woche ein Vorstellungsgespräch bei einer Spedition. || عندي الأسبوع القادم مقابلة عمل عند شركة شحن.
+B: Super! | Das ist natürlich ein wichtiger Grund. | Geben Sie dem Träger Bescheid, für den Termin werden Sie freigestellt. || ممتاز! | هذا طبعاً سبب مهم. | أبلغ جهة الدورة، وستُعفى في يوم المقابلة.
+A: Gut. | Und wenn ich die Stelle bekomme? || جيد. | وإذا حصلت على الوظيفة؟
+B: Dann beenden wir die Maßnahme natürlich. | Arbeit geht vor. | Viel Erfolg! || عندها ننهي الإجراء طبعاً. | العمل له الأولوية. | بالتوفيق!
+p: eine Zuweisung zu einer Maßnahme = تكليف بحضور إجراء/دورة
+p: Was ist das genau? = ما هو بالضبط؟
+p: sich im Vorstellungsgespräch präsentieren = تقديم النفس في مقابلة العمل
+p: Muss ich da wirklich hin? = هل يجب أن أذهب فعلاً؟
+p: Teil Ihres Kooperationsplans = جزء من خطة التعاون
+p: ein wichtiger Grund = سبب مهم
+p: Geben Sie dem Träger Bescheid = أبلغ جهة الدورة
+p: Arbeit geht vor = العمل له الأولوية
+v: die Maßnahme, -n = الإجراء / دورة التأهيل
+v: die Zuweisung, -en = التكليف / الإحالة
+v: das Bewerbungstraining = التدريب على التقديم للوظائف
+v: der Lebenslauf, -läufe = السيرة الذاتية
+v: die Teilnahme = المشاركة
+v: die Spedition, -en = شركة الشحن والنقل
+v: freistellen = يُعفي (من الحضور)
+tip: إذا لم تكن الـ«Maßnahme» مناسبة لك، تكلّم بهدوء وبأسباب: «Ich verstehe den Sinn, aber …». لا تتجاهل الرسالة أبداً.
+q: Wie lange dauert das Bewerbungstraining? || كم مدة التدريب؟ || Zwei Tage ;; *Sechs Wochen ;; Ein Jahr || «sechs Wochen lang».
+q: Was lernt man dort? || ماذا يتعلم هناك؟ || Autofahren ;; *Lebenslauf schreiben und sich präsentieren ;; Kochen || «wie man einen Lebenslauf schreibt …».
+q: Was hat Herr Yahya nächste Woche? || ماذا عنده الأسبوع القادم؟ || Urlaub ;; *Ein Vorstellungsgespräch ;; Einen Arzttermin || «ein Vorstellungsgespräch bei einer Spedition».
+q: Was bedeutet „Arbeit geht vor“? || ما معنى الجملة؟ || *العمل له الأولوية ;; العمل يمشي ;; العمل أمامي || vorgehen = يتقدّم / له الأولوية.
+t: Bei welcher Firma hat er das Gespräch? (bei einer …) || عند أي شركة المقابلة؟ || spedition ;; bei einer spedition || Bei einer Spedition. || die Spedition = شركة الشحن.
+
+=== amt08 | 2 | jobcenter | Bewerbungen nachweisen | إثبات طلبات العمل
+@ السيدة رنا يجب أن تثبت للجوب سنتر أنها قدّمت طلبات عمل. تسأل كيف.
+A = Frau Rana | مستفيدة | f
+B = Frau Becker | موظفة توظيف | f
+A: Ich soll meine Eigenbemühungen nachweisen. | Wie mache ich das richtig? || عليّ أن أثبت جهودي الذاتية. | كيف أفعل ذلك بشكل صحيح؟
+B: Sie füllen diese Liste aus: Datum, Firma, Stelle, wie Sie sich beworben haben und die Antwort. || تملئين هذه القائمة: التاريخ، الشركة، الوظيفة، كيف قدّمتِ، والرد.
+A: Und wenn ich keine Antwort bekommen habe? || وإذا لم أحصل على رد؟
+B: Dann schreiben Sie „keine Antwort“. | Das passiert leider oft. || عندها تكتبين «لا رد». | هذا يحدث للأسف كثيراً.
+A: Zählen auch Bewerbungen per E-Mail und über Online-Portale? || هل تُحسب الطلبات عبر البريد الإلكتروني ومواقع الإنترنت أيضاً؟
+B: Ja, natürlich. | Machen Sie am besten einen Screenshot oder speichern Sie die Bestätigungs-E-Mail. || نعم، طبعاً. | الأفضل أن تأخذي صورة شاشة أو تحفظي رسالة التأكيد.
+A: Ich habe auch einmal persönlich in einer Bäckerei gefragt. | Zählt das? || وسألت مرة شخصياً في مخبز. | هل يُحسب ذلك؟
+B: Ja, schreiben Sie den Namen der Ansprechperson dazu, wenn Sie ihn wissen. || نعم، اكتبي معه اسم الشخص الذي كلّمتِه إن كنتِ تعرفينه.
+A: Bis wann muss ich die Liste abgeben? || حتى متى يجب أن أسلّم القائمة؟
+B: Jeweils bis zum Ende des Monats. | Sie können sie hochladen oder in den Briefkasten vom Jobcenter werfen. || كل مرة حتى نهاية الشهر. | يمكنك رفعها عبر الإنترنت أو وضعها في صندوق بريد الجوب سنتر.
+A: Perfekt, das bekomme ich hin. || ممتاز، أستطيع فعل ذلك.
+p: die Eigenbemühungen nachweisen = إثبات الجهود الذاتية
+p: Wie mache ich das richtig? = كيف أفعل ذلك بشكل صحيح؟
+p: wie Sie sich beworben haben = كيف قدّمتِ
+p: Das passiert leider oft = يحدث للأسف كثيراً
+p: einen Screenshot machen = أخذ صورة شاشة
+p: die Bestätigungs-E-Mail speichern = حفظ رسالة التأكيد
+p: die Ansprechperson = الشخص المسؤول / الذي كلّمتِه
+p: bis zum Ende des Monats = حتى نهاية الشهر
+p: Das bekomme ich hin = أستطيع فعل ذلك
+v: die Eigenbemühungen (Pl.) = الجهود الذاتية
+v: nachweisen = يثبت
+v: sich bewerben (hat sich beworben) = يقدّم طلب عمل
+v: das Online-Portal, -e = موقع / بوابة إلكترونية
+v: persönlich = شخصياً
+v: hochladen = يرفع (ملفاً)
+tip: احتفظ بقائمة الطلبات في ملف على الهاتف أو الحاسوب. حتى الطلبات التي لم يُرد عليها تُحسب. اكتب «keine Antwort» أو «Absage» (رفض).
+q: Was schreibt man in die Liste? || ماذا يُكتب في القائمة؟ || Nur den Namen ;; *Datum, Firma, Stelle, Art und Antwort ;; Die Kontonummer || هذه الأعمدة الخمسة.
+q: Was tun, wenn keine Antwort kam? || ماذا تفعل إن لم يأتِ رد؟ || Nichts schreiben ;; *„keine Antwort“ schreiben ;; Die Firma anzeigen || «Dann schreiben Sie „keine Antwort“».
+q: Zählt die persönliche Frage in der Bäckerei? || هل يُحسب السؤال الشخصي في المخبز؟ || *Ja ;; Nein ;; Nur mit Foto || «Ja, schreiben Sie den Namen der Ansprechperson dazu».
+q: Was bedeutet „Das bekomme ich hin“? || ما معنى الجملة؟ || *أستطيع فعل ذلك ;; سأحصل عليه ;; سأذهب إليه || hinbekommen = يتمكن من فعل الشيء (عامي).
+t: Bis wann muss sie die Liste abgeben? (bis zum … des Monats) || حتى متى تسلّم القائمة؟ || ende ;; bis zum ende des monats ;; ende des monats || Bis zum Ende des Monats. || das Ende = النهاية.
+
+=== amt09 | 2 | jobcenter | Weiterbewilligungsantrag | طلب تمديد المساعدة
+@ السيد زياد يحصل على المساعدة منذ سنة، والقرار سينتهي قريباً. يسأل في الجوب سنتر.
+A = Herr Ziad | مستفيد | m
+B = Herr Schulte | موظف قسم المساعدات المالية | m
+A: Guten Tag, mein Bewilligungszeitraum endet Ende nächsten Monats. | Was muss ich machen? || نهارك سعيد، فترة الموافقة على مساعدتي تنتهي في نهاية الشهر القادم. | ماذا يجب أن أفعل؟
+B: Sie müssen einen Weiterbewilligungsantrag stellen. | Den Vordruck haben wir Ihnen eigentlich zugeschickt. || يجب أن تقدّم طلب استمرار المساعدة. | في الحقيقة أرسلنا لك الاستمارة.
+A: Ja, der Brief ist gekommen, aber ich verstehe einige Fragen nicht. || نعم، وصلت الرسالة، لكنني لا أفهم بعض الأسئلة.
+B: Zeigen Sie mal. | Hier fragen wir, ob sich etwas geändert hat: Einkommen, Miete, Personen im Haushalt. || أرني. | هنا نسأل إن كان شيء قد تغيّر: الدخل، الإيجار، الأشخاص في البيت.
+A: Meine Miete ist seit Januar um 30 Euro gestiegen. | Muss ich das hier eintragen? || إيجاري ارتفع منذ يناير بـ30 يورو. | هل يجب أن أسجّل ذلك هنا؟
+B: Ja, und bitte legen Sie das Schreiben vom Vermieter bei. | Sonst können wir die neue Miete nicht berücksichtigen. || نعم، ومن فضلك أرفق رسالة المؤجر. | وإلا لا نستطيع أن نأخذ الإيجار الجديد بعين الاعتبار.
+A: Und hier steht „Vermögen“. | Ich habe nur mein Konto mit ein paar hundert Euro. || وهنا مكتوب «الثروة/الممتلكات». | عندي فقط حسابي فيه بضع مئات من اليوروهات.
+B: Dann tragen Sie den Kontostand ein und legen einen aktuellen Kontoauszug bei. || إذن سجّل رصيد الحساب وأرفق كشف حساب حديثاً.
+A: Bis wann muss der Antrag hier sein? || حتى متى يجب أن يصل الطلب إلى هنا؟
+B: Am besten mindestens vier Wochen vor dem Ende, damit es keine Lücke bei der Zahlung gibt. || الأفضل قبل النهاية بأربعة أسابيع على الأقل، حتى لا يحدث انقطاع في الدفع.
+A: Dann bringe ich ihn nächste Woche vorbei. | Vielen Dank! || إذن أحضره الأسبوع القادم. | شكراً جزيلاً!
+p: Mein Bewilligungszeitraum endet = فترة الموافقة تنتهي
+p: einen Weiterbewilligungsantrag stellen = تقديم طلب استمرار المساعدة
+p: ob sich etwas geändert hat = إن كان شيء قد تغيّر
+p: Personen im Haushalt = الأشخاص في البيت
+p: um 30 Euro gestiegen = ارتفع بـ30 يورو
+p: das Schreiben vom Vermieter beilegen = إرفاق رسالة المؤجر
+p: die neue Miete berücksichtigen = أخذ الإيجار الجديد بالاعتبار
+p: damit es keine Lücke gibt = حتى لا يحدث انقطاع
+v: der Bewilligungszeitraum = فترة الموافقة
+v: die Weiterbewilligung = استمرار الموافقة / التمديد
+v: der Vordruck, -e = الاستمارة المطبوعة
+v: das Einkommen = الدخل
+v: der Vermieter, - = المؤجر
+v: beilegen = يرفق
+v: das Vermögen = الثروة / الممتلكات المالية
+v: der Kontostand = رصيد الحساب
+tip: ضع تاريخ نهاية فترة المساعدة في هاتفك، وقدّم طلب التمديد مبكراً. أي تغيير (إيجار، دخل، ولادة طفل) يجب الإبلاغ عنه.
+q: Was endet bald bei Herrn Ziad? || ماذا ينتهي قريباً؟ || Sein Mietvertrag ;; *Sein Bewilligungszeitraum ;; Sein Sprachkurs || «mein Bewilligungszeitraum endet».
+q: Was hat sich bei ihm geändert? || ماذا تغيّر عنده؟ || Sein Einkommen ;; *Seine Miete ;; Seine Familie || «Meine Miete ist seit Januar um 30 Euro gestiegen».
+q: Was soll er beilegen? || ماذا يرفق؟ || Ein Foto ;; *Das Schreiben vom Vermieter ;; Seinen Pass || «legen Sie das Schreiben vom Vermieter bei».
+q: Warum vier Wochen vorher? || لماذا قبل أربعة أسابيع؟ || Weil das Amt zu ist ;; *Damit es keine Lücke bei der Zahlung gibt ;; Wegen Urlaub || «damit es keine Lücke bei der Zahlung gibt».
+t: Um wie viel Euro ist die Miete gestiegen? || بكم ارتفع الإيجار؟ || 30 ;; dreißig ;; 30 euro ;; dreißig euro || Um 30 Euro. || «um 30 Euro gestiegen».
+
+=== amt10 | 2 | jobcenter | Ich habe einen Job gefunden! | وجدت عملاً!
+@ السيدة هالة وجدت عملاً بدوام جزئي. تتصل بالجوب سنتر لتبلّغ عن التغيير.
+A = Frau Hala | مستفيدة | f
+B = Herr Schulte | موظف قسم المساعدات المالية | m
+A: Guten Tag, ich möchte eine Veränderung mitteilen. | Ich habe ab dem 1. Februar eine Teilzeitstelle. || نهارك سعيد، أريد أن أبلّغ عن تغيير. | عندي ابتداءً من 1 فبراير وظيفة بدوام جزئي.
+B: Das ist ja toll, herzlichen Glückwunsch! | Wo arbeiten Sie? || هذا رائع، تهانينا! | أين تعملين؟
+A: In einer Kita als Küchenhilfe, zwanzig Stunden pro Woche. || في روضة أطفال كمساعدة مطبخ، عشرون ساعة في الأسبوع.
+B: Haben Sie den Arbeitsvertrag schon? || هل معك عقد العمل؟
+A: Ja, ich habe ihn gestern unterschrieben. || نعم، وقّعته أمس.
+B: Dann schicken Sie uns bitte eine Kopie und das Formular „Veränderungsmitteilung“. | Und später jeden Monat Ihre Lohnabrechnung. || إذن أرسلي لنا من فضلك نسخة واستمارة «الإبلاغ عن التغيير». | ولاحقاً كل شهر كشف راتبك.
+A: Bekomme ich dann gar kein Geld mehr vom Jobcenter? || هل لن أحصل على أي مال من الجوب سنتر بعد ذلك؟
+B: Das hängt von Ihrem Einkommen ab. | Ein Teil vom Lohn wird angerechnet, aber Sie haben einen Freibetrag. | Wahrscheinlich bekommen Sie weniger, aber insgesamt haben Sie mehr Geld. || هذا يتوقف على دخلك. | جزء من الراتب يُحتسب، لكن لك مبلغاً معفى. | على الأرجح ستحصلين على أقل، لكن إجمالاً سيكون عندك مال أكثر.
+A: Und wann bekomme ich den ersten Lohn? || ومتى أحصل على أول راتب؟
+B: Meistens am Ende des Monats oder Anfang des nächsten. | Wenn es eine Lücke gibt, melden Sie sich bei uns. || غالباً في نهاية الشهر أو بداية الشهر التالي. | إذا حدث انقطاع، تواصلي معنا.
+A: Danke für die Erklärung. | Ich freue mich so auf die Arbeit! || شكراً على التوضيح. | أنا متحمسة جداً للعمل!
+p: eine Veränderung mitteilen = الإبلاغ عن تغيير
+p: ab dem 1. Februar = ابتداءً من 1 فبراير
+p: zwanzig Stunden pro Woche = عشرون ساعة في الأسبوع
+p: den Arbeitsvertrag unterschreiben = توقيع عقد العمل
+p: Das hängt von Ihrem Einkommen ab = هذا يتوقف على دخلك
+p: Ein Teil vom Lohn wird angerechnet = جزء من الراتب يُحتسب
+p: insgesamt mehr Geld = مال أكثر إجمالاً
+p: Ich freue mich auf die Arbeit = أنا متحمسة للعمل
+v: die Veränderungsmitteilung = استمارة الإبلاغ عن التغيير
+v: die Küchenhilfe, -n = مساعدة المطبخ
+v: der Arbeitsvertrag, -verträge = عقد العمل
+v: die Lohnabrechnung, -en = كشف الراتب
+v: anrechnen = يحتسب
+v: der Freibetrag = المبلغ المعفى
+v: der Lohn, Löhne = الأجر / الراتب
+tip: كل تغيير يجب إبلاغ الجوب سنتر به فوراً: عمل جديد، دخل، انتقال، ولادة. العمل يستحق دائماً: جزء من راتبك يبقى لك (Freibetrag).
+q: Was für eine Stelle hat Frau Hala? || أي وظيفة عندها؟ || Vollzeit im Büro ;; *Teilzeit als Küchenhilfe in einer Kita ;; Minijob im Supermarkt || «In einer Kita als Küchenhilfe».
+q: Was soll sie jeden Monat schicken? || ماذا ترسل كل شهر؟ || Ein Foto ;; *Ihre Lohnabrechnung ;; Ihre Krankenkarte || «jeden Monat Ihre Lohnabrechnung».
+q: Was bedeutet „Freibetrag“? || ما معنى Freibetrag؟ || ضريبة ;; *مبلغ لا يُحتسب ;; غرامة || جزء من الراتب يبقى لك.
+q: Hat sie insgesamt mehr oder weniger Geld? || هل عندها مال أكثر أم أقل إجمالاً؟ || Weniger ;; *Mehr ;; Gleich || «insgesamt haben Sie mehr Geld».
+t: Wie viele Stunden pro Woche arbeitet sie? || كم ساعة في الأسبوع؟ || zwanzig ;; 20 ;; zwanzig stunden ;; 20 stunden || Zwanzig Stunden. || «zwanzig Stunden pro Woche».

@@ -1,0 +1,188 @@
+=== amt26 | 1 | amt | Meldebescheinigung im Bürgerbüro | شهادة السكن في مكتب المواطنين
+@ السيد أيمن يحتاج «شهادة تسجيل السكن» لعمله الجديد. يذهب إلى مكتب المواطنين في فيزل.
+A = Herr Ayman | مُراجع | m
+B = Frau Stein | موظفة مكتب المواطنين | f
+A: Guten Morgen. | Mein neuer Arbeitgeber braucht eine Meldebescheinigung. | Kann ich die hier bekommen? || صباح الخير. | صاحب العمل الجديد يحتاج شهادة تسجيل سكن. | هل أستطيع الحصول عليها هنا؟
+B: Ja, natürlich. | Haben Sie einen Termin? || نعم، طبعاً. | هل عندك موعد؟
+A: Ja, um 10:20 Uhr, über die Online-Terminbuchung. || نعم، الساعة 10:20، عبر الحجز الإلكتروني.
+B: Gut, dann sind Sie richtig hier. | Ihren Ausweis oder Pass bitte. || جيد، إذن أنت في المكان الصحيح. | هويتك أو جوازك من فضلك.
+A: Hier ist mein Pass, und das ist meine Aufenthaltserlaubnis. || هذا جوازي، وهذه إقامتي.
+B: Danke. | Brauchen Sie eine einfache oder eine erweiterte Meldebescheinigung? || شكراً. | هل تحتاج شهادة بسيطة أم موسّعة؟
+A: Was ist der Unterschied? || ما الفرق؟
+B: In der einfachen stehen nur Name und Adresse. | In der erweiterten auch frühere Adressen, Familienstand und so weiter. || في البسيطة يوجد فقط الاسم والعنوان. | وفي الموسّعة أيضاً العناوين السابقة والحالة الاجتماعية وغيرها.
+A: Mein Chef hat gesagt, nur für die Adresse. | Dann reicht die einfache, oder? || مديري قال فقط للعنوان. | إذن تكفي البسيطة، صحيح؟
+B: Genau. | Das kostet eine kleine Gebühr. | Zahlen Sie bitte mit Karte am Automaten. || بالضبط. | هذا يكلف رسماً صغيراً. | ادفع من فضلك بالبطاقة عند الجهاز.
+A: Kein Problem. | Vielen Dank, das ging schnell! || لا مشكلة. | شكراً جزيلاً، كان ذلك سريعاً!
+p: Kann ich die hier bekommen? = هل أستطيع الحصول عليها هنا؟
+p: Haben Sie einen Termin? = هل عندك موعد؟
+p: Dann sind Sie richtig hier = إذن أنت في المكان الصحيح
+p: Ihren Ausweis bitte = هويتك من فضلك
+p: Was ist der Unterschied? = ما الفرق؟
+p: Dann reicht die einfache = إذن تكفي البسيطة
+p: eine kleine Gebühr = رسم صغير
+p: Das ging schnell = كان ذلك سريعاً
+v: die Meldebescheinigung = شهادة تسجيل السكن
+v: das Bürgerbüro = مكتب المواطنين
+v: die Terminbuchung = حجز الموعد
+v: die Aufenthaltserlaubnis = تصريح الإقامة
+v: erweitert = موسّع
+v: der Familienstand = الحالة الاجتماعية
+v: die Gebühr, -en = الرسم
+tip: كثير من مكاتب المواطنين تعمل بمواعيد إلكترونية فقط. ابحث عن «Terminvergabe Bürgerbüro Wesel». أحضر دائماً الجواز والإقامة.
+q: Wer braucht die Meldebescheinigung? || من يحتاج الشهادة؟ || Das Jobcenter ;; *Sein neuer Arbeitgeber ;; Die Schule || «Mein neuer Arbeitgeber braucht eine Meldebescheinigung».
+q: Was steht in der einfachen Meldebescheinigung? || ماذا يوجد في البسيطة؟ || *Name und Adresse ;; Der Lohn ;; Die Kinder || «nur Name und Adresse».
+q: Wie bezahlt er? || كيف يدفع؟ || Bar am Schalter ;; *Mit Karte am Automaten ;; Gar nicht || «mit Karte am Automaten».
+q: Was bedeutet „Das ging schnell“? || ما معنى الجملة؟ || *كان ذلك سريعاً ;; ذهب بسرعة ;; هو مستعجل || تعبير للشكر على السرعة.
+t: Um wie viel Uhr ist sein Termin? || متى موعده؟ || 10:20 ;; 10.20 ;; um 10:20 ;; 10:20 uhr ;; um 10:20 uhr || Um 10:20 Uhr. || «um 10:20 Uhr».
+
+=== amt27 | 2 | amt | Aufenthaltstitel verlängern | تمديد الإقامة
+@ إقامة السيدة سهى تنتهي بعد شهرين. تتصل بدائرة الأجانب في مقاطعة فيزل.
+A = Frau Suha | مُراجعة | f
+B = Herr Bauer | موظف في دائرة الأجانب | m
+A: Guten Tag, meine Aufenthaltserlaubnis läuft in zwei Monaten ab. | Wie kann ich sie verlängern? || نهارك سعيد، إقامتي تنتهي بعد شهرين. | كيف أستطيع تمديدها؟
+B: Gut, dass Sie sich früh melden. | Sie können den Antrag über unser Online-Formular stellen und bekommen dann einen Termin. || جيد أنك تواصلتِ مبكراً. | يمكنك تقديم الطلب عبر استمارتنا الإلكترونية، ثم تحصلين على موعد.
+A: Welche Unterlagen soll ich zum Termin mitbringen? || ما الأوراق التي أحضرها إلى الموعد؟
+B: Ihren Pass, ein aktuelles biometrisches Foto, den Mietvertrag und einen Nachweis über Ihren Lebensunterhalt, also Arbeitsvertrag und Lohnabrechnungen oder den Bescheid vom Jobcenter. || جوازك، وصورة بيومترية حديثة، وعقد الإيجار، وإثباتاً لمصدر معيشتك، أي عقد العمل وكشوف الراتب أو قرار الجوب سنتر.
+A: Und mein Sprachzertifikat? | Ich habe gerade B1 bestanden. || وشهادة اللغة؟ | نجحت للتو في B1.
+B: Ja, bringen Sie das unbedingt mit. | Das kann für Ihre weitere Aufenthaltsperspektive wichtig sein. || نعم، أحضريها بالتأكيد. | قد تكون مهمة لمستقبل إقامتك.
+A: Was passiert, wenn der Termin erst nach dem Ablauf ist? || ماذا يحدث إذا كان الموعد بعد انتهاء الإقامة؟
+B: Wenn Sie den Antrag rechtzeitig gestellt haben, bekommen Sie eine Fiktionsbescheinigung. | Damit bleibt Ihr Aufenthalt erst einmal gültig. || إذا قدّمتِ الطلب في الوقت المناسب، تحصلين على شهادة «فيكتسيون». | بها تبقى إقامتك سارية مؤقتاً.
+A: Kostet die Verlängerung etwas? || هل يكلف التمديد شيئاً؟
+B: Ja, es gibt eine Gebühr. | Die Höhe sagen wir Ihnen beim Termin. | In manchen Fällen kann sie ermäßigt werden. || نعم، هناك رسم. | قيمته نخبرك بها في الموعد. | في بعض الحالات يمكن تخفيضه.
+A: Vielen Dank, dann fülle ich heute das Formular aus. || شكراً جزيلاً، إذن أملأ الاستمارة اليوم.
+p: läuft in zwei Monaten ab = تنتهي بعد شهرين
+p: Gut, dass Sie sich früh melden = جيد أنك تواصلتِ مبكراً
+p: ein aktuelles biometrisches Foto = صورة بيومترية حديثة
+p: ein Nachweis über Ihren Lebensunterhalt = إثبات مصدر المعيشة
+p: Bringen Sie das unbedingt mit = أحضريها بالتأكيد
+p: nach dem Ablauf = بعد الانتهاء
+p: erst einmal gültig = سارية مؤقتاً / في الوقت الحالي
+p: kann ermäßigt werden = يمكن تخفيضه
+v: die Ausländerbehörde = دائرة الأجانب
+v: ablaufen = ينتهي (صلاحية)
+v: verlängern = يمدّد
+v: biometrisch = بيومتري
+v: der Lebensunterhalt = مصدر المعيشة / تكاليف الحياة
+v: die Fiktionsbescheinigung = شهادة مؤقتة تثبت استمرار الإقامة أثناء الطلب
+v: gültig = ساري المفعول
+v: ermäßigt = مخفّض
+tip: قدّم طلب التمديد قبل انتهاء الإقامة دائماً. إذا قدّمته في الوقت، تحصل عادة على «Fiktionsbescheinigung». الأوراق المطلوبة قد تختلف حسب نوع الإقامة، فاتبع ما تكتبه دائرة الأجانب.
+q: Wann läuft die Aufenthaltserlaubnis ab? || متى تنتهي الإقامة؟ || Morgen ;; *In zwei Monaten ;; In einem Jahr || «in zwei Monaten».
+q: Was soll sie unbedingt mitbringen? || ماذا تحضر بالتأكيد؟ || Ihr Zeugnis aus der Schule ;; *Ihr B1-Zertifikat ;; Ein Geschenk || «Ja, bringen Sie das unbedingt mit».
+q: Was ist eine Fiktionsbescheinigung? || ما هي Fiktionsbescheinigung؟ || Eine Strafe ;; *Ein Papier, mit dem der Aufenthalt vorläufig gültig bleibt ;; Ein Führerschein || «Damit bleibt Ihr Aufenthalt erst einmal gültig».
+q: Was bedeutet „ablaufen“ hier? || ما معنى ablaufen هنا؟ || يركض ;; *تنتهي صلاحيته ;; يتأخر || läuft ab = تنتهي.
+t: Welches Sprachniveau hat sie bestanden? || أي مستوى لغة نجحت فيه؟ || b1 ;; b 1 || B1 || «Ich habe gerade B1 bestanden».
+
+=== amt28 | 3 | amt | Ärger mit der Fiktionsbescheinigung | مشكلة مع شهادة Fiktionsbescheinigung
+@ السيد نزار عنده «Fiktionsbescheinigung»، لكن صاحب العمل الجديد غير متأكد إن كان يُسمح له بالعمل. يذهب إلى دائرة الأجانب.
+A = Herr Nizar | مُراجع | m
+B = Frau Yildiz | موظفة في دائرة الأجانب | f
+A: Ich habe eine Fiktionsbescheinigung, weil meine Verlängerung noch bearbeitet wird. | Mein neuer Arbeitgeber fragt, ob ich damit arbeiten darf. || عندي Fiktionsbescheinigung لأن طلب التمديد ما زال قيد المعالجة. | صاحب العمل الجديد يسأل إن كان يُسمح لي بالعمل بها.
+B: Zeigen Sie mir bitte die Bescheinigung. | Hier auf Seite drei steht die Nebenbestimmung: „Erwerbstätigkeit erlaubt“. || أريني الشهادة من فضلك. | هنا في الصفحة الثالثة يوجد الشرط الإضافي: «العمل مسموح».
+A: Ah, das habe ich übersehen. | Kann mein Arbeitgeber das irgendwo prüfen? || آه، لم أنتبه لذلك. | هل يستطيع صاحب العمل التحقق من ذلك في مكان ما؟
+B: Er kann uns auch schriftlich anfragen, wenn Sie einverstanden sind. | Meistens reicht aber eine Kopie dieser Seite. || يمكنه أيضاً أن يسألنا كتابياً إذا كنت موافقاً. | لكن غالباً تكفي نسخة من هذه الصفحة.
+A: Wie lange dauert die Bearbeitung meiner Verlängerung noch? | Ich warte schon vier Monate. || كم ستستغرق معالجة طلب التمديد بعد؟ | أنا أنتظر منذ أربعة أشهر.
+B: Ich verstehe, dass das frustrierend ist. | Im Moment haben wir sehr viele Anträge. | Ich schaue in Ihre Akte. || أفهم أن هذا محبط. | حالياً عندنا طلبات كثيرة جداً. | سأنظر في ملفك.
+B: Es fehlt noch der aktuelle Nachweis Ihrer Krankenversicherung. || ما زال ينقص إثبات حديث لتأمينك الصحي.
+A: Das hat mir niemand gesagt! | Ich kann ihn morgen bringen. || لم يقل لي أحد ذلك! | أستطيع إحضاره غداً.
+B: Es tut mir leid, dass die Information nicht angekommen ist. | Laden Sie ihn am besten im Portal hoch, dann geht es schneller. || آسفة لأن المعلومة لم تصلك. | الأفضل أن ترفعه عبر البوابة الإلكترونية، فيكون ذلك أسرع.
+A: Und wenn die Fiktionsbescheinigung abläuft, bevor alles fertig ist? || وإذا انتهت الشهادة قبل أن يكتمل كل شيء؟
+B: Dann melden Sie sich bitte vor Ablauf, und wir verlängern sie. | Sie bleiben in dieser Zeit nicht ohne Papiere. || عندها تواصل معنا قبل انتهائها، ونحن نمددها. | لن تبقى في هذه الفترة دون أوراق.
+p: wird noch bearbeitet = ما زال قيد المعالجة
+p: ob ich damit arbeiten darf = إن كان يُسمح لي بالعمل بها
+p: Erwerbstätigkeit erlaubt = العمل مسموح
+p: Das habe ich übersehen = لم أنتبه لذلك
+p: Ich verstehe, dass das frustrierend ist = أفهم أن هذا محبط
+p: Ich schaue in Ihre Akte = سأنظر في ملفك
+p: Das hat mir niemand gesagt! = لم يقل لي أحد ذلك!
+p: im Portal hochladen = الرفع عبر البوابة الإلكترونية
+p: vor Ablauf melden = التواصل قبل الانتهاء
+v: die Nebenbestimmung, -en = الشرط الإضافي (في الإقامة)
+v: die Erwerbstätigkeit = العمل المأجور
+v: übersehen = لم ينتبه / أغفل
+v: anfragen = يستفسر / يطلب معلومات
+v: frustrierend = محبط
+v: die Akte, -n = الملف
+v: die Krankenversicherung = التأمين الصحي
+tip: اقرأ دائماً «Nebenbestimmungen» في الإقامة أو الشهادة: هناك مكتوب إن كان العمل مسموحاً. إذا كنت غاضباً، قل ذلك بهدوء: «Ich bin etwas frustriert, weil …».
+q: Was fragt der Arbeitgeber? || ماذا يسأل صاحب العمل؟ || Wo Herr Nizar wohnt ;; *Ob er mit der Bescheinigung arbeiten darf ;; Wie alt er ist || «ob ich damit arbeiten darf».
+q: Was steht auf Seite drei? || ماذا في الصفحة الثالثة؟ || „Arbeit verboten“ ;; *„Erwerbstätigkeit erlaubt“ ;; Nichts || النص المذكور.
+q: Was fehlt noch in der Akte? || ماذا ينقص في الملف؟ || Ein Foto ;; *Der Nachweis der Krankenversicherung ;; Der Pass || «der aktuelle Nachweis Ihrer Krankenversicherung».
+q: Was soll er tun, bevor die Bescheinigung abläuft? || ماذا يفعل قبل انتهائها؟ || Nichts ;; *Sich melden ;; Ausreisen || «melden Sie sich bitte vor Ablauf».
+t: Wie lange wartet er schon? || منذ متى ينتظر؟ || vier monate ;; 4 monate ;; seit vier monaten || Vier Monate. || «Ich warte schon vier Monate».
+
+=== amt29 | 3 | amt | Beratung zur Einbürgerung | استشارة حول التجنّس
+@ السيد سامر يعيش في ألمانيا منذ سنوات ويفكّر في الحصول على الجنسية. يسأل في قسم التجنّس.
+A = Herr Samer | مُراجع | m
+B = Herr Dr. Fuchs | موظف في قسم التجنّس | m
+A: Guten Tag. | Ich möchte mich über die Einbürgerung informieren. | Welche Voraussetzungen gibt es? || نهارك سعيد. | أريد أن أستعلم عن التجنّس. | ما هي الشروط؟
+B: Gern. | Grundsätzlich müssen Sie seit einer bestimmten Zeit rechtmäßig in Deutschland leben, in der Regel fünf Jahre. || بكل سرور. | من حيث المبدأ يجب أن تعيش في ألمانيا بشكل قانوني منذ فترة معيّنة، عادة خمس سنوات.
+A: Ich bin seit sechs Jahren hier. | Was noch? || أنا هنا منذ ست سنوات. | وماذا أيضاً؟
+B: Sie brauchen Deutschkenntnisse auf B1-Niveau und den bestandenen Einbürgerungstest. | Außerdem müssen Sie Ihren Lebensunterhalt grundsätzlich selbst sichern. || تحتاج معرفة بالألمانية بمستوى B1 والنجاح في اختبار التجنّس. | إضافة إلى ذلك يجب أن تؤمّن مصدر معيشتك بنفسك من حيث المبدأ.
+A: Ich arbeite Vollzeit als Fahrer. | Den Einbürgerungstest habe ich noch nicht gemacht. || أعمل بدوام كامل كسائق. | اختبار التجنّس لم أعمله بعد.
+B: Den können Sie bei der Volkshochschule machen. | Es sind Fragen zu Politik, Geschichte und Gesellschaft. | Im Internet gibt es einen Übungstest. || يمكنك عمله في مدرسة تعليم الكبار (VHS). | هي أسئلة عن السياسة والتاريخ والمجتمع. | على الإنترنت يوجد اختبار للتمرّن.
+A: Muss ich meine syrische Staatsangehörigkeit abgeben? || هل يجب أن أتخلّى عن الجنسية السورية؟
+B: Nach dem aktuellen Recht ist eine doppelte Staatsangehörigkeit grundsätzlich möglich. | Die Details prüfen wir aber im Einzelfall. || حسب القانون الحالي، الجنسية المزدوجة ممكنة من حيث المبدأ. | لكن التفاصيل نتحقق منها في كل حالة على حدة.
+A: Wie lange dauert das Verfahren? || كم يستغرق الإجراء؟
+B: Leider oft mehrere Monate oder länger. | Stellen Sie den Antrag am besten online, wenn Sie alle Unterlagen zusammenhaben. || للأسف غالباً عدة أشهر أو أكثر. | الأفضل أن تقدّم الطلب إلكترونياً عندما تكون كل الأوراق جاهزة.
+A: Danke, dann melde ich mich zuerst für den Test an. || شكراً، إذن أسجّل أولاً في الاختبار.
+p: sich über die Einbürgerung informieren = الاستعلام عن التجنّس
+p: Welche Voraussetzungen gibt es? = ما هي الشروط؟
+p: rechtmäßig in Deutschland leben = العيش في ألمانيا بشكل قانوني
+p: den Lebensunterhalt selbst sichern = تأمين المعيشة ذاتياً
+p: bei der Volkshochschule = في مدرسة تعليم الكبار
+p: die Staatsangehörigkeit abgeben = التخلي عن الجنسية
+p: im Einzelfall prüfen = التحقق في كل حالة على حدة
+p: wenn Sie alle Unterlagen zusammenhaben = عندما تكون كل الأوراق جاهزة
+v: die Einbürgerung = التجنّس
+v: die Voraussetzung, -en = الشرط
+v: rechtmäßig = قانوني / شرعي
+v: der Einbürgerungstest = اختبار التجنّس
+v: die Volkshochschule (VHS) = مدرسة تعليم الكبار
+v: die Staatsangehörigkeit = الجنسية
+v: doppelt = مزدوج
+v: das Verfahren, - = الإجراء
+tip: قوانين التجنّس تغيّرت في السنوات الأخيرة. ما في الحوار هو الوضع العام، لكن تحقّق دائماً من الشروط الحالية في قسم التجنّس في مقاطعتك أو على الموقع الرسمي.
+q: Wie lange lebt Herr Samer in Deutschland? || منذ متى يعيش في ألمانيا؟ || Drei Jahre ;; *Sechs Jahre ;; Zehn Jahre || «seit sechs Jahren».
+q: Welches Sprachniveau braucht man? || أي مستوى لغة؟ || A2 ;; *B1 ;; C1 || «auf B1-Niveau».
+q: Wo kann man den Einbürgerungstest machen? || أين الاختبار؟ || Im Jobcenter ;; *Bei der Volkshochschule ;; Beim Arzt || «bei der Volkshochschule».
+q: Ist eine doppelte Staatsangehörigkeit möglich? || هل الجنسية المزدوجة ممكنة؟ || Nein, nie ;; *Grundsätzlich ja ;; Nur für Kinder || «grundsätzlich möglich».
+t: Als was arbeitet er? (als …) || بماذا يعمل؟ || fahrer ;; als fahrer || Als Fahrer. || «Ich arbeite Vollzeit als Fahrer».
+
+=== amt30 | 1 | beratung | Hilfe bei Briefen in der Migrationsberatung | المساعدة في الرسائل في استشارة المهاجرين
+@ السيدة غادة وصلتها رسائل كثيرة ولا تعرف أيها مهم. تذهب إلى استشارة المهاجرين.
+A = Frau Ghada | مُراجعة | f
+B = Herr Ahmadi | مستشار في استشارة المهاجرين | m
+A: Hallo, ich habe so viele Briefe bekommen und verstehe nicht, welche wichtig sind. || مرحباً، وصلتني رسائل كثيرة جداً ولا أفهم أيها مهم.
+B: Kein Problem, dafür sind wir da. | Legen Sie mal alle auf den Tisch. || لا مشكلة، لهذا نحن هنا. | ضعيها كلها على الطاولة.
+B: Der hier ist nur Werbung, den können Sie wegwerfen. | Der hier ist von den Stadtwerken, eine Rechnung für Strom. || هذه مجرد إعلان، يمكنك رميها. | وهذه من شركة المرافق، فاتورة كهرباء.
+A: Muss ich die sofort bezahlen? || هل يجب أن أدفعها فوراً؟
+B: Hier steht „zahlbar bis 20. November“. | Bis dahin haben Sie Zeit. | Haben Sie einen Dauerauftrag oder eine Lastschrift? || هنا مكتوب «تُدفع حتى 20 نوفمبر». | حتى ذلك الحين عندك وقت. | هل عندك أمر دفع دائم أو خصم مباشر؟
+A: Ich weiß es nicht genau. || لا أعرف بالضبط.
+B: Dann schauen wir später in Ihre Kontoauszüge. | Und dieser Brief ist wichtig: von der Schule Ihres Sohnes, eine Einladung zum Elternsprechtag. || إذن ننظر لاحقاً في كشوف حسابك. | وهذه الرسالة مهمة: من مدرسة ابنك، دعوة إلى يوم لقاء الأهل.
+A: Oh, wann ist der? || أوه، متى هو؟
+B: Am Donnerstag um 16 Uhr. | Sie müssen den Abschnitt unten ausfüllen und zurückgeben. || يوم الخميس الساعة 16. | يجب أن تملئي الجزء السفلي وتعيديه.
+A: Können Sie mir zeigen, wie man so etwas ausfüllt? || هل يمكنك أن تريني كيف يُملأ شيء كهذا؟
+B: Natürlich. | Und ein Tipp: Machen Sie zu Hause eine Mappe für wichtige Briefe, dann finden Sie alles schneller. || طبعاً. | ونصيحة: اعملي في البيت ملفاً للرسائل المهمة، فتجدين كل شيء أسرع.
+p: welche wichtig sind = أيها مهم
+p: dafür sind wir da = لهذا نحن هنا
+p: Der hier ist nur Werbung = هذه مجرد إعلان
+p: zahlbar bis = تُدفع حتى
+p: Bis dahin haben Sie Zeit = حتى ذلك الحين عندك وقت
+p: eine Einladung zum Elternsprechtag = دعوة إلى يوم لقاء الأهل
+p: den Abschnitt ausfüllen und zurückgeben = ملء الجزء وإعادته
+p: eine Mappe für wichtige Briefe = ملف للرسائل المهمة
+v: die Migrationsberatung = استشارة المهاجرين
+v: die Werbung = الإعلانات
+v: die Stadtwerke (Pl.) = شركة المرافق البلدية (كهرباء، ماء، غاز)
+v: der Dauerauftrag = أمر الدفع الدائم
+v: die Lastschrift, -en = الخصم المباشر
+v: der Elternsprechtag = يوم لقاء الأهل بالمعلمين
+v: der Abschnitt, -e = الجزء (القسيمة)
+v: die Mappe, -n = الملف / الحافظة
+tip: استشارة المهاجرين (MBE للكبار، JMD للشباب) مجانية. احمل كل رسائلك ولو لم تفهمها. انتبه دائماً للكلمات: «Frist», «bis zum», «zahlbar», «Widerspruch».
+q: Was ist der erste Brief? || ما الرسالة الأولى؟ || Eine Rechnung ;; *Werbung ;; Vom Jobcenter || «Der hier ist nur Werbung».
+q: Bis wann muss die Stromrechnung bezahlt werden? || متى تُدفع فاتورة الكهرباء؟ || Sofort ;; *Bis 20. November ;; Nächstes Jahr || «zahlbar bis 20. November».
+q: Von wem ist der wichtige Brief? || ممّن الرسالة المهمة؟ || Vom Arzt ;; *Von der Schule ;; Vom Vermieter || «von der Schule Ihres Sohnes».
+q: Was rät der Berater? || بماذا ينصح المستشار؟ || Alle Briefe wegwerfen ;; *Eine Mappe für wichtige Briefe machen ;; Nie Briefe öffnen || «Machen Sie zu Hause eine Mappe».
+t: Wann ist der Elternsprechtag? (am …) || متى يوم لقاء الأهل؟ || donnerstag ;; am donnerstag ;; donnerstag um 16 uhr || Am Donnerstag um 16 Uhr. || «Am Donnerstag um 16 Uhr».

@@ -1,0 +1,186 @@
+=== int21 | 1 | bewerbung | Paketzusteller werden | أن تصبح موزع طرود
+@ السيد ريان يتقدم لوظيفة موزع طرود في مركز توزيع. مسؤول المحطة يجري معه محادثة قصيرة.
+A = Herr Möller | مسؤول المحطة | m
+B = Herr Rayan | متقدم | m
+A: Herr Rayan, haben Sie einen Führerschein? || سيد ريان، هل عندك رخصة قيادة؟
+B: Ja, Klasse B, seit drei Jahren in Deutschland. || نعم، فئة B، منذ ثلاث سنوات في ألمانيا.
+A: Gut. | Unsere Transporter dürfen Sie damit fahren. | Kennen Sie sich in Wesel aus? || جيد. | يمكنك بها قيادة شاحنات النقل الصغيرة عندنا. | هل تعرف فيزل جيداً؟
+B: Ja, ich wohne seit fünf Jahren hier. | Und ich benutze das Navi auf dem Scanner. || نعم، أسكن هنا منذ خمس سنوات. | وأستخدم الملاحة على جهاز المسح.
+A: Der Job ist körperlich anstrengend. | Pro Tag liefern Sie über hundert Pakete aus, manche sind schwer. || العمل مرهق جسدياً. | في اليوم توزع أكثر من مئة طرد، وبعضها ثقيل.
+B: Das macht mir nichts aus. | Ich bin sportlich und gern draußen. || لا يزعجني ذلك. | أنا رياضي وأحب أن أكون في الخارج.
+A: Was machen Sie, wenn niemand zu Hause ist? || ماذا تفعل إذا لم يكن أحد في البيت؟
+B: Ich frage bei einem Nachbarn, ob er das Paket annimmt. | Sonst werfe ich eine Benachrichtigungskarte ein. || أسأل جاراً إن كان يستلم الطرد. | وإلا أضع بطاقة إشعار في صندوق البريد.
+A: Genau. | Und immer im Scanner eintragen, wo das Paket ist! || بالضبط. | ودائماً سجّل في الجهاز أين الطرد!
+B: Natürlich. | Wann beginnt die Schicht? || طبعاً. | متى تبدأ الوردية؟
+A: Um halb sieben wird der Wagen beladen. | Fertig sind Sie meistens am Nachmittag. || الساعة السادسة والنصف تُحمَّل السيارة. | وتنتهي غالباً بعد الظهر.
+p: Kennen Sie sich in Wesel aus? = هل تعرف فيزل جيداً؟
+p: Der Job ist körperlich anstrengend = العمل مرهق جسدياً
+p: Das macht mir nichts aus = لا يزعجني ذلك
+p: Ich bin gern draußen = أحب أن أكون في الخارج
+p: wenn niemand zu Hause ist = إذا لم يكن أحد في البيت
+p: ob er das Paket annimmt = إن كان يستلم الطرد
+p: Wann beginnt die Schicht? = متى تبدأ الوردية؟
+p: um halb sieben = الساعة السادسة والنصف
+v: der Paketzusteller, - = موزع الطرود
+v: der Transporter, - = شاحنة النقل الصغيرة
+v: das Navi = جهاز الملاحة
+v: der Scanner, - = جهاز المسح
+v: ausliefern = يوزّع / يسلّم
+v: die Benachrichtigungskarte = بطاقة الإشعار
+v: beladen = يحمّل
+tip: انتبه: «halb sieben» = السادسة والنصف (نصف ساعة قبل السابعة)، لا السابعة والنصف! هذا خطأ شائع جداً.
+q: Welchen Führerschein hat Herr Rayan? || أي رخصة؟ || A ;; *B ;; C || «Klasse B».
+q: Wie viele Pakete liefert man pro Tag? || كم طرداً في اليوم؟ || Etwa zehn ;; *Über hundert ;; Tausend || «über hundert Pakete».
+q: Was macht er, wenn niemand da ist? || ماذا يفعل إذا لم يكن أحد؟ || Er nimmt es wieder mit, immer ;; *Er fragt einen Nachbarn oder wirft eine Karte ein ;; Er lässt es vor der Tür || هذا ما قاله.
+q: Wann wird der Wagen beladen? || متى تُحمَّل السيارة؟ || 7:30 ;; *6:30 ;; 5:30 || «halb sieben» = 6:30.
+t: Was bedeutet „halb sieben“ als Uhrzeit? (z. B. 6:30) || ما معناها كوقت؟ || 6:30 ;; 6.30 ;; sechs uhr dreißig || 6:30 || نصف ساعة قبل السابعة.
+
+=== int22 | 1 | bewerbung | Im Friseursalon | في صالون الحلاقة
+@ السيد جود كان حلاقاً في حلب. يتقدم لصالون حلاقة رجالي في فيزل. صاحب الصالون يريد أن يرى كيف يعمل.
+A = Herr Demir | صاحب الصالون | m
+B = Herr Joud | حلاق | m
+C = Kunde | زبون | m
+A: Salam, Joud! | Du warst Friseur in Aleppo, richtig? || سلام يا جود! | كنت حلاقاً في حلب، صحيح؟
+B: Ja, zwölf Jahre, ich hatte meinen eigenen Laden. || نعم، اثنتا عشرة سنة، كان عندي محلي الخاص.
+A: Super. | Hier in Deutschland brauchst du für einen eigenen Salon einen Meister, aber als Angestellter kannst du bei mir arbeiten. || رائع. | هنا في ألمانيا تحتاج لصالونك الخاص شهادة «Meister»، لكن كموظف يمكنك أن تعمل عندي.
+B: Das weiß ich. | Vielleicht mache ich den Meister später. || أعرف ذلك. | ربما أحصل على Meister لاحقاً.
+A: Zeig mir mal, was du kannst. | Der Kunde da möchte einen Fade mit Bartrasur. || أرني ماذا تستطيع. | الزبون هناك يريد تدرّجاً (Fade) مع حلاقة اللحية.
+B: Kein Problem. | Hallo! | Wie kurz soll es an den Seiten sein? || لا مشكلة. | مرحباً! | كم تريده قصيراً على الجانبين؟
+C: Ganz kurz, Null auf Null, und oben nur ein bisschen kürzer. || قصير جداً، صفر على صفر، ومن فوق أقصر قليلاً فقط.
+B: Alles klar. | Und den Bart nur trimmen oder die Konturen auch mit dem Messer? || تمام. | واللحية تشذيب فقط أم الحواف أيضاً بالموس؟
+C: Mit Messer, bitte. || بالموس، من فضلك.
+B: Gern. | Sagen Sie Bescheid, wenn das Wasser zu heiß ist. || بكل سرور. | أخبرني إذا كان الماء ساخناً جداً.
+A: Sehr sauber gearbeitet, Joud. | Du kannst nächsten Montag anfangen. || عمل نظيف جداً يا جود. | تستطيع أن تبدأ الإثنين القادم.
+p: Zeig mir mal, was du kannst = أرني ماذا تستطيع
+p: Wie kurz soll es sein? = كم تريده قصيراً؟
+p: an den Seiten = على الجانبين
+p: oben nur ein bisschen kürzer = من فوق أقصر قليلاً فقط
+p: nur trimmen = تشذيب فقط
+p: Sagen Sie Bescheid, wenn … = أخبرني إذا …
+p: Sehr sauber gearbeitet = عمل نظيف جداً
+v: der Friseur, -e = الحلاق
+v: der Salon = الصالون
+v: der Meister = شهادة المعلم الحِرفي / المعلم
+v: der Angestellte, -n = الموظف
+v: der Fade = التدرج (قصة)
+v: die Bartrasur = حلاقة اللحية
+v: das Messer = الموس / السكين
+v: die Kontur, -en = الحافة / الخط
+tip: «Sagen Sie Bescheid, wenn …» = أخبرني إذا … عبارة مفيدة في كل مهنة خدمية. لفتح صالون خاص في ألمانيا توجد قواعد للحرف، فاسأل غرفة الحرف عن وضعك.
+q: Wie lange war Joud Friseur? || كم سنة كان حلاقاً؟ || Fünf ;; *Zwölf ;; Zwanzig || «zwölf Jahre».
+q: Was möchte der Kunde? || ماذا يريد الزبون؟ || Lange Haare ;; *Einen Fade mit Bartrasur ;; Nur waschen || هذا ما قاله صاحب الصالون.
+q: Wie kurz an den Seiten? || كم قصيراً على الجانبين؟ || Lang ;; *Ganz kurz ;; Mittel || «Ganz kurz».
+q: Wann kann Joud anfangen? || متى يبدأ؟ || Heute ;; *Nächsten Montag ;; Nächstes Jahr || «nächsten Montag».
+t: Womit soll Joud die Konturen machen? (mit dem …) || بماذا الحواف؟ || messer ;; mit dem messer ;; mit messer || Mit dem Messer. || الموس.
+
+=== int23 | 3 | bewerbung | Erzieherin mit Anerkennungsjahr | مربية مع سنة الاعتراف
+@ السيدة سوزان كانت معلمة روضة في العراق. حصلت على اعتراف جزئي وتحتاج فترة تكيّف. تتحدث مع مسؤولة التربية في جهة حاضنة لعدة رياض.
+A = Frau Dr. Albers | مسؤولة التربية | f
+B = Frau Suzan | مربية | f
+A: Frau Suzan, Sie haben im Irak zehn Jahre im Kindergarten gearbeitet. | Was hat Ihnen die Anerkennungsstelle mitgeteilt? || سيدة سوزان، عملت عشر سنوات في روضة في العراق. | ماذا أبلغتك جهة الاعتراف؟
+B: Mein Abschluss wurde als gleichwertig mit Auflagen eingestuft. | Ich muss eine Anpassungszeit in einer Kita machen, bevor ich die volle Anerkennung bekomme. || صُنفت شهادتي كمعادلة بشروط. | يجب أن أقضي فترة تكيّف في روضة قبل أن أحصل على الاعتراف الكامل.
+A: Genau dafür haben wir Plätze. | Was ist Ihnen in der pädagogischen Arbeit wichtig? || لهذا بالضبط عندنا أماكن. | ما المهم لك في العمل التربوي؟
+B: Mir ist wichtig, dass Kinder sich sicher fühlen und selbstständig werden. | Ich beobachte viel und gebe den Kindern Raum, eigene Ideen auszuprobieren. || المهم لي أن يشعر الأطفال بالأمان وأن يصبحوا مستقلين. | أراقب كثيراً وأعطي الأطفال مساحة ليجربوا أفكارهم.
+A: In Deutschland dokumentieren wir die Entwicklung der Kinder sehr genau. | Haben Sie damit Erfahrung? || في ألمانيا نوثّق تطور الأطفال بدقة كبيرة. | هل عندك خبرة في ذلك؟
+B: Noch wenig. | Im Irak war das weniger üblich. | Ich habe aber eine Fortbildung zur Bildungsdokumentation gebucht. || ما زالت قليلة. | في العراق كان ذلك أقل شيوعاً. | لكنني حجزت دورة عن توثيق التعلم.
+A: Sehr gut. | Wie würden Sie mit Eltern sprechen, die kaum Deutsch können? || ممتاز. | كيف ستتكلمين مع أهل بالكاد يعرفون الألمانية؟
+B: Mit einfachen Sätzen, Bildern und, wenn möglich, mit einem Dolmetscher. | Arabisch und Kurdisch kann ich selbst. | Wichtig ist, dass Eltern Vertrauen bekommen. || بجمل بسيطة وصور، وإذا أمكن بمترجم. | العربية والكردية أتكلمهما بنفسي. | المهم أن يكتسب الأهل الثقة.
+A: Das ist für unsere Kitas ein großer Gewinn. | Ich schlage Ihnen die Kita am Lippeufer vor. || هذا مكسب كبير لرياضنا. | أقترح عليك روضة «Am Lippeufer».
+B: Darf ich vorher einen Tag hospitieren, um das Team kennenzulernen? || هل يمكنني قبل ذلك أن أحضر يوماً كمراقبة لأتعرف على الفريق؟
+A: Selbstverständlich, das ist sogar sehr sinnvoll. || طبعاً، هذا في الحقيقة مفيد جداً.
+p: Was hat Ihnen … mitgeteilt? = ماذا أبلغك …؟
+p: gleichwertig mit Auflagen = معادل بشروط
+p: Was ist Ihnen wichtig? = ما المهم لك؟
+p: dass Kinder sich sicher fühlen = أن يشعر الأطفال بالأمان
+p: Raum geben, … auszuprobieren = إعطاء مساحة لتجربة …
+p: Das war weniger üblich = كان ذلك أقل شيوعاً
+p: dass Eltern Vertrauen bekommen = أن يكتسب الأهل الثقة
+p: ein großer Gewinn = مكسب كبير
+v: die Erzieherin, -nen = المربية
+v: die Anerkennungsstelle = جهة الاعتراف
+v: gleichwertig = معادل
+v: die Auflage, -n = الشرط
+v: die Anpassungszeit = فترة التكيّف
+v: pädagogisch = تربوي
+v: selbstständig = مستقل
+v: hospitieren = يحضر كمراقب / زائر
+tip: «gleichwertig mit Auflagen» يعني أن شهادتك قريبة من الألمانية لكن ينقصك جزء. اطلب «Hospitation» (يوم مراقبة) قبل البدء — هذا يُظهر اهتماماً ويساعدك على معرفة الفريق.
+q: Wo hat Frau Suzan gearbeitet? || أين عملت؟ || In Syrien ;; *Im Irak ;; In der Türkei || «im Irak».
+q: Was muss sie für die volle Anerkennung machen? || ماذا يجب لاعتراف كامل؟ || Eine Prüfung in Mathe ;; *Eine Anpassungszeit in einer Kita ;; Nichts || هذا ما قالته.
+q: Wie spricht sie mit Eltern ohne Deutsch? || كيف تتكلم مع الأهل؟ || Gar nicht ;; *Einfache Sätze, Bilder, Dolmetscher ;; Nur schriftlich || هذا ما قالته.
+q: Was möchte sie vorher machen? || ماذا تريد قبل البدء؟ || Urlaub ;; *Einen Tag hospitieren ;; Einen Test || «einen Tag hospitieren».
+t: Welche Sprachen spricht sie außer Deutsch? (… und Kurdisch) || ما اللغات؟ || arabisch ;; arabisch und kurdisch || Arabisch und Kurdisch. || هذا ما قالته.
+
+=== int24 | 2 | bewerbung | Im Sicherheitsdienst | في خدمات الأمن والحراسة
+@ السيد مراد يتقدم كحارس أمن في مركز تسوق. مدير الفرع يسأل عن الشهادة والسلوك في المواقف الصعبة.
+A = Herr Kaiser | مدير الفرع | m
+B = Herr Murad | متقدم | m
+A: Herr Murad, haben Sie die Unterrichtung nach Paragraf 34a? || سيد مراد، هل عندك شهادة التأهيل حسب المادة 34a؟
+B: Ja, ich habe sie bei der IHK gemacht. | Hier ist die Bescheinigung. || نعم، قمت بها في غرفة الصناعة والتجارة. | هذه الشهادة.
+A: Danke. | Außerdem brauchen wir ein Führungszeugnis. | Das prüft dann noch das Ordnungsamt. || شكراً. | نحتاج أيضاً شهادة حسن سيرة وسلوك. | وسيتحقق منها مكتب النظام العام.
+B: Das habe ich schon beantragt. || طلبتها بالفعل.
+A: Gut. | Stellen Sie sich vor, ein Jugendlicher klaut etwas und rennt weg. | Was tun Sie? || جيد. | تخيّل أن شاباً يسرق شيئاً ويهرب. | ماذا تفعل؟
+B: Ich bleibe ruhig und sichere mich zuerst selbst. | Ich spreche ihn laut und klar an, informiere über Funk die Kollegen und rufe wenn nötig die Polizei. || أبقى هادئاً وأحمي نفسي أولاً. | أخاطبه بصوت عالٍ وواضح، وأبلغ الزملاء عبر اللاسلكي، وأتصل بالشرطة عند الحاجة.
+A: Dürfen Sie ihn festhalten? || هل يحق لك أن تمسكه؟
+B: Nur in engen Grenzen, wie jeder Bürger bei einer frischen Tat, und nur bis die Polizei kommt. | Gewalt vermeide ich, Deeskalation ist das Wichtigste. || فقط ضمن حدود ضيقة، مثل أي مواطن في حالة تلبس، وفقط حتى تأتي الشرطة. | أتجنب العنف، وتهدئة الموقف هي الأهم.
+A: Sehr gute Antwort. | Wie gehen Sie mit Beleidigungen um? || جواب ممتاز. | كيف تتعامل مع الإهانات؟
+B: Ich nehme sie nicht persönlich. | Ich bleibe sachlich und dokumentiere den Vorfall. || لا آخذها بشكل شخصي. | أبقى موضوعياً وأوثّق الحادثة.
+A: Das ist genau die Haltung, die wir brauchen. || هذا بالضبط الموقف الذي نحتاجه.
+p: Das habe ich schon beantragt = طلبتها بالفعل
+p: Stellen Sie sich vor, … = تخيّل أن …
+p: Was tun Sie? = ماذا تفعل؟
+p: Ich sichere mich zuerst selbst = أحمي نفسي أولاً
+p: wenn nötig = عند الحاجة
+p: in engen Grenzen = ضمن حدود ضيقة
+p: Ich nehme sie nicht persönlich = لا آخذها بشكل شخصي
+p: Ich bleibe sachlich = أبقى موضوعياً
+v: der Sicherheitsdienst = خدمات الأمن
+v: die Unterrichtung = التأهيل / الدورة الإلزامية
+v: die IHK (Industrie- und Handelskammer) = غرفة الصناعة والتجارة
+v: das Führungszeugnis = شهادة حسن السيرة والسلوك
+v: klauen = يسرق (عامية)
+v: der Funk = اللاسلكي
+v: die Deeskalation = تهدئة الموقف
+v: der Vorfall, Vorfälle = الحادثة
+tip: في وظائف الأمن يسألون كثيراً عن المواقف الصعبة. الكلمات المفتاحية: «ruhig bleiben», «Deeskalation», «Polizei rufen», «dokumentieren». لا تقل أبداً إنك ستستخدم القوة — الحقوق محدودة جداً.
+q: Wo hat Herr Murad die Unterrichtung gemacht? || أين قام بالتأهيل؟ || Beim Jobcenter ;; *Bei der IHK ;; In der Schule || «bei der IHK».
+q: Was macht er zuerst, wenn jemand klaut? || ماذا يفعل أولاً؟ || Er rennt sofort hinterher ;; *Er bleibt ruhig und sichert sich ;; Er schreit || هذا ما قاله.
+q: Was ist für ihn das Wichtigste? || ما الأهم؟ || Gewalt ;; *Deeskalation ;; Geld || «Deeskalation ist das Wichtigste».
+q: Wie reagiert er auf Beleidigungen? || كيف يتصرف مع الإهانات؟ || Er beleidigt zurück ;; *Er bleibt sachlich und dokumentiert ;; Er kündigt || هذا ما قاله.
+t: Welches Dokument hat er beantragt? (das …) || أي وثيقة طلب؟ || führungszeugnis ;; das führungszeugnis ;; fuehrungszeugnis || Das Führungszeugnis. || شهادة حسن السيرة.
+
+=== int25 | 1 | arbeit | Sich beim Chef krankmelden | الإبلاغ عن المرض للمدير
+@ السيد عبدالله استيقظ بحمى عالية. يتصل بمديره قبل بدء الوردية.
+A = Herr Abdullah | عامل | m
+B = Frau Winter | المديرة | f
+A: Guten Morgen, Frau Winter, hier ist Abdullah. | Ich kann heute leider nicht zur Arbeit kommen. | Ich habe hohes Fieber. || صباح الخير يا سيدة فينتر، هنا عبدالله. | للأسف لا أستطيع أن آتي إلى العمل اليوم. | عندي حمى عالية.
+B: Oh, das tut mir leid. | Gute Besserung! | Gehen Sie zum Arzt? || أوه، آسفة لذلك. | سلامتك! | هل ستذهب إلى الطبيب؟
+A: Ja, ich habe um zehn Uhr einen Termin. | Ich melde mich danach und sage Ihnen, wie lange ich krank bin. || نعم، عندي موعد الساعة العاشرة. | سأتصل بعدها وأخبرك كم من الوقت سأكون مريضاً.
+B: Gut. | Die Krankmeldung bekommen wir ja elektronisch von der Krankenkasse. || جيد. | شهادة المرض نحصل عليها إلكترونياً من شركة التأمين.
+A: Ja, genau. | Muss ich Ihnen trotzdem etwas schicken? || نعم، بالضبط. | هل يجب أن أرسل لك شيئاً مع ذلك؟
+B: Nein, aber sagen Sie mir bitte heute noch, bis wann der Arzt Sie krankschreibt. || لا، لكن أخبرني من فضلك اليوم حتى متى يكتبك الطبيب مريضاً.
+A: Mache ich. | Ich hatte heute die Lieferung von der Firma Müller eingeplant. | Kann Dennis das übernehmen? || سأفعل. | كنت قد خططت اليوم لتوصيل طلبية شركة مولر. | هل يمكن لدينيس أن يتولى ذلك؟
+B: Ich frage ihn. | Danke, dass Sie daran gedacht haben. || سأسأله. | شكراً لأنك فكرت في ذلك.
+A: Die Papiere liegen in der blauen Mappe auf meinem Schreibtisch. || الأوراق في الملف الأزرق على مكتبي.
+B: Alles klar. | Jetzt kurieren Sie sich erst mal aus! || تمام. | الآن اعتنِ بنفسك حتى تتعافى!
+p: Ich kann heute nicht zur Arbeit kommen = لا أستطيع المجيء إلى العمل اليوم
+p: Gute Besserung! = سلامتك! / أتمنى لك الشفاء
+p: Ich melde mich danach = سأتصل بعدها
+p: wie lange ich krank bin = كم من الوقت سأكون مريضاً
+p: bis wann der Arzt Sie krankschreibt = حتى متى يكتبك الطبيب مريضاً
+p: Kann … das übernehmen? = هل يمكن لـ … أن يتولى ذلك؟
+p: Danke, dass Sie daran gedacht haben = شكراً لأنك فكرت في ذلك
+p: Kurieren Sie sich aus! = اعتنِ بنفسك حتى تتعافى!
+v: sich krankmelden = يبلّغ عن المرض
+v: das Fieber = الحمى
+v: die Krankmeldung = شهادة المرض / الإبلاغ عن المرض
+v: elektronisch = إلكتروني
+v: krankschreiben = يكتب إجازة مرضية
+v: die Lieferung, -en = التوصيل / الطلبية
+v: die Mappe, -n = الملف
+tip: أبلغ مديرك بالمرض فوراً قبل بدء العمل — بالهاتف، لا برسالة متأخرة. شهادة المرض الإلكترونية (eAU) تصل لصاحب العمل، لكن عليك أنت أن تخبره بأنك مريض وكم المدة.
+q: Was hat Herr Abdullah? || ما به؟ || Zahnschmerzen ;; *Hohes Fieber ;; Einen Unfall || «hohes Fieber».
+q: Wann hat er einen Arzttermin? || متى موعده؟ || Um acht ;; *Um zehn ;; Am Nachmittag || «um zehn Uhr».
+q: Wie bekommt die Firma die Krankmeldung? || كيف تحصل الشركة على الشهادة؟ || Per Post vom Mitarbeiter ;; *Elektronisch von der Krankenkasse ;; Gar nicht || «elektronisch von der Krankenkasse».
+q: Wo liegen die Papiere? || أين الأوراق؟ || Im Auto ;; *In der blauen Mappe auf dem Schreibtisch ;; Zu Hause || هذا ما قاله.
+t: Was sagt man zu einem kranken Menschen? (Gute …) || ماذا يُقال للمريض؟ || besserung ;; gute besserung || Gute Besserung! || سلامتك.

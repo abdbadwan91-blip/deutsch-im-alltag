@@ -1,0 +1,183 @@
+=== med41 | 3 | arzt | Check-up beim Hausarzt | الفحص الشامل الدوري
+@ السيد عادل عمره 36 سنة ويسأل عن الفحص الوقائي الشامل.
+A = Herr Adel | مريض | m
+B = Dr. Hoffmann | طبيب العائلة | m
+A: Ich habe gehört, dass man ab 35 einen Check-up machen kann. | Stimmt das? || سمعت أنه يمكن عمل فحص شامل ابتداءً من سن 35. | هل هذا صحيح؟
+B: Ja, das stimmt. | Die Krankenkasse bezahlt die Gesundheitsuntersuchung regelmäßig. || نعم، هذا صحيح. | شركة التأمين تدفع الفحص الصحي بشكل دوري.
+A: Was wird da genau gemacht? || ماذا يُعمل فيه بالضبط؟
+B: Wir sprechen über Ihre Vorgeschichte und Ihre Familie, messen den Blutdruck, und es gibt eine Blut- und Urinuntersuchung. || نتحدث عن تاريخك الصحي وعائلتك، ونقيس الضغط، وهناك فحص للدم والبول.
+A: Warum ist meine Familie wichtig? || لماذا عائلتي مهمة؟
+B: Manche Krankheiten kommen in Familien häufiger vor, zum Beispiel Herzinfarkt oder Diabetes. | Gibt es so etwas bei Ihren Eltern? || بعض الأمراض أكثر شيوعاً في بعض العائلات، مثلاً الجلطة القلبية أو السكري. | هل يوجد شيء كهذا عند والديك؟
+A: Mein Vater hatte mit fünfzig einen Herzinfarkt. || أبي أصيب بجلطة قلبية في سن الخمسين.
+B: Das ist eine wichtige Information. | Dann schauen wir uns Ihre Cholesterinwerte besonders genau an. || هذه معلومة مهمة. | إذن سننظر إلى قيم الكوليسترول عندك بدقة خاصة.
+A: Muss ich dafür nüchtern sein? || هل يجب أن أكون صائماً لذلك؟
+B: Ja, bitte kommen Sie morgens nüchtern. | Und bringen Sie, wenn möglich, Urin in einem Becher mit, den bekommen Sie vorne. || نعم، تعال صباحاً صائماً من فضلك. | وأحضر إن أمكن عيّنة بول في كوب، تحصل عليه في الأمام.
+A: Alles klar, dann mache ich gleich einen Termin. || تمام، إذن أحجز موعداً فوراً.
+p: ab 35 einen Check-up machen = عمل فحص شامل ابتداءً من 35
+p: Stimmt das? = هل هذا صحيح؟
+p: Was wird da genau gemacht? = ماذا يُعمل فيه بالضبط؟
+p: kommen in Familien häufiger vor = أكثر شيوعاً في بعض العائلات
+p: Das ist eine wichtige Information = هذه معلومة مهمة
+p: besonders genau anschauen = النظر بدقة خاصة
+p: morgens nüchtern kommen = المجيء صباحاً صائماً
+v: die Gesundheitsuntersuchung = الفحص الصحي الشامل
+v: die Vorgeschichte = التاريخ المرضي
+v: der Urin = البول
+v: der Herzinfarkt, -e = الجلطة القلبية / النوبة القلبية
+v: das Cholesterin = الكوليسترول
+v: der Becher, - = الكوب
+tip: الطبيب يسأل كثيراً عن «Familienanamnese» أي أمراض العائلة. جهّز: هل في العائلة سكري، ضغط، أمراض قلب، سرطان؟ والمدد الدقيقة للفحوص المجانية اسأل عنها الطبيب أو شركة التأمين.
+q: Ab welchem Alter kann man den Check-up machen? || من أي عمر يمكن عمل الفحص؟ || Ab 18 ;; *Ab 35 ;; Ab 60 || «ab 35».
+q: Was hatte der Vater von Herrn Adel? || ماذا أصاب والده؟ || Diabetes ;; *Einen Herzinfarkt ;; Krebs || «Mein Vater hatte mit fünfzig einen Herzinfarkt».
+q: Was schaut der Arzt besonders genau an? || ماذا يفحص الطبيب بدقة خاصة؟ || Die Augen ;; *Die Cholesterinwerte ;; Die Zähne || «Ihre Cholesterinwerte».
+q: Was soll er mitbringen? || ماذا يحضر؟ || Ein Foto ;; *Urin in einem Becher ;; Seinen Vater || «Urin in einem Becher».
+t: Wie soll er morgens kommen? || كيف يأتي صباحاً؟ || nüchtern ;; nuechtern || Nüchtern. || nüchtern = دون أكل.
+
+=== med42 | 3 | arzt | Cholesterin und Ernährung | الكوليسترول والتغذية
+@ بعد الفحص الشامل يناقش الطبيب مع السيد عادل نتائج الدم ونمط الأكل.
+A = Dr. Hoffmann | طبيب العائلة | m
+B = Herr Adel | مريض | m
+A: Ihre Blutwerte sind größtenteils gut. | Nur das LDL-Cholesterin ist erhöht. || نتائج دمك جيدة في أغلبها. | فقط الكوليسترول الضار LDL مرتفع.
+B: Was bedeutet das für mich? | Brauche ich Tabletten? || ماذا يعني ذلك بالنسبة لي؟ | هل أحتاج حبوباً؟
+A: Noch nicht. | Zuerst versuchen wir es drei Monate mit Ernährung und Bewegung. || ليس بعد. | أولاً نحاول ثلاثة أشهر بالتغذية والحركة.
+B: Was esse ich denn falsch? | Ich esse eigentlich ganz normal. || ماذا آكل بشكل خاطئ إذن؟ | أنا آكل بشكل عادي في الحقيقة.
+A: Erzählen Sie mal, was Sie an einem typischen Tag essen. || احكِ لي ماذا تأكل في يوم عادي.
+B: Morgens Weißbrot mit Käse, mittags oft Döner oder Pommes in der Kantine, abends kocht meine Frau, meistens mit viel Öl. || في الصباح خبز أبيض مع جبن، وفي الظهر غالباً دونر أو بطاطا مقلية في مطعم الشركة، وفي المساء تطبخ زوجتي، غالباً بزيت كثير.
+A: Da gibt es ein paar Stellschrauben. | Vollkornbrot statt Weißbrot, mehr Gemüse und Hülsenfrüchte, zum Beispiel Linsen und Kichererbsen. || هناك بعض الأشياء التي يمكن تعديلها. | خبز القمح الكامل بدلاً من الأبيض، وخضار وبقوليات أكثر، مثلاً العدس والحمص.
+B: Linsen und Kichererbsen esse ich gern, das ist kein Problem. || العدس والحمص أحبهما، هذه ليست مشكلة.
+A: Sehr gut. | Und Olivenöl ist besser als Butter, aber auch davon nicht zu viel. | Frittiertes Essen höchstens einmal pro Woche. || ممتاز. | وزيت الزيتون أفضل من الزبدة، لكن ليس كثيراً منه أيضاً. | الأكل المقلي مرة في الأسبوع على الأكثر.
+B: Und Sport? | Ich habe wenig Zeit. || والرياضة؟ | وقتي قليل.
+A: Dreimal pro Woche eine halbe Stunde Radfahren oder schnelles Gehen reicht schon. | In drei Monaten messen wir noch einmal. || ثلاث مرات أسبوعياً نصف ساعة ركوب دراجة أو مشي سريع يكفي. | بعد ثلاثة أشهر نقيس مرة أخرى.
+p: größtenteils gut = جيدة في أغلبها
+p: ist erhöht = مرتفع
+p: Was bedeutet das für mich? = ماذا يعني ذلك بالنسبة لي؟
+p: an einem typischen Tag = في يوم عادي
+p: ein paar Stellschrauben = بعض الأشياء التي يمكن تعديلها
+p: Vollkornbrot statt Weißbrot = خبز القمح الكامل بدلاً من الأبيض
+p: höchstens einmal pro Woche = مرة في الأسبوع على الأكثر
+p: reicht schon = يكفي
+v: die Ernährung = التغذية
+v: erhöht = مرتفع
+v: die Kantine, -n = مطعم الشركة / المقصف
+v: das Vollkornbrot = خبز القمح الكامل
+v: die Hülsenfrüchte (Pl.) = البقوليات
+v: die Linsen (Pl.) = العدس
+v: die Kichererbsen (Pl.) = الحمص
+v: frittiert = مقلي
+tip: «Stellschrauben» حرفياً «براغي ضبط»، ومعناها: أشياء صغيرة يمكن تغييرها. عبارة يحبها الألمان في العمل والحياة.
+q: Welcher Wert ist erhöht? || أي قيمة مرتفعة؟ || Der Blutzucker ;; *Das LDL-Cholesterin ;; Der Blutdruck || «Nur das LDL-Cholesterin ist erhöht».
+q: Was isst er mittags oft? || ماذا يأكل غالباً في الظهر؟ || Salat ;; *Döner oder Pommes ;; Suppe || «mittags oft Döner oder Pommes».
+q: Was empfiehlt der Arzt statt Weißbrot? || ماذا ينصح بدل الخبز الأبيض؟ || Toast ;; *Vollkornbrot ;; Kuchen || «Vollkornbrot statt Weißbrot».
+q: Wie oft frittiertes Essen? || كم مرة الأكل المقلي؟ || Jeden Tag ;; *Höchstens einmal pro Woche ;; Nie wieder || «höchstens einmal pro Woche».
+t: In wie vielen Monaten wird noch einmal gemessen? || بعد كم شهر يُقاس مرة أخرى؟ || drei ;; 3 ;; drei monaten ;; in drei monaten || In drei Monaten. || «In drei Monaten messen wir noch einmal».
+
+=== med43 | 2 | arzt | Schwindel | الدوخة
+@ السيدة سلمى تشعر بالدوار منذ أيام، خاصة عند النهوض.
+A = Frau Salma | مريضة | f
+B = Dr. Weber | طبيبة العائلة | f
+A: Mir ist seit ein paar Tagen oft schwindelig. || أشعر بالدوخة كثيراً منذ بضعة أيام.
+B: Wie fühlt sich der Schwindel an? | Dreht sich alles, oder ist Ihnen eher schwarz vor Augen? || كيف تشعرين بالدوخة؟ | هل يدور كل شيء، أم يسودّ أمام عينيك؟
+A: Eher schwarz vor Augen, wenn ich schnell aufstehe. | Dann muss ich mich festhalten. || أكثر سواداً أمام العينين، عندما أنهض بسرعة. | عندها يجب أن أمسك بشيء.
+B: Trinken Sie genug? | Wie viel am Tag ungefähr? || هل تشربين بما يكفي؟ | كم تقريباً في اليوم؟
+A: Nicht so viel, vielleicht zwei Tassen Tee. | Bei der Arbeit vergesse ich es oft. || ليس كثيراً، ربما كوبين من الشاي. | في العمل أنسى غالباً.
+B: Das ist zu wenig. | Ich messe jetzt Ihren Blutdruck im Liegen und dann im Stehen. || هذا قليل جداً. | سأقيس الآن ضغطك وأنت مستلقية ثم وأنت واقفة.
+B: Ihr Blutdruck ist eher niedrig, und im Stehen fällt er noch weiter. || ضغطك منخفض نوعاً ما، وعند الوقوف ينخفض أكثر.
+A: Ist das gefährlich? || هل هذا خطير؟
+B: Meistens nicht. | Trinken Sie anderthalb bis zwei Liter am Tag und stehen Sie langsam auf, erst sitzen, dann stehen. || غالباً لا. | اشربي لتراً ونصفاً إلى لترين في اليوم وانهضي ببطء، اجلسي أولاً ثم قفي.
+A: Und wenn es nicht besser wird? || وإذا لم يتحسن؟
+B: Dann machen wir noch ein Blutbild und ein EKG. | Und wenn Sie bewusstlos werden oder Brustschmerzen haben, rufen Sie die 112. || عندها نعمل تحليل دم وتخطيط قلب. | وإذا فقدتِ الوعي أو أصابك ألم في الصدر، اتصلي بـ112.
+p: Mir ist schwindelig = أشعر بالدوخة
+p: Dreht sich alles? = هل يدور كل شيء؟
+p: schwarz vor Augen = سواد أمام العينين
+p: wenn ich schnell aufstehe = عندما أنهض بسرعة
+p: Ich muss mich festhalten = يجب أن أمسك بشيء
+p: im Liegen und im Stehen = وأنت مستلقية وأنت واقفة
+p: erst sitzen, dann stehen = اجلسي أولاً ثم قفي
+p: anderthalb bis zwei Liter = لتر ونصف إلى لترين
+v: der Schwindel = الدوخة / الدوار
+v: schwindelig = دائخ
+v: sich festhalten = يتمسّك بشيء
+v: niedrig = منخفض
+v: anderthalb = واحد ونصف
+v: das Blutbild = تحليل الدم الشامل
+v: bewusstlos = فاقد الوعي
+v: das EKG = تخطيط القلب
+tip: هناك نوعان من الدوخة: «Drehschwindel» (كل شيء يدور) و«schwarz vor Augen» (سواد أمام العينين). وصف النوع يساعد الطبيب كثيراً.
+q: Wann hat Frau Salma Schwindel? || متى تشعر بالدوخة؟ || Beim Essen ;; *Wenn sie schnell aufsteht ;; Beim Schlafen || «wenn ich schnell aufstehe».
+q: Wie viel trinkt sie? || كم تشرب؟ || Drei Liter ;; *Zwei Tassen Tee ;; Viel Wasser || «vielleicht zwei Tassen Tee».
+q: Wie ist ihr Blutdruck? || كيف ضغطها؟ || Sehr hoch ;; *Eher niedrig ;; Normal || «Ihr Blutdruck ist eher niedrig».
+q: Was bedeutet „schwarz vor Augen“? || ما معنى schwarz vor Augen؟ || *يسودّ النظر للحظة ;; عيون سوداء ;; نظارة شمسية || شعور قبل الإغماء.
+t: Wie viele Liter soll sie am Tag trinken? (Zahl) || كم لتراً تشرب يومياً؟ || anderthalb bis zwei ;; zwei ;; 2 ;; 1,5 bis 2 ;; 1,5 ;; anderthalb || Anderthalb bis zwei Liter. || anderthalb = 1.5.
+
+=== med44 | 3 | arzt | Druck auf der Brust | ضغط على الصدر
+@ السيد معتز في العيادة يشكو من ضغط في الصدر. الطبيب يتصرف بسرعة.
+A = Herr Moataz | مريض | m
+B = Dr. Neumann | طبيب العائلة | m
+A: Seit einer Stunde habe ich so einen Druck auf der Brust. | Es fühlt sich an, als ob jemand daraufsitzt. || منذ ساعة عندي ضغط على صدري. | أشعر كأن أحداً يجلس عليه.
+B: Strahlt der Schmerz aus, zum Beispiel in den Arm, den Kiefer oder den Rücken? || هل يمتد الألم، مثلاً إلى الذراع أو الفك أو الظهر؟
+A: Ja, in den linken Arm. | Und mir ist übel, ich schwitze. || نعم، إلى الذراع اليسرى. | وعندي غثيان، وأتعرّق.
+B: Ich schreibe sofort ein EKG. | Bitte legen Sie sich hin und bleiben Sie ruhig. || سأعمل تخطيط قلب فوراً. | من فضلك استلقِ وابقَ هادئاً.
+A: Ist es das Herz? || هل هو القلب؟
+B: Das müssen wir ausschließen. | Ich rufe jetzt den Rettungswagen. | Sie müssen ins Krankenhaus. || يجب أن نستبعد ذلك. | سأتصل الآن بسيارة الإسعاف. | يجب أن تذهب إلى المستشفى.
+A: Kann ich nicht mit dem Auto fahren? | Mein Auto steht vor der Tür. || ألا أستطيع الذهاب بالسيارة؟ | سيارتي أمام الباب.
+B: Auf keinen Fall. | Mit diesen Beschwerden fährt man nicht selbst. | Im Rettungswagen kann man Sie sofort behandeln. || مستحيل. | مع هذه الأعراض لا يقود المرء بنفسه. | في سيارة الإسعاف يمكن معالجتك فوراً.
+A: Können Sie meine Frau anrufen? | Die Nummer ist in meinem Handy unter „Zuhause“. || هل يمكنك أن تتصل بزوجتي؟ | الرقم في هاتفي تحت اسم «البيت».
+B: Ja, das macht meine Kollegin. | Haben Sie Allergien, nehmen Sie Medikamente? || نعم، زميلتي ستفعل ذلك. | هل عندك حساسية، هل تأخذ أدوية؟
+A: Nur Tabletten für den Blutdruck. | Keine Allergien. || فقط حبوب للضغط. | لا حساسية.
+p: einen Druck auf der Brust = ضغط على الصدر
+p: als ob jemand daraufsitzt = كأن أحداً يجلس عليه
+p: Strahlt der Schmerz aus? = هل يمتد الألم؟
+p: in den linken Arm = إلى الذراع اليسرى
+p: Bleiben Sie ruhig = ابقَ هادئاً
+p: Das müssen wir ausschließen = يجب أن نستبعد ذلك
+p: Auf keinen Fall = مستحيل / بأي حال
+p: Mit diesen Beschwerden = مع هذه الأعراض
+v: der Druck = الضغط
+v: die Brust = الصدر
+v: der Kiefer, - = الفك
+v: schwitzen = يتعرّق
+v: ausschließen = يستبعد
+v: die Beschwerden (Pl.) = الأعراض / الشكاوى
+tip: ألم الصدر الذي يمتد إلى الذراع أو الفك مع تعرّق وغثيان علامة إنذار: اتصل فوراً بـ112 ولا تقود بنفسك.
+q: Wohin strahlt der Schmerz aus? || إلى أين يمتد الألم؟ || In das rechte Bein ;; *In den linken Arm ;; In den Kopf || «in den linken Arm».
+q: Was macht der Arzt zuerst? || ماذا يفعل الطبيب أولاً؟ || Ein Rezept ;; *Ein EKG ;; Einen Termin für nächste Woche || «Ich schreibe sofort ein EKG».
+q: Darf Herr Moataz selbst fahren? || هل يقود بنفسه؟ || Ja ;; *Auf keinen Fall ;; Nur langsam || «Mit diesen Beschwerden fährt man nicht selbst».
+q: Was bedeutet „Das müssen wir ausschließen“? || ما معنى الجملة؟ || *يجب أن نستبعد ذلك ;; يجب أن نغلق ذلك ;; يجب أن نشتري ذلك || ausschließen = يستبعد.
+t: Welche Medikamente nimmt er? (Tabletten für den …) || أي أدوية يأخذ؟ || blutdruck ;; für den blutdruck || Für den Blutdruck. || «Nur Tabletten für den Blutdruck».
+
+=== med45 | 2 | arzt | Asthma und Inhalator | الربو وجهاز الاستنشاق
+@ الشاب يزن عنده ربو، والطبيبة تشرح له كيف يستعمل البخاخ بشكل صحيح.
+A = Dr. Klein | طبيبة رئة | f
+B = Yazan | مريض شاب | m
+A: Zeig mir bitte mal, wie du dein Spray benutzt. || أرني من فضلك كيف تستعمل البخاخ.
+B: So: Deckel ab, in den Mund und drücken. || هكذا: أنزع الغطاء، أضعه في الفم وأضغط.
+A: Okay, fast richtig. | Vorher musst du das Spray schütteln und ganz ausatmen. || حسناً، تقريباً صحيح. | قبل ذلك يجب أن ترجّ البخاخ وتُخرج كل الهواء.
+B: Und dann? || ثم؟
+A: Dann gleichzeitig drücken und langsam tief einatmen. | Danach die Luft etwa zehn Sekunden anhalten. || ثم اضغط وفي نفس الوقت خذ نفساً بطيئاً وعميقاً. | بعد ذلك احبس النفَس حوالي عشر ثوانٍ.
+B: Ah, das wusste ich nicht. | Deshalb hat es vielleicht nicht so gut geholfen. || آه، لم أكن أعرف ذلك. | ربما لهذا لم يساعد جيداً.
+A: Wie oft brauchst du das Notfallspray im Moment? || كم مرة تحتاج بخاخ الطوارئ حالياً؟
+B: Fast jeden Tag, besonders beim Fußballtraining. || تقريباً كل يوم، خاصة في تدريب كرة القدم.
+A: Das ist zu oft. | Ich gebe dir zusätzlich ein Kortisonspray für jeden Tag, morgens und abends. | Danach den Mund ausspülen. || هذا كثير جداً. | سأعطيك إضافة بخاخ كورتيزون لكل يوم، صباحاً ومساءً. | بعده اشطف فمك.
+B: Kortison? | Ist das nicht gefährlich? || كورتيزون؟ | أليس خطيراً؟
+A: Als Spray ist die Menge sehr klein und wirkt fast nur in der Lunge. | Es schützt deine Bronchien. | Wir sehen uns in vier Wochen. || كبخاخ الكمية صغيرة جداً وتعمل تقريباً في الرئة فقط. | إنه يحمي قصباتك الهوائية. | نلتقي بعد أربعة أسابيع.
+p: Zeig mir, wie du … benutzt = أرني كيف تستعمل
+p: Deckel ab = أنزع الغطاء
+p: das Spray schütteln = رجّ البخاخ
+p: ganz ausatmen = إخراج كل الهواء
+p: langsam tief einatmen = أخذ نفس بطيء وعميق
+p: die Luft anhalten = حبس النفَس
+p: Das ist zu oft = هذا كثير جداً
+p: den Mund ausspülen = شطف الفم
+v: das Asthma = الربو
+v: der Inhalator / das Spray = جهاز الاستنشاق / البخاخ
+v: der Deckel, - = الغطاء
+v: schütteln = يرجّ / يهزّ
+v: anhalten = يحبس / يوقف
+v: das Kortison = الكورتيزون
+v: die Bronchien (Pl.) = القصبات الهوائية
+tip: الطبيبة تقول «du» لأن المريض شاب (حوالي 16 سنة). مع البالغين يُستعمل «Sie» عادة.
+q: Was hat Yazan vorher nicht gemacht? || ماذا لم يكن يفعل؟ || Den Deckel abnehmen ;; *Schütteln und ausatmen ;; Drücken || «Vorher musst du das Spray schütteln und ganz ausatmen».
+q: Wie lange soll er die Luft anhalten? || كم يحبس النفس؟ || Eine Minute ;; *Etwa zehn Sekunden ;; Gar nicht || «etwa zehn Sekunden».
+q: Wann braucht er das Notfallspray oft? || متى يحتاج بخاخ الطوارئ؟ || Beim Schlafen ;; *Beim Fußballtraining ;; In der Schule || «besonders beim Fußballtraining».
+q: Was soll er nach dem Kortisonspray tun? || ماذا يفعل بعد بخاخ الكورتيزون؟ || Essen ;; *Den Mund ausspülen ;; Laufen || «Danach den Mund ausspülen».
+t: Wann sieht er die Ärztin wieder? (in vier …) || متى يرى الطبيبة؟ || wochen ;; vier wochen ;; in vier wochen || In vier Wochen. || «Wir sehen uns in vier Wochen».

@@ -1,0 +1,186 @@
+=== med36 | 3 | termin | Facharzttermin über die Terminservicestelle | موعد عند المختص عبر مركز المواعيد
+@ السيدة ريم تحتاج موعداً عند طبيب أعصاب، وكل العيادات تقول «بعد أربعة أشهر». تتصل بمركز خدمة المواعيد.
+A = Herr Busch | موظف في مركز خدمة المواعيد | m
+B = Frau Reem | مريضة | f
+A: Terminservicestelle, guten Tag. | Wie kann ich Ihnen helfen? || مركز خدمة المواعيد، نهارك سعيد. | كيف يمكنني مساعدتك؟
+B: Guten Tag. | Ich habe eine Überweisung zum Neurologen, aber überall bekomme ich erst in vier Monaten einen Termin. || نهارك سعيد. | عندي تحويل إلى طبيب أعصاب، لكنني في كل مكان لا أحصل على موعد إلا بعد أربعة أشهر.
+A: Steht auf Ihrer Überweisung ein Vermittlungscode? | Das ist ein Code mit zwölf Zeichen, meistens oben rechts. || هل على تحويلك رمز وساطة؟ | هو رمز من اثني عشر حرفاً ورقماً، غالباً في الأعلى يميناً.
+B: Moment … | Ja, hier steht ein Code. || لحظة … | نعم، هنا يوجد رمز.
+A: Sehr gut. | Dann kann ich Ihnen einen Termin vermitteln. | Wie weit können Sie fahren? || ممتاز. | إذن أستطيع أن أرتب لك موعداً. | إلى أي مسافة تستطيعين السفر؟
+B: Ich habe kein Auto, aber mit dem Zug bis Duisburg ist okay. || ليس عندي سيارة، لكن بالقطار حتى دويسبورغ لا بأس.
+A: Ich habe einen Termin am 12. Dezember um 9:40 Uhr in Duisburg-Mitte. | Passt Ihnen das? || عندي موعد في 12 ديسمبر الساعة 9:40 في وسط دويسبورغ. | هل يناسبك ذلك؟
+B: Ja, das passt. | Muss ich etwas Besonderes beachten? || نعم، يناسبني. | هل يجب أن أنتبه لشيء خاص؟
+A: Bringen Sie die Überweisung und Ihre Karte mit. | Wenn Sie nicht kommen können, sagen Sie den Termin bitte rechtzeitig ab, damit ihn jemand anderes bekommt. || أحضري التحويل وبطاقتك. | إذا لم تستطيعي المجيء، ألغي الموعد في الوقت المناسب من فضلك، حتى يحصل عليه شخص آخر.
+B: Selbstverständlich. | Bekomme ich eine Bestätigung? || طبعاً. | هل أحصل على تأكيد؟
+A: Ja, per SMS mit Adresse und Uhrzeit. || نعم، برسالة قصيرة فيها العنوان والوقت.
+p: Wie kann ich Ihnen helfen? = كيف يمكنني مساعدتك؟
+p: erst in vier Monaten = فقط بعد أربعة أشهر
+p: einen Termin vermitteln = ترتيب موعد (كوسيط)
+p: Wie weit können Sie fahren? = إلى أي مسافة تستطيعين السفر؟
+p: Passt Ihnen das? = هل يناسبك ذلك؟
+p: Muss ich etwas Besonderes beachten? = هل أنتبه لشيء خاص؟
+p: den Termin rechtzeitig absagen = إلغاء الموعد في الوقت المناسب
+p: Bekomme ich eine Bestätigung? = هل أحصل على تأكيد؟
+v: die Terminservicestelle = مركز خدمة المواعيد
+v: der Neurologe, -n = طبيب الأعصاب
+v: der Vermittlungscode = رمز الوساطة (على التحويل)
+v: vermitteln = يتوسط / يرتّب
+v: rechtzeitig = في الوقت المناسب
+v: absagen = يلغي (موعداً)
+v: die Bestätigung, -en = التأكيد
+tip: مركز خدمة المواعيد يُتصل به عبر 116 117 أو موقع eTerminservice. إن كان على التحويل «رمز وساطة» (Vermittlungscode) فاحتفظ به.
+q: Wohin hat Frau Reem eine Überweisung? || إلى من التحويل؟ || Zum Zahnarzt ;; *Zum Neurologen ;; Zum Hautarzt || «Überweisung zum Neurologen».
+q: Was steht auf der Überweisung? || ماذا يوجد على التحويل؟ || Ihre IBAN ;; *Ein Vermittlungscode ;; Ihr Geburtsort || «ein Code mit zwölf Zeichen».
+q: Wo ist der Termin? || أين الموعد؟ || In Wesel ;; *In Duisburg ;; In Köln || «in Duisburg-Mitte».
+q: Was soll sie tun, wenn sie nicht kommen kann? || ماذا تفعل إن لم تستطع المجيء؟ || Nichts ;; *Rechtzeitig absagen ;; Eine Freundin schicken || «sagen Sie den Termin bitte rechtzeitig ab».
+t: Wie bekommt sie die Bestätigung? (per …) || كيف تحصل على التأكيد؟ || sms ;; per sms || Per SMS. || SMS = رسالة قصيرة.
+
+=== med37 | 3 | arzt | Aufnahme im Krankenhaus vor der OP | الدخول إلى المستشفى قبل العملية
+@ السيد فراس يدخل المستشفى لعملية فتق مخطط لها. الطبيبة تشرح وتطلب توقيعه.
+A = Dr. Meier | طبيبة جراحة | f
+B = Herr Firas | مريض | m
+A: Guten Morgen, Herr Firas. | Ich bespreche heute mit Ihnen die Operation morgen. || صباح الخير يا سيد فراس. | سأناقش معك اليوم العملية التي ستُجرى غداً.
+B: Ich bin ein bisschen nervös. | Wie lange dauert die Operation? || أنا متوتر قليلاً. | كم تستغرق العملية؟
+A: Etwa eine Stunde. | Wir operieren den Leistenbruch minimalinvasiv, also mit kleinen Schnitten. || حوالي ساعة. | سنجري عملية الفتق الإربي بطريقة طفيفة التوغل، أي بشقوق صغيرة.
+B: Bekomme ich eine Vollnarkose? || هل سأحصل على تخدير كامل؟
+A: Ja. | Die Narkoseärztin kommt heute Nachmittag noch zu Ihnen und erklärt alles. | Ab Mitternacht dürfen Sie nichts mehr essen. || نعم. | طبيبة التخدير ستأتي إليك اليوم بعد الظهر وتشرح كل شيء. | ابتداءً من منتصف الليل لا يُسمح لك أن تأكل شيئاً.
+B: Und trinken? || والشرب؟
+A: Wasser oder Tee ohne Zucker noch bis zwei Stunden vor der OP, das sagt Ihnen die Pflege genau. || الماء أو الشاي بلا سكر حتى ساعتين قبل العملية، والتمريض سيخبرك بالضبط.
+B: Welche Risiken gibt es? || ما هي المخاطر؟
+A: Wie bei jeder Operation: Blutungen, Infektionen, selten Nervenschmerzen. | Das steht alles in diesem Aufklärungsbogen. | Lesen Sie ihn bitte in Ruhe und fragen Sie, wenn etwas unklar ist. || كما في أي عملية: نزيف، عدوى، ونادراً ألم في الأعصاب. | كل ذلك مكتوب في ورقة التوضيح هذه. | اقرأها بهدوء من فضلك واسأل إن كان شيء غير واضح.
+B: Kann ich das auf Arabisch bekommen? | Mein Deutsch ist gut, aber medizinische Wörter sind schwer. || هل يمكنني الحصول عليها بالعربية؟ | ألمانيتي جيدة، لكن الكلمات الطبية صعبة.
+A: Wir haben die Bögen in mehreren Sprachen, ich bringe Ihnen eine arabische Version. | Unterschreiben Sie bitte erst, wenn Sie alles verstanden haben. || عندنا الأوراق بعدة لغات، سأحضر لك نسخة عربية. | لا توقّع إلا بعد أن تفهم كل شيء من فضلك.
+p: Ich bespreche mit Ihnen die Operation = سأناقش معك العملية
+p: Wie lange dauert die Operation? = كم تستغرق العملية؟
+p: mit kleinen Schnitten = بشقوق صغيرة
+p: Bekomme ich eine Vollnarkose? = هل سأحصل على تخدير كامل؟
+p: Ab Mitternacht nichts mehr essen = لا أكل ابتداءً من منتصف الليل
+p: Welche Risiken gibt es? = ما هي المخاطر؟
+p: Lesen Sie ihn in Ruhe = اقرأها بهدوء
+p: wenn etwas unklar ist = إن كان شيء غير واضح
+p: erst unterschreiben, wenn Sie alles verstanden haben = لا توقّع إلا بعد فهم كل شيء
+v: die Operation (OP), -en = العملية الجراحية
+v: der Leistenbruch = الفتق الإربي
+v: die Vollnarkose = التخدير الكامل
+v: die Narkoseärztin = طبيبة التخدير
+v: das Risiko, Risiken = الخطر / المخاطرة
+v: die Blutung, -en = النزيف
+v: der Aufklärungsbogen, -bögen = ورقة توضيح المخاطر (للتوقيع)
+v: unterschreiben = يوقّع
+tip: من حقك أن تفهم قبل أن توقّع. قل: «Ich möchte das erst verstehen, bevor ich unterschreibe» واطلب مترجماً أو نسخة بلغتك.
+q: Wie lange dauert die OP? || كم تستغرق العملية؟ || Zehn Minuten ;; *Etwa eine Stunde ;; Vier Stunden || «Etwa eine Stunde».
+q: Ab wann darf er nichts mehr essen? || متى يتوقف عن الأكل؟ || Ab 18 Uhr ;; *Ab Mitternacht ;; Ab dem Frühstück || «Ab Mitternacht dürfen Sie nichts mehr essen».
+q: Was ist ein „Aufklärungsbogen“? || ما هو Aufklärungsbogen؟ || Eine Rechnung ;; *Ein Formular über die Risiken ;; Ein Rezept || فيه المخاطر ويوقّع عليه المريض.
+q: Wann soll er unterschreiben? || متى يوقّع؟ || Sofort ;; *Wenn er alles verstanden hat ;; Nach der OP || «erst, wenn Sie alles verstanden haben».
+t: Wer kommt am Nachmittag? (die …) || من يأتي بعد الظهر؟ || narkoseärztin ;; die narkoseärztin ;; narkosearztin || Die Narkoseärztin. || طبيبة التخدير تشرح التخدير.
+
+=== med38 | 3 | arzt | Entlassung aus dem Krankenhaus | الخروج من المستشفى
+@ بعد العملية بيومين يخرج السيد فراس. الطبيبة تعطيه التعليمات.
+A = Dr. Meier | طبيبة جراحة | f
+B = Herr Firas | مريض | m
+A: Herr Firas, die Wunden heilen gut. | Sie dürfen heute nach Hause. || سيد فراس، الجروح تلتئم جيداً. | يُسمح لك اليوم بالعودة إلى البيت.
+B: Das freut mich. | Worauf muss ich zu Hause achten? || هذا يسعدني. | على ماذا يجب أن أنتبه في البيت؟
+A: Bitte heben Sie vier Wochen lang nichts, was schwerer als fünf Kilo ist. || من فضلك لا ترفع لمدة أربعة أسابيع أي شيء أثقل من خمسة كيلوغرامات.
+B: Das ist schwierig. | Ich habe zwei kleine Kinder, die ich oft trage. || هذا صعب. | عندي طفلان صغيران أحملهما كثيراً.
+A: Dann muss Ihnen in dieser Zeit jemand helfen. | Spazierengehen ist aber gut und sogar wichtig. || إذن يجب أن يساعدك أحد في هذه الفترة. | لكن المشي جيد بل ومهم.
+B: Wann darf ich duschen? || متى يُسمح لي بالاستحمام؟
+A: Ab morgen, die Pflaster sind wasserdicht. | Baden oder Schwimmen erst, wenn die Wunden ganz zu sind. || ابتداءً من الغد، اللاصقات مقاومة للماء. | أما الحمّام في البانيو أو السباحة فبعد أن تلتئم الجروح تماماً.
+B: Wer zieht die Fäden? || من يزيل الخيوط؟
+A: Die Fäden lösen sich von selbst auf. | Sie gehen in einer Woche zur Kontrolle zu Ihrem Hausarzt. | Hier ist der Entlassbrief für ihn. || الخيوط تذوب من تلقاء نفسها. | ستذهب بعد أسبوع إلى طبيب العائلة للمراجعة. | هذه رسالة الخروج له.
+B: Und wenn die Wunde rot wird oder ich Fieber bekomme? || وإذا احمرّ الجرح أو أصابتني حرارة؟
+A: Dann gehen Sie bitte sofort zum Arzt oder kommen hierher in die Notaufnahme. | Alles Gute! || عندها اذهب فوراً إلى الطبيب أو تعال إلى هنا إلى الطوارئ. | كل التوفيق!
+p: Die Wunden heilen gut = الجروح تلتئم جيداً
+p: Sie dürfen nach Hause = يُسمح لك بالعودة إلى البيت
+p: Worauf muss ich achten? = على ماذا يجب أن أنتبه؟
+p: schwerer als fünf Kilo = أثقل من خمسة كيلوغرامات
+p: Spazierengehen ist sogar wichtig = المشي بل ومهم
+p: wenn die Wunden ganz zu sind = عندما تلتئم الجروح تماماً
+p: Die Fäden lösen sich von selbst auf = الخيوط تذوب من تلقاء نفسها
+p: zur Kontrolle = للمراجعة
+v: die Entlassung = الخروج (من المستشفى)
+v: heilen = يلتئم / يشفى
+v: wasserdicht = مقاوم للماء
+v: der Faden, Fäden = الخيط (الغرزة)
+v: sich auflösen = يذوب
+v: der Entlassbrief, -e = رسالة الخروج (تقرير المستشفى)
+v: die Kontrolle, -n = المراجعة / الفحص
+tip: احفظ «Entlassbrief» وخذه إلى طبيب العائلة. واسأل قبل الخروج: «Brauche ich eine Krankschreibung?» إن كنت تعمل.
+q: Wie lange darf er nichts Schweres heben? || كم مدة عدم رفع الثقيل؟ || Eine Woche ;; *Vier Wochen ;; Ein Jahr || «vier Wochen lang».
+q: Ab wann darf er duschen? || متى يستحم؟ || Sofort ;; *Ab morgen ;; In vier Wochen || «Ab morgen».
+q: Was passiert mit den Fäden? || ماذا يحدث للخيوط؟ || Der Hausarzt zieht sie ;; *Sie lösen sich von selbst auf ;; Er zieht sie selbst || «lösen sich von selbst auf».
+q: Was ist der „Entlassbrief“? || ما هو Entlassbrief؟ || *رسالة/تقرير الخروج للطبيب ;; فاتورة المستشفى ;; إذن العمل || يُعطى لطبيب العائلة.
+t: Wie viel Kilo darf er höchstens heben? || كم كيلوغراماً أقصى ما يرفع؟ || fünf ;; 5 ;; fünf kilo ;; 5 kilo || Fünf Kilo. || «schwerer als fünf Kilo».
+
+=== med39 | 2 | arzt | Wundkontrolle beim Hausarzt | مراجعة الجرح عند طبيب العائلة
+@ بعد أسبوع يأتي السيد فراس إلى طبيب العائلة مع رسالة المستشفى.
+A = Herr Firas | مريض | m
+B = Dr. Yilmaz | طبيب العائلة | m
+A: Guten Tag, ich komme zur Wundkontrolle nach meiner Leistenbruch-OP. | Hier ist der Brief vom Krankenhaus. || نهارك سعيد، جئت لمراجعة الجرح بعد عملية الفتق. | هذه رسالة المستشفى.
+B: Danke. | Wie geht es Ihnen? | Haben Sie noch Schmerzen? || شكراً. | كيف حالك؟ | هل ما زال عندك ألم؟
+A: Nur ein bisschen, wenn ich aufstehe oder huste. || قليلاً فقط، عندما أنهض أو أسعل.
+B: Das ist normal. | Ich nehme mal die Pflaster ab. || هذا طبيعي. | سأنزع اللاصقات.
+B: Sieht gut aus. | Keine Rötung, keine Schwellung. || يبدو جيداً. | لا احمرار ولا انتفاخ.
+A: Gott sei Dank. | Wann kann ich wieder arbeiten? | Ich bin Busfahrer. || الحمد لله. | متى أستطيع العودة إلى العمل؟ | أنا سائق حافلة.
+B: Als Busfahrer sitzen Sie lange, und Sie müssen auch mal schnell bremsen. | Ich würde Sie noch eine Woche krankschreiben. || كسائق حافلة تجلس طويلاً، وعليك أحياناً أن تكبح بسرعة. | سأعطيك إجازة مرضية لأسبوع آخر.
+A: Ist das eine neue Krankmeldung oder eine Verlängerung? || هل هذه شهادة جديدة أم تمديد؟
+B: Eine Folgebescheinigung, also eine Verlängerung. | Die geht auch elektronisch an Ihre Krankenkasse. || شهادة متابعة، أي تمديد. | وتذهب أيضاً إلكترونياً إلى شركة تأمينك.
+A: Gut, dann rufe ich gleich meinen Chef an. || جيد، إذن أتصل بمديري فوراً.
+B: Genau. | Und kommen Sie in einer Woche noch einmal, dann schauen wir weiter. || بالضبط. | وتعال مرة أخرى بعد أسبوع، وعندها نرى.
+p: Ich komme zur Wundkontrolle = جئت لمراجعة الجرح
+p: Haben Sie noch Schmerzen? = هل ما زال عندك ألم؟
+p: Ich nehme die Pflaster ab = سأنزع اللاصقات
+p: Sieht gut aus = يبدو جيداً
+p: keine Rötung, keine Schwellung = لا احمرار ولا انتفاخ
+p: Wann kann ich wieder arbeiten? = متى أستطيع العودة إلى العمل؟
+p: noch eine Woche krankschreiben = إجازة مرضية لأسبوع آخر
+p: dann schauen wir weiter = عندها نرى
+v: die Wundkontrolle = مراجعة الجرح
+v: abnehmen = ينزع
+v: die Rötung = الاحمرار
+v: die Schwellung = الانتفاخ
+v: die Folgebescheinigung = شهادة المتابعة (تمديد الإجازة المرضية)
+v: die Verlängerung = التمديد
+v: bremsen = يكبح / يفرمل
+tip: «Erstbescheinigung» = الشهادة الأولى، «Folgebescheinigung» = تمديدها. في كل مرة أخبر صاحب العمل بالتاريخ الجديد.
+q: Wann hat Herr Firas noch Schmerzen? || متى ما زال يتألم؟ || Beim Schlafen ;; *Beim Aufstehen oder Husten ;; Nie || «wenn ich aufstehe oder huste».
+q: Wie sieht die Wunde aus? || كيف يبدو الجرح؟ || Rot und dick ;; *Gut, ohne Rötung und Schwellung ;; Offen || «Keine Rötung, keine Schwellung».
+q: Was ist eine „Folgebescheinigung“? || ما هي Folgebescheinigung؟ || *تمديد الإجازة المرضية ;; شهادة عمل ;; وصفة || «also eine Verlängerung».
+q: Wen ruft er gleich an? || بمن يتصل فوراً؟ || Die Krankenkasse ;; *Seinen Chef ;; Seine Frau || «dann rufe ich gleich meinen Chef an».
+t: Was ist Herr Firas von Beruf? || ما مهنته؟ || busfahrer ;; ein busfahrer ;; ich bin busfahrer || Busfahrer. || «Ich bin Busfahrer».
+
+=== med40 | 2 | arzt | Röntgen nach einem Sturz | أشعة بعد السقوط
+@ السيدة نادية تزحلقت على الجليد ووقعت على يدها. في الطوارئ تحصل على صورة أشعة.
+A = Dr. Wolf | طبيب في الطوارئ | m
+B = Frau Nadia | مصابة | f
+A: Wie sind Sie gestürzt, Frau Nadia? || كيف سقطتِ يا سيدة نادية؟
+B: Auf dem Gehweg war Glatteis. | Ich bin ausgerutscht und habe mich mit der Hand abgefangen. || كان هناك جليد على الرصيف. | تزحلقت وسندت نفسي بيدي.
+A: Welche Hand? | Können Sie die Finger bewegen? || أي يد؟ | هل تستطيعين تحريك أصابعك؟
+B: Die linke. | Die Finger gehen, aber das Handgelenk tut höllisch weh und ist geschwollen. || اليسرى. | الأصابع تتحرك، لكن الرسغ يؤلمني بشدة ومنتفخ.
+A: Wir machen ein Röntgenbild. | Sind Sie schwanger oder könnten Sie schwanger sein? || سنعمل صورة أشعة. | هل أنت حامل أو يمكن أن تكوني حاملاً؟
+B: Nein. || لا.
+A: Das Bild zeigt einen Bruch am Handgelenk. | Er ist zum Glück nicht verschoben. || الصورة تُظهر كسراً في الرسغ. | لحسن الحظ ليس مُزاحاً.
+B: Muss das operiert werden? || هل يحتاج إلى عملية؟
+A: Nein, Sie bekommen einen Gips für etwa sechs Wochen. | Halten Sie die Hand möglichst hoch, das hilft gegen die Schwellung. || لا، ستحصلين على جبس لمدة ستة أسابيع تقريباً. | أبقي اليد مرتفعة قدر الإمكان، فهذا يساعد ضد الانتفاخ.
+B: Ich bin Linkshänderin. | Wie soll ich arbeiten? || أنا أستعمل يدي اليسرى. | كيف سأعمل؟
+A: Mit Gips können Sie wahrscheinlich nicht arbeiten. | Sie bekommen eine Krankschreibung, und nächste Woche kontrollieren wir das Röntgenbild noch einmal. || مع الجبس على الأرجح لا تستطيعين العمل. | ستحصلين على إجازة مرضية، والأسبوع القادم نراجع صورة الأشعة مرة أخرى.
+p: Wie sind Sie gestürzt? = كيف سقطتِ؟
+p: Ich bin ausgerutscht = تزحلقت
+p: mich mit der Hand abgefangen = سندت نفسي بيدي
+p: tut höllisch weh = يؤلم بشدة (عامي)
+p: könnten Sie schwanger sein? = هل يمكن أن تكوني حاملاً؟
+p: einen Bruch am Handgelenk = كسر في الرسغ
+p: zum Glück nicht verschoben = لحسن الحظ ليس مُزاحاً
+p: die Hand möglichst hoch halten = إبقاء اليد مرتفعة قدر الإمكان
+v: der Sturz, Stürze = السقوط
+v: das Glatteis = الجليد الزلق
+v: ausrutschen = يتزحلق
+v: das Handgelenk, -e = الرسغ / المعصم
+v: der Bruch, Brüche = الكسر
+v: der Gips = الجبس
+v: die Linkshänderin = التي تستعمل اليد اليسرى
+tip: قبل الأشعة تُسأل النساء دائماً: «Sind Sie schwanger?» — هذا سؤال روتيني للأمان. «höllisch» تعبير عامي يعني «بشدة جداً».
+q: Warum ist Frau Nadia gestürzt? || لماذا سقطت؟ || Sie ist gestolpert ;; *Glatteis ;; Ein Fahrrad || «Auf dem Gehweg war Glatteis».
+q: Was zeigt das Röntgenbild? || ماذا تُظهر الأشعة؟ || Nichts ;; *Einen Bruch am Handgelenk ;; Einen Bruch am Arm || «einen Bruch am Handgelenk».
+q: Wie lange bekommt sie einen Gips? || كم مدة الجبس؟ || Zwei Wochen ;; *Etwa sechs Wochen ;; Drei Monate || «für etwa sechs Wochen».
+q: Was bedeutet „Linkshänderin“? || ما معنى Linkshänderin؟ || *تكتب وتعمل باليد اليسرى ;; تعمل في اليسار ;; مريضة باليد || links = يسار، die Hand = يد.
+t: Welche Hand ist verletzt? (die …) || أي يد مصابة؟ || linke ;; die linke ;; links ;; linke hand || Die linke Hand. || «Die linke».

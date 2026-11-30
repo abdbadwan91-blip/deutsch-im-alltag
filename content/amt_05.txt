@@ -1,0 +1,187 @@
+=== amt21 | 2 | familie | Kindergeld beantragen | طلب Kindergeld (مخصّصات الأطفال)
+@ السيدة دعاء أنجبت طفلاً قبل شهر. تتصل بـ«صندوق الأسرة» (Familienkasse) لتسأل عن Kindergeld.
+A = Frau Doaa | أم | f
+B = Herr Lorenz | موظف في Familienkasse | m
+A: Guten Tag, unser Sohn ist vor einem Monat geboren. | Wie beantrage ich Kindergeld? || نهارك سعيد، ابننا وُلد قبل شهر. | كيف أطلب Kindergeld؟
+B: Herzlichen Glückwunsch! | Sie können den Antrag online stellen oder das Formular ausdrucken und per Post schicken. || تهانينا! | يمكنك تقديم الطلب عبر الإنترنت أو طباعة الاستمارة وإرسالها بالبريد.
+A: Welche Unterlagen brauche ich? || ما الأوراق التي أحتاجها؟
+B: Die Geburtsurkunde vom Standesamt, die Steuer-ID von Ihnen und von Ihrem Kind und bei Ausländern einen Nachweis über den Aufenthaltstitel. || شهادة الميلاد من مكتب الأحوال المدنية، والرقم الضريبي لك ولطفلك، وللأجانب إثبات تصريح الإقامة.
+A: Die Steuer-ID vom Baby? | Hat es schon eine? || الرقم الضريبي للطفل؟ | هل عنده واحد؟
+B: Ja, die bekommt jedes Kind automatisch nach der Anmeldung der Geburt. | Sie kommt per Post vom Bundeszentralamt für Steuern. || نعم، كل طفل يحصل عليه تلقائياً بعد تسجيل الولادة. | يصل بالبريد من المكتب الاتحادي المركزي للضرائب.
+A: Ah, ja, so einen Brief haben wir bekommen. | Und wer bekommt das Geld, ich oder mein Mann? || آه، نعم، وصلتنا رسالة كهذه. | ومن يحصل على المال، أنا أم زوجي؟
+B: Nur ein Elternteil bekommt das Kindergeld. | Sie entscheiden das gemeinsam und unterschreiben beide. || واحد فقط من الوالدين يحصل على Kindergeld. | تقرران ذلك معاً وتوقّعان كلاكما.
+A: Bekommen wir das Geld auch rückwirkend? || هل نحصل على المال بأثر رجعي أيضاً؟
+B: Ja, für die letzten sechs Monate vor dem Antrag. | Stellen Sie ihn trotzdem bald. || نعم، لآخر ستة أشهر قبل الطلب. | ومع ذلك قدّميه قريباً.
+A: Wir bekommen auch Grundsicherungsgeld. | Muss ich das dem Jobcenter sagen? || نحن نحصل أيضاً على Grundsicherungsgeld. | هل يجب أن أخبر الجوب سنتر؟
+B: Ja, bitte. | Das Kindergeld wird dort als Einkommen des Kindes berücksichtigt. || نعم، من فضلك. | Kindergeld يُحسب هناك كدخل للطفل.
+p: Wie beantrage ich Kindergeld? = كيف أطلب Kindergeld؟
+p: den Antrag online stellen = تقديم الطلب عبر الإنترنت
+p: die Geburtsurkunde vom Standesamt = شهادة الميلاد من مكتب الأحوال المدنية
+p: bekommt jedes Kind automatisch = كل طفل يحصل عليه تلقائياً
+p: Nur ein Elternteil = واحد فقط من الوالدين
+p: Sie entscheiden das gemeinsam = تقرران ذلك معاً
+p: rückwirkend für sechs Monate = بأثر رجعي لستة أشهر
+p: als Einkommen berücksichtigt = يُحسب كدخل
+v: das Kindergeld = مخصصات الأطفال
+v: die Familienkasse = صندوق الأسرة (جهة Kindergeld)
+v: die Geburtsurkunde, -n = شهادة الميلاد
+v: das Standesamt = مكتب الأحوال المدنية
+v: die Steuer-ID = رقم التعريف الضريبي
+v: der Elternteil = أحد الوالدين
+v: rückwirkend = بأثر رجعي
+tip: Kindergeld يُطلب من Familienkasse (التابعة لوكالة العمل). ابدأ بتسجيل الولادة في Standesamt، ثم انتظر رسالة Steuer-ID للطفل. أخبر الجوب سنتر بكل مبلغ جديد.
+q: Wer bekommt das Kindergeld? || من يحصل على Kindergeld؟ || Beide Eltern ;; *Nur ein Elternteil ;; Das Kind direkt || «Nur ein Elternteil».
+q: Woher kommt die Steuer-ID vom Baby? || من أين رقم الطفل الضريبي؟ || Vom Krankenhaus ;; *Automatisch per Post vom Bundeszentralamt für Steuern ;; Vom Jobcenter || «Sie kommt per Post vom Bundeszentralamt für Steuern».
+q: Für wie lange rückwirkend? || كم بأثر رجعي؟ || Ein Jahr ;; *Sechs Monate ;; Gar nicht || «für die letzten sechs Monate».
+q: Was bedeutet „Elternteil“? || ما معنى Elternteil؟ || *أحد الوالدين ;; الأقارب ;; الطفل || die Eltern = الوالدان.
+t: Wo bekommt man die Geburtsurkunde? (beim …) || أين شهادة الميلاد؟ || standesamt ;; beim standesamt ;; vom standesamt || Beim Standesamt. || das Standesamt = مكتب الأحوال المدنية.
+
+=== amt22 | 3 | familie | Beratung zum Elterngeld | استشارة حول Elterngeld
+@ السيد بشار وزوجته ينتظران مولوداً. يريد أن يأخذ إجازة والدية، ويسأل في مكتب Elterngeld.
+A = Herr Bashar | أب مستقبلي | m
+B = Frau Neubauer | موظفة في مكتب Elterngeld | f
+A: Meine Frau bekommt im Juni unser erstes Kind. | Ich möchte auch Elternzeit nehmen. | Wie funktioniert das mit dem Elterngeld? || زوجتي ستلد في يونيو طفلنا الأول. | أريد أن آخذ أيضاً إجازة والدية. | كيف يعمل Elterngeld؟
+B: Elterngeld ersetzt einen Teil Ihres Einkommens, wenn Sie nach der Geburt weniger oder gar nicht arbeiten. || Elterngeld يعوّض جزءاً من دخلك إذا عملت بعد الولادة أقل أو لم تعمل أبداً.
+A: Wie viel ist das ungefähr? || كم هو تقريباً؟
+B: Das hängt von Ihrem Nettoeinkommen vor der Geburt ab. | Ich kann Ihnen keinen genauen Betrag nennen, aber es gibt einen Elterngeldrechner im Internet. || هذا يتوقف على صافي دخلك قبل الولادة. | لا أستطيع أن أذكر لك مبلغاً دقيقاً، لكن هناك حاسبة Elterngeld على الإنترنت.
+A: Können meine Frau und ich die Monate aufteilen? || هل يمكنني أنا وزوجتي تقسيم الأشهر؟
+B: Ja, das ist sogar gewollt. | Wenn beide Eltern Elternzeit nehmen, gibt es zusätzliche Partnermonate. || نعم، بل هذا مرغوب. | إذا أخذ الوالدان كلاهما إجازة والدية، توجد أشهر شراكة إضافية.
+A: Und Elternzeit beantrage ich bei meinem Arbeitgeber? || والإجازة الوالدية أطلبها من صاحب العمل؟
+B: Genau, Elternzeit beim Arbeitgeber, Elterngeld bei uns. | Die Elternzeit müssen Sie rechtzeitig schriftlich anmelden, meistens sieben Wochen vorher. || بالضبط، الإجازة الوالدية من صاحب العمل، وElterngeld من عندنا. | يجب أن تطلب الإجازة كتابياً في الوقت المناسب، غالباً قبل سبعة أسابيع.
+A: Was brauche ich für den Antrag? || ماذا أحتاج للطلب؟
+B: Die Geburtsurkunde, Ihre Gehaltsabrechnungen der letzten zwölf Monate und eine Bescheinigung über die Elternzeit. | Den Antrag stellen Sie nach der Geburt. || شهادة الميلاد، وكشوف راتبك لآخر اثني عشر شهراً، وشهادة بالإجازة الوالدية. | تقدّم الطلب بعد الولادة.
+A: Danke, jetzt habe ich einen Plan. || شكراً، الآن عندي خطة.
+p: Elternzeit nehmen = أخذ إجازة والدية
+p: Wie funktioniert das? = كيف يعمل ذلك؟
+p: ersetzt einen Teil Ihres Einkommens = يعوّض جزءاً من دخلك
+p: Das hängt von … ab = هذا يتوقف على
+p: die Monate aufteilen = تقسيم الأشهر
+p: Das ist sogar gewollt = بل هذا مرغوب
+p: rechtzeitig schriftlich anmelden = الطلب كتابياً في الوقت المناسب
+p: Jetzt habe ich einen Plan = الآن عندي خطة
+v: das Elterngeld = مال الوالدين (تعويض عن الدخل)
+v: die Elternzeit = الإجازة الوالدية
+v: ersetzen = يعوّض / يستبدل
+v: das Nettoeinkommen = صافي الدخل
+v: der Rechner, - = الحاسبة
+v: aufteilen = يقسّم
+v: der Partnermonat, -e = شهر الشراكة
+v: die Gehaltsabrechnung, -en = كشف الراتب
+tip: لا تخلط: «Elternzeit» = حق في إجازة من العمل (تطلبه من صاحب العمل)، «Elterngeld» = مال (تطلبه من مكتب Elterngeld). القواعد والمبالغ تتغيّر، فاستعمل الحاسبة الرسمية واسأل المكتب.
+q: Was ersetzt das Elterngeld? || ماذا يعوّض Elterngeld؟ || Die Miete ;; *Einen Teil des Einkommens ;; Die Kita || «ersetzt einen Teil Ihres Einkommens».
+q: Wo beantragt man Elternzeit? || أين تُطلب الإجازة الوالدية؟ || Beim Jobcenter ;; *Beim Arbeitgeber ;; Beim Arzt || «Elternzeit beim Arbeitgeber».
+q: Was gibt es, wenn beide Eltern Elternzeit nehmen? || ماذا يوجد إذا أخذها الاثنان؟ || Nichts ;; *Zusätzliche Partnermonate ;; Weniger Geld || «zusätzliche Partnermonate».
+q: Wann stellt man den Antrag auf Elterngeld? || متى يُقدَّم طلب Elterngeld؟ || Vor der Schwangerschaft ;; *Nach der Geburt ;; Nach einem Jahr || «Den Antrag stellen Sie nach der Geburt».
+t: Gehaltsabrechnungen von wie vielen Monaten braucht er? || كشوف رواتب كم شهراً؟ || zwölf ;; 12 ;; zwölf monaten ;; 12 monate ;; der letzten zwölf monate || Der letzten zwölf Monate. || «der letzten zwölf Monate».
+
+=== amt23 | 2 | sozial | Wohngeld beantragen | طلب Wohngeld (دعم الإيجار)
+@ السيد جمال يعمل بدوام كامل لكن راتبه منخفض والإيجار مرتفع. يسأل في مكتب Wohngeld في البلدية.
+A = Herr Jamal | مُراجع | m
+B = Frau Engel | موظفة في مكتب Wohngeld | f
+A: Guten Tag. | Ich arbeite Vollzeit, aber nach der Miete bleibt kaum Geld übrig. | Kann ich Wohngeld bekommen? || نهارك سعيد. | أعمل بدوام كامل، لكن بعد الإيجار لا يبقى تقريباً مال. | هل أستطيع الحصول على Wohngeld؟
+B: Das kann gut sein. | Wohngeld ist ein Zuschuss zur Miete für Menschen mit kleinem Einkommen. || هذا ممكن جداً. | Wohngeld دعم للإيجار للناس ذوي الدخل المنخفض.
+A: Bekomme ich dann auch Geld vom Jobcenter? || هل أحصل أيضاً على مال من الجوب سنتر؟
+B: Normalerweise entweder Wohngeld oder Grundsicherungsgeld, nicht beides. | Wir prüfen, was für Sie besser passt. || عادة إما Wohngeld أو Grundsicherungsgeld، لا الاثنان. | سنتحقق أيهما يناسبك أكثر.
+A: Wie viele Personen zählen? | Ich wohne mit meiner Frau und zwei Kindern. || كم شخصاً يُحسب؟ | أسكن مع زوجتي وطفلين.
+B: Alle vier zählen zum Haushalt. | Ich brauche den Mietvertrag, Gehaltsnachweise der letzten Monate und Nachweise über alle Einkommen, auch Kindergeld. || الأربعة كلهم يُحسبون في الأسرة. | أحتاج عقد الإيجار، وإثباتات الراتب للأشهر الأخيرة، وإثباتات لكل الدخل، حتى Kindergeld.
+A: Wie lange dauert die Bearbeitung? || كم تستغرق معالجة الطلب؟
+B: Leider oft einige Wochen. | Aber das Wohngeld gilt ab dem Monat, in dem Sie den Antrag stellen. || للأسف غالباً بضعة أسابيع. | لكن Wohngeld يُحسب ابتداءً من الشهر الذي تقدّم فيه الطلب.
+A: Dann stelle ich den Antrag am besten heute. || إذن الأفضل أن أقدّم الطلب اليوم.
+B: Genau. | Unterschreiben Sie hier, die fehlenden Nachweise schicken Sie nach. || بالضبط. | وقّع هنا، والإثباتات الناقصة ترسلها لاحقاً.
+A: Und für wie lange bekomme ich es? || ولكم من الوقت أحصل عليه؟
+B: Meistens für zwölf Monate. | Danach müssen Sie einen neuen Antrag stellen. || غالباً لاثني عشر شهراً. | بعد ذلك يجب أن تقدّم طلباً جديداً.
+p: Es bleibt kaum Geld übrig = لا يبقى تقريباً مال
+p: Das kann gut sein = هذا ممكن جداً
+p: ein Zuschuss zur Miete = دعم للإيجار
+p: entweder … oder …, nicht beides = إما … أو …، لا الاثنان
+p: Alle vier zählen zum Haushalt = الأربعة يُحسبون في الأسرة
+p: Wie lange dauert die Bearbeitung? = كم تستغرق المعالجة؟
+p: ab dem Monat, in dem Sie den Antrag stellen = من الشهر الذي تقدّم فيه الطلب
+p: die fehlenden Nachweise nachschicken = إرسال الإثباتات الناقصة لاحقاً
+v: das Wohngeld = دعم الإيجار
+v: Vollzeit = دوام كامل
+v: übrig bleiben = يتبقى
+v: der Haushalt, -e = الأسرة / البيت (المعيشة المشتركة)
+v: der Gehaltsnachweis, -e = إثبات الراتب
+v: die Bearbeitung = المعالجة
+v: der Nachweis, -e = الإثبات
+tip: Wohngeld مخصص لمن يعمل أو يتقاعد بدخل قليل. تقدّمه في البلدية (Wohngeldstelle). الحساب معقد، فاسأل أو استعمل «Wohngeldrechner» الرسمي.
+q: Arbeitet Herr Jamal? || هل يعمل السيد جمال؟ || Nein ;; *Ja, Vollzeit ;; Nur am Wochenende || «Ich arbeite Vollzeit».
+q: Kann man Wohngeld und Grundsicherungsgeld zusammen bekommen? || هل يمكن الاثنان معاً؟ || Ja, immer ;; *Normalerweise nicht ;; Nur im Winter || «entweder … oder …, nicht beides».
+q: Ab wann gilt das Wohngeld? || من متى يُحسب Wohngeld؟ || Ab der Bewilligung ;; *Ab dem Monat des Antrags ;; Ab nächstem Jahr || «ab dem Monat, in dem Sie den Antrag stellen».
+q: Für wie lange bekommt man es meistens? || لكم من الوقت؟ || Sechs Monate ;; *Zwölf Monate ;; Für immer || «Meistens für zwölf Monate».
+t: Wie viele Personen leben im Haushalt? || كم شخصاً في الأسرة؟ || vier ;; 4 ;; vier personen || Vier. || «Alle vier zählen zum Haushalt».
+
+=== amt24 | 2 | wohnung | Wohnberechtigungsschein | شهادة الأحقية في السكن المدعوم (WBS)
+@ السيدة فرح تبحث عن شقة وترى في الإعلانات «WBS erforderlich». تسأل في البلدية.
+A = Frau Farah | مُراجعة | f
+B = Herr Koch | موظف في قسم السكن | m
+A: In vielen Wohnungsanzeigen steht „WBS erforderlich“. | Was ist das? || في كثير من إعلانات الشقق مكتوب «WBS مطلوب». | ما هذا؟
+B: Das ist der Wohnberechtigungsschein. | Damit dürfen Sie in eine geförderte Sozialwohnung ziehen, die günstiger ist. || هذه شهادة الأحقية في السكن. | بها يُسمح لك أن تسكني في شقة اجتماعية مدعومة، وهي أرخص.
+A: Wer bekommt so einen Schein? || من يحصل على هذه الشهادة؟
+B: Menschen, deren Einkommen unter einer bestimmten Grenze liegt. | Die Grenze hängt von der Größe des Haushalts ab. || الناس الذين دخلهم تحت حد معيّن. | الحد يتوقف على حجم الأسرة.
+A: Ich lebe mit meiner Tochter allein und arbeite in Teilzeit. || أعيش مع ابنتي وحدنا وأعمل بدوام جزئي.
+B: Dann haben Sie gute Chancen. | Füllen Sie den Antrag aus und legen Sie Einkommensnachweise vom letzten Jahr bei. || إذن فرصك جيدة. | املئي الطلب وأرفقي إثباتات الدخل من السنة الماضية.
+A: Brauche ich auch einen bestimmten Aufenthaltstitel? || هل أحتاج أيضاً تصريح إقامة معيّناً؟
+B: Ja, Sie brauchen einen Aufenthalt, der voraussichtlich länger dauert. | Bringen Sie bitte Ihren Aufenthaltstitel mit. || نعم، تحتاجين إقامة من المتوقع أن تدوم طويلاً. | أحضري تصريح إقامتك من فضلك.
+A: Bekomme ich mit dem WBS automatisch eine Wohnung? || هل أحصل مع WBS على شقة تلقائياً؟
+B: Leider nicht. | Sie müssen weiter selbst suchen, aber Sie können sich dann auch auf Sozialwohnungen bewerben. || للأسف لا. | يجب أن تستمري بالبحث بنفسك، لكن يمكنك عندها التقديم على الشقق الاجتماعية أيضاً.
+A: Okay, das ist trotzdem eine große Hilfe. || حسناً، مع ذلك هذه مساعدة كبيرة.
+p: WBS erforderlich = WBS مطلوب
+p: in eine geförderte Sozialwohnung ziehen = السكن في شقة اجتماعية مدعومة
+p: unter einer bestimmten Grenze = تحت حد معيّن
+p: Die Grenze hängt von … ab = الحد يتوقف على
+p: Dann haben Sie gute Chancen = إذن فرصك جيدة
+p: voraussichtlich länger = من المتوقع أن يدوم طويلاً
+p: Bekomme ich automatisch eine Wohnung? = هل أحصل على شقة تلقائياً؟
+p: eine große Hilfe = مساعدة كبيرة
+v: der Wohnberechtigungsschein (WBS) = شهادة الأحقية في السكن المدعوم
+v: die Wohnungsanzeige, -n = إعلان الشقة
+v: erforderlich = مطلوب / ضروري
+v: gefördert = مدعوم
+v: die Sozialwohnung, -en = الشقة الاجتماعية
+v: die Grenze, -n = الحد
+v: die Chance, -n = الفرصة
+tip: WBS لا يعطيك شقة، لكنه يفتح لك باب الشقق الأرخص. قدّمه في قسم السكن في بلديتك (في فيزل: Stadt Wesel).
+q: Was ist ein WBS? || ما هو WBS؟ || Ein Mietvertrag ;; *Ein Schein für geförderte Wohnungen ;; Ein Führerschein || «Damit dürfen Sie in eine geförderte Sozialwohnung ziehen».
+q: Wovon hängt die Einkommensgrenze ab? || على ماذا يتوقف حد الدخل؟ || Vom Alter ;; *Von der Größe des Haushalts ;; Von der Nationalität || «hängt von der Größe des Haushalts ab».
+q: Bekommt man mit WBS automatisch eine Wohnung? || هل يحصل المرء تلقائياً على شقة؟ || Ja ;; *Nein ;; Nach einer Woche || «Leider nicht».
+q: Was bedeutet „erforderlich“? || ما معنى erforderlich؟ || ممنوع ;; *مطلوب ;; مجاني || erforderlich = ضروري.
+t: Mit wem lebt Frau Farah? (mit ihrer …) || مع من تعيش؟ || tochter ;; mit ihrer tochter ;; ihrer tochter || Mit ihrer Tochter. || die Tochter = الابنة.
+
+=== amt25 | 2 | sozial | Familienversicherung bei der Krankenkasse | التأمين العائلي في شركة التأمين الصحي
+@ زوجة السيد حمدي وصلت إلى ألمانيا عن طريق لمّ الشمل. يسأل في شركة التأمين الصحي كيف يؤمّنها.
+A = Herr Hamdi | مؤمَّن | m
+B = Frau Seidel | موظفة في شركة التأمين الصحي | f
+A: Guten Tag, meine Frau ist letzte Woche über den Familiennachzug nach Deutschland gekommen. | Wie kann ich sie krankenversichern? || نهارك سعيد، زوجتي وصلت الأسبوع الماضي إلى ألمانيا عن طريق لمّ الشمل. | كيف أستطيع أن أؤمّنها صحياً؟
+B: Willkommen in Deutschland an Ihre Frau! | Arbeitet sie oder hat sie ein eigenes Einkommen? || أهلاً بزوجتك في ألمانيا! | هل تعمل أو لديها دخل خاص؟
+A: Nein, im Moment nicht. | Sie macht bald einen Integrationskurs. || لا، حالياً لا. | ستبدأ قريباً دورة الاندماج.
+B: Dann kann sie wahrscheinlich kostenlos über Sie familienversichert werden. | Dafür füllen Sie diesen Fragebogen zur Familienversicherung aus. || إذن يمكنها على الأرجح أن تُؤمَّن مجاناً عن طريقك بالتأمين العائلي. | لذلك املأ استبيان التأمين العائلي هذا.
+A: Brauchen Sie die Heiratsurkunde? || هل تحتاجون شهادة الزواج؟
+B: Ja, bitte, mit Übersetzung. | Und eine Kopie von ihrem Pass und ihrem Aufenthaltstitel. || نعم، من فضلك، مع ترجمة. | ونسخة من جواز سفرها وتصريح إقامتها.
+A: Bekommt sie dann eine eigene Karte? || هل تحصل على بطاقة خاصة بها؟
+B: Ja, eine eigene Gesundheitskarte. | Dafür brauchen wir noch ein Passfoto, das kann sie auch in unserer App hochladen. || نعم، بطاقة صحية خاصة بها. | لذلك نحتاج صورة شخصية، ويمكنها رفعها عبر تطبيقنا.
+A: Und wenn sie vorher krank wird? || وإذا مرضت قبل ذلك؟
+B: Dann bekommen Sie von uns eine vorläufige Bescheinigung, die gilt beim Arzt wie die Karte. || عندها تحصل منا على شهادة مؤقتة، تُقبل عند الطبيب مثل البطاقة.
+A: Super, vielen Dank für Ihre Hilfe. || ممتاز، شكراً جزيلاً على مساعدتك.
+p: über den Familiennachzug = عن طريق لمّ الشمل
+p: Wie kann ich sie krankenversichern? = كيف أؤمّنها صحياً؟
+p: ein eigenes Einkommen = دخل خاص
+p: kostenlos familienversichert werden = التأمين العائلي المجاني
+p: mit Übersetzung = مع ترجمة
+p: eine eigene Gesundheitskarte = بطاقة صحية خاصة
+p: in der App hochladen = الرفع عبر التطبيق
+p: eine vorläufige Bescheinigung = شهادة مؤقتة
+v: der Familiennachzug = لمّ الشمل
+v: krankenversichern = يؤمّن صحياً
+v: die Familienversicherung = التأمين العائلي
+v: die Heiratsurkunde, -n = شهادة الزواج
+v: die Übersetzung, -en = الترجمة
+v: das Passfoto, -s = الصورة الشخصية (صورة جواز)
+v: vorläufig = مؤقت
+tip: في التأمين الصحي الحكومي يمكن تأمين الزوج/الزوجة والأطفال مجاناً إذا لم يكن لديهم دخل أو كان دخلهم قليلاً. الشروط الدقيقة تشرحها شركة التأمين.
+q: Wie ist die Frau nach Deutschland gekommen? || كيف جاءت الزوجة؟ || Als Studentin ;; *Über den Familiennachzug ;; Als Touristin || «über den Familiennachzug».
+q: Was kostet die Familienversicherung wahrscheinlich? || كم يكلف التأمين العائلي على الأرجح؟ || 100 Euro ;; *Nichts ;; Die Hälfte || «kostenlos».
+q: Was braucht die Krankenkasse? || ماذا تحتاج شركة التأمين؟ || *Heiratsurkunde mit Übersetzung ;; Den Führerschein ;; Ein Zeugnis || «Ja, bitte, mit Übersetzung».
+q: Was gilt beim Arzt, bevor die Karte kommt? || ماذا يُقبل عند الطبيب قبل البطاقة؟ || Nichts ;; *Eine vorläufige Bescheinigung ;; Der Pass || «eine vorläufige Bescheinigung».
+t: Welchen Kurs macht die Frau bald? (einen …) || أي دورة ستحضر؟ || integrationskurs ;; einen integrationskurs || Einen Integrationskurs. || der Integrationskurs = دورة الاندماج.

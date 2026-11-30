@@ -1,0 +1,187 @@
+=== int06 | 3 | bewerbung | Kauffrau für Büromanagement | موظفة إدارة مكتب
+@ السيدة دانة درست إدارة الأعمال في الأردن. تتقدم لوظيفة في قسم الإدارة في شركة متوسطة. مقابلة مع مديرة الموارد البشرية.
+A = Frau Engel | مديرة الموارد البشرية | f
+B = Frau Dana | متقدمة | f
+A: Frau Dana, bitte stellen Sie sich kurz vor. || سيدة دانة، عرّفي بنفسك باختصار من فضلك.
+B: Gern. | Ich habe in Jordanien Betriebswirtschaft studiert und vier Jahre in der Buchhaltung gearbeitet. | Seit drei Jahren lebe ich in Wesel und habe die B2-Prüfung bestanden. || بكل سرور. | درست إدارة الأعمال في الأردن وعملت أربع سنوات في المحاسبة. | منذ ثلاث سنوات أعيش في فيزل ونجحت في امتحان B2.
+A: Welche Programme können Sie bedienen? || ما البرامج التي تستطيعين استخدامها؟
+B: Ich arbeite sicher mit Word und Excel. | Mit DATEV habe ich in einer Weiterbildung erste Erfahrungen gesammelt. || أعمل بثقة مع Word وExcel. | ومع برنامج DATEV اكتسبت أولى الخبرات في دورة تدريبية.
+A: Was ist Ihre größte Stärke? || ما أكبر نقطة قوة عندك؟
+B: Ich bin sehr strukturiert. | In meiner letzten Stelle habe ich ein neues Ablagesystem eingeführt, dadurch haben wir viel Zeit gespart. || أنا منظمة جداً. | في وظيفتي الأخيرة أدخلت نظام أرشفة جديداً، وبذلك وفرنا وقتاً كثيراً.
+A: Und eine Schwäche? || ونقطة ضعف؟
+B: Am Telefon bin ich manchmal noch unsicher, wenn jemand sehr schnell oder mit Dialekt spricht. | Deshalb übe ich gezielt Telefongespräche. || على الهاتف ما زلت أحياناً غير واثقة، إذا تكلم أحد بسرعة كبيرة أو بلهجة. | لذلك أتدرب بشكل مقصود على المكالمات.
+A: Das ist eine ehrliche Antwort. | Wo sehen Sie sich in fünf Jahren? || هذا جواب صادق. | أين ترين نفسك بعد خمس سنوات؟
+B: Ich möchte mich in der Buchhaltung weiterentwickeln und vielleicht eine Fortbildung zur Bilanzbuchhalterin machen. || أريد أن أتطور في المحاسبة وربما أقوم بدورة لأصبح محاسبة ميزانيات.
+A: Haben Sie noch Fragen an uns? || هل لديك أسئلة لنا؟
+B: Ja. | Wie würde die Einarbeitung aussehen, und gibt es die Möglichkeit, teilweise im Homeoffice zu arbeiten? || نعم. | كيف سيكون التأهيل في البداية، وهل توجد إمكانية للعمل جزئياً من المنزل؟
+p: Bitte stellen Sie sich kurz vor = عرّف بنفسك باختصار
+p: Ich arbeite sicher mit … = أعمل بثقة مع …
+p: erste Erfahrungen gesammelt = اكتسبت أولى الخبرات
+p: Was ist Ihre größte Stärke? = ما أكبر نقطة قوة عندك؟
+p: dadurch haben wir viel Zeit gespart = بذلك وفرنا وقتاً كثيراً
+p: Deshalb übe ich gezielt … = لذلك أتدرب بشكل مقصود …
+p: Wo sehen Sie sich in fünf Jahren? = أين ترى نفسك بعد خمس سنوات؟
+p: Wie würde die Einarbeitung aussehen? = كيف سيكون التأهيل في البداية؟
+v: die Betriebswirtschaft = إدارة الأعمال
+v: die Buchhaltung = المحاسبة
+v: bedienen = يستخدم / يشغّل
+v: die Stärke, -n = نقطة القوة
+v: die Schwäche, -n = نقطة الضعف
+v: das Ablagesystem = نظام الأرشفة
+v: die Einarbeitung = التأهيل الأولي في الوظيفة
+v: das Homeoffice = العمل من المنزل
+tip: عند سؤال نقطة الضعف: اذكر ضعفاً حقيقياً لكن غير خطير، ثم قل ماذا تفعل لتحسينه («Deshalb übe ich …»). لا تقل «Ich habe keine Schwächen».
+q: Was hat Frau Dana studiert? || ماذا درست؟ || Medizin ;; *Betriebswirtschaft ;; Informatik || «Betriebswirtschaft».
+q: Was ist ihre Stärke? || ما نقطة قوتها؟ || Sie ist laut ;; *Sie ist strukturiert ;; Sie ist schnell müde || «sehr strukturiert».
+q: Was ist ihre Schwäche? || ما نقطة ضعفها؟ || Excel ;; *Telefonieren mit schnellen Sprechern ;; Pünktlichkeit || هذا ما قالته.
+q: Was fragt sie am Ende? || ماذا تسأل في النهاية؟ || Nach dem Urlaub ;; *Nach Einarbeitung und Homeoffice ;; Nach dem Auto || هذا ما سألته.
+t: Welche Prüfung hat sie bestanden? || أي امتحان نجحت فيه؟ || b2 ;; die b2-prüfung ;; b2-prüfung || B2 || «die B2-Prüfung».
+
+=== int07 | 1 | bewerbung | Verkäuferin im Supermarkt | بائعة في سوبرماركت
+@ السيدة أسماء تتقدم كبائعة في سوبرماركت. مدير الفرع يسألها أسئلة قصيرة.
+A = Herr Ott | مدير الفرع | m
+B = Frau Asmaa | متقدمة | f
+A: Guten Tag, Frau Asmaa. | Warum möchten Sie bei uns arbeiten? || نهارك سعيد يا سيدة أسماء. | لماذا تريدين العمل عندنا؟
+B: Ich kaufe selbst oft hier ein und finde die Atmosphäre sehr angenehm. | Außerdem mag ich den Kontakt mit Kunden. || أنا نفسي أتسوق هنا كثيراً وأجد الجو لطيفاً جداً. | وفوق ذلك أحب التعامل مع الزبائن.
+A: Schön. | Haben Sie schon an der Kasse gearbeitet? || جميل. | هل عملت على الصندوق من قبل؟
+B: Nein, aber ich lerne schnell. | Ich habe in einer Bäckerei verkauft und mit Geld gearbeitet. || لا، لكنني أتعلم بسرعة. | بعت في مخبز وتعاملت مع المال.
+A: Bei uns muss man auch Ware einräumen und manchmal schwere Kisten tragen. || عندنا يجب أيضاً ترتيب البضائع على الرفوف وأحياناً حمل صناديق ثقيلة.
+B: Das ist kein Problem für mich. || هذا ليس مشكلة بالنسبة لي.
+A: Was machen Sie, wenn ein Kunde unfreundlich ist? || ماذا تفعلين إذا كان زبون غير لطيف؟
+B: Ich bleibe freundlich und versuche, das Problem zu lösen. | Wenn ich es nicht lösen kann, rufe ich einen Kollegen oder die Filialleitung. || أبقى لطيفة وأحاول أن أحل المشكلة. | وإذا لم أستطع حلها، أنادي زميلاً أو إدارة الفرع.
+A: Sehr gut. | Wann könnten Sie arbeiten? || ممتاز. | متى يمكنك أن تعملي؟
+B: Vormittags und nachmittags, samstags auch. | Nur sonntags nicht, aber da ist ja sowieso zu. || صباحاً وبعد الظهر، والسبت أيضاً. | فقط ليس يوم الأحد، لكن المحل مغلق يومها على أي حال.
+A: Stimmt! | Dann probieren wir es mit einem Probetag am Dienstag. || صحيح! | إذن نجرب بيوم تجريبي يوم الثلاثاء.
+p: Warum möchten Sie bei uns arbeiten? = لماذا تريد العمل عندنا؟
+p: Ich mag den Kontakt mit Kunden = أحب التعامل مع الزبائن
+p: Ich lerne schnell = أتعلم بسرعة
+p: Das ist kein Problem für mich = هذا ليس مشكلة لي
+p: Ich bleibe freundlich = أبقى لطيفاً
+p: Wann könnten Sie arbeiten? = متى يمكنك العمل؟
+p: Da ist sowieso zu = مغلق على أي حال
+p: Dann probieren wir es = إذن نجرب
+v: die Verkäuferin, -nen = البائعة
+v: die Kasse, -n = الصندوق (للدفع)
+v: die Ware, -n = البضاعة
+v: einräumen = يرتب على الرفوف
+v: die Kiste, -n = الصندوق (للحمل)
+v: die Filialleitung = إدارة الفرع
+v: der Probetag = اليوم التجريبي
+tip: «Ich lerne schnell» عبارة ممتازة عندما تنقصك خبرة. وفي سؤال الزبون الصعب: ابقَ لطيفاً + حاول الحل + اطلب المساعدة. هذا هو الجواب الذي يريدونه.
+q: Warum möchte Frau Asmaa dort arbeiten? || لماذا تريد العمل هناك؟ || Weil es nah ist ;; *Sie mag die Atmosphäre und Kunden ;; Wegen des Geldes || هذا ما قالته.
+q: Hat sie an der Kasse gearbeitet? || هل عملت على الصندوق؟ || Ja ;; *Nein ;; Ein Jahr || «Nein, aber ich lerne schnell».
+q: Wo hat sie verkauft? || أين باعت؟ || In einer Apotheke ;; *In einer Bäckerei ;; Auf dem Markt || «in einer Bäckerei».
+q: Was macht sie bei einem unfreundlichen Kunden? || ماذا تفعل مع زبون غير لطيف؟ || Sie geht weg ;; *Sie bleibt freundlich und holt Hilfe ;; Sie schreit || هذا ما قالته.
+t: Wann ist der Probetag? (Tag) || متى اليوم التجريبي؟ || dienstag ;; am dienstag || Am Dienstag. || der Dienstag = الثلاثاء.
+
+=== int08 | 2 | bewerbung | Berufskraftfahrer | سائق شاحنة محترف
+@ السيد فراس كان سائق شاحنة في بلده. يتقدم لشركة نقل. مدير الأسطول يسأل عن الرخص والتجربة.
+A = Herr Janssen | مدير الأسطول | m
+B = Herr Firas | سائق | m
+A: Herr Firas, Sie wollen bei uns Lkw fahren. | Welchen Führerschein haben Sie? || سيد فراس، تريد أن تقود شاحنات عندنا. | ما الرخصة التي عندك؟
+B: Ich habe den deutschen Führerschein Klasse B. | Die Klasse CE mache ich gerade, die Prüfung ist im nächsten Monat. || عندي الرخصة الألمانية فئة B. | فئة CE أقوم بها الآن، والامتحان الشهر القادم.
+A: Wer bezahlt das? || من يدفع ذلك؟
+B: Das wird über einen Bildungsgutschein von der Agentur für Arbeit gefördert, zusammen mit der Berufskraftfahrer-Qualifikation. || ذلك مدعوم بقسيمة تعليم من وكالة العمل، مع مؤهل السائق المحترف.
+A: Sehr gut. | Wie lange sind Sie in Syrien gefahren? || ممتاز. | كم سنة قدت في سوريا؟
+B: Zehn Jahre, vor allem lange Strecken bis nach Jordanien und in den Libanon. || عشر سنوات، خاصة مسافات طويلة حتى الأردن ولبنان.
+A: Bei uns fahren Sie zuerst regional, also im Nahverkehr. | Sie sind abends zu Hause. || عندنا تقود أولاً محلياً، أي في النقل القريب. | تكون في البيت مساءً.
+B: Das gefällt mir, wegen meiner Familie. | Wie früh fängt die Tour an? || هذا يعجبني، بسبب عائلتي. | كم مبكراً تبدأ الجولة؟
+A: Meistens um fünf Uhr morgens. | Und die Lenk- und Ruhezeiten müssen Sie genau einhalten, das kontrollieren wir über den Fahrtenschreiber. || غالباً الساعة الخامسة صباحاً. | وأوقات القيادة والراحة يجب أن تلتزم بها بدقة، ونحن نتحقق منها عبر جهاز تسجيل الرحلات.
+B: Selbstverständlich. | Sicherheit geht vor. || طبعاً. | السلامة أولاً.
+A: Dann melden Sie sich bitte, sobald Sie die Prüfung bestanden haben. || إذن تواصل معنا من فضلك حالما تنجح في الامتحان.
+p: Welchen Führerschein haben Sie? = ما الرخصة التي عندك؟
+p: Die Prüfung ist im nächsten Monat = الامتحان الشهر القادم
+p: Wer bezahlt das? = من يدفع ذلك؟
+p: Das wird … gefördert = ذلك مدعوم …
+p: vor allem lange Strecken = خاصة مسافات طويلة
+p: Das gefällt mir = هذا يعجبني
+p: Sicherheit geht vor = السلامة أولاً
+p: sobald Sie die Prüfung bestanden haben = حالما تنجح في الامتحان
+v: der Berufskraftfahrer, - = السائق المحترف
+v: der Lkw, -s = الشاحنة
+v: der Bildungsgutschein = قسيمة التعليم
+v: der Nahverkehr = النقل القريب / المحلي
+v: die Tour, -en = الجولة / الرحلة
+v: die Lenk- und Ruhezeiten = أوقات القيادة والراحة
+v: der Fahrtenschreiber = جهاز تسجيل الرحلات
+tip: «Sicherheit geht vor» عبارة يحبها كل صاحب عمل في النقل. قسيمة التعليم (Bildungsgutschein) يمكن أن تسأل عنها في وكالة العمل أو الجوب سنتر — الشروط تختلف حسب الحالة.
+q: Welchen Führerschein hat Herr Firas schon? || أي رخصة عنده؟ || CE ;; *B ;; A || «Klasse B».
+q: Wie lange ist er in Syrien gefahren? || كم سنة قاد في سوريا؟ || Fünf ;; *Zehn ;; Zwanzig || «Zehn Jahre».
+q: Wann fängt die Tour meistens an? || متى تبدأ الجولة؟ || 8 Uhr ;; *5 Uhr ;; 12 Uhr || «um fünf Uhr morgens».
+q: Was kontrolliert der Fahrtenschreiber? || ماذا يراقب الجهاز؟ || Die Geschwindigkeit der Kollegen ;; *Lenk- und Ruhezeiten ;; Das Wetter || هذا ما قاله المدير.
+t: Ergänzen Sie: „Sicherheit geht …“ || أكمل || vor || vor || السلامة أولاً.
+
+=== int09 | 3 | bewerbung | Junior-IT-Support | دعم تقني مبتدئ
+@ السيد عمرو أنهى دورة تقنية معلومات بعد شهادة جامعية في الهندسة. مقابلة فيديو مع قائد الفريق.
+A = Herr Lindner | قائد الفريق | m
+B = Herr Amr | متقدم | m
+A: Herr Amr, warum möchten Sie im IT-Support arbeiten? || سيد عمرو، لماذا تريد العمل في الدعم التقني؟
+B: Ich löse gern Probleme und erkläre Technik so, dass auch Menschen ohne Vorkenntnisse sie verstehen. || أحب حل المشكلات وأشرح التقنية بحيث يفهمها حتى من ليس لديه معرفة مسبقة.
+A: Stellen Sie sich vor, eine Kollegin ruft an und sagt: „Mein Drucker geht nicht.“ | Wie gehen Sie vor? || تخيّل أن زميلة تتصل وتقول: «طابعتي لا تعمل». | كيف تتصرف؟
+B: Zuerst frage ich ruhig nach: Was genau passiert, gibt es eine Fehlermeldung? | Dann prüfe ich die einfachen Dinge: Strom, Papier, Verbindung. | Wenn das nicht hilft, schaue ich mir das per Fernwartung an. || أولاً أسأل بهدوء: ماذا يحدث بالضبط، هل توجد رسالة خطأ؟ | ثم أتحقق من الأشياء البسيطة: الكهرباء، الورق، الاتصال. | وإذا لم يساعد ذلك، أنظر إليه عبر الصيانة عن بعد.
+A: Gut strukturiert. | Was machen Sie, wenn Sie die Lösung nicht kennen? || منظَّم جيداً. | ماذا تفعل إذا لم تعرف الحل؟
+B: Dann sage ich das ehrlich, dokumentiere das Problem im Ticketsystem und gebe es an den Second-Level-Support weiter. || عندها أقول ذلك بصدق، وأوثّق المشكلة في نظام التذاكر وأحوّلها إلى مستوى الدعم الثاني.
+A: Wie sind Ihre Deutschkenntnisse am Telefon? | Unsere Nutzer sprechen nicht immer langsam. || كيف ألمانيتك على الهاتف؟ | مستخدمونا لا يتكلمون دائماً ببطء.
+B: Ich habe C1 und telefoniere jeden Tag. | Wenn ich etwas nicht verstehe, fasse ich zusammen: „Habe ich richtig verstanden, dass …?“ || عندي C1 وأتكلم بالهاتف كل يوم. | وإذا لم أفهم شيئاً، ألخّص: «هل فهمت صحيحاً أن …؟»
+A: Das ist eine gute Strategie. | Was sind Ihre Gehaltsvorstellungen? || هذه استراتيجية جيدة. | ما توقعاتك للراتب؟
+B: Ich habe mich über übliche Einstiegsgehälter in der Region informiert. | Ich stelle mir ein Bruttojahresgehalt in diesem Rahmen vor, bin aber offen für Gespräche. || اطلعت على رواتب البداية المعتادة في المنطقة. | أتصور راتباً سنوياً إجمالياً في هذا الإطار، لكنني منفتح على النقاش.
+A: Danke, wir melden uns nächste Woche bei Ihnen. || شكراً، سنتواصل معك الأسبوع القادم.
+p: ohne Vorkenntnisse = بدون معرفة مسبقة
+p: Stellen Sie sich vor, … = تخيّل أن …
+p: Wie gehen Sie vor? = كيف تتصرف؟
+p: Gibt es eine Fehlermeldung? = هل توجد رسالة خطأ؟
+p: Ich gebe es weiter an … = أحوّله إلى …
+p: Habe ich richtig verstanden, dass …? = هل فهمت صحيحاً أن …؟
+p: Was sind Ihre Gehaltsvorstellungen? = ما توقعاتك للراتب؟
+p: Ich bin offen für Gespräche = أنا منفتح على النقاش
+v: der IT-Support = الدعم التقني
+v: die Fehlermeldung, -en = رسالة الخطأ
+v: die Fernwartung = الصيانة عن بعد
+v: das Ticketsystem = نظام التذاكر
+v: dokumentieren = يوثّق
+v: das Einstiegsgehalt = راتب البداية
+v: brutto = إجمالي (قبل الضرائب)
+tip: عند سؤال الراتب: اطّلع قبل المقابلة على الرواتب المعتادة لوظيفتك ومنطقتك، وأعطِ نطاقاً لا رقماً واحداً، وقل «brutto pro Jahr». الجملة الذهبية لفهم أفضل: «Habe ich richtig verstanden, dass …?»
+q: Was prüft Herr Amr zuerst beim Drucker? || بماذا يبدأ؟ || Er kauft einen neuen ;; *Einfache Dinge: Strom, Papier, Verbindung ;; Er ruft den Chef || هذا ما قاله.
+q: Was macht er, wenn er die Lösung nicht kennt? || ماذا يفعل إذا لم يعرف الحل؟ || Er rät ;; *Er dokumentiert und gibt weiter ;; Er legt auf || هذا ما قاله.
+q: Welches Sprachniveau hat er? || أي مستوى لغة؟ || B1 ;; B2 ;; *C1 || «Ich habe C1».
+q: Wie spricht er über das Gehalt? || كيف يتكلم عن الراتب؟ || Er nennt keine Idee ;; *Er hat sich informiert und ist offen ;; Er verlangt das Doppelte || هذا ما قاله.
+t: Ergänzen Sie: „Habe ich richtig …, dass …?“ || أكمل || verstanden || verstanden || هل فهمت صحيحاً أن …؟
+
+=== int10 | 2 | bewerbung | Das erste Telefoninterview | أول مقابلة هاتفية
+@ يرن هاتف السيدة رغد. إنها شركة تقدمت إليها لوظيفة موظفة استقبال في فندق.
+A = Frau Becker | موظفة توظيف في الفندق | f
+B = Frau Raghad | متقدمة | f
+A: Guten Tag, hier ist Becker vom Hotel am Rhein. | Spreche ich mit Frau Raghad? || نهارك سعيد، هنا بيكر من فندق «Am Rhein». | هل أتكلم مع السيدة رغد؟
+B: Ja, am Apparat. | Guten Tag, Frau Becker! || نعم، أنا على الخط. | نهارك سعيد يا سيدة بيكر!
+A: Sie haben sich bei uns als Rezeptionistin beworben. | Passt es Ihnen gerade für ein kurzes Gespräch, etwa zehn Minuten? || تقدمتِ عندنا كموظفة استقبال. | هل يناسبك الآن حديث قصير، نحو عشر دقائق؟
+B: Ja, sehr gern. | Einen Moment, ich gehe nur kurz in einen ruhigen Raum. || نعم، بكل سرور. | لحظة، سأذهب فقط إلى غرفة هادئة.
+A: Kein Problem. | Welche Sprachen sprechen Sie? || لا مشكلة. | ما اللغات التي تتكلمينها؟
+B: Arabisch als Muttersprache, Deutsch auf B2-Niveau und gutes Englisch. || العربية كلغة أم، والألمانية بمستوى B2، وإنجليزية جيدة.
+A: Prima, wir haben viele internationale Gäste. | Können Sie auch Frühdienst ab 6 Uhr machen? || ممتاز، عندنا ضيوف دوليون كثيرون. | هل تستطيعين أيضاً العمل في الوردية الصباحية من الساعة 6؟
+B: Ja, das ist möglich. | Entschuldigung, die Verbindung war kurz schlecht. | Könnten Sie die letzte Frage bitte wiederholen? || نعم، هذا ممكن. | عذراً، الاتصال كان سيئاً للحظة. | هل يمكنك تكرار السؤال الأخير من فضلك؟
+A: Natürlich: Sind Sie auch am Wochenende verfügbar? || طبعاً: هل أنت متاحة أيضاً في عطلة نهاية الأسبوع؟
+B: Ja, jedes zweite Wochenende wäre gut. || نعم، كل عطلة أسبوع ثانية ستكون جيدة.
+A: Gut. | Ich würde Sie gern zu einem persönlichen Gespräch einladen. | Passt Ihnen Donnerstag um 14 Uhr? || جيد. | أود أن أدعوك إلى مقابلة شخصية. | هل يناسبك الخميس الساعة 14؟
+B: Ja, Donnerstag um 14 Uhr passt. | Ich notiere es mir. | Vielen Dank, bis Donnerstag! || نعم، الخميس الساعة 14 مناسب. | سأسجله. | شكراً جزيلاً، إلى الخميس!
+p: Spreche ich mit …? = هل أتكلم مع …؟
+p: Ja, am Apparat = نعم، أنا على الخط
+p: Passt es Ihnen gerade? = هل يناسبك الآن؟
+p: Einen Moment, ich gehe in einen ruhigen Raum = لحظة، أذهب إلى غرفة هادئة
+p: Die Verbindung war schlecht = الاتصال كان سيئاً
+p: Könnten Sie die Frage wiederholen? = هل يمكنك تكرار السؤال؟
+p: Sind Sie am Wochenende verfügbar? = هل أنت متاح في عطلة الأسبوع؟
+p: Ich notiere es mir = سأسجله
+v: das Telefoninterview = المقابلة الهاتفية
+v: die Rezeptionistin = موظفة الاستقبال
+v: die Muttersprache = اللغة الأم
+v: das Niveau = المستوى
+v: der Frühdienst = الوردية الصباحية
+v: verfügbar = متاح
+v: das persönliche Gespräch = المقابلة الشخصية
+tip: إذا اتصلت شركة في وقت غير مناسب قل: «Darf ich Sie in 10 Minuten zurückrufen?» وإذا لم تسمع جيداً، اطلب التكرار بأدب — هذا طبيعي جداً على الهاتف.
+q: Von welchem Hotel ruft Frau Becker an? || من أي فندق؟ || Hotel Wesel ;; *Hotel am Rhein ;; Hotel Krone || «vom Hotel am Rhein».
+q: Was macht Frau Raghad zuerst? || ماذا تفعل أولاً؟ || Sie legt auf ;; *Sie geht in einen ruhigen Raum ;; Sie ruft zurück || هذا ما قالته.
+q: Warum bittet sie um Wiederholung? || لماذا تطلب التكرار؟ || Sie war müde ;; *Die Verbindung war schlecht ;; Sie hat kein Deutsch verstanden || «die Verbindung war kurz schlecht».
+q: Wann ist das persönliche Gespräch? || متى المقابلة الشخصية؟ || Mittwoch 10 Uhr ;; *Donnerstag 14 Uhr ;; Freitag 14 Uhr || «Donnerstag um 14 Uhr».
+t: Was sagt man am Telefon für „نعم، أنا“? (Ja, am …) || أكمل || apparat ;; am apparat || Ja, am Apparat. || der Apparat = الجهاز.

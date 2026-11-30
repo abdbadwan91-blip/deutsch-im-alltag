@@ -13,8 +13,10 @@
     addPhrases(arr) { arr.forEach(([de, ar]) => this.phrases.push({ de, ar, src: "global" })); },
     chunks: {},
     addChunks(o) { Object.assign(this.chunks, o); },
+    lists: {},
+    addList(id, cats) { this.lists[id] = cats; },
     setAudio(m) { this.audio = m; },
-    setMeta(m) { this.levels = m.levels; this.topics = m.topics; },
+    setMeta(m) { this.levels = m.levels; this.topics = m.topics; this.collections = m.collections || []; this.listMeta = m.lists || []; },
   });
 
   // ---------- Text-Hilfen ----------
@@ -41,11 +43,34 @@
     return { parts, deSents, arSents };
   };
 
-  DA.lookup = (word) => {
+  const lookExact = (word) => {
     const L = DA.lex;
     const cap = word.charAt(0).toUpperCase() + word.slice(1);
     return L.get(word) || L.get(word.toLowerCase()) || L.get(cap) || null;
   };
+  /* Wörterbuchsuche mit einfacher Grundform-Erkennung (Endungen, Partizip, zu-Infinitiv, Komposita) */
+  DA.lookup = (word) => {
+    const hit = lookExact(word); if (hit) return hit;
+    if (word.length < 4) return null;
+    const lw = word.toLowerCase();
+    const cand = [];
+    const SUF = ["est", "ten", "tet", "te", "st", "es", "en", "er", "em", "et", "e", "n", "s", "t"];
+    for (const s of SUF) if (lw.endsWith(s) && lw.length - s.length >= 3) { const b = lw.slice(0, -s.length); cand.push(b, b + "en", b + "n", b + "e"); }
+    const ge = lw.match(/^(ab|an|auf|aus|bei|ein|mit|nach|vor|zu|zurück|weg|los|fest|her|hin|um|durch)?ge(.{3,})(t|en)$/);
+    if (ge) { cand.push((ge[1] || "") + ge[2] + "en", (ge[1] || "") + ge[2] + "n", (ge[1] || "") + ge[2] + (ge[3] === "en" ? "en" : "en")); }
+    const zu = lw.match(/^(ab|an|auf|aus|bei|ein|mit|nach|vor|zurück|weg|los|fest|her|hin|um|durch|teil|kennen|statt)zu(.{3,}en)$/);
+    if (zu) cand.push(zu[1] + zu[2]);
+    for (const [a, b] of [["ä", "a"], ["ö", "o"], ["ü", "u"]]) if (lw.includes(a)) { const u = lw.replace(a, b); cand.push(u, u.replace(/e$/, ""), u.replace(/er$/, ""), u.replace(/e?n$/, "")); }
+    for (const c of cand) { const g = lookExact(c); if (g) return Object.assign({}, g, { base: g.w, guess: true }); }
+    // Kompositum: längstes bekanntes Endstück (mind. 4 Buchstaben)
+    if (word[0] !== word[0].toUpperCase() || word.length < 9) return null;
+    for (let i = 3; i <= word.length - 5; i++) {
+      const tail = word.slice(i); const g = lookExact(tail) || (tail.length > 5 ? DA._lookTail(tail) : null);
+      if (g && g.w.length >= 5 && /^[A-ZÄÖÜ]/.test(g.w)) return Object.assign({}, g, { base: g.w, part: true, guess: true });
+    }
+    return null;
+  };
+  DA._lookTail = (t) => { const lw = t.toLowerCase(); for (const s of ["en", "n", "s", "e", "es"]) if (lw.endsWith(s)) { const g = lookExact(lw.slice(0, -s.length)); if (g) return g; } return null; };
 
   DA.TYPE_AR = { m: "اسم مذكر", f: "اسم مؤنث", n: "اسم محايد", pl: "اسم جمع", v: "فعل", adj: "صفة", adv: "ظرف", prep: "حرف جر", pron: "ضمير", konj: "أداة ربط", art: "أداة تعريف/تنكير", part: "أداة / كلمة مساعدة", num: "عدد", name: "اسم علم", int: "تعجّب", abbr: "اختصار" };
   DA.ARTICLE = { m: "der", f: "die", n: "das", pl: "die" };

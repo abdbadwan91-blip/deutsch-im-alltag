@@ -1,0 +1,156 @@
+vors|أمام الـ|prep|vor das
+vorsichtig|حذر|adj|
+vorsichtiger|أكثر حذراً|adj|
+Vorteile|مزايا|pl|der Vorteil
+vorwärts|إلى الأمام|adv|
+Vorwölbung|انتفاخ (القرص)|f|
+Vorwurf|لوم / اتهام|m|
+wa|صح؟ (لهجة برلين/رور)|part|
+wach|مستيقظ|adj|
+wachen|يستيقظ / يحرس|v|
+Wael|وائل|name|
+Wagen|سيارة / عربة|m|
+Wagner|فاغنر|name|
+wählen|يختار / يتصل|v|
+Wahnsinn|جنون / رائع|m|
+wahr|صحيح|adj|
+während|أثناء|prep|
+Wald|غابة|m|
+Wallah|والله (عامية شبابية)|int|
+Wand|حائط|f|
+Wanderine|مشية / (Wanderine: كلمة مزاح)|f|
+Wange|خد|f|
+war's|كان ذلك|v|war es
+Wärme|دفء|f|
+Warndreieck|مثلث التحذير|n|
+Warnweste|سترة عاكسة|f|
+waschen|يغسل|v|
+Waschmaschine|غسالة|f|
+wasserdicht|مقاوم للماء|adj|
+wat|ماذا / ما (لهجة = was)|pron|
+Watte|قطن|f|
+Wattestäbchen|عيدان قطن|n|
+WBS|شهادة الأحقية بالسكن الاجتماعي|abbr|
+Website|موقع إلكتروني|f|
+wech|ذهب / بعيد (لهجة = weg)|adv|
+Wecker|منبه|m|
+weg|بعيد / ذهب|adv|
+weggerutscht|انزلق|v|wegrutschen
+wegknickt|ينثني|v|wegknicken
+wehtun|يؤلم|v|
+wehtut|يؤلم|v|wehtun
+weil|لأن|konj|
+weint|يبكي|v|weinen
+weiß|أعرف / أبيض|v|wissen
+Weißbrot|خبز أبيض|n|
+weisse|أبيض|adj|weiß
+weiße|أبيض|adj|weiß
+weit|بعيد|adj|
+weiterentwickeln|يطوّر|v|
+weiterführenden|الثانوي (المدرسة)|adj|
+wenig|قليل|adj|
+weniger|أقل|adj|
+Wer's|من (Wer's glaubt… = من يصدّق)|pron|
+Werbung|إعلان|f|
+Werksbus|باص الشركة|m|
+werktags|أيام العمل|adv|
+WES-AA|رقم مرجع (مكتب الأجانب فيزل)|abbr|
+Wetter|طقس|n|
+wg|بسبب (اختصار wegen)|abbr|
+Widerruf|إلغاء / سحب|m|
+widerrufe|أسحب|v|widerrufen
+Widerspruch|اعتراض|m|
+wiederkommt|يعود|v|wiederkommen
+wild|عنيف / متوحش|adj|
+will|أريد|v|wollen
+willst|تريد|v|wollen
+willste|تريد؟ (عامية = willst du)|v|
+willze|تريد (لهجة = willst du)|v|
+Windeln|حفاضات|pl|
+Winkel|زاوية|m|
+Winter|شتاء|m|
+Wirkstoff|المادة الفعالة|m|
+wirkt|يؤثر / يبدو|v|wirken
+wischen|يمسح|v|
+Witzbold|مهرّج / ظريف|m|
+witzig|مضحك|adj|
+wmd|ماذا تفعل (اختصار)|abbr|was machst du
+wo|أين|adv|
+Wohin|إلى أين|adv|
+Wohnort|مكان السكن|m|
+Wohnungslosigkeit|التشرد (فقدان السكن)|f|
+Wolke|غيمة|f|
+Woll|أريد (لهجة) / صوف|v|
+Woran|بماذا|adv|
+Worauf|على ماذا|adv|
+Word|برنامج وورد|name|
+Wow|واو|int|
+Wumpe|لا يهم (عامية)|adj|
+Wunde|جرح|f|
+Wunden|جروح|pl|
+wunderbar|رائع|adj|
+Wunsch|أمنية|m|
+wurde|أصبح / تمّ|v|werden
+wurscht|لا يهم (عامية)|adj|
+Wurst|نقانق / (das ist mir Wurst = لا يهمني)|f|
+wütend|غاضب|adj|
+Xanten|كسانتن (مدينة)|name|
+Yalla|يلا (عامية)|int|
+Yazan|يزن|name|
+YouTube|يوتيوب|name|
+Yusuf|يوسف|name|
+zack|بسرعة / فوراً|int|
+zahlbar|مستحق الدفع|adj|
+zähle|أعدّ|v|zählen
+zahlen|يدفع|v|
+zählen|يعدّ|v|
+zahlt|يدفع|v|
+Zählt|يُحسب / يهم|v|zählen
+Zahlung|دفعة|f|
+Zahn|سن|m|
+Zähne|أسنان|pl|
+Zähneputzen|تفريش الأسنان|n|
+Zahnreinigung|تنظيف الأسنان|f|
+Zahnseide|خيط أسنان|f|
+Zahnstein|جير الأسنان|m|
+Zahnsteinentfernung|إزالة الجير|f|
+Zeichen|إشارة|n|
+zeig|أرِني|v|zeigen
+zeige|أُري|v|zeigen
+zeigen|يُري|v|
+zeigt|يُري|v|
+zeitweise|أحياناً|adv|
+Zertifikat|شهادة|n|
+Zettel|ورقة|m|
+Zeugen|شهود / شاهد|m|der Zeuge
+Zeugnisse|شهادات|pl|
+Zieh|اسحب|v|ziehen
+Ziel|هدف|n|
+Zigarette|سيجارة|f|
+Zigaretten|سجائر|pl|
+Zimmer|غرفة|n|
+Zirkus|سيرك / فوضى|m|
+zocken|يلعب ألعاب إلكترونية|v|
+Zoll|الجمارك|m|
+Zucker|سكر|m|
+zügiges|سريع|adj|zügig
+zuhört|يستمع|v|zuhören
+zukünftige|المستقبلي|adj|
+zulässig|مسموح|adj|
+zunächst|أولاً|adv|
+Zündung|الإشعال|f|
+zusätzlich|إضافي|adj|
+zusätzliche|إضافي|adj|
+Zusatzzeichen|لوحة إضافية|n|
+Zuschlägen|علاوات|pl|der Zuschlag
+Zuschuss|منحة / دعم|m|
+Zusicherung|تعهّد / موافقة مسبقة|f|
+Zuwanderer|مهاجرون|pl|
+Zuweisung|تخصيص|f|
+Zwanni|عشرون يورو (عامية)|m|
+Zweifel|شك|m|
+zweimal|مرتين|adv|
+Zwerg|قزم|m|
+Zwieback|خبز محمص (بقسماط)|m|
+zwischen|بين|prep|
+zwölf|اثنا عشر|num|

@@ -1,0 +1,193 @@
+=== amt31 | 2 | amt | Anmeldung zum Integrationskurs | التسجيل في دورة الاندماج
+@ السيد خالد وصل حديثاً ومعه «إذن المشاركة» في دورة الاندماج من دائرة الأجانب. يذهب إلى مدرسة لغة.
+A = Herr Khaled | مشارك جديد | m
+B = Frau Maurer | موظفة في مدرسة اللغة | f
+A: Guten Tag. | Ich habe hier einen Berechtigungsschein für den Integrationskurs. | Kann ich mich bei Ihnen anmelden? || نهارك سعيد. | معي هنا إذن المشاركة في دورة الاندماج. | هل أستطيع التسجيل عندكم؟
+B: Ja, gern. | Zuerst machen wir einen Einstufungstest, damit Sie in den richtigen Kurs kommen. || نعم، بكل سرور. | أولاً نعمل اختبار تحديد المستوى، لتدخل الدورة المناسبة.
+A: Ich habe in der Unterkunft schon ein bisschen Deutsch gelernt, mit Apps und YouTube. || تعلّمت قليلاً من الألمانية في السكن، بالتطبيقات ويوتيوب.
+B: Sehr schön, das hilft. | Der Test dauert etwa eine Stunde. | Haben Sie heute Zeit? || جميل جداً، هذا يساعد. | الاختبار يستغرق حوالي ساعة. | هل عندك وقت اليوم؟
+A: Ja. | Wann fängt der nächste Kurs an und wie oft ist Unterricht? || نعم. | متى تبدأ الدورة القادمة وكم مرة الدروس؟
+B: Der nächste Vormittagskurs beginnt am 2. März, Montag bis Freitag von 8:30 bis 12:45 Uhr. || الدورة الصباحية القادمة تبدأ في 2 مارس، من الإثنين إلى الجمعة من 8:30 حتى 12:45.
+A: Was kostet der Kurs? || كم تكلّف الدورة؟
+B: Mit Ihrer Berechtigung sind Sie verpflichtet teilzunehmen, und die Kosten übernimmt in Ihrem Fall das BAMF. | Fahrtkosten können Sie auch beantragen. || مع إذنك أنت ملزم بالمشاركة، والتكاليف في حالتك يتحملها المكتب الاتحادي للهجرة (BAMF). | ويمكنك أيضاً طلب تكاليف المواصلات.
+A: Und am Ende gibt es eine Prüfung? || وفي النهاية يوجد امتحان؟
+B: Ja, den „Deutsch-Test für Zuwanderer“ und den Test „Leben in Deutschland“ im Orientierungskurs. || نعم، «اختبار الألمانية للمهاجرين» واختبار «الحياة في ألمانيا» في دورة التوجيه.
+A: Super, ich freue mich darauf. | Wo mache ich jetzt den Test? || ممتاز، أنا متحمس لذلك. | أين أعمل الاختبار الآن؟
+B: Raum 4, zweiter Stock. | Bringen Sie bitte Ihren Ausweis mit. || الغرفة 4، الطابق الثاني. | أحضر هويتك من فضلك.
+p: einen Berechtigungsschein für den Integrationskurs = إذن مشاركة في دورة الاندماج
+p: Kann ich mich bei Ihnen anmelden? = هل أستطيع التسجيل عندكم؟
+p: in den richtigen Kurs kommen = دخول الدورة المناسبة
+p: Wann fängt der nächste Kurs an? = متى تبدأ الدورة القادمة؟
+p: Wie oft ist Unterricht? = كم مرة الدروس؟
+p: Sie sind verpflichtet teilzunehmen = أنت ملزم بالمشاركة
+p: die Kosten übernimmt das BAMF = التكاليف يتحملها BAMF
+p: Ich freue mich darauf = أنا متحمس لذلك
+v: der Integrationskurs, -e = دورة الاندماج
+v: der Berechtigungsschein = إذن المشاركة
+v: der Einstufungstest = اختبار تحديد المستوى
+v: der Unterricht = الدرس / الحصة
+v: verpflichtet = ملزم
+v: das BAMF = المكتب الاتحادي للهجرة واللاجئين
+v: der Orientierungskurs = دورة التوجيه (عن المجتمع الألماني)
+tip: هل تدفع شيئاً في دورة الاندماج يتوقف على وضعك (إلزام، مساعدات، دخل). اسأل دائماً: «Muss ich etwas bezahlen?» وأحضر قرار الجوب سنتر إن كان عندك.
+q: Was macht Herr Khaled zuerst? || ماذا يفعل أولاً؟ || Die Prüfung ;; *Einen Einstufungstest ;; Einen Arzttermin || «Zuerst machen wir einen Einstufungstest».
+q: Wie hat er schon Deutsch gelernt? || كيف تعلّم الألمانية؟ || In der Schule ;; *Mit Apps und YouTube ;; Gar nicht || «mit Apps und YouTube».
+q: Wann ist der Unterricht? || متى الدروس؟ || Abends ;; *Montag bis Freitag vormittags ;; Nur samstags || «Montag bis Freitag von 8:30 bis 12:45 Uhr».
+q: Welche Tests gibt es am Ende? || أي اختبارات في النهاية؟ || *DTZ und „Leben in Deutschland“ ;; Führerschein ;; Abitur || هذا ما ذكرته الموظفة.
+t: In welchem Raum macht er den Test? || في أي غرفة؟ || 4 ;; raum 4 ;; vier ;; raum vier || Raum 4. || «Raum 4, zweiter Stock».
+
+=== amt32 | 3 | beratung | Schulden: Hilfe bei der Schuldnerberatung | الديون: المساعدة في استشارة الديون
+@ السيد رائد عنده ديون من عقود هاتف وطلبات عبر الإنترنت. يذهب إلى استشارة الديون المجانية.
+A = Herr Raed | مُراجع | m
+B = Frau Lindner | مستشارة ديون | f
+A: Ich habe ein großes Problem. | Ich habe Schulden, und jetzt kommen Briefe vom Inkassobüro. || عندي مشكلة كبيرة. | عندي ديون، والآن تصل رسائل من شركة تحصيل الديون.
+B: Gut, dass Sie gekommen sind. | Das ist der wichtigste Schritt. | Wie viele Gläubiger haben Sie ungefähr? || جيد أنك جئت. | هذه أهم خطوة. | كم دائناً عندك تقريباً؟
+A: Drei, glaube ich. | Zwei Handyverträge und ein Online-Shop, bei dem ich auf Raten gekauft habe. || ثلاثة، على ما أظن. | عقدا هاتف ومتجر إلكتروني اشتريت منه بالتقسيط.
+B: Haben Sie alle Briefe dabei? || هل معك كل الرسائل؟
+A: Ja, aber ich habe viele nicht geöffnet, weil ich Angst hatte. || نعم، لكنني لم أفتح الكثير منها لأنني كنت خائفاً.
+B: Das machen viele. | Wir öffnen sie jetzt zusammen und machen eine Liste: wer, wie viel, seit wann. || كثيرون يفعلون ذلك. | سنفتحها الآن معاً ونعمل قائمة: من، كم، منذ متى.
+A: Muss ich alles auf einmal bezahlen? | Das kann ich nicht. || هل يجب أن أدفع كل شيء دفعة واحدة؟ | لا أستطيع ذلك.
+B: Nein. | Wir prüfen zuerst, ob die Forderungen überhaupt richtig sind. | Inkassogebühren sind oft zu hoch. | Dann schlagen wir den Gläubigern kleine Raten vor, die Sie wirklich zahlen können. || لا. | أولاً نتحقق إن كانت المطالبات صحيحة أصلاً. | رسوم التحصيل غالباً مرتفعة جداً. | ثم نقترح على الدائنين أقساطاً صغيرة تستطيع فعلاً دفعها.
+A: Und was ist mit meinem Konto? | Ich habe Angst, dass es gepfändet wird. || وماذا عن حسابي؟ | أخاف أن يُحجز عليه.
+B: Wir können Ihr Konto in ein P-Konto umwandeln. | Dann ist ein Grundbetrag geschützt. || يمكننا تحويل حسابك إلى «حساب محمي من الحجز» (P-Konto). | عندها يكون مبلغ أساسي محمياً.
+A: Danke. | Ich fühle mich schon viel leichter. || شكراً. | أشعر الآن بارتياح كبير.
+B: Ganz wichtig: Bitte keine neuen Verträge oder Ratenkäufe, bis wir fertig sind. || مهم جداً: من فضلك لا عقود جديدة ولا شراء بالتقسيط حتى ننتهي.
+p: Gut, dass Sie gekommen sind = جيد أنك جئت
+p: Das ist der wichtigste Schritt = هذه أهم خطوة
+p: auf Raten gekauft = اشتريت بالتقسيط
+p: weil ich Angst hatte = لأنني كنت خائفاً
+p: wer, wie viel, seit wann = من، كم، منذ متى
+p: alles auf einmal bezahlen = دفع كل شيء دفعة واحدة
+p: ob die Forderungen richtig sind = إن كانت المطالبات صحيحة
+p: Das Konto wird gepfändet = يُحجز على الحساب
+p: Ich fühle mich viel leichter = أشعر بارتياح كبير
+v: die Schulden (Pl.) = الديون
+v: das Inkassobüro = شركة تحصيل الديون
+v: der Gläubiger, - = الدائن
+v: die Forderung, -en = المطالبة
+v: die Rate, -n = القسط
+v: pfänden = يحجز (على مال)
+v: das P-Konto = الحساب المحمي من الحجز
+v: der Ratenkauf = الشراء بالتقسيط
+tip: لا تتجاهل رسائل الديون. استشارة الديون (Schuldnerberatung) عند Caritas وDiakonie والبلديات مجانية. لا تدفع لشركات «مساعدة الديون» التجارية قبل أن تسأل.
+q: Woher kommen die Schulden? || من أين الديون؟ || Miete ;; *Handyverträge und Online-Ratenkauf ;; Auto || «Zwei Handyverträge und ein Online-Shop».
+q: Warum hat er Briefe nicht geöffnet? || لماذا لم يفتح الرسائل؟ || Keine Zeit ;; *Er hatte Angst ;; Er kann nicht lesen || «weil ich Angst hatte».
+q: Was ist ein P-Konto? || ما هو P-Konto؟ || Ein Sparkonto ;; *Ein Konto mit geschütztem Grundbetrag ;; Ein Konto für Kinder || «Dann ist ein Grundbetrag geschützt».
+q: Was soll er bis zum Ende NICHT machen? || ماذا لا يفعل؟ || Briefe öffnen ;; *Neue Verträge oder Ratenkäufe ;; Zur Beratung kommen || «keine neuen Verträge oder Ratenkäufe».
+t: Wie viele Gläubiger hat er ungefähr? || كم دائناً تقريباً؟ || drei ;; 3 || Drei. || «Drei, glaube ich».
+
+=== amt33 | 2 | beratung | Handyvertrag kündigen: Verbraucherzentrale | إلغاء عقد الهاتف: مركز حماية المستهلك
+@ السيدة هبة وقّعت في الشارع عقد هاتف لم تفهمه. تذهب إلى مركز حماية المستهلك.
+A = Frau Hiba | مُراجعة | f
+B = Herr Vogt | مستشار في مركز حماية المستهلك | m
+A: Ein Mann hat mich in der Fußgängerzone angesprochen, und ich habe einen Handyvertrag unterschrieben. | Jetzt soll ich 45 Euro im Monat zahlen! || رجل كلّمني في منطقة المشاة، ووقّعت عقد هاتف. | والآن يجب أن أدفع 45 يورو شهرياً!
+B: Wann haben Sie unterschrieben? || متى وقّعتِ؟
+A: Vor neun Tagen. || قبل تسعة أيام.
+B: Dann haben Sie wahrscheinlich Glück. | Bei Verträgen außerhalb von Geschäftsräumen gibt es meistens ein Widerrufsrecht von 14 Tagen. || إذن أنت على الأرجح محظوظة. | في العقود الموقّعة خارج المحلات يوجد غالباً حق تراجع لمدة 14 يوماً.
+A: Was muss ich tun? || ماذا يجب أن أفعل؟
+B: Sie schreiben einen Widerruf an die Firma, per E-Mail und am besten auch per Einschreiben. | Ohne Begründung, ein Satz reicht. || تكتبين تراجعاً إلى الشركة، بالبريد الإلكتروني والأفضل أيضاً برسالة مسجلة. | دون سبب، جملة واحدة تكفي.
+A: Was schreibe ich genau? || ماذا أكتب بالضبط؟
+B: Zum Beispiel: „Hiermit widerrufe ich den Vertrag vom 3. Oktober mit der Kundennummer … .“ | Datum und Unterschrift nicht vergessen. || مثلاً: «بهذا أتراجع عن العقد بتاريخ 3 أكتوبر ورقم الزبون … .» | لا تنسي التاريخ والتوقيع.
+A: Und das Handy, das ich bekommen habe? || والهاتف الذي استلمته؟
+B: Das schicken Sie zurück, gut verpackt. | Heben Sie den Beleg von der Post auf. || ترسلينه إليهم، مغلّفاً جيداً. | احتفظي بإيصال البريد.
+A: Danke. | Ab jetzt unterschreibe ich nichts mehr auf der Straße. || شكراً. | من الآن لن أوقّع أي شيء في الشارع.
+p: hat mich angesprochen = كلّمني
+p: Dann haben Sie wahrscheinlich Glück = إذن أنت على الأرجح محظوظة
+p: außerhalb von Geschäftsräumen = خارج المحلات
+p: ein Widerrufsrecht von 14 Tagen = حق تراجع لمدة 14 يوماً
+p: per Einschreiben = برسالة مسجلة
+p: Ohne Begründung, ein Satz reicht = دون سبب، جملة تكفي
+p: Hiermit widerrufe ich den Vertrag = بهذا أتراجع عن العقد
+p: Heben Sie den Beleg auf = احتفظي بالإيصال
+v: die Verbraucherzentrale = مركز حماية المستهلك
+v: die Fußgängerzone = منطقة المشاة
+v: der Handyvertrag = عقد الهاتف المحمول
+v: der Widerruf = التراجع (عن عقد)
+v: das Einschreiben = الرسالة المسجلة
+v: die Unterschrift, -en = التوقيع
+v: verpacken = يغلّف
+v: der Beleg, -e = الإيصال
+tip: حق التراجع (Widerrufsrecht) لـ14 يوماً يسري غالباً على الشراء عبر الإنترنت والعقود خارج المحلات. القاعدة الذهبية: لا توقّع شيئاً لا تفهمه — قل: «Ich nehme das mit und lese es zu Hause».
+q: Wo hat Frau Hiba unterschrieben? || أين وقّعت؟ || Im Laden ;; *In der Fußgängerzone ;; Online || «in der Fußgängerzone».
+q: Wie lange ist das Widerrufsrecht meistens? || كم مدة حق التراجع غالباً؟ || 3 Tage ;; *14 Tage ;; 1 Jahr || «von 14 Tagen».
+q: Braucht sie eine Begründung? || هل تحتاج سبباً؟ || Ja, eine lange ;; *Nein ;; Nur vom Arzt || «Ohne Begründung».
+q: Was soll sie mit dem Handy machen? || ماذا تفعل بالهاتف؟ || Behalten ;; *Zurückschicken ;; Verkaufen || «Das schicken Sie zurück».
+t: Wie viel soll sie im Monat zahlen? || كم شهرياً؟ || 45 ;; 45 euro ;; fünfundvierzig || 45 Euro. || «45 Euro im Monat».
+
+=== amt34 | 3 | familie | Unterhaltsvorschuss beim Jugendamt | سلفة النفقة في مكتب رعاية الشباب
+@ السيدة رولا انفصلت عن زوجها، وهو لا يدفع نفقة الأطفال. تسأل في مكتب رعاية الشباب (Jugendamt).
+A = Frau Rula | أم | f
+B = Frau Haas | موظفة في Jugendamt | f
+A: Guten Tag. | Ich lebe seit einem halben Jahr getrennt. | Der Vater meiner Kinder zahlt keinen Unterhalt. || نهارك سعيد. | أعيش منفصلة منذ نصف سنة. | والد أطفالي لا يدفع النفقة.
+B: Das tut mir leid. | In so einem Fall können Sie Unterhaltsvorschuss beantragen. || آسفة لذلك. | في حالة كهذه يمكنك طلب «سلفة النفقة».
+A: Was bedeutet das genau? || ماذا يعني ذلك بالضبط؟
+B: Der Staat zahlt Ihnen für die Kinder einen bestimmten Betrag. | Danach versucht das Jugendamt, das Geld vom Vater zurückzuholen. || الدولة تدفع لك مبلغاً معيناً للأطفال. | ثم يحاول مكتب رعاية الشباب استرداد المال من الأب.
+A: Muss ich dann mit ihm sprechen? | Das möchte ich nicht. || هل يجب أن أتكلم معه عندها؟ | لا أريد ذلك.
+B: Nein, das machen wir. | Sie müssen nur seine Daten angeben, soweit Sie sie kennen: Name, Adresse, Arbeitgeber. || لا، نحن نفعل ذلك. | عليك فقط أن تعطي بياناته بقدر ما تعرفينها: الاسم، العنوان، صاحب العمل.
+A: Wie alt dürfen die Kinder sein? | Mein Sohn ist 13, meine Tochter 7. || كم يجب أن يكون عمر الأطفال؟ | ابني عمره 13، وابنتي 7.
+B: Für beide ist es grundsätzlich möglich. | Bei älteren Kindern gibt es zusätzliche Bedingungen, das prüfen wir. || لكليهما ممكن من حيث المبدأ. | للأطفال الأكبر سناً توجد شروط إضافية، نتحقق منها.
+A: Gibt es auch Beratung, wie wir das mit dem Umgang regeln? | Die Kinder möchten ihren Vater sehen. || هل توجد أيضاً استشارة حول تنظيم الزيارات؟ | الأطفال يريدون رؤية والدهم.
+B: Ja, das Jugendamt bietet auch Beratung zu Trennung und Umgang an. | Das ist freiwillig und kostenlos. || نعم، مكتب رعاية الشباب يقدّم أيضاً استشارة حول الانفصال والزيارات. | وهي طوعية ومجانية.
+A: Danke, das hilft mir sehr. || شكراً، هذا يساعدني كثيراً.
+p: seit einem halben Jahr getrennt = منفصلة منذ نصف سنة
+p: zahlt keinen Unterhalt = لا يدفع النفقة
+p: In so einem Fall = في حالة كهذه
+p: das Geld zurückholen = استرداد المال
+p: Das möchte ich nicht = لا أريد ذلك
+p: soweit Sie sie kennen = بقدر ما تعرفينها
+p: zusätzliche Bedingungen = شروط إضافية
+p: den Umgang regeln = تنظيم الزيارات (حق الرؤية)
+p: freiwillig und kostenlos = طوعية ومجانية
+v: das Jugendamt = مكتب رعاية الشباب والأطفال
+v: getrennt = منفصل
+v: der Unterhalt = النفقة
+v: der Unterhaltsvorschuss = سلفة النفقة
+v: angeben = يذكر / يعطي (بيانات)
+v: die Bedingung, -en = الشرط
+v: der Umgang = حق الرؤية / الزيارة (للأطفال)
+v: die Trennung = الانفصال
+tip: «Jugendamt» ليس فقط للمشاكل، بل يقدّم استشارات مجانية للعائلات. المبالغ والشروط الدقيقة لسلفة النفقة تتغير، فاسأل مكتب مقاطعتك.
+q: Was ist das Problem von Frau Rula? || ما مشكلتها؟ || Sie hat keine Wohnung ;; *Der Vater zahlt keinen Unterhalt ;; Die Kinder sind krank || «Der Vater meiner Kinder zahlt keinen Unterhalt».
+q: Wer spricht mit dem Vater wegen des Geldes? || من يتكلم مع الأب بشأن المال؟ || Frau Rula ;; *Das Jugendamt ;; Die Kinder || «Nein, das machen wir».
+q: Wie alt ist die Tochter? || كم عمر الابنة؟ || 13 ;; *7 ;; 3 || «meine Tochter 7».
+q: Was bedeutet „Umgang“ hier? || ما معنى Umgang هنا؟ || السلوك ;; *حق رؤية الأطفال ;; الحي || في سياق الأطفال بعد الانفصال.
+t: Seit wann lebt sie getrennt? (seit einem halben …) || منذ متى منفصلة؟ || jahr ;; halben jahr ;; seit einem halben jahr || Seit einem halben Jahr. || ein halbes Jahr = ستة أشهر.
+
+=== amt35 | 2 | familie | Einen Kita-Platz finden | إيجاد مكان في الروضة
+@ السيد وائل يبحث عن مكان في الروضة لابنته (سنتان). يسأل في قسم الأطفال في البلدية.
+A = Herr Wael | أب | m
+B = Frau Brandt | موظفة في قسم الروضات | f
+A: Guten Tag. | Ich suche einen Kita-Platz für meine Tochter. | Sie ist zwei Jahre alt. || نهارك سعيد. | أبحث عن مكان في الروضة لابنتي. | عمرها سنتان.
+B: Guten Tag. | Haben Sie sich schon im Kita-Portal der Stadt angemeldet? || نهارك سعيد. | هل سجّلت في بوابة الروضات الإلكترونية للمدينة؟
+A: Nein, was ist das? || لا، ما هذه؟
+B: Dort melden Sie Ihr Kind an und wählen bis zu drei Wunsch-Kitas aus. | Die Kitas sehen dann Ihre Anmeldung. || هناك تسجّل طفلك وتختار حتى ثلاث روضات مفضلة. | والروضات ترى تسجيلك عندها.
+A: Wie lange muss man warten? || كم يجب الانتظار؟
+B: Das ist leider sehr unterschiedlich. | Die meisten Plätze werden zum 1. August vergeben. | Melden Sie Ihr Kind so früh wie möglich an. || هذا للأسف مختلف جداً. | معظم الأماكن تُوزَّع في 1 أغسطس. | سجّل طفلك في أقرب وقت ممكن.
+A: Mein Kind hat doch einen Rechtsanspruch, oder? || طفلي له حق قانوني، أليس كذلك؟
+B: Ja, ab dem ersten Geburtstag gibt es einen Rechtsanspruch auf Betreuung. | Wenn Sie keinen Platz finden, melden Sie sich bitte schriftlich beim Jugendamt. || نعم، ابتداءً من عيد الميلاد الأول يوجد حق قانوني في الرعاية. | إذا لم تجد مكاناً، تواصل كتابياً مع مكتب رعاية الشباب.
+A: Muss ich für die Kita bezahlen? || هل يجب أن أدفع للروضة؟
+B: Das hängt vom Einkommen ab, und die letzten zwei Kita-Jahre vor der Schule sind in NRW beitragsfrei. | Das Essen bezahlt man meistens extra. || هذا يتوقف على الدخل، والسنتان الأخيرتان في الروضة قبل المدرسة مجانيتان في NRW. | الطعام يُدفع غالباً بشكل منفصل.
+A: Danke. | Gibt es bis dahin auch Tagesmütter? || شكراً. | هل توجد حتى ذلك الحين مربيات نهاريات؟
+B: Ja, Kindertagespflege ist eine gute Alternative, besonders für Kinder unter drei. | Die Liste bekommen Sie auch beim Jugendamt. || نعم، الرعاية النهارية عند مربية بديل جيد، خاصة للأطفال تحت ثلاث سنوات. | القائمة تحصل عليها أيضاً من مكتب رعاية الشباب.
+p: einen Kita-Platz suchen = البحث عن مكان في الروضة
+p: Haben Sie sich schon angemeldet? = هل سجّلت؟
+p: bis zu drei Wunsch-Kitas = حتى ثلاث روضات مفضلة
+p: Das ist sehr unterschiedlich = هذا مختلف جداً
+p: werden zum 1. August vergeben = تُوزَّع في 1 أغسطس
+p: einen Rechtsanspruch auf Betreuung = حق قانوني في الرعاية
+p: Das hängt vom Einkommen ab = يتوقف على الدخل
+p: eine gute Alternative = بديل جيد
+v: die Kita (Kindertagesstätte) = الروضة / الحضانة
+v: der Platz, Plätze = المكان
+v: vergeben = يوزّع / يمنح
+v: der Rechtsanspruch = الحق القانوني
+v: die Betreuung = الرعاية
+v: beitragsfrei = بلا رسوم
+v: die Tagesmutter, -mütter = المربية النهارية
+v: die Kindertagespflege = الرعاية النهارية عند مربية
+tip: سجّل الطفل مبكراً جداً (حتى قبل سنة). اكتب إلى أكثر من روضة وزُرها شخصياً. اسأل: «Wann ist der Tag der offenen Tür?»
+q: Wie alt ist die Tochter? || كم عمرها؟ || Ein Jahr ;; *Zwei Jahre ;; Vier Jahre || «Sie ist zwei Jahre alt».
+q: Wo meldet man das Kind an? || أين يُسجَّل الطفل؟ || Bei der Polizei ;; *Im Kita-Portal der Stadt ;; Beim Arzt || «im Kita-Portal der Stadt».
+q: Ab wann gibt es einen Rechtsanspruch? || متى يبدأ الحق القانوني؟ || Ab der Geburt ;; *Ab dem ersten Geburtstag ;; Ab drei Jahren || «ab dem ersten Geburtstag».
+q: Was ist eine Alternative für Kinder unter drei? || ما البديل للأطفال تحت ثلاث؟ || Die Schule ;; *Die Kindertagespflege ;; Der Sportverein || «Kindertagespflege ist eine gute Alternative».
+t: Zu welchem Datum werden die meisten Plätze vergeben? || في أي تاريخ تُوزَّع معظم الأماكن؟ || 1. august ;; 1 august ;; zum 1. august ;; ersten august ;; 01.08. || Zum 1. August. || بداية سنة الروضة.

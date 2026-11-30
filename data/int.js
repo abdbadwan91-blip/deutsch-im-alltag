@@ -1,0 +1,2344 @@
+/* Liste C – Vorstellungsgespräche & Behördengespräche (50 Dialoge)
+   automatisch erzeugt aus content/int_*.txt mit tools/build_content.py – bitte dort bearbeiten.
+   Format: siehe data/README.md */
+DA.addDialogues([
+{
+  id: "int01", col: "int", level: 1, topic: "bewerbung",
+  title: "Vorstellungsgespräch im Lager", title_ar: "مقابلة عمل في مستودع",
+  setting_ar: "السيد ماهر يتقدم لوظيفة عامل مستودع في شركة لوجستية قرب فيزل. يجلس مع رئيس الوردية.",
+  speakers: { A: { name: "Herr Schröder", role: "رئيس الوردية", g: "m" }, B: { name: "Herr Maher", role: "متقدم للوظيفة", g: "m" } },
+  lines: [
+    ["A", "Guten Tag, Herr Maher, schön, dass Sie da sind. | Bitte nehmen Sie Platz.", "نهارك سعيد يا سيد ماهر، جميل أنك هنا. | تفضّل اجلس."],
+    ["B", "Guten Tag, vielen Dank für die Einladung.", "نهارك سعيد، شكراً جزيلاً على الدعوة."],
+    ["A", "Erzählen Sie mal kurz: | Haben Sie schon im Lager gearbeitet?", "احكِ لي باختصار: | هل عملت في مستودع من قبل؟"],
+    ["B", "Ja, ein Jahr bei einer Zeitarbeitsfirma. | Ich habe Pakete kommissioniert und Lkw beladen.", "نعم، سنة في شركة عمل مؤقت. | جهّزت الطلبيات وحمّلت الشاحنات."],
+    ["A", "Sehr gut. | Haben Sie einen Staplerschein?", "ممتاز. | هل عندك رخصة الرافعة الشوكية؟"],
+    ["B", "Noch nicht, aber ich würde ihn gern machen.", "ليس بعد، لكنني أود أن أحصل عليها."],
+    ["A", "Das können wir intern organisieren. | Bei uns gibt es Schichtarbeit: Früh-, Spät- und manchmal Nachtschicht. | Ist das ein Problem für Sie?", "يمكننا تنظيم ذلك داخلياً. | عندنا عمل بالورديات: صباحية ومسائية وأحياناً ليلية. | هل هذه مشكلة بالنسبة لك؟"],
+    ["B", "Nein, ich bin flexibel. | Wie komme ich nachts hierher? | Ich habe noch kein Auto.", "لا، أنا مرن. | كيف أصل إلى هنا ليلاً؟ | ليس عندي سيارة بعد."],
+    ["A", "Viele Kollegen bilden Fahrgemeinschaften. | Und es gibt einen Werksbus von Wesel Bahnhof.", "كثير من الزملاء يشكّلون مجموعات سفر مشتركة. | ويوجد باص للشركة من محطة فيزل."],
+    ["B", "Das ist super. | Darf ich fragen, wann ich anfangen könnte?", "هذا رائع. | هل يمكنني أن أسأل متى يمكنني أن أبدأ؟"],
+    ["A", "Wenn alles passt, schon am Ersten nächsten Monats. | Sie hören bis Freitag von uns.", "إذا كان كل شيء مناسباً، فمنذ أول الشهر القادم. | ستسمع منا حتى يوم الجمعة."]
+  ],
+  phrases: [
+    ["Bitte nehmen Sie Platz", "تفضّل اجلس"],
+    ["Vielen Dank für die Einladung", "شكراً على الدعوة"],
+    ["Erzählen Sie mal kurz", "احكِ باختصار"],
+    ["Ich würde ihn gern machen", "أود أن أحصل عليه"],
+    ["Ist das ein Problem für Sie?", "هل هذه مشكلة لك؟"],
+    ["Ich bin flexibel", "أنا مرن"],
+    ["Darf ich fragen, wann ich anfangen könnte?", "هل أستطيع أن أسأل متى أبدأ؟"],
+    ["Sie hören bis Freitag von uns", "ستسمع منا حتى الجمعة"]
+  ],
+  vocab: [
+    ["das Lager, -", "المستودع"],
+    ["kommissionieren", "يجهّز الطلبيات"],
+    ["beladen", "يحمّل"],
+    ["der Staplerschein", "رخصة الرافعة الشوكية"],
+    ["die Schichtarbeit", "العمل بالورديات"],
+    ["die Fahrgemeinschaft, -en", "مجموعة سفر مشترك"],
+    ["der Werksbus", "باص الشركة"]
+  ],
+  tip: "في المقابلة أجب بجمل قصيرة وواضحة واذكر خبرة عملية: «Ich habe … gemacht». وفي النهاية اسأل سؤالاً واحداً على الأقل — هذا يُظهر اهتماماً.",
+  quiz: [
+    { q: "Wo hat Herr Maher schon gearbeitet?", qa: "أين عمل من قبل؟", o: ["In einem Restaurant", "Bei einer Zeitarbeitsfirma im Lager", "In einer Schule"], a: 1, e: "«ein Jahr bei einer Zeitarbeitsfirma»." },
+    { q: "Hat er einen Staplerschein?", qa: "هل عنده رخصة الرافعة؟", o: ["Ja", "Noch nicht", "Er will keinen"], a: 1, e: "«Noch nicht»." },
+    { q: "Wie kommt er nachts zur Arbeit?", qa: "كيف يصل ليلاً؟", o: ["Mit dem Taxi", "Mit dem Werksbus oder einer Fahrgemeinschaft", "Zu Fuß"], a: 1, e: "هذا ما قاله رئيس الوردية." },
+    { q: "Was bedeutet „Ich bin flexibel“?", qa: "ما معناها؟", o: ["أنا مرن", "أنا متعب", "أنا مشغول"], a: 0, e: "flexibel = مرن." },
+    { q: "Bis wann hört er von der Firma?", qa: "حتى متى يسمع منهم؟", t: 1, a: ["freitag", "bis freitag"], s: "Bis Freitag.", e: "«Sie hören bis Freitag von uns»." }
+  ]
+},
+{
+  id: "int02", col: "int", level: 2, topic: "bewerbung",
+  title: "Bewerbung als Pflegehelferin", title_ar: "التقدم كمساعدة تمريض",
+  setting_ar: "السيدة هالة تتقدم لوظيفة مساعدة تمريض في دار للمسنين. تتحدث مع مديرة قسم التمريض.",
+  speakers: { A: { name: "Frau Wagner", role: "مديرة التمريض", g: "f" }, B: { name: "Frau Hala", role: "متقدمة", g: "f" } },
+  lines: [
+    ["A", "Frau Hala, warum möchten Sie in der Pflege arbeiten?", "سيدة هالة، لماذا تريدين العمل في التمريض؟"],
+    ["B", "Ich arbeite gern mit Menschen. | In Syrien habe ich meine Großmutter jahrelang gepflegt. | Das hat mir gezeigt, wie wichtig diese Arbeit ist.", "أحب العمل مع الناس. | في سوريا اعتنيت بجدتي سنوات طويلة. | وهذا أظهر لي كم هذا العمل مهم."],
+    ["A", "Das ist eine gute Motivation. | Haben Sie schon in Deutschland in der Pflege gearbeitet?", "هذا دافع جيد. | هل عملتِ في التمريض في ألمانيا من قبل؟"],
+    ["B", "Ja, ich habe ein dreimonatiges Praktikum in einem Pflegeheim in Hamminkeln gemacht.", "نعم، قمت بتدريب لمدة ثلاثة أشهر في دار رعاية في هامنكلن."],
+    ["A", "Was waren dort Ihre Aufgaben?", "ما كانت مهامك هناك؟"],
+    ["B", "Ich habe bei der Körperpflege geholfen, Essen verteilt und mit den Bewohnern gesprochen und gespielt.", "ساعدت في العناية الجسدية، ووزعت الطعام، وتحدثت مع المقيمين ولعبت معهم."],
+    ["A", "Wie gehen Sie mit Stress um, zum Beispiel wenn mehrere Bewohner gleichzeitig klingeln?", "كيف تتعاملين مع الضغط، مثلاً إذا رنّ عدة مقيمين في الوقت نفسه؟"],
+    ["B", "Ich bleibe ruhig und überlege, was am dringendsten ist. | Wenn ich unsicher bin, frage ich eine Fachkraft.", "أبقى هادئة وأفكر ما هو الأكثر إلحاحاً. | وإذا لم أكن متأكدة، أسأل ممرضة متخصصة."],
+    ["A", "Sehr gut, das ist genau richtig. | Später könnten Sie auch eine Ausbildung zur Pflegefachfrau machen.", "ممتاز، هذا صحيح تماماً. | لاحقاً يمكنك أيضاً أن تقومي بتدريب مهني لتصبحي ممرضة متخصصة."],
+    ["B", "Das wäre mein Ziel. | Wie sind die Arbeitszeiten hier?", "هذا سيكون هدفي. | كيف أوقات العمل هنا؟"],
+    ["A", "Wir arbeiten im Schichtdienst, auch am Wochenende, aber Sie bekommen den Dienstplan vier Wochen im Voraus.", "نعمل بنظام الورديات، أيضاً في عطلة نهاية الأسبوع، لكنك تحصلين على جدول الدوام قبل أربعة أسابيع."]
+  ],
+  phrases: [
+    ["Warum möchten Sie … arbeiten?", "لماذا تريدين العمل في …؟"],
+    ["Ich arbeite gern mit Menschen", "أحب العمل مع الناس"],
+    ["Das hat mir gezeigt, wie wichtig … ist", "هذا أظهر لي كم … مهم"],
+    ["Was waren Ihre Aufgaben?", "ما كانت مهامك؟"],
+    ["Wie gehen Sie mit Stress um?", "كيف تتعامل مع الضغط؟"],
+    ["was am dringendsten ist", "ما هو الأكثر إلحاحاً"],
+    ["Das wäre mein Ziel", "هذا سيكون هدفي"],
+    ["vier Wochen im Voraus", "قبل أربعة أسابيع"]
+  ],
+  vocab: [
+    ["die Pflege", "التمريض / الرعاية"],
+    ["das Pflegeheim, -e", "دار الرعاية"],
+    ["die Körperpflege", "العناية الجسدية"],
+    ["der Bewohner, -", "المقيم"],
+    ["die Fachkraft, -kräfte", "الموظف المتخصص"],
+    ["der Schichtdienst", "نظام الورديات"],
+    ["der Dienstplan", "جدول الدوام"]
+  ],
+  tip: "سؤال «Wie gehen Sie mit Stress um?» شائع جداً. الجواب الجيد: مثال عملي + «Ich bleibe ruhig» + «Ich frage, wenn ich unsicher bin». الصدق مع الرغبة في التعلم يترك انطباعاً جيداً.",
+  quiz: [
+    { q: "Wen hat Frau Hala in Syrien gepflegt?", qa: "بمن اعتنت في سوريا؟", o: ["Ihre Mutter", "Ihre Großmutter", "Ihren Onkel"], a: 1, e: "«meine Großmutter»." },
+    { q: "Wie lange war ihr Praktikum?", qa: "كم كان تدريبها؟", o: ["Ein Monat", "Drei Monate", "Ein Jahr"], a: 1, e: "«dreimonatiges Praktikum»." },
+    { q: "Was macht sie, wenn sie unsicher ist?", qa: "ماذا تفعل إذا لم تكن متأكدة؟", o: ["Sie geht nach Hause", "Sie fragt eine Fachkraft", "Sie wartet"], a: 1, e: "«frage ich eine Fachkraft»." },
+    { q: "Wann bekommt man den Dienstplan?", qa: "متى يحصل المرء على الجدول؟", o: ["Am selben Tag", "Vier Wochen im Voraus", "Nie"], a: 1, e: "«vier Wochen im Voraus»." },
+    { q: "Was wäre ihr Ziel? (eine Ausbildung zur …)", qa: "ما هدفها؟", t: 1, a: ["pflegefachfrau", "zur pflegefachfrau"], s: "Pflegefachfrau", e: "ممرضة متخصصة." }
+  ]
+},
+{
+  id: "int03", col: "int", level: 3, topic: "bewerbung",
+  title: "Elektriker mit ausländischem Abschluss", title_ar: "كهربائي بشهادة أجنبية",
+  setting_ar: "السيد وائل كهربائي من سوريا. يتقدم لشركة كهرباء في فيزل. صاحب الشركة يسأل عن خبرته والاعتراف بشهادته.",
+  speakers: { A: { name: "Herr Krämer", role: "صاحب الشركة", g: "m" }, B: { name: "Herr Wael", role: "كهربائي", g: "m" } },
+  lines: [
+    ["A", "Herr Wael, Sie haben in Syrien als Elektriker gearbeitet. | Wie lange?", "سيد وائل، عملت في سوريا ككهربائي. | كم من الوقت؟"],
+    ["B", "Acht Jahre, hauptsächlich in der Gebäudeinstallation. | Ich habe Leitungen verlegt, Sicherungskästen installiert und Fehler gesucht.", "ثماني سنوات، بشكل أساسي في تمديدات المباني. | مددت الأسلاك، وركبت علب الفيوزات، وبحثت عن الأعطال."],
+    ["A", "Ist Ihr Abschluss in Deutschland anerkannt?", "هل شهادتك معترف بها في ألمانيا؟"],
+    ["B", "Ich habe eine teilweise Anerkennung bekommen. | Mir fehlen noch Kenntnisse in den deutschen Normen und Vorschriften.", "حصلت على اعتراف جزئي. | ما زالت تنقصني معرفة بالمعايير واللوائح الألمانية."],
+    ["A", "Das ist ehrlich, danke. | Wie wollen Sie das nachholen?", "هذا صادق، شكراً. | كيف تريد تعويض ذلك؟"],
+    ["B", "Es gibt eine Anpassungsqualifizierung bei der Handwerkskammer. | Am besten würde ich sie berufsbegleitend machen, also während ich bei Ihnen arbeite.", "يوجد تأهيل تكميلي في غرفة الحرف. | الأفضل أن أقوم به بالتوازي مع العمل، أي أثناء عملي عندكم."],
+    ["A", "Das klingt vernünftig. | Am Anfang könnten Sie als Helfer unter Aufsicht eines Gesellen arbeiten.", "هذا يبدو معقولاً. | في البداية يمكنك أن تعمل كمساعد تحت إشراف حِرَفي مؤهل."],
+    ["B", "Damit bin ich einverstanden. | Mir ist wichtig, dass ich mich weiterentwickeln kann.", "أنا موافق على ذلك. | المهم بالنسبة لي أن أستطيع أن أتطور."],
+    ["A", "Wie sieht es mit Ihren Deutschkenntnissen bei Fachbegriffen aus?", "كيف وضع لغتك الألمانية في المصطلحات التقنية؟"],
+    ["B", "Ich lerne jeden Tag Fachwortschatz. | Manche Wörter kenne ich noch nicht, aber ich frage nach und schreibe sie auf.", "أتعلم كل يوم مفردات مهنية. | بعض الكلمات لا أعرفها بعد، لكنني أسأل وأكتبها."],
+    ["A", "Gut. | Ich schlage vor, Sie kommen zwei Tage zum Probearbeiten auf eine Baustelle.", "جيد. | أقترح أن تأتي يومين للعمل التجريبي في ورشة بناء."]
+  ],
+  phrases: [
+    ["hauptsächlich in …", "بشكل أساسي في …"],
+    ["Ist Ihr Abschluss anerkannt?", "هل شهادتك معترف بها؟"],
+    ["Mir fehlen noch Kenntnisse in …", "تنقصني معرفة بـ …"],
+    ["Wie wollen Sie das nachholen?", "كيف تريد تعويض ذلك؟"],
+    ["berufsbegleitend", "بالتوازي مع العمل"],
+    ["Das klingt vernünftig", "يبدو معقولاً"],
+    ["Damit bin ich einverstanden", "أنا موافق على ذلك"],
+    ["Wie sieht es mit … aus?", "كيف وضع …؟"]
+  ],
+  vocab: [
+    ["die Gebäudeinstallation", "تمديدات المباني"],
+    ["die Leitung, -en", "السلك / الخط"],
+    ["der Sicherungskasten", "علبة الفيوزات"],
+    ["die Anerkennung", "الاعتراف (بالشهادة)"],
+    ["die Vorschrift, -en", "اللائحة / التعليمات"],
+    ["die Anpassungsqualifizierung", "التأهيل التكميلي"],
+    ["der Geselle, -n", "الحِرَفي المؤهل"],
+    ["der Fachbegriff, -e", "المصطلح التقني"]
+  ],
+  tip: "إذا كان اعتراف شهادتك جزئياً، قل ذلك بصراحة واشرح خطتك. عبارة «Ich frage nach und schreibe es auf» تُظهر أنك تتعلم بجدية.",
+  quiz: [
+    { q: "Wie lange hat Herr Wael als Elektriker gearbeitet?", qa: "كم سنة عمل؟", o: ["Drei Jahre", "Acht Jahre", "Zwölf Jahre"], a: 1, e: "«Acht Jahre»." },
+    { q: "Was für eine Anerkennung hat er?", qa: "أي اعتراف حصل؟", o: ["Volle", "Teilweise", "Keine"], a: 1, e: "«eine teilweise Anerkennung»." },
+    { q: "Wie möchte er die Qualifizierung machen?", qa: "كيف يريد التأهيل؟", o: ["Vollzeit ohne Arbeit", "Berufsbegleitend", "Im Ausland"], a: 1, e: "«berufsbegleitend»." },
+    { q: "Was schlägt Herr Krämer vor?", qa: "ماذا يقترح؟", o: ["Einen Sprachkurs", "Zwei Tage Probearbeiten", "Eine Absage"], a: 1, e: "«zwei Tage zum Probearbeiten»." },
+    { q: "Wo gibt es die Anpassungsqualifizierung? (bei der …)", qa: "أين يوجد التأهيل؟", t: 1, a: ["handwerkskammer", "bei der handwerkskammer"], s: "Bei der Handwerkskammer.", e: "غرفة الحرف." }
+  ]
+},
+{
+  id: "int04", col: "int", level: 1, topic: "bewerbung",
+  title: "Küchenhilfe im Restaurant", title_ar: "مساعد مطبخ في مطعم",
+  setting_ar: "السيد يزن يتقدم كمساعد مطبخ في مطعم إيطالي. الطاهي يجري معه محادثة قصيرة.",
+  speakers: { A: { name: "Herr Rossi", role: "الطاهي", g: "m" }, B: { name: "Herr Yazan", role: "متقدم", g: "m" } },
+  lines: [
+    ["A", "Hallo, du bist Yazan, oder? | Wir duzen uns hier in der Küche, okay?", "مرحباً، أنت يزن، صحيح؟ | نحن نتخاطب بـ«أنت» هنا في المطبخ، اتفقنا؟"],
+    ["B", "Ja, klar, gern. | Hallo!", "نعم، طبعاً، بكل سرور. | مرحباً!"],
+    ["A", "Hast du schon mal in einer Küche gearbeitet?", "هل عملت في مطبخ من قبل؟"],
+    ["B", "Ja, in einem Imbiss in Dinslaken. | Ich habe Gemüse geschnitten, gespült und die Küche sauber gemacht.", "نعم، في مطعم وجبات سريعة في دينسلاكن. | قطّعت الخضار، وغسلت الصحون، ونظّفت المطبخ."],
+    ["A", "Gut. | Bei uns ist es abends sehr stressig, besonders am Wochenende. | Kannst du schnell arbeiten?", "جيد. | عندنا المساء مزدحم جداً، خاصة في عطلة الأسبوع. | هل تستطيع أن تعمل بسرعة؟"],
+    ["B", "Ja, und ich arbeite sauber. | Hygiene ist mir wichtig.", "نعم، وأعمل بنظافة. | النظافة مهمة لي."],
+    ["A", "Hast du eine Belehrung vom Gesundheitsamt?", "هل عندك شهادة التوعية الصحية من مكتب الصحة؟"],
+    ["B", "Noch nicht. | Wo bekomme ich die?", "ليس بعد. | أين أحصل عليها؟"],
+    ["A", "Beim Gesundheitsamt in Wesel, man kann sie oft auch online machen. | Die brauchst du, bevor du anfängst.", "في مكتب الصحة في فيزل، وغالباً يمكن القيام بها عبر الإنترنت. | تحتاجها قبل أن تبدأ."],
+    ["B", "Okay, ich kümmere mich diese Woche darum.", "حسناً، سأهتم بذلك هذا الأسبوع."],
+    ["A", "Super. | Komm am Samstag um 16 Uhr zum Probearbeiten, mit schwarzer Hose und festen Schuhen.", "ممتاز. | تعال يوم السبت الساعة 16 للعمل التجريبي، ببنطال أسود وأحذية متينة."]
+  ],
+  phrases: [
+    ["Wir duzen uns hier", "نتخاطب بـ«أنت» هنا"],
+    ["Hast du schon mal … gearbeitet?", "هل عملت من قبل …؟"],
+    ["Kannst du schnell arbeiten?", "هل تستطيع العمل بسرعة؟"],
+    ["Hygiene ist mir wichtig", "النظافة مهمة لي"],
+    ["Wo bekomme ich die?", "أين أحصل عليها؟"],
+    ["bevor du anfängst", "قبل أن تبدأ"],
+    ["Ich kümmere mich darum", "سأهتم بذلك"],
+    ["mit festen Schuhen", "بأحذية متينة"]
+  ],
+  vocab: [
+    ["die Küchenhilfe", "مساعد المطبخ"],
+    ["duzen", "يخاطب بـ«du»"],
+    ["der Imbiss", "مطعم الوجبات السريعة"],
+    ["spülen", "يغسل الصحون"],
+    ["stressig", "مرهق / مزدحم"],
+    ["die Belehrung (Gesundheitsamt)", "شهادة التوعية الصحية"],
+    ["das Probearbeiten", "العمل التجريبي"]
+  ],
+  tip: "في المطاعم والمطابخ يستخدم الزملاء غالباً «du». إذا عرض عليك ذلك قل «Ja, gern». أما في الدوائر فدائماً «Sie». من يعمل مع الطعام يحتاج «Belehrung nach Infektionsschutzgesetz».",
+  quiz: [
+    { q: "Wo hat Yazan schon gearbeitet?", qa: "أين عمل؟", o: ["In einem Hotel", "In einem Imbiss", "In einer Bäckerei"], a: 1, e: "«in einem Imbiss»." },
+    { q: "Was ist ihm wichtig?", qa: "ما المهم له؟", o: ["Geld", "Hygiene", "Musik"], a: 1, e: "«Hygiene ist mir wichtig»." },
+    { q: "Was braucht er vom Gesundheitsamt?", qa: "ماذا يحتاج من مكتب الصحة؟", o: ["Einen Impfpass", "Eine Belehrung", "Einen Termin beim Arzt"], a: 1, e: "«eine Belehrung»." },
+    { q: "Was soll er zum Probearbeiten anziehen?", qa: "ماذا يلبس؟", o: ["Anzug", "Schwarze Hose und feste Schuhe", "Sportkleidung"], a: 1, e: "هذا ما قاله الطاهي." },
+    { q: "Wann ist das Probearbeiten? (Tag)", qa: "متى العمل التجريبي؟", t: 1, a: ["samstag", "am samstag"], s: "Am Samstag.", e: "um 16 Uhr." }
+  ]
+},
+{
+  id: "int05", col: "int", level: 1, topic: "bewerbung",
+  title: "Reinigungskraft im Büro", title_ar: "عاملة تنظيف في مكاتب",
+  setting_ar: "السيدة نور تتقدم لعمل تنظيف مسائي في مبنى مكاتب. تتحدث مع مسؤول المنطقة في شركة التنظيف.",
+  speakers: { A: { name: "Herr Brückner", role: "مسؤول المنطقة", g: "m" }, B: { name: "Frau Nour", role: "متقدمة", g: "f" } },
+  lines: [
+    ["A", "Guten Abend, Frau Nour. | Sie interessieren sich für die Stelle als Reinigungskraft?", "مساء الخير يا سيدة نور. | أنت مهتمة بوظيفة عاملة التنظيف؟"],
+    ["B", "Ja, genau. | Ich suche eine Arbeit am Abend, weil meine Kinder dann bei meinem Mann sind.", "نعم، بالضبط. | أبحث عن عمل في المساء، لأن أطفالي يكونون عندها مع زوجي."],
+    ["A", "Das passt gut. | Die Arbeitszeit ist von 18 bis 21 Uhr, montags bis freitags.", "هذا مناسب. | أوقات العمل من الساعة 18 حتى 21، من الإثنين إلى الجمعة."],
+    ["B", "Was gehört genau zu den Aufgaben?", "ماذا يدخل بالضبط في المهام؟"],
+    ["A", "Büros saugen und wischen, Mülleimer leeren und die Toiletten und Küchen reinigen.", "كنس المكاتب بالمكنسة الكهربائية ومسحها، وتفريغ سلال المهملات، وتنظيف الحمامات والمطابخ."],
+    ["B", "Das habe ich schon gemacht, in einer Arztpraxis.", "قمت بذلك من قبل، في عيادة طبيب."],
+    ["A", "Prima. | Sie arbeiten allein im Gebäude und bekommen einen Schlüssel. | Wir müssen Ihnen also vertrauen können.", "ممتاز. | ستعملين وحدك في المبنى وتحصلين على مفتاح. | لذلك يجب أن نستطيع أن نثق بك."],
+    ["B", "Das verstehe ich. | Ich bin zuverlässig und pünktlich, das kann Ihnen meine frühere Chefin bestätigen.", "أفهم ذلك. | أنا موثوقة ودقيقة في المواعيد، ويمكن لمديرتي السابقة أن تؤكد لك ذلك."],
+    ["A", "Sehr gut. | Haben Sie noch Fragen an mich?", "ممتاز. | هل عندك أسئلة لي؟"],
+    ["B", "Ist das eine Stelle mit Arbeitsvertrag und Sozialversicherung?", "هل هذه وظيفة بعقد عمل وتأمين اجتماعي؟"],
+    ["A", "Ja, natürlich, mit schriftlichem Vertrag. | Reinigungsmittel und Arbeitskleidung bekommen Sie von uns.", "نعم، طبعاً، بعقد مكتوب. | مواد التنظيف وملابس العمل تحصلين عليها منا."]
+  ],
+  phrases: [
+    ["Sie interessieren sich für die Stelle?", "أنت مهتمة بالوظيفة؟"],
+    ["Das passt gut", "هذا مناسب"],
+    ["Was gehört genau zu den Aufgaben?", "ماذا يدخل في المهام بالضبط؟"],
+    ["Das habe ich schon gemacht", "قمت بذلك من قبل"],
+    ["Wir müssen Ihnen vertrauen können", "يجب أن نثق بك"],
+    ["Ich bin zuverlässig und pünktlich", "أنا موثوق ودقيق في المواعيد"],
+    ["Das kann … bestätigen", "يمكن لـ … أن يؤكد ذلك"],
+    ["mit schriftlichem Vertrag", "بعقد مكتوب"]
+  ],
+  vocab: [
+    ["die Reinigungskraft, -kräfte", "عامل(ة) التنظيف"],
+    ["saugen", "يكنس بالمكنسة الكهربائية"],
+    ["wischen", "يمسح"],
+    ["der Mülleimer, -", "سلة المهملات"],
+    ["zuverlässig", "موثوق"],
+    ["das Reinigungsmittel, -", "مادة التنظيف"],
+    ["die Sozialversicherung", "التأمين الاجتماعي"]
+  ],
+  tip: "اسأل دائماً عن العقد المكتوب والتأمين: «Ist das eine Stelle mit Arbeitsvertrag?» العمل بدون عقد (Schwarzarbeit) غير قانوني ولا يحميك.",
+  quiz: [
+    { q: "Warum sucht Frau Nour Arbeit am Abend?", qa: "لماذا المساء؟", o: ["Sie schläft lange", "Die Kinder sind dann bei ihrem Mann", "Sie hat morgens Kurs"], a: 1, e: "هذا ما قالته." },
+    { q: "Wie lange ist die Arbeitszeit?", qa: "كم وقت العمل؟", o: ["8 bis 12", "18 bis 21 Uhr", "14 bis 22 Uhr"], a: 1, e: "«von 18 bis 21 Uhr»." },
+    { q: "Wo hat sie schon geputzt?", qa: "أين نظّفت من قبل؟", o: ["In einer Schule", "In einer Arztpraxis", "In einem Hotel"], a: 1, e: "«in einer Arztpraxis»." },
+    { q: "Was bedeutet „zuverlässig“?", qa: "ما معنى zuverlässig؟", o: ["موثوق", "سريع", "قوي"], a: 0, e: "zuverlässig = موثوق." },
+    { q: "Was bekommt sie, weil sie allein arbeitet?", qa: "ماذا تحصل لأنها تعمل وحدها؟", t: 1, a: ["schlüssel", "einen schlüssel"], s: "Einen Schlüssel.", e: "der Schlüssel = المفتاح." }
+  ]
+},
+{
+  id: "int06", col: "int", level: 3, topic: "bewerbung",
+  title: "Kauffrau für Büromanagement", title_ar: "موظفة إدارة مكتب",
+  setting_ar: "السيدة دانة درست إدارة الأعمال في الأردن. تتقدم لوظيفة في قسم الإدارة في شركة متوسطة. مقابلة مع مديرة الموارد البشرية.",
+  speakers: { A: { name: "Frau Engel", role: "مديرة الموارد البشرية", g: "f" }, B: { name: "Frau Dana", role: "متقدمة", g: "f" } },
+  lines: [
+    ["A", "Frau Dana, bitte stellen Sie sich kurz vor.", "سيدة دانة، عرّفي بنفسك باختصار من فضلك."],
+    ["B", "Gern. | Ich habe in Jordanien Betriebswirtschaft studiert und vier Jahre in der Buchhaltung gearbeitet. | Seit drei Jahren lebe ich in Wesel und habe die B2-Prüfung bestanden.", "بكل سرور. | درست إدارة الأعمال في الأردن وعملت أربع سنوات في المحاسبة. | منذ ثلاث سنوات أعيش في فيزل ونجحت في امتحان B2."],
+    ["A", "Welche Programme können Sie bedienen?", "ما البرامج التي تستطيعين استخدامها؟"],
+    ["B", "Ich arbeite sicher mit Word und Excel. | Mit DATEV habe ich in einer Weiterbildung erste Erfahrungen gesammelt.", "أعمل بثقة مع Word وExcel. | ومع برنامج DATEV اكتسبت أولى الخبرات في دورة تدريبية."],
+    ["A", "Was ist Ihre größte Stärke?", "ما أكبر نقطة قوة عندك؟"],
+    ["B", "Ich bin sehr strukturiert. | In meiner letzten Stelle habe ich ein neues Ablagesystem eingeführt, dadurch haben wir viel Zeit gespart.", "أنا منظمة جداً. | في وظيفتي الأخيرة أدخلت نظام أرشفة جديداً، وبذلك وفرنا وقتاً كثيراً."],
+    ["A", "Und eine Schwäche?", "ونقطة ضعف؟"],
+    ["B", "Am Telefon bin ich manchmal noch unsicher, wenn jemand sehr schnell oder mit Dialekt spricht. | Deshalb übe ich gezielt Telefongespräche.", "على الهاتف ما زلت أحياناً غير واثقة، إذا تكلم أحد بسرعة كبيرة أو بلهجة. | لذلك أتدرب بشكل مقصود على المكالمات."],
+    ["A", "Das ist eine ehrliche Antwort. | Wo sehen Sie sich in fünf Jahren?", "هذا جواب صادق. | أين ترين نفسك بعد خمس سنوات؟"],
+    ["B", "Ich möchte mich in der Buchhaltung weiterentwickeln und vielleicht eine Fortbildung zur Bilanzbuchhalterin machen.", "أريد أن أتطور في المحاسبة وربما أقوم بدورة لأصبح محاسبة ميزانيات."],
+    ["A", "Haben Sie noch Fragen an uns?", "هل لديك أسئلة لنا؟"],
+    ["B", "Ja. | Wie würde die Einarbeitung aussehen, und gibt es die Möglichkeit, teilweise im Homeoffice zu arbeiten?", "نعم. | كيف سيكون التأهيل في البداية، وهل توجد إمكانية للعمل جزئياً من المنزل؟"]
+  ],
+  phrases: [
+    ["Bitte stellen Sie sich kurz vor", "عرّف بنفسك باختصار"],
+    ["Ich arbeite sicher mit …", "أعمل بثقة مع …"],
+    ["erste Erfahrungen gesammelt", "اكتسبت أولى الخبرات"],
+    ["Was ist Ihre größte Stärke?", "ما أكبر نقطة قوة عندك؟"],
+    ["dadurch haben wir viel Zeit gespart", "بذلك وفرنا وقتاً كثيراً"],
+    ["Deshalb übe ich gezielt …", "لذلك أتدرب بشكل مقصود …"],
+    ["Wo sehen Sie sich in fünf Jahren?", "أين ترى نفسك بعد خمس سنوات؟"],
+    ["Wie würde die Einarbeitung aussehen?", "كيف سيكون التأهيل في البداية؟"]
+  ],
+  vocab: [
+    ["die Betriebswirtschaft", "إدارة الأعمال"],
+    ["die Buchhaltung", "المحاسبة"],
+    ["bedienen", "يستخدم / يشغّل"],
+    ["die Stärke, -n", "نقطة القوة"],
+    ["die Schwäche, -n", "نقطة الضعف"],
+    ["das Ablagesystem", "نظام الأرشفة"],
+    ["die Einarbeitung", "التأهيل الأولي في الوظيفة"],
+    ["das Homeoffice", "العمل من المنزل"]
+  ],
+  tip: "عند سؤال نقطة الضعف: اذكر ضعفاً حقيقياً لكن غير خطير، ثم قل ماذا تفعل لتحسينه («Deshalb übe ich …»). لا تقل «Ich habe keine Schwächen».",
+  quiz: [
+    { q: "Was hat Frau Dana studiert?", qa: "ماذا درست؟", o: ["Medizin", "Betriebswirtschaft", "Informatik"], a: 1, e: "«Betriebswirtschaft»." },
+    { q: "Was ist ihre Stärke?", qa: "ما نقطة قوتها؟", o: ["Sie ist laut", "Sie ist strukturiert", "Sie ist schnell müde"], a: 1, e: "«sehr strukturiert»." },
+    { q: "Was ist ihre Schwäche?", qa: "ما نقطة ضعفها؟", o: ["Excel", "Telefonieren mit schnellen Sprechern", "Pünktlichkeit"], a: 1, e: "هذا ما قالته." },
+    { q: "Was fragt sie am Ende?", qa: "ماذا تسأل في النهاية؟", o: ["Nach dem Urlaub", "Nach Einarbeitung und Homeoffice", "Nach dem Auto"], a: 1, e: "هذا ما سألته." },
+    { q: "Welche Prüfung hat sie bestanden?", qa: "أي امتحان نجحت فيه؟", t: 1, a: ["b2", "die b2-prüfung", "b2-prüfung"], s: "B2", e: "«die B2-Prüfung»." }
+  ]
+},
+{
+  id: "int07", col: "int", level: 1, topic: "bewerbung",
+  title: "Verkäuferin im Supermarkt", title_ar: "بائعة في سوبرماركت",
+  setting_ar: "السيدة أسماء تتقدم كبائعة في سوبرماركت. مدير الفرع يسألها أسئلة قصيرة.",
+  speakers: { A: { name: "Herr Ott", role: "مدير الفرع", g: "m" }, B: { name: "Frau Asmaa", role: "متقدمة", g: "f" } },
+  lines: [
+    ["A", "Guten Tag, Frau Asmaa. | Warum möchten Sie bei uns arbeiten?", "نهارك سعيد يا سيدة أسماء. | لماذا تريدين العمل عندنا؟"],
+    ["B", "Ich kaufe selbst oft hier ein und finde die Atmosphäre sehr angenehm. | Außerdem mag ich den Kontakt mit Kunden.", "أنا نفسي أتسوق هنا كثيراً وأجد الجو لطيفاً جداً. | وفوق ذلك أحب التعامل مع الزبائن."],
+    ["A", "Schön. | Haben Sie schon an der Kasse gearbeitet?", "جميل. | هل عملت على الصندوق من قبل؟"],
+    ["B", "Nein, aber ich lerne schnell. | Ich habe in einer Bäckerei verkauft und mit Geld gearbeitet.", "لا، لكنني أتعلم بسرعة. | بعت في مخبز وتعاملت مع المال."],
+    ["A", "Bei uns muss man auch Ware einräumen und manchmal schwere Kisten tragen.", "عندنا يجب أيضاً ترتيب البضائع على الرفوف وأحياناً حمل صناديق ثقيلة."],
+    ["B", "Das ist kein Problem für mich.", "هذا ليس مشكلة بالنسبة لي."],
+    ["A", "Was machen Sie, wenn ein Kunde unfreundlich ist?", "ماذا تفعلين إذا كان زبون غير لطيف؟"],
+    ["B", "Ich bleibe freundlich und versuche, das Problem zu lösen. | Wenn ich es nicht lösen kann, rufe ich einen Kollegen oder die Filialleitung.", "أبقى لطيفة وأحاول أن أحل المشكلة. | وإذا لم أستطع حلها، أنادي زميلاً أو إدارة الفرع."],
+    ["A", "Sehr gut. | Wann könnten Sie arbeiten?", "ممتاز. | متى يمكنك أن تعملي؟"],
+    ["B", "Vormittags und nachmittags, samstags auch. | Nur sonntags nicht, aber da ist ja sowieso zu.", "صباحاً وبعد الظهر، والسبت أيضاً. | فقط ليس يوم الأحد، لكن المحل مغلق يومها على أي حال."],
+    ["A", "Stimmt! | Dann probieren wir es mit einem Probetag am Dienstag.", "صحيح! | إذن نجرب بيوم تجريبي يوم الثلاثاء."]
+  ],
+  phrases: [
+    ["Warum möchten Sie bei uns arbeiten?", "لماذا تريد العمل عندنا؟"],
+    ["Ich mag den Kontakt mit Kunden", "أحب التعامل مع الزبائن"],
+    ["Ich lerne schnell", "أتعلم بسرعة"],
+    ["Das ist kein Problem für mich", "هذا ليس مشكلة لي"],
+    ["Ich bleibe freundlich", "أبقى لطيفاً"],
+    ["Wann könnten Sie arbeiten?", "متى يمكنك العمل؟"],
+    ["Da ist sowieso zu", "مغلق على أي حال"],
+    ["Dann probieren wir es", "إذن نجرب"]
+  ],
+  vocab: [
+    ["die Verkäuferin, -nen", "البائعة"],
+    ["die Kasse, -n", "الصندوق (للدفع)"],
+    ["die Ware, -n", "البضاعة"],
+    ["einräumen", "يرتب على الرفوف"],
+    ["die Kiste, -n", "الصندوق (للحمل)"],
+    ["die Filialleitung", "إدارة الفرع"],
+    ["der Probetag", "اليوم التجريبي"]
+  ],
+  tip: "«Ich lerne schnell» عبارة ممتازة عندما تنقصك خبرة. وفي سؤال الزبون الصعب: ابقَ لطيفاً + حاول الحل + اطلب المساعدة. هذا هو الجواب الذي يريدونه.",
+  quiz: [
+    { q: "Warum möchte Frau Asmaa dort arbeiten?", qa: "لماذا تريد العمل هناك؟", o: ["Weil es nah ist", "Sie mag die Atmosphäre und Kunden", "Wegen des Geldes"], a: 1, e: "هذا ما قالته." },
+    { q: "Hat sie an der Kasse gearbeitet?", qa: "هل عملت على الصندوق؟", o: ["Ja", "Nein", "Ein Jahr"], a: 1, e: "«Nein, aber ich lerne schnell»." },
+    { q: "Wo hat sie verkauft?", qa: "أين باعت؟", o: ["In einer Apotheke", "In einer Bäckerei", "Auf dem Markt"], a: 1, e: "«in einer Bäckerei»." },
+    { q: "Was macht sie bei einem unfreundlichen Kunden?", qa: "ماذا تفعل مع زبون غير لطيف؟", o: ["Sie geht weg", "Sie bleibt freundlich und holt Hilfe", "Sie schreit"], a: 1, e: "هذا ما قالته." },
+    { q: "Wann ist der Probetag? (Tag)", qa: "متى اليوم التجريبي؟", t: 1, a: ["dienstag", "am dienstag"], s: "Am Dienstag.", e: "der Dienstag = الثلاثاء." }
+  ]
+},
+{
+  id: "int08", col: "int", level: 2, topic: "bewerbung",
+  title: "Berufskraftfahrer", title_ar: "سائق شاحنة محترف",
+  setting_ar: "السيد فراس كان سائق شاحنة في بلده. يتقدم لشركة نقل. مدير الأسطول يسأل عن الرخص والتجربة.",
+  speakers: { A: { name: "Herr Janssen", role: "مدير الأسطول", g: "m" }, B: { name: "Herr Firas", role: "سائق", g: "m" } },
+  lines: [
+    ["A", "Herr Firas, Sie wollen bei uns Lkw fahren. | Welchen Führerschein haben Sie?", "سيد فراس، تريد أن تقود شاحنات عندنا. | ما الرخصة التي عندك؟"],
+    ["B", "Ich habe den deutschen Führerschein Klasse B. | Die Klasse CE mache ich gerade, die Prüfung ist im nächsten Monat.", "عندي الرخصة الألمانية فئة B. | فئة CE أقوم بها الآن، والامتحان الشهر القادم."],
+    ["A", "Wer bezahlt das?", "من يدفع ذلك؟"],
+    ["B", "Das wird über einen Bildungsgutschein von der Agentur für Arbeit gefördert, zusammen mit der Berufskraftfahrer-Qualifikation.", "ذلك مدعوم بقسيمة تعليم من وكالة العمل، مع مؤهل السائق المحترف."],
+    ["A", "Sehr gut. | Wie lange sind Sie in Syrien gefahren?", "ممتاز. | كم سنة قدت في سوريا؟"],
+    ["B", "Zehn Jahre, vor allem lange Strecken bis nach Jordanien und in den Libanon.", "عشر سنوات، خاصة مسافات طويلة حتى الأردن ولبنان."],
+    ["A", "Bei uns fahren Sie zuerst regional, also im Nahverkehr. | Sie sind abends zu Hause.", "عندنا تقود أولاً محلياً، أي في النقل القريب. | تكون في البيت مساءً."],
+    ["B", "Das gefällt mir, wegen meiner Familie. | Wie früh fängt die Tour an?", "هذا يعجبني، بسبب عائلتي. | كم مبكراً تبدأ الجولة؟"],
+    ["A", "Meistens um fünf Uhr morgens. | Und die Lenk- und Ruhezeiten müssen Sie genau einhalten, das kontrollieren wir über den Fahrtenschreiber.", "غالباً الساعة الخامسة صباحاً. | وأوقات القيادة والراحة يجب أن تلتزم بها بدقة، ونحن نتحقق منها عبر جهاز تسجيل الرحلات."],
+    ["B", "Selbstverständlich. | Sicherheit geht vor.", "طبعاً. | السلامة أولاً."],
+    ["A", "Dann melden Sie sich bitte, sobald Sie die Prüfung bestanden haben.", "إذن تواصل معنا من فضلك حالما تنجح في الامتحان."]
+  ],
+  phrases: [
+    ["Welchen Führerschein haben Sie?", "ما الرخصة التي عندك؟"],
+    ["Die Prüfung ist im nächsten Monat", "الامتحان الشهر القادم"],
+    ["Wer bezahlt das?", "من يدفع ذلك؟"],
+    ["Das wird … gefördert", "ذلك مدعوم …"],
+    ["vor allem lange Strecken", "خاصة مسافات طويلة"],
+    ["Das gefällt mir", "هذا يعجبني"],
+    ["Sicherheit geht vor", "السلامة أولاً"],
+    ["sobald Sie die Prüfung bestanden haben", "حالما تنجح في الامتحان"]
+  ],
+  vocab: [
+    ["der Berufskraftfahrer, -", "السائق المحترف"],
+    ["der Lkw, -s", "الشاحنة"],
+    ["der Bildungsgutschein", "قسيمة التعليم"],
+    ["der Nahverkehr", "النقل القريب / المحلي"],
+    ["die Tour, -en", "الجولة / الرحلة"],
+    ["die Lenk- und Ruhezeiten", "أوقات القيادة والراحة"],
+    ["der Fahrtenschreiber", "جهاز تسجيل الرحلات"]
+  ],
+  tip: "«Sicherheit geht vor» عبارة يحبها كل صاحب عمل في النقل. قسيمة التعليم (Bildungsgutschein) يمكن أن تسأل عنها في وكالة العمل أو الجوب سنتر — الشروط تختلف حسب الحالة.",
+  quiz: [
+    { q: "Welchen Führerschein hat Herr Firas schon?", qa: "أي رخصة عنده؟", o: ["CE", "B", "A"], a: 1, e: "«Klasse B»." },
+    { q: "Wie lange ist er in Syrien gefahren?", qa: "كم سنة قاد في سوريا؟", o: ["Fünf", "Zehn", "Zwanzig"], a: 1, e: "«Zehn Jahre»." },
+    { q: "Wann fängt die Tour meistens an?", qa: "متى تبدأ الجولة؟", o: ["8 Uhr", "5 Uhr", "12 Uhr"], a: 1, e: "«um fünf Uhr morgens»." },
+    { q: "Was kontrolliert der Fahrtenschreiber?", qa: "ماذا يراقب الجهاز؟", o: ["Die Geschwindigkeit der Kollegen", "Lenk- und Ruhezeiten", "Das Wetter"], a: 1, e: "هذا ما قاله المدير." },
+    { q: "Ergänzen Sie: „Sicherheit geht …“", qa: "أكمل", t: 1, a: ["vor"], s: "vor", e: "السلامة أولاً." }
+  ]
+},
+{
+  id: "int09", col: "int", level: 3, topic: "bewerbung",
+  title: "Junior-IT-Support", title_ar: "دعم تقني مبتدئ",
+  setting_ar: "السيد عمرو أنهى دورة تقنية معلومات بعد شهادة جامعية في الهندسة. مقابلة فيديو مع قائد الفريق.",
+  speakers: { A: { name: "Herr Lindner", role: "قائد الفريق", g: "m" }, B: { name: "Herr Amr", role: "متقدم", g: "m" } },
+  lines: [
+    ["A", "Herr Amr, warum möchten Sie im IT-Support arbeiten?", "سيد عمرو، لماذا تريد العمل في الدعم التقني؟"],
+    ["B", "Ich löse gern Probleme und erkläre Technik so, dass auch Menschen ohne Vorkenntnisse sie verstehen.", "أحب حل المشكلات وأشرح التقنية بحيث يفهمها حتى من ليس لديه معرفة مسبقة."],
+    ["A", "Stellen Sie sich vor, eine Kollegin ruft an und sagt: „Mein Drucker geht nicht.“ | Wie gehen Sie vor?", "تخيّل أن زميلة تتصل وتقول: «طابعتي لا تعمل». | كيف تتصرف؟"],
+    ["B", "Zuerst frage ich ruhig nach: Was genau passiert, gibt es eine Fehlermeldung? | Dann prüfe ich die einfachen Dinge: Strom, Papier, Verbindung. | Wenn das nicht hilft, schaue ich mir das per Fernwartung an.", "أولاً أسأل بهدوء: ماذا يحدث بالضبط، هل توجد رسالة خطأ؟ | ثم أتحقق من الأشياء البسيطة: الكهرباء، الورق، الاتصال. | وإذا لم يساعد ذلك، أنظر إليه عبر الصيانة عن بعد."],
+    ["A", "Gut strukturiert. | Was machen Sie, wenn Sie die Lösung nicht kennen?", "منظَّم جيداً. | ماذا تفعل إذا لم تعرف الحل؟"],
+    ["B", "Dann sage ich das ehrlich, dokumentiere das Problem im Ticketsystem und gebe es an den Second-Level-Support weiter.", "عندها أقول ذلك بصدق، وأوثّق المشكلة في نظام التذاكر وأحوّلها إلى مستوى الدعم الثاني."],
+    ["A", "Wie sind Ihre Deutschkenntnisse am Telefon? | Unsere Nutzer sprechen nicht immer langsam.", "كيف ألمانيتك على الهاتف؟ | مستخدمونا لا يتكلمون دائماً ببطء."],
+    ["B", "Ich habe C1 und telefoniere jeden Tag. | Wenn ich etwas nicht verstehe, fasse ich zusammen: „Habe ich richtig verstanden, dass …?“", "عندي C1 وأتكلم بالهاتف كل يوم. | وإذا لم أفهم شيئاً، ألخّص: «هل فهمت صحيحاً أن …؟»"],
+    ["A", "Das ist eine gute Strategie. | Was sind Ihre Gehaltsvorstellungen?", "هذه استراتيجية جيدة. | ما توقعاتك للراتب؟"],
+    ["B", "Ich habe mich über übliche Einstiegsgehälter in der Region informiert. | Ich stelle mir ein Bruttojahresgehalt in diesem Rahmen vor, bin aber offen für Gespräche.", "اطلعت على رواتب البداية المعتادة في المنطقة. | أتصور راتباً سنوياً إجمالياً في هذا الإطار، لكنني منفتح على النقاش."],
+    ["A", "Danke, wir melden uns nächste Woche bei Ihnen.", "شكراً، سنتواصل معك الأسبوع القادم."]
+  ],
+  phrases: [
+    ["ohne Vorkenntnisse", "بدون معرفة مسبقة"],
+    ["Stellen Sie sich vor, …", "تخيّل أن …"],
+    ["Wie gehen Sie vor?", "كيف تتصرف؟"],
+    ["Gibt es eine Fehlermeldung?", "هل توجد رسالة خطأ؟"],
+    ["Ich gebe es weiter an …", "أحوّله إلى …"],
+    ["Habe ich richtig verstanden, dass …?", "هل فهمت صحيحاً أن …؟"],
+    ["Was sind Ihre Gehaltsvorstellungen?", "ما توقعاتك للراتب؟"],
+    ["Ich bin offen für Gespräche", "أنا منفتح على النقاش"]
+  ],
+  vocab: [
+    ["der IT-Support", "الدعم التقني"],
+    ["die Fehlermeldung, -en", "رسالة الخطأ"],
+    ["die Fernwartung", "الصيانة عن بعد"],
+    ["das Ticketsystem", "نظام التذاكر"],
+    ["dokumentieren", "يوثّق"],
+    ["das Einstiegsgehalt", "راتب البداية"],
+    ["brutto", "إجمالي (قبل الضرائب)"]
+  ],
+  tip: "عند سؤال الراتب: اطّلع قبل المقابلة على الرواتب المعتادة لوظيفتك ومنطقتك، وأعطِ نطاقاً لا رقماً واحداً، وقل «brutto pro Jahr». الجملة الذهبية لفهم أفضل: «Habe ich richtig verstanden, dass …?»",
+  quiz: [
+    { q: "Was prüft Herr Amr zuerst beim Drucker?", qa: "بماذا يبدأ؟", o: ["Er kauft einen neuen", "Einfache Dinge: Strom, Papier, Verbindung", "Er ruft den Chef"], a: 1, e: "هذا ما قاله." },
+    { q: "Was macht er, wenn er die Lösung nicht kennt?", qa: "ماذا يفعل إذا لم يعرف الحل؟", o: ["Er rät", "Er dokumentiert und gibt weiter", "Er legt auf"], a: 1, e: "هذا ما قاله." },
+    { q: "Welches Sprachniveau hat er?", qa: "أي مستوى لغة؟", o: ["B1", "B2", "C1"], a: 2, e: "«Ich habe C1»." },
+    { q: "Wie spricht er über das Gehalt?", qa: "كيف يتكلم عن الراتب؟", o: ["Er nennt keine Idee", "Er hat sich informiert und ist offen", "Er verlangt das Doppelte"], a: 1, e: "هذا ما قاله." },
+    { q: "Ergänzen Sie: „Habe ich richtig …, dass …?“", qa: "أكمل", t: 1, a: ["verstanden"], s: "verstanden", e: "هل فهمت صحيحاً أن …؟" }
+  ]
+},
+{
+  id: "int10", col: "int", level: 2, topic: "bewerbung",
+  title: "Das erste Telefoninterview", title_ar: "أول مقابلة هاتفية",
+  setting_ar: "يرن هاتف السيدة رغد. إنها شركة تقدمت إليها لوظيفة موظفة استقبال في فندق.",
+  speakers: { A: { name: "Frau Becker", role: "موظفة توظيف في الفندق", g: "f" }, B: { name: "Frau Raghad", role: "متقدمة", g: "f" } },
+  lines: [
+    ["A", "Guten Tag, hier ist Becker vom Hotel am Rhein. | Spreche ich mit Frau Raghad?", "نهارك سعيد، هنا بيكر من فندق «Am Rhein». | هل أتكلم مع السيدة رغد؟"],
+    ["B", "Ja, am Apparat. | Guten Tag, Frau Becker!", "نعم، أنا على الخط. | نهارك سعيد يا سيدة بيكر!"],
+    ["A", "Sie haben sich bei uns als Rezeptionistin beworben. | Passt es Ihnen gerade für ein kurzes Gespräch, etwa zehn Minuten?", "تقدمتِ عندنا كموظفة استقبال. | هل يناسبك الآن حديث قصير، نحو عشر دقائق؟"],
+    ["B", "Ja, sehr gern. | Einen Moment, ich gehe nur kurz in einen ruhigen Raum.", "نعم، بكل سرور. | لحظة، سأذهب فقط إلى غرفة هادئة."],
+    ["A", "Kein Problem. | Welche Sprachen sprechen Sie?", "لا مشكلة. | ما اللغات التي تتكلمينها؟"],
+    ["B", "Arabisch als Muttersprache, Deutsch auf B2-Niveau und gutes Englisch.", "العربية كلغة أم، والألمانية بمستوى B2، وإنجليزية جيدة."],
+    ["A", "Prima, wir haben viele internationale Gäste. | Können Sie auch Frühdienst ab 6 Uhr machen?", "ممتاز، عندنا ضيوف دوليون كثيرون. | هل تستطيعين أيضاً العمل في الوردية الصباحية من الساعة 6؟"],
+    ["B", "Ja, das ist möglich. | Entschuldigung, die Verbindung war kurz schlecht. | Könnten Sie die letzte Frage bitte wiederholen?", "نعم، هذا ممكن. | عذراً، الاتصال كان سيئاً للحظة. | هل يمكنك تكرار السؤال الأخير من فضلك؟"],
+    ["A", "Natürlich: Sind Sie auch am Wochenende verfügbar?", "طبعاً: هل أنت متاحة أيضاً في عطلة نهاية الأسبوع؟"],
+    ["B", "Ja, jedes zweite Wochenende wäre gut.", "نعم، كل عطلة أسبوع ثانية ستكون جيدة."],
+    ["A", "Gut. | Ich würde Sie gern zu einem persönlichen Gespräch einladen. | Passt Ihnen Donnerstag um 14 Uhr?", "جيد. | أود أن أدعوك إلى مقابلة شخصية. | هل يناسبك الخميس الساعة 14؟"],
+    ["B", "Ja, Donnerstag um 14 Uhr passt. | Ich notiere es mir. | Vielen Dank, bis Donnerstag!", "نعم، الخميس الساعة 14 مناسب. | سأسجله. | شكراً جزيلاً، إلى الخميس!"]
+  ],
+  phrases: [
+    ["Spreche ich mit …?", "هل أتكلم مع …؟"],
+    ["Ja, am Apparat", "نعم، أنا على الخط"],
+    ["Passt es Ihnen gerade?", "هل يناسبك الآن؟"],
+    ["Einen Moment, ich gehe in einen ruhigen Raum", "لحظة، أذهب إلى غرفة هادئة"],
+    ["Die Verbindung war schlecht", "الاتصال كان سيئاً"],
+    ["Könnten Sie die Frage wiederholen?", "هل يمكنك تكرار السؤال؟"],
+    ["Sind Sie am Wochenende verfügbar?", "هل أنت متاح في عطلة الأسبوع؟"],
+    ["Ich notiere es mir", "سأسجله"]
+  ],
+  vocab: [
+    ["das Telefoninterview", "المقابلة الهاتفية"],
+    ["die Rezeptionistin", "موظفة الاستقبال"],
+    ["die Muttersprache", "اللغة الأم"],
+    ["das Niveau", "المستوى"],
+    ["der Frühdienst", "الوردية الصباحية"],
+    ["verfügbar", "متاح"],
+    ["das persönliche Gespräch", "المقابلة الشخصية"]
+  ],
+  tip: "إذا اتصلت شركة في وقت غير مناسب قل: «Darf ich Sie in 10 Minuten zurückrufen?» وإذا لم تسمع جيداً، اطلب التكرار بأدب — هذا طبيعي جداً على الهاتف.",
+  quiz: [
+    { q: "Von welchem Hotel ruft Frau Becker an?", qa: "من أي فندق؟", o: ["Hotel Wesel", "Hotel am Rhein", "Hotel Krone"], a: 1, e: "«vom Hotel am Rhein»." },
+    { q: "Was macht Frau Raghad zuerst?", qa: "ماذا تفعل أولاً؟", o: ["Sie legt auf", "Sie geht in einen ruhigen Raum", "Sie ruft zurück"], a: 1, e: "هذا ما قالته." },
+    { q: "Warum bittet sie um Wiederholung?", qa: "لماذا تطلب التكرار؟", o: ["Sie war müde", "Die Verbindung war schlecht", "Sie hat kein Deutsch verstanden"], a: 1, e: "«die Verbindung war kurz schlecht»." },
+    { q: "Wann ist das persönliche Gespräch?", qa: "متى المقابلة الشخصية؟", o: ["Mittwoch 10 Uhr", "Donnerstag 14 Uhr", "Freitag 14 Uhr"], a: 1, e: "«Donnerstag um 14 Uhr»." },
+    { q: "Was sagt man am Telefon für „نعم، أنا“? (Ja, am …)", qa: "أكمل", t: 1, a: ["apparat", "am apparat"], s: "Ja, am Apparat.", e: "der Apparat = الجهاز." }
+  ]
+},
+{
+  id: "int11", col: "int", level: 3, topic: "bewerbung",
+  title: "Die Lücke im Lebenslauf", title_ar: "الفجوة في السيرة الذاتية",
+  setting_ar: "في سيرة السيد خالد الذاتية فجوة مدتها أربع سنوات (الهروب واللجوء وتعلّم اللغة). مدير قسم في شركة إنتاج يسأل عنها.",
+  speakers: { A: { name: "Herr Fuchs", role: "مدير قسم", g: "m" }, B: { name: "Herr Khaled", role: "متقدم", g: "m" } },
+  lines: [
+    ["A", "Herr Khaled, in Ihrem Lebenslauf sehe ich zwischen 2019 und 2023 keine Arbeitsstelle. | Was haben Sie in dieser Zeit gemacht?", "سيد خالد، في سيرتك الذاتية لا أرى عملاً بين 2019 و2023. | ماذا فعلت في هذه الفترة؟"],
+    ["B", "Das ist eine berechtigte Frage. | 2019 musste ich mein Land verlassen. | Danach war ich ein Jahr unterwegs und kam 2020 nach Deutschland.", "هذا سؤال مشروع. | في 2019 اضطررت لمغادرة بلدي. | بعدها كنت سنة في الطريق ووصلت إلى ألمانيا في 2020."],
+    ["A", "Verstehe. | Und nach Ihrer Ankunft?", "فهمت. | وبعد وصولك؟"],
+    ["B", "Ich habe mich auf die Sprache konzentriert. | Ich habe den Integrationskurs und danach einen Berufssprachkurs B2 abgeschlossen. | Nebenbei habe ich ehrenamtlich in einer Fahrradwerkstatt geholfen.", "ركزت على اللغة. | أنهيت دورة الاندماج ثم دورة اللغة المهنية B2. | وإلى جانب ذلك ساعدت تطوعياً في ورشة دراجات."],
+    ["A", "Was haben Sie in der Fahrradwerkstatt gelernt?", "ماذا تعلمت في ورشة الدراجات؟"],
+    ["B", "Viel Fachwortschatz und Teamarbeit. | Ich habe Räder repariert und neue Leute angelernt. | Das hat mir gezeigt, dass ich gern handwerklich arbeite.", "مفردات مهنية كثيرة والعمل الجماعي. | أصلحت دراجات ودرّبت أشخاصاً جدداً. | وهذا أظهر لي أنني أحب العمل اليدوي."],
+    ["A", "Das ist eine gute Erklärung. | Am besten schreiben Sie das auch so in Ihren Lebenslauf, dann sieht man keine Lücke mehr.", "هذا شرح جيد. | الأفضل أن تكتب ذلك هكذا في سيرتك الذاتية، فلا تُرى فجوة بعد ذلك."],
+    ["B", "Danke für den Tipp. | Das mache ich.", "شكراً على النصيحة. | سأفعل ذلك."],
+    ["A", "Ihre Situation war nicht leicht. | Wie gehen Sie heute mit schwierigen Situationen um?", "وضعك لم يكن سهلاً. | كيف تتعامل اليوم مع المواقف الصعبة؟"],
+    ["B", "Ich habe gelernt, geduldig zu bleiben und Schritt für Schritt Lösungen zu suchen. | Das hilft mir auch bei der Arbeit.", "تعلمت أن أبقى صبوراً وأن أبحث عن الحلول خطوة خطوة. | وهذا يساعدني أيضاً في العمل."]
+  ],
+  phrases: [
+    ["Das ist eine berechtigte Frage", "هذا سؤال مشروع"],
+    ["Ich musste mein Land verlassen", "اضطررت لمغادرة بلدي"],
+    ["Ich habe mich auf … konzentriert", "ركزت على …"],
+    ["nebenbei", "إلى جانب ذلك"],
+    ["Das hat mir gezeigt, dass …", "هذا أظهر لي أن …"],
+    ["Danke für den Tipp", "شكراً على النصيحة"],
+    ["Wie gehen Sie mit … um?", "كيف تتعامل مع …؟"],
+    ["Schritt für Schritt", "خطوة خطوة"]
+  ],
+  vocab: [
+    ["der Lebenslauf", "السيرة الذاتية"],
+    ["die Lücke, -n", "الفجوة"],
+    ["die Ankunft", "الوصول"],
+    ["ehrenamtlich", "تطوعياً"],
+    ["die Fahrradwerkstatt", "ورشة الدراجات"],
+    ["anlernen", "يدرّب (شخصاً جديداً)"],
+    ["handwerklich", "يدوي / حِرَفي"],
+    ["geduldig", "صبور"]
+  ],
+  tip: "لا تخفِ الفجوات. اذكرها بهدوء وباختصار، ثم تحدث عن ما تعلمته: اللغة، الدورات، العمل التطوعي. لا يجب أن تحكي تفاصيل خاصة عن الهروب إذا لم ترد.",
+  quiz: [
+    { q: "Wann kam Herr Khaled nach Deutschland?", qa: "متى وصل؟", o: ["2019", "2020", "2023"], a: 1, e: "«kam 2020 nach Deutschland»." },
+    { q: "Welchen Kurs hat er nach dem Integrationskurs gemacht?", qa: "أي دورة بعد دورة الاندماج؟", o: ["Einen Computerkurs", "Einen Berufssprachkurs B2", "Einen Führerscheinkurs"], a: 1, e: "هذا ما قاله." },
+    { q: "Wo hat er ehrenamtlich geholfen?", qa: "أين تطوع؟", o: ["In einer Küche", "In einer Fahrradwerkstatt", "In einem Kindergarten"], a: 1, e: "«in einer Fahrradwerkstatt»." },
+    { q: "Was empfiehlt Herr Fuchs?", qa: "ماذا ينصح؟", o: ["Die Lücke löschen", "Das so in den Lebenslauf schreiben", "Nichts sagen"], a: 1, e: "هذا ما نصحه." },
+    { q: "Ergänzen Sie: „Schritt für …“", qa: "أكمل", t: 1, a: ["schritt"], s: "Schritt", e: "خطوة خطوة." }
+  ]
+},
+{
+  id: "int12", col: "int", level: 3, topic: "bewerbung",
+  title: "Eine unzulässige Frage", title_ar: "سؤال غير مسموح به",
+  setting_ar: "السيدة سلمى في مقابلة لوظيفة صيدلانية مساعدة (PTA). صاحب الصيدلية يسأل فجأة عن تخطيطها العائلي. تجيب بأدب وثقة.",
+  speakers: { A: { name: "Herr Brenner", role: "صاحب الصيدلية", g: "m" }, B: { name: "Frau Salma", role: "متقدمة", g: "f" } },
+  lines: [
+    ["A", "Ihre Qualifikationen gefallen mir sehr. | Sagen Sie mal, Sie sind ja verheiratet. | Planen Sie in nächster Zeit Kinder?", "مؤهلاتك تعجبني كثيراً. | قولي لي، أنت متزوجة. | هل تخططين لإنجاب أطفال قريباً؟"],
+    ["B", "Ich verstehe, dass Sie für Ihr Team planen möchten. | Aber diese Frage ist im Vorstellungsgespräch eigentlich nicht zulässig.", "أفهم أنك تريد التخطيط لفريقك. | لكن هذا السؤال في الحقيقة غير مسموح به في مقابلة العمل."],
+    ["A", "Oh, entschuldigen Sie. | Das war nicht böse gemeint.", "أوه، عذراً. | لم أقصد سوءاً."],
+    ["B", "Das glaube ich Ihnen. | Ich kann Ihnen aber sagen: | Ich möchte mich langfristig in dieser Apotheke engagieren.", "أصدّقك. | لكن أستطيع أن أقول لك: | أريد أن ألتزم على المدى الطويل في هذه الصيدلية."],
+    ["A", "Das freut mich. | Dann zurück zu den fachlichen Fragen. | Wie würden Sie einen Kunden beraten, der ein Mittel gegen Erkältung möchte?", "هذا يسعدني. | إذن نعود إلى الأسئلة المهنية. | كيف ستنصحين زبوناً يريد دواء للزكام؟"],
+    ["B", "Ich frage zuerst nach den Symptomen, nach anderen Medikamenten und ob er Vorerkrankungen hat, zum Beispiel hohen Blutdruck. | Bei Unsicherheit ziehe ich den Apotheker hinzu.", "أسأل أولاً عن الأعراض، وعن أدوية أخرى، وإن كان لديه أمراض سابقة، مثلاً ضغط دم مرتفع. | وعند عدم التأكد أستعين بالصيدلي."],
+    ["A", "Genau so machen wir das. | Und sprechen Sie mit Kunden auch Arabisch?", "هكذا بالضبط نفعل. | وهل تتكلمين مع الزبائن بالعربية أيضاً؟"],
+    ["B", "Ja, wenn es hilft. | Viele ältere Kunden verstehen die Einnahmehinweise dann besser.", "نعم، إذا كان ذلك يساعد. | كثير من الزبائن المسنين يفهمون عندها تعليمات الاستخدام بشكل أفضل."],
+    ["A", "Das ist ein echter Vorteil für uns. | Ich melde mich bis Mittwoch.", "هذه ميزة حقيقية لنا. | سأتواصل معك حتى الأربعاء."],
+    ["B", "Vielen Dank für das offene Gespräch.", "شكراً جزيلاً على الحديث الصريح."]
+  ],
+  phrases: [
+    ["Ihre Qualifikationen gefallen mir", "مؤهلاتك تعجبني"],
+    ["Ich verstehe, dass Sie … möchten", "أفهم أنك تريد …"],
+    ["Diese Frage ist nicht zulässig", "هذا السؤال غير مسموح به"],
+    ["Das war nicht böse gemeint", "لم أقصد سوءاً"],
+    ["Das glaube ich Ihnen", "أصدّقك"],
+    ["mich langfristig engagieren", "الالتزام على المدى الطويل"],
+    ["Bei Unsicherheit", "عند عدم التأكد"],
+    ["Vielen Dank für das offene Gespräch", "شكراً على الحديث الصريح"]
+  ],
+  vocab: [
+    ["unzulässig / nicht zulässig", "غير مسموح به"],
+    ["die PTA (pharmazeutisch-technische Assistentin)", "مساعدة صيدلانية فنية"],
+    ["langfristig", "على المدى الطويل"],
+    ["die Vorerkrankung, -en", "مرض سابق"],
+    ["hinzuziehen", "يستعين بـ"],
+    ["der Einnahmehinweis, -e", "تعليمات تناول الدواء"],
+    ["der Vorteil, -e", "الميزة"]
+  ],
+  tip: "أسئلة عن الحمل أو تخطيط الأطفال أو الدين غالباً غير مسموح بها في المقابلة. يمكنك أن ترفض بأدب: «Diese Frage ist eigentlich nicht zulässig», ثم تعيد الحديث إلى العمل. ابقَ هادئاً ومهذباً.",
+  quiz: [
+    { q: "Was fragt Herr Brenner?", qa: "ماذا يسأل؟", o: ["Nach ihrem Gehalt", "Ob sie Kinder plant", "Nach ihrem Auto"], a: 1, e: "«Planen Sie in nächster Zeit Kinder?»" },
+    { q: "Wie reagiert Frau Salma?", qa: "كيف تتصرف؟", o: ["Sie wird laut", "Sie sagt höflich, dass die Frage nicht zulässig ist", "Sie geht"], a: 1, e: "هذا ما فعلته." },
+    { q: "Was fragt sie zuerst bei einem erkälteten Kunden?", qa: "بماذا تسأل أولاً؟", o: ["Nach dem Namen", "Nach Symptomen und Medikamenten", "Nach dem Geld"], a: 1, e: "هذا ما قالته." },
+    { q: "Was ist ein Vorteil für die Apotheke?", qa: "ما الميزة؟", o: ["Ihr Auto", "Sie spricht Arabisch", "Sie wohnt nah"], a: 1, e: "«Das ist ein echter Vorteil für uns»." },
+    { q: "Ergänzen Sie: „Das war nicht böse …“", qa: "أكمل", t: 1, a: ["gemeint"], s: "gemeint", e: "لم أقصد سوءاً." }
+  ]
+},
+{
+  id: "int13", col: "int", level: 3, topic: "arbeit",
+  title: "Gehaltsverhandlung nach der Zusage", title_ar: "التفاوض على الراتب بعد القبول",
+  setting_ar: "تلقى السيد عماد عرض عمل كفني تدفئة. يتصل بصاحب العمل ليتحدث عن الراتب قبل التوقيع.",
+  speakers: { A: { name: "Herr Imad", role: "فني", g: "m" }, B: { name: "Frau Hartmann", role: "مديرة الشركة", g: "f" } },
+  lines: [
+    ["A", "Frau Hartmann, vielen Dank für das Angebot. | Ich freue mich sehr darüber. | Bevor ich unterschreibe, möchte ich gern noch über das Gehalt sprechen.", "سيدة هارتمان، شكراً جزيلاً على العرض. | أنا سعيد جداً به. | قبل أن أوقّع، أود أن أتحدث عن الراتب."],
+    ["B", "Natürlich, gern. | Was ist Ihre Frage?", "طبعاً، بكل سرور. | ما سؤالك؟"],
+    ["A", "Im Vertrag steht der Lohn für einen Helfer. | Ich habe aber fünf Jahre Berufserfahrung und meine Ausbildung ist jetzt voll anerkannt.", "في العقد مكتوب أجر مساعد. | لكن عندي خمس سنوات خبرة مهنية وشهادتي الآن معترف بها بالكامل."],
+    ["B", "Das stimmt, Ihre Anerkennung ist gestern gekommen, oder?", "هذا صحيح، اعترافك وصل أمس، أليس كذلك؟"],
+    ["A", "Genau. | Deshalb würde ich mir eine Einstufung als Facharbeiter wünschen, so wie bei den anderen Gesellen.", "بالضبط. | لذلك أتمنى أن أُصنَّف كعامل مختص، مثل الحرفيين الآخرين."],
+    ["B", "Das ist nachvollziehbar. | Ich kann Ihnen den Facharbeiterlohn anbieten, aber erst nach der Probezeit.", "هذا مفهوم. | أستطيع أن أعرض عليك أجر العامل المختص، لكن فقط بعد فترة التجربة."],
+    ["A", "Könnten wir einen Kompromiss finden? | Zum Beispiel den Facharbeiterlohn ab dem ersten Tag, und dafür übernehme ich ab und zu Bereitschaftsdienst.", "هل يمكننا أن نجد حلاً وسطاً؟ | مثلاً أجر العامل المختص من اليوم الأول، ومقابل ذلك أقوم أحياناً بخدمة المناوبة."],
+    ["B", "Hm, das ist ein interessanter Vorschlag. | Bereitschaft brauchen wir tatsächlich im Winter.", "همم، هذا اقتراح مثير للاهتمام. | المناوبة نحتاجها فعلاً في الشتاء."],
+    ["A", "Und wird der Bereitschaftsdienst extra bezahlt?", "وهل تُدفع المناوبة بشكل إضافي؟"],
+    ["B", "Ja, mit einer Pauschale pro Woche. | Gut, wir machen es so. | Ich schicke Ihnen morgen einen neuen Vertrag.", "نعم، بمبلغ مقطوع عن كل أسبوع. | حسناً، سنفعلها هكذا. | سأرسل لك غداً عقداً جديداً."],
+    ["A", "Vielen Dank, das freut mich sehr!", "شكراً جزيلاً، هذا يسعدني جداً!"]
+  ],
+  phrases: [
+    ["Vielen Dank für das Angebot", "شكراً على العرض"],
+    ["Bevor ich unterschreibe", "قبل أن أوقّع"],
+    ["Ich würde mir … wünschen", "أتمنى …"],
+    ["Das ist nachvollziehbar", "هذا مفهوم"],
+    ["erst nach der Probezeit", "فقط بعد فترة التجربة"],
+    ["Könnten wir einen Kompromiss finden?", "هل نجد حلاً وسطاً؟"],
+    ["ab und zu", "أحياناً"],
+    ["Wir machen es so", "سنفعلها هكذا"]
+  ],
+  vocab: [
+    ["die Gehaltsverhandlung", "التفاوض على الراتب"],
+    ["der Lohn", "الأجر"],
+    ["die Berufserfahrung", "الخبرة المهنية"],
+    ["die Einstufung", "التصنيف"],
+    ["der Facharbeiter, -", "العامل المختص"],
+    ["die Probezeit", "فترة التجربة"],
+    ["der Bereitschaftsdienst", "خدمة المناوبة"],
+    ["die Pauschale", "المبلغ المقطوع"]
+  ],
+  tip: "التفاوض على الراتب طبيعي في ألمانيا. كن مهذباً، قدّم أسباباً (خبرة، اعتراف)، واعرض حلاً وسطاً. اقرأ العقد جيداً قبل التوقيع واسأل عن أي شيء غير واضح.",
+  quiz: [
+    { q: "Was steht zuerst im Vertrag?", qa: "ماذا مكتوب في العقد أولاً؟", o: ["Facharbeiterlohn", "Lohn für einen Helfer", "Kein Lohn"], a: 1, e: "«der Lohn für einen Helfer»." },
+    { q: "Warum möchte Herr Imad mehr?", qa: "لماذا يريد أكثر؟", o: ["Er hat Kinder", "Erfahrung und volle Anerkennung", "Er wohnt weit weg"], a: 1, e: "هذا ما قاله." },
+    { q: "Welchen Kompromiss schlägt er vor?", qa: "أي حل وسط؟", o: ["Weniger Urlaub", "Mehr Lohn und dafür Bereitschaftsdienst", "Homeoffice"], a: 1, e: "هذا ما اقترحه." },
+    { q: "Wie wird Bereitschaft bezahlt?", qa: "كيف تُدفع المناوبة؟", o: ["Gar nicht", "Mit einer Pauschale pro Woche", "Pro Stunde doppelt"], a: 1, e: "«mit einer Pauschale pro Woche»." },
+    { q: "Wann schickt Frau Hartmann den neuen Vertrag?", qa: "متى ترسل العقد؟", t: 1, a: ["morgen"], s: "morgen", e: "«Ich schicke Ihnen morgen einen neuen Vertrag»." }
+  ]
+},
+{
+  id: "int14", col: "int", level: 1, topic: "arbeit",
+  title: "Probearbeiten im Gartenbau", title_ar: "العمل التجريبي في البستنة",
+  setting_ar: "السيد حسن في يومه التجريبي في شركة حدائق. رئيس العمال يشرح له المهام.",
+  speakers: { A: { name: "Herr Peters", role: "رئيس العمال", g: "m" }, B: { name: "Herr Hassan", role: "عامل تجريبي", g: "m" } },
+  lines: [
+    ["A", "Moin! | Du bist heute zum Probearbeiten hier, oder?", "صباح الخير (تحية الشمال)! | أنت هنا اليوم للعمل التجريبي، صحيح؟"],
+    ["B", "Ja, guten Morgen! | Ich bin Hassan.", "نعم، صباح الخير! | أنا حسن."],
+    ["A", "Ich bin Jan. | Hier sind Handschuhe und Gehörschutz. | Ohne die arbeiten wir nicht.", "أنا يان. | هذه قفازات وواقيات للأذنين. | بدونها لا نعمل."],
+    ["B", "Alles klar. | Was machen wir heute?", "تمام. | ماذا نفعل اليوم؟"],
+    ["A", "Zuerst schneiden wir die Hecke bei einem Kunden, dann mähen wir den Rasen. | Am Nachmittag pflanzen wir Bäume.", "أولاً نقص السياج النباتي عند زبون، ثم نجزّ العشب. | وبعد الظهر نزرع أشجاراً."],
+    ["B", "Mit dem Rasenmäher kenne ich mich aus. | Die Heckenschere habe ich noch nie benutzt.", "أعرف التعامل مع جزازة العشب. | أما مقص السياج فلم أستخدمه من قبل."],
+    ["A", "Kein Problem, ich zeige es dir. | Halt sie immer mit beiden Händen und nie über Schulterhöhe.", "لا مشكلة، سأريك. | أمسكه دائماً بكلتا يديك وأبداً فوق مستوى الكتف."],
+    ["B", "Okay, mit beiden Händen, nicht zu hoch. | Und wo kommen die Äste hin?", "حسناً، بكلتا اليدين، ليس عالياً جداً. | وأين توضع الأغصان؟"],
+    ["A", "Die kommen auf den Anhänger. | Pause machen wir um neun und um zwölf.", "توضع على المقطورة. | نأخذ استراحة الساعة التاسعة والساعة الثانية عشرة."],
+    ["B", "Gut. | Sag mir bitte, wenn ich etwas falsch mache.", "جيد. | قل لي من فضلك إذا فعلت شيئاً خطأ."],
+    ["A", "Mach ich. | Aber du siehst aus, als ob du anpacken kannst!", "سأفعل. | لكن يبدو أنك تستطيع أن تعمل بجد!"]
+  ],
+  phrases: [
+    ["Ohne die arbeiten wir nicht", "بدونها لا نعمل"],
+    ["Was machen wir heute?", "ماذا نفعل اليوم؟"],
+    ["Damit kenne ich mich aus", "أعرف التعامل مع ذلك"],
+    ["Ich habe … noch nie benutzt", "لم أستخدم … من قبل"],
+    ["Ich zeige es dir", "سأريك"],
+    ["Wo kommen die Äste hin?", "أين توضع الأغصان؟"],
+    ["Sag mir, wenn ich etwas falsch mache", "قل لي إذا أخطأت"],
+    ["Du kannst anpacken", "تستطيع أن تعمل بجد"]
+  ],
+  vocab: [
+    ["der Gartenbau", "البستنة"],
+    ["die Handschuhe (Pl.)", "القفازات"],
+    ["der Gehörschutz", "واقي الأذنين"],
+    ["die Hecke, -n", "السياج النباتي"],
+    ["mähen", "يجزّ (العشب)"],
+    ["der Rasenmäher", "جزازة العشب"],
+    ["die Heckenschere", "مقص السياج"],
+    ["der Anhänger, -", "المقطورة"]
+  ],
+  tip: "«Moin» تحية شمالية تُستخدم في كل وقت من اليوم. في اليوم التجريبي قل بصراحة ما لا تعرفه واطلب الملاحظات: «Sag mir bitte, wenn ich etwas falsch mache». هذا يُظهر الجدية.",
+  quiz: [
+    { q: "Was bekommt Hassan zuerst?", qa: "ماذا يحصل أولاً؟", o: ["Geld", "Handschuhe und Gehörschutz", "Einen Vertrag"], a: 1, e: "هذا ما أعطاه يان." },
+    { q: "Was hat Hassan noch nie benutzt?", qa: "ماذا لم يستخدم من قبل؟", o: ["Den Rasenmäher", "Die Heckenschere", "Den Besen"], a: 1, e: "«Die Heckenschere habe ich noch nie benutzt»." },
+    { q: "Wie hält man die Heckenschere?", qa: "كيف يُمسك المقص؟", o: ["Mit einer Hand", "Mit beiden Händen, nicht über Schulterhöhe", "Über dem Kopf"], a: 1, e: "هذا ما شرحه." },
+    { q: "Wohin kommen die Äste?", qa: "أين توضع الأغصان؟", o: ["In die Tonne", "Auf den Anhänger", "Auf die Straße"], a: 1, e: "«auf den Anhänger»." },
+    { q: "Was sagt man im Norden zur Begrüßung?", qa: "ما التحية في الشمال؟", t: 1, a: ["moin", "moin moin"], s: "Moin!", e: "تحية في كل وقت." }
+  ]
+},
+{
+  id: "int15", col: "int", level: 2, topic: "bewerbung",
+  title: "Bewerbung um einen Ausbildungsplatz", title_ar: "التقدم لمقعد تدريب مهني",
+  setting_ar: "مصطفى (19 سنة) يتقدم لتدريب مهني كميكانيكي سيارات. مقابلة مع مدير الورشة.",
+  speakers: { A: { name: "Herr Kowalski", role: "مدير الورشة", g: "m" }, B: { name: "Mustafa", role: "متقدم", g: "m" } },
+  lines: [
+    ["A", "Hallo Mustafa. | Warum möchtest du Kfz-Mechatroniker werden?", "مرحباً مصطفى. | لماذا تريد أن تصبح ميكانيكي سيارات؟"],
+    ["B", "Ich interessiere mich schon lange für Autos. | Mit meinem Onkel habe ich oft an seinem Auto geschraubt.", "أنا مهتم بالسيارات منذ زمن طويل. | مع عمي كثيراً ما أصلحت سيارته."],
+    ["A", "Was machst du gerade?", "ماذا تفعل حالياً؟"],
+    ["B", "Ich mache im Sommer meinen Hauptschulabschluss nach Klasse 10 am Berufskolleg.", "سأحصل في الصيف على شهادة المدرسة الأساسية بعد الصف العاشر في الكلية المهنية."],
+    ["A", "Wie sind deine Noten in Mathe und Physik?", "كيف علاماتك في الرياضيات والفيزياء؟"],
+    ["B", "In Mathe habe ich eine Zwei, in Physik eine Drei. | Deutsch ist noch schwer, aber ich verbessere mich jedes Halbjahr.", "في الرياضيات علامتي اثنان (جيد)، وفي الفيزياء ثلاثة (مقبول جيد). | الألمانية ما زالت صعبة، لكنني أتحسن كل فصل دراسي."],
+    ["A", "Die Ausbildung dauert dreieinhalb Jahre. | Du bist im Betrieb und an bestimmten Tagen in der Berufsschule. | Weißt du, was das heißt?", "التدريب يستغرق ثلاث سنوات ونصفاً. | تكون في الشركة وفي أيام محددة في المدرسة المهنية. | هل تعرف ماذا يعني ذلك؟"],
+    ["B", "Ja, das ist die duale Ausbildung. | Theorie in der Schule, Praxis in der Werkstatt.", "نعم، هذا هو التدريب المزدوج. | النظرية في المدرسة، والتطبيق في الورشة."],
+    ["A", "Genau. | Hast du schon ein Praktikum gemacht?", "بالضبط. | هل قمت بتدريب عملي من قبل؟"],
+    ["B", "Ja, zwei Wochen in einer Werkstatt in Voerde. | Dort habe ich Reifen gewechselt und beim Ölwechsel geholfen.", "نعم، أسبوعين في ورشة في فوردي. | هناك بدّلت إطارات وساعدت في تغيير الزيت."],
+    ["A", "Super. | Komm doch eine Woche zum Praktikum zu uns, dann sehen wir weiter.", "رائع. | تعال أسبوعاً للتدريب العملي عندنا، ثم نرى."]
+  ],
+  phrases: [
+    ["Ich interessiere mich für …", "أنا مهتم بـ …"],
+    ["an einem Auto schrauben", "يصلح سيارة (بالعامية)"],
+    ["Wie sind deine Noten?", "كيف علاماتك؟"],
+    ["Ich verbessere mich", "أتحسن"],
+    ["Die Ausbildung dauert …", "التدريب يستغرق …"],
+    ["Weißt du, was das heißt?", "هل تعرف ماذا يعني ذلك؟"],
+    ["Theorie in der Schule, Praxis in der Werkstatt", "النظرية في المدرسة والتطبيق في الورشة"],
+    ["dann sehen wir weiter", "ثم نرى"]
+  ],
+  vocab: [
+    ["der Ausbildungsplatz", "مقعد التدريب المهني"],
+    ["der Kfz-Mechatroniker", "ميكانيكي السيارات"],
+    ["der Hauptschulabschluss", "شهادة المدرسة الأساسية"],
+    ["das Berufskolleg", "الكلية المهنية"],
+    ["die Note, -n", "العلامة"],
+    ["die duale Ausbildung", "التدريب المزدوج"],
+    ["die Berufsschule", "المدرسة المهنية"],
+    ["der Reifen, -", "الإطار"]
+  ],
+  tip: "العلامات في ألمانيا: 1 = ممتاز، 6 = راسب. التدريب المزدوج (Ausbildung) يمنحك راتب تدريب ومهنة معترفاً بها. التدريب العملي (Praktikum) قبله يزيد فرصك كثيراً.",
+  quiz: [
+    { q: "Wer hat Mustafa für Autos begeistert?", qa: "من شجعه على السيارات؟", o: ["Sein Vater", "Sein Onkel", "Sein Lehrer"], a: 1, e: "«mit meinem Onkel»." },
+    { q: "Welche Note hat er in Mathe?", qa: "ما علامته في الرياضيات؟", o: ["Eins", "Zwei", "Vier"], a: 1, e: "«eine Zwei»." },
+    { q: "Wie lange dauert die Ausbildung?", qa: "كم يستغرق التدريب؟", o: ["Zwei Jahre", "Dreieinhalb Jahre", "Fünf Jahre"], a: 1, e: "«dreieinhalb Jahre»." },
+    { q: "Was ist die duale Ausbildung?", qa: "ما التدريب المزدوج؟", o: ["Nur Schule", "Theorie in der Schule und Praxis im Betrieb", "Zwei Berufe"], a: 1, e: "هذا ما شرحه مصطفى." },
+    { q: "Wie lange war sein Praktikum in Voerde?", qa: "كم كان تدريبه؟", t: 1, a: ["zwei wochen", "2 wochen"], s: "Zwei Wochen.", e: "«zwei Wochen»." }
+  ]
+},
+{
+  id: "int16", col: "int", level: 2, topic: "bewerbung",
+  title: "Vorstellungsgespräch per Video", title_ar: "مقابلة عمل عبر الفيديو",
+  setting_ar: "السيدة ميار في مقابلة فيديو لوظيفة في خدمة العملاء. في البداية توجد مشكلة تقنية صغيرة.",
+  speakers: { A: { name: "Frau Roth", role: "مسؤولة التوظيف", g: "f" }, B: { name: "Frau Mayar", role: "متقدمة", g: "f" } },
+  lines: [
+    ["A", "Guten Morgen, Frau Mayar. | Können Sie mich gut hören?", "صباح الخير يا سيدة ميار. | هل تسمعينني جيداً؟"],
+    ["B", "Guten Morgen! | Ich höre Sie, aber ich sehe Sie leider nicht. | Ihre Kamera ist vielleicht noch aus.", "صباح الخير! | أسمعك، لكنني للأسف لا أراك. | ربما الكاميرا عندك ما زالت مطفأة."],
+    ["A", "Oh, danke für den Hinweis. | Jetzt?", "أوه، شكراً على التنبيه. | والآن؟"],
+    ["B", "Ja, jetzt sehe ich Sie.", "نعم، الآن أراك."],
+    ["A", "Schön. | Sie haben sich für den Kundenservice beworben. | Haben Sie Erfahrung mit Beschwerden?", "جميل. | تقدمتِ لخدمة العملاء. | هل عندك خبرة مع الشكاوى؟"],
+    ["B", "Ja, ich habe zwei Jahre in einem Callcenter gearbeitet. | Wichtig ist mir, dass der Kunde sich ernst genommen fühlt.", "نعم، عملت سنتين في مركز اتصالات. | المهم بالنسبة لي أن يشعر الزبون بأنه مأخوذ على محمل الجد."],
+    ["A", "Können Sie ein Beispiel geben?", "هل يمكنك أن تعطي مثالاً؟"],
+    ["B", "Ein Kunde war wütend, weil sein Paket nicht ankam. | Ich habe ihm zugehört, mich entschuldigt und sofort eine Lösung angeboten: einen neuen Versand mit Expresslieferung.", "زبون كان غاضباً لأن طرده لم يصل. | استمعت إليه، واعتذرت، وعرضت فوراً حلاً: إرسال جديد بالتوصيل السريع."],
+    ["A", "Sehr gut. | Die Stelle ist zu 50 Prozent im Homeoffice. | Haben Sie zu Hause einen ruhigen Arbeitsplatz?", "ممتاز. | الوظيفة 50 بالمئة من المنزل. | هل عندك في البيت مكان عمل هادئ؟"],
+    ["B", "Ja, ich habe ein kleines Arbeitszimmer mit schnellem Internet.", "نعم، عندي غرفة عمل صغيرة مع إنترنت سريع."],
+    ["A", "Perfekt. | Wir melden uns innerhalb von einer Woche per E-Mail.", "ممتاز. | سنتواصل معك خلال أسبوع بالبريد الإلكتروني."]
+  ],
+  phrases: [
+    ["Können Sie mich gut hören?", "هل تسمعني جيداً؟"],
+    ["Ihre Kamera ist noch aus", "الكاميرا عندك مطفأة"],
+    ["Danke für den Hinweis", "شكراً على التنبيه"],
+    ["dass der Kunde sich ernst genommen fühlt", "أن يشعر الزبون بأنه مأخوذ على محمل الجد"],
+    ["Können Sie ein Beispiel geben?", "هل تعطي مثالاً؟"],
+    ["Ich habe ihm zugehört", "استمعت إليه"],
+    ["eine Lösung anbieten", "عرض حل"],
+    ["innerhalb von einer Woche", "خلال أسبوع"]
+  ],
+  vocab: [
+    ["das Video-Interview", "المقابلة عبر الفيديو"],
+    ["die Kamera", "الكاميرا"],
+    ["der Kundenservice", "خدمة العملاء"],
+    ["die Beschwerde, -n", "الشكوى"],
+    ["wütend", "غاضب"],
+    ["der Versand", "الإرسال / الشحن"],
+    ["das Arbeitszimmer", "غرفة العمل"]
+  ],
+  tip: "قبل مقابلة الفيديو: جرّب الكاميرا والصوت، واجلس في مكان هادئ ومضيء. إذا كانت هناك مشكلة تقنية قلها بهدوء: «Ich höre Sie, aber ich sehe Sie nicht». واستخدم في الأمثلة البنية: الموقف — ما فعلته — النتيجة.",
+  quiz: [
+    { q: "Was ist das technische Problem?", qa: "ما المشكلة التقنية؟", o: ["Kein Ton", "Die Kamera von Frau Roth ist aus", "Kein Internet"], a: 1, e: "هذا ما قالته ميار." },
+    { q: "Wo hat Frau Mayar gearbeitet?", qa: "أين عملت؟", o: ["In einem Hotel", "In einem Callcenter", "In einer Bank"], a: 1, e: "«in einem Callcenter»." },
+    { q: "Warum war der Kunde wütend?", qa: "لماذا كان الزبون غاضباً؟", o: ["Die Rechnung war falsch", "Sein Paket kam nicht an", "Er wartete lange"], a: 1, e: "هذا ما حكته." },
+    { q: "Wie viel Prozent ist Homeoffice?", qa: "كم نسبة العمل من المنزل؟", o: ["20", "50", "100"], a: 1, e: "«zu 50 Prozent»." },
+    { q: "Wie meldet sich die Firma? (per …)", qa: "كيف تتواصل الشركة؟", t: 1, a: ["e-mail", "per e-mail", "email"], s: "Per E-Mail.", e: "البريد الإلكتروني." }
+  ]
+},
+{
+  id: "int17", col: "int", level: 1, topic: "arbeit",
+  title: "Bei der Zeitarbeitsfirma", title_ar: "في شركة العمل المؤقت",
+  setting_ar: "السيد علاء يسجل في شركة توظيف مؤقت (Zeitarbeit). الموظفة تشرح كيف يعمل ذلك.",
+  speakers: { A: { name: "Frau Hensel", role: "موظفة في شركة العمل المؤقت", g: "f" }, B: { name: "Herr Alaa", role: "باحث عن عمل", g: "m" } },
+  lines: [
+    ["A", "Hallo Herr Alaa. | Waren Sie schon mal bei einer Zeitarbeitsfirma?", "مرحباً سيد علاء. | هل كنت في شركة عمل مؤقت من قبل؟"],
+    ["B", "Nein, noch nie. | Wie funktioniert das genau?", "لا، أبداً. | كيف يعمل ذلك بالضبط؟"],
+    ["A", "Sie haben einen Arbeitsvertrag mit uns. | Wir schicken Sie dann zu verschiedenen Firmen, zum Beispiel in die Produktion oder ins Lager.", "عندك عقد عمل معنا. | ثم نرسلك إلى شركات مختلفة، مثلاً في الإنتاج أو المستودع."],
+    ["B", "Und wer bezahlt mich?", "ومن يدفع لي؟"],
+    ["A", "Wir bezahlen Sie, jeden Monat. | Auch wenn Sie mal ein paar Tage keinen Einsatz haben.", "نحن ندفع لك، كل شهر. | حتى إذا لم يكن عندك مهمة لبضعة أيام."],
+    ["B", "Ah, gut zu wissen. | Wie lange dauert ein Einsatz?", "آه، جيد أن أعرف. | كم تستغرق المهمة؟"],
+    ["A", "Das ist unterschiedlich, manchmal eine Woche, manchmal ein Jahr. | Manchmal übernimmt die Firma die Mitarbeiter auch fest.", "هذا يختلف، أحياناً أسبوع، وأحياناً سنة. | وأحياناً توظّف الشركة العمال بشكل دائم."],
+    ["B", "Das wäre mein Ziel. | Was brauchen Sie von mir?", "هذا سيكون هدفي. | ماذا تحتاجون مني؟"],
+    ["A", "Ihren Lebenslauf, den Aufenthaltstitel, Ihre Steuer-ID und Ihre Sozialversicherungsnummer. | Haben Sie Sicherheitsschuhe?", "سيرتك الذاتية، ووثيقة الإقامة، ورقمك الضريبي، ورقم التأمين الاجتماعي. | هل عندك أحذية سلامة؟"],
+    ["B", "Nein, leider nicht.", "لا، للأسف."],
+    ["A", "Die bekommen Sie von uns. | Lesen Sie den Vertrag in Ruhe zu Hause und bringen Sie ihn morgen unterschrieben mit.", "ستحصل عليها منا. | اقرأ العقد بهدوء في البيت وأحضره غداً موقّعاً."]
+  ],
+  phrases: [
+    ["Wie funktioniert das genau?", "كيف يعمل ذلك بالضبط؟"],
+    ["Wir schicken Sie zu verschiedenen Firmen", "نرسلك إلى شركات مختلفة"],
+    ["Wer bezahlt mich?", "من يدفع لي؟"],
+    ["gut zu wissen", "جيد أن أعرف"],
+    ["Das ist unterschiedlich", "هذا يختلف"],
+    ["Die Firma übernimmt Sie fest", "الشركة توظفك بشكل دائم"],
+    ["Was brauchen Sie von mir?", "ماذا تحتاجون مني؟"],
+    ["in Ruhe zu Hause lesen", "القراءة بهدوء في البيت"]
+  ],
+  vocab: [
+    ["die Zeitarbeitsfirma", "شركة العمل المؤقت"],
+    ["der Einsatz, Einsätze", "المهمة / فترة العمل"],
+    ["die Produktion", "الإنتاج"],
+    ["übernehmen", "يوظّف بشكل دائم / يتولى"],
+    ["fest", "دائم / ثابت"],
+    ["die Sicherheitsschuhe (Pl.)", "أحذية السلامة"]
+  ],
+  tip: "في العمل المؤقت صاحب عملك هو شركة العمل المؤقت، لا الشركة التي تعمل فيها. اقرأ العقد دائماً قبل التوقيع، ولا توقّع شيئاً لا تفهمه.",
+  quiz: [
+    { q: "Mit wem hat man den Vertrag?", qa: "مع من العقد؟", o: ["Mit der Produktionsfirma", "Mit der Zeitarbeitsfirma", "Mit dem Jobcenter"], a: 1, e: "«einen Arbeitsvertrag mit uns»." },
+    { q: "Wer bezahlt Herrn Alaa?", qa: "من يدفع له؟", o: ["Das Lager", "Die Zeitarbeitsfirma", "Niemand ohne Einsatz"], a: 1, e: "«Wir bezahlen Sie»." },
+    { q: "Was ist sein Ziel?", qa: "ما هدفه؟", o: ["Nur kurz arbeiten", "Fest übernommen werden", "Selbstständig sein"], a: 1, e: "«Das wäre mein Ziel»." },
+    { q: "Was soll er mit dem Vertrag machen?", qa: "ماذا يفعل بالعقد؟", o: ["Sofort unterschreiben", "Zu Hause lesen und morgen mitbringen", "Wegwerfen"], a: 1, e: "هذا ما قالته." },
+    { q: "Was bekommt er von der Firma für die Füße?", qa: "ماذا يحصل لقدميه؟", t: 1, a: ["sicherheitsschuhe", "die sicherheitsschuhe"], s: "Sicherheitsschuhe", e: "أحذية السلامة." }
+  ]
+},
+{
+  id: "int18", col: "int", level: 2, topic: "arbeit",
+  title: "Den Arbeitsvertrag besprechen", title_ar: "مناقشة عقد العمل",
+  setting_ar: "قُبل السيد نزار في وظيفة سائق توصيل. قبل التوقيع يسأل مسؤولة الموظفين عن بعض النقاط في العقد.",
+  speakers: { A: { name: "Herr Nizar", role: "موظف جديد", g: "m" }, B: { name: "Frau Kühn", role: "مسؤولة الموظفين", g: "f" } },
+  lines: [
+    ["A", "Ich habe den Vertrag gelesen und habe noch ein paar Fragen.", "قرأت العقد وعندي بعض الأسئلة."],
+    ["B", "Sehr gut, fragen Sie ruhig.", "ممتاز، اسأل بلا تردد."],
+    ["A", "Hier steht „befristet auf ein Jahr“. | Was passiert danach?", "هنا مكتوب «محدد بسنة». | ماذا يحدث بعد ذلك؟"],
+    ["B", "Wenn alles gut läuft, möchten wir Sie danach unbefristet übernehmen. | Das können wir aber heute noch nicht versprechen.", "إذا سار كل شيء جيداً، نريد بعدها أن نوظفك بعقد غير محدد. | لكن لا نستطيع أن نعد بذلك اليوم."],
+    ["A", "Verstehe. | Und wie lange ist die Probezeit?", "فهمت. | وكم فترة التجربة؟"],
+    ["B", "Sechs Monate. | In dieser Zeit kann man mit zwei Wochen Frist kündigen.", "ستة أشهر. | في هذه الفترة يمكن إنهاء العقد بمهلة أسبوعين."],
+    ["A", "Wie viele Urlaubstage habe ich?", "كم يوم إجازة عندي؟"],
+    ["B", "Bei einer Fünf-Tage-Woche sind es 26 Tage im Jahr. | Das steht in Paragraf 7.", "مع أسبوع عمل من خمسة أيام هي 26 يوماً في السنة. | هذا مكتوب في المادة 7."],
+    ["A", "Und Überstunden? | Werden die bezahlt?", "والساعات الإضافية؟ | هل تُدفع؟"],
+    ["B", "Überstunden werden auf einem Arbeitszeitkonto gesammelt. | Sie können sie später als Freizeit nehmen oder auszahlen lassen.", "الساعات الإضافية تُجمع في حساب وقت العمل. | يمكنك أن تأخذها لاحقاً كوقت فراغ أو أن تطلب دفعها."],
+    ["A", "Das klingt fair. | Dann unterschreibe ich jetzt.", "هذا يبدو عادلاً. | إذن أوقّع الآن."],
+    ["B", "Prima. | Hier bekommen Sie Ihre Kopie. | Willkommen im Team!", "ممتاز. | هذه نسختك. | أهلاً بك في الفريق!"]
+  ],
+  phrases: [
+    ["Fragen Sie ruhig", "اسأل بلا تردد"],
+    ["Was passiert danach?", "ماذا يحدث بعد ذلك؟"],
+    ["Wenn alles gut läuft", "إذا سار كل شيء جيداً"],
+    ["Das können wir nicht versprechen", "لا نستطيع أن نعد بذلك"],
+    ["mit zwei Wochen Frist kündigen", "إنهاء العقد بمهلة أسبوعين"],
+    ["Das steht in Paragraf 7", "هذا مكتوب في المادة 7"],
+    ["auszahlen lassen", "طلب الدفع"],
+    ["Willkommen im Team!", "أهلاً بك في الفريق!"]
+  ],
+  vocab: [
+    ["der Arbeitsvertrag", "عقد العمل"],
+    ["befristet", "محدد المدة"],
+    ["unbefristet", "غير محدد المدة"],
+    ["die Probezeit", "فترة التجربة"],
+    ["kündigen", "ينهي العقد / يستقيل"],
+    ["der Urlaubstag, -e", "يوم الإجازة"],
+    ["die Überstunde, -n", "الساعة الإضافية"],
+    ["das Arbeitszeitkonto", "حساب وقت العمل"]
+  ],
+  tip: "أهم ما يُقرأ في العقد: المدة (befristet/unbefristet)، فترة التجربة، الأجر، ساعات العمل، الإجازة، والساعات الإضافية. خذ نسختك دائماً واحتفظ بها.",
+  quiz: [
+    { q: "Wie lange ist der Vertrag befristet?", qa: "كم مدة العقد؟", o: ["Sechs Monate", "Ein Jahr", "Zwei Jahre"], a: 1, e: "«befristet auf ein Jahr»." },
+    { q: "Wie lange ist die Probezeit?", qa: "كم فترة التجربة؟", o: ["Drei Monate", "Sechs Monate", "Ein Jahr"], a: 1, e: "«Sechs Monate»." },
+    { q: "Wie viele Urlaubstage hat er?", qa: "كم يوم إجازة؟", o: ["20", "26", "30"], a: 1, e: "«26 Tage im Jahr»." },
+    { q: "Was passiert mit Überstunden?", qa: "ماذا يحدث للساعات الإضافية؟", o: ["Sie verfallen", "Sie kommen auf ein Arbeitszeitkonto", "Sie sind verboten"], a: 1, e: "هذا ما شرحته." },
+    { q: "Wie heißt das Gegenteil von „befristet“?", qa: "ما عكس befristet؟", t: 1, a: ["unbefristet"], s: "unbefristet", e: "unbefristet = غير محدد المدة." }
+  ]
+},
+{
+  id: "int19", col: "int", level: 2, topic: "bewerbung",
+  title: "Nach einer Absage nachfragen", title_ar: "السؤال بعد الرفض",
+  setting_ar: "تلقت السيدة رهف رفضاً لوظيفة في روضة أطفال. تتصل بأدب لتسأل عن الأسباب وتتعلم منها.",
+  speakers: { A: { name: "Frau Rahaf", role: "متقدمة", g: "f" }, B: { name: "Frau Scholz", role: "مديرة الروضة", g: "f" } },
+  lines: [
+    ["A", "Guten Tag, Frau Scholz, hier ist Rahaf. | Ich hatte mich bei Ihnen als Kinderpflegerin beworben und gestern Ihre Absage bekommen.", "نهارك سعيد يا سيدة شولتس، هنا رهف. | كنت تقدمت عندكم كمساعدة تربوية ووصلني أمس رفضكم."],
+    ["B", "Ach ja, Frau Rahaf, ich erinnere mich. | Das tut mir leid.", "آه نعم، السيدة رهف، أتذكر. | آسفة لذلك."],
+    ["A", "Kein Problem. | Ich wollte fragen, ob Sie mir kurz ein Feedback geben könnten. | Das würde mir für die nächsten Bewerbungen sehr helfen.", "لا مشكلة. | أردت أن أسأل إن كان يمكنك أن تعطيني ملاحظات قصيرة. | هذا سيساعدني كثيراً في الطلبات القادمة."],
+    ["B", "Gern. | Sie haben einen sehr freundlichen Eindruck gemacht. | Wir haben uns aber für jemanden mit mehr Erfahrung im U3-Bereich entschieden.", "بكل سرور. | تركتِ انطباعاً لطيفاً جداً. | لكننا اخترنا شخصاً لديه خبرة أكثر في رعاية من هم دون الثالثة."],
+    ["A", "Verstehe. | Gab es noch etwas, was ich verbessern kann?", "فهمت. | هل يوجد شيء آخر يمكنني تحسينه؟"],
+    ["B", "Ihre Bewerbungsmappe war etwas unübersichtlich. | Es fehlten Ihre Zeugnisse vom Praktikum.", "ملف طلبك كان غير منظم قليلاً. | كانت تنقص شهادات التدريب العملي."],
+    ["A", "Oh, das ist ein wichtiger Hinweis. | Die hatte ich vergessen.", "أوه، هذه ملاحظة مهمة. | كنت قد نسيتها."],
+    ["B", "Wenn Sie möchten, behalten wir Ihre Unterlagen für zukünftige Stellen. | Im Sommer suchen wir oft Vertretungen.", "إذا أردتِ، نحتفظ بأوراقك للوظائف المستقبلية. | في الصيف نبحث غالباً عن بدلاء."],
+    ["A", "Ja, sehr gern! | Darf ich Ihnen meine vollständige Mappe noch einmal schicken?", "نعم، بكل سرور! | هل يمكنني أن أرسل لك ملفي الكامل مرة أخرى؟"],
+    ["B", "Natürlich, gern per E-Mail.", "طبعاً، بالبريد الإلكتروني بكل سرور."],
+    ["A", "Vielen Dank für Ihre Zeit und Ihre Offenheit!", "شكراً جزيلاً على وقتك وصراحتك!"]
+  ],
+  phrases: [
+    ["Ich hatte mich beworben", "كنت قد تقدمت"],
+    ["ob Sie mir ein Feedback geben könnten", "إن كان يمكنك إعطائي ملاحظات"],
+    ["Das würde mir sehr helfen", "هذا سيساعدني كثيراً"],
+    ["einen freundlichen Eindruck machen", "ترك انطباع لطيف"],
+    ["Wir haben uns für jemanden entschieden", "اخترنا شخصاً"],
+    ["Was kann ich verbessern?", "ماذا أستطيع أن أحسّن؟"],
+    ["für zukünftige Stellen", "للوظائف المستقبلية"],
+    ["Vielen Dank für Ihre Zeit", "شكراً على وقتك"]
+  ],
+  vocab: [
+    ["die Absage, -n", "الرفض"],
+    ["die Kinderpflegerin", "المساعدة التربوية"],
+    ["das Feedback", "الملاحظات / التقييم"],
+    ["der Eindruck", "الانطباع"],
+    ["der U3-Bereich", "رعاية من هم دون الثالثة"],
+    ["die Bewerbungsmappe", "ملف طلب التوظيف"],
+    ["das Zeugnis, -se", "الشهادة / التقييم"],
+    ["die Vertretung, -en", "البديل"]
+  ],
+  tip: "الرفض ليس نهاية! الاتصال بأدب لطلب ملاحظات يترك انطباعاً جيداً جداً، وأحياناً يجلب فرصة لاحقة. تأكد دائماً أن ملفك كامل: سيرة ذاتية، رسالة، شهادات.",
+  quiz: [
+    { q: "Für welche Stelle hatte sich Frau Rahaf beworben?", qa: "لأي وظيفة تقدمت؟", o: ["Lehrerin", "Kinderpflegerin", "Köchin"], a: 1, e: "«als Kinderpflegerin»." },
+    { q: "Warum hat sie die Stelle nicht bekommen?", qa: "لماذا لم تحصل عليها؟", o: ["Sie war unfreundlich", "Eine andere Person hatte mehr U3-Erfahrung", "Sie war zu spät"], a: 1, e: "هذا ما شرحته المديرة." },
+    { q: "Was fehlte in ihrer Mappe?", qa: "ماذا نقص في ملفها؟", o: ["Ein Foto", "Zeugnisse vom Praktikum", "Der Lebenslauf"], a: 1, e: "«Es fehlten Ihre Zeugnisse vom Praktikum»." },
+    { q: "Wann sucht die Kita oft Vertretungen?", qa: "متى تبحث عن بدلاء؟", o: ["Im Winter", "Im Sommer", "Nie"], a: 1, e: "«Im Sommer»." },
+    { q: "Was hat Frau Rahaf gestern bekommen? (eine …)", qa: "ماذا وصلها أمس؟", t: 1, a: ["absage", "eine absage"], s: "Eine Absage.", e: "الرفض." }
+  ]
+},
+{
+  id: "int20", col: "int", level: 1, topic: "arbeit",
+  title: "Der erste Arbeitstag", title_ar: "يوم العمل الأول",
+  setting_ar: "اليوم هو أول يوم عمل للسيدة لمى في مخبز كبير. زميلة تريها كل شيء.",
+  speakers: { A: { name: "Frau Lama", role: "موظفة جديدة", g: "f" }, B: { name: "Frau Schmitz", role: "زميلة", g: "f" } },
+  lines: [
+    ["A", "Guten Morgen! | Ich bin Lama, ich fange heute hier an.", "صباح الخير! | أنا لمى، أبدأ العمل هنا اليوم."],
+    ["B", "Morgen, Lama! | Ich bin Tanja. | Wir sagen hier alle „du“, okay?", "صباح الخير يا لمى! | أنا تانيا. | كلنا نقول هنا «أنت»، اتفقنا؟"],
+    ["A", "Ja, gern.", "نعم، بكل سرور."],
+    ["B", "Komm, ich zeig dir alles. | Hier ist der Umkleideraum, dein Spind ist die Nummer 12.", "تعالي، سأريك كل شيء. | هنا غرفة تبديل الملابس، وخزانتك رقم 12."],
+    ["A", "Danke. | Wo kann ich mich einstempeln?", "شكراً. | أين أسجّل وقت وصولي؟"],
+    ["B", "Da vorne an der Wand, mit deiner Karte. | Immer beim Kommen und beim Gehen.", "هناك في الأمام على الحائط، ببطاقتك. | دائماً عند المجيء وعند الذهاب."],
+    ["A", "Und wo ist der Pausenraum?", "وأين غرفة الاستراحة؟"],
+    ["B", "Gleich hier links. | Die Kaffeemaschine darfst du benutzen, aber jeder spült seine Tasse selbst.", "هنا مباشرة على اليسار. | يمكنك استخدام آلة القهوة، لكن كل واحد يغسل كوبه بنفسه."],
+    ["A", "Alles klar. | Was mache ich heute?", "تمام. | ماذا أفعل اليوم؟"],
+    ["B", "Heute bist du mit mir an der Theke. | Du schaust erst mal zu, und ab Mittag bedienst du selbst.", "اليوم أنت معي عند الكاونتر. | تشاهدين أولاً، ومن الظهر تخدمين الزبائن بنفسك."],
+    ["A", "Ich bin ein bisschen nervös.", "أنا متوترة قليلاً."],
+    ["B", "Das ist ganz normal. | Frag einfach, wenn du etwas nicht weißt. | Hier hilft jeder jedem.", "هذا طبيعي تماماً. | اسألي ببساطة إذا لم تعرفي شيئاً. | هنا الكل يساعد الكل."]
+  ],
+  phrases: [
+    ["Ich fange heute hier an", "أبدأ العمل هنا اليوم"],
+    ["Ich zeig dir alles", "سأريك كل شيء"],
+    ["Wo kann ich mich einstempeln?", "أين أسجّل وقت وصولي؟"],
+    ["beim Kommen und beim Gehen", "عند المجيء وعند الذهاب"],
+    ["Jeder spült seine Tasse selbst", "كل واحد يغسل كوبه بنفسه"],
+    ["Du schaust erst mal zu", "تشاهد أولاً"],
+    ["Ich bin ein bisschen nervös", "أنا متوتر قليلاً"],
+    ["Hier hilft jeder jedem", "هنا الكل يساعد الكل"]
+  ],
+  vocab: [
+    ["der Arbeitstag", "يوم العمل"],
+    ["der Umkleideraum", "غرفة تبديل الملابس"],
+    ["der Spind, -e", "الخزانة (للموظف)"],
+    ["einstempeln", "يسجّل وقت الوصول"],
+    ["der Pausenraum", "غرفة الاستراحة"],
+    ["die Theke", "الكاونتر"],
+    ["bedienen", "يخدم (الزبائن)"]
+  ],
+  tip: "في اليوم الأول: كن دقيقاً في الموعد، واكتب أسماء الزملاء، واسأل كثيراً. «einstempeln/ausstempeln» = تسجيل الدخول والخروج — لا تنسَه أبداً، لأنه أساس ساعات عملك.",
+  quiz: [
+    { q: "Wie heißt die Kollegin?", qa: "ما اسم الزميلة؟", o: ["Sabine", "Tanja", "Petra"], a: 1, e: "«Ich bin Tanja»." },
+    { q: "Welche Nummer hat Lamas Spind?", qa: "ما رقم خزانتها؟", o: ["2", "12", "20"], a: 1, e: "«Nummer 12»." },
+    { q: "Wann stempelt man?", qa: "متى يسجّل المرء؟", o: ["Nur morgens", "Beim Kommen und beim Gehen", "Einmal pro Woche"], a: 1, e: "هذا ما قالته تانيا." },
+    { q: "Was macht Lama ab Mittag?", qa: "ماذا تفعل من الظهر؟", o: ["Sie geht nach Hause", "Sie bedient selbst", "Sie backt Brot"], a: 1, e: "«ab Mittag bedienst du selbst»." },
+    { q: "Wo ist der Pausenraum? (gleich hier …)", qa: "أين غرفة الاستراحة؟", t: 1, a: ["links", "gleich hier links"], s: "links", e: "«Gleich hier links»." }
+  ]
+},
+{
+  id: "int21", col: "int", level: 1, topic: "bewerbung",
+  title: "Paketzusteller werden", title_ar: "أن تصبح موزع طرود",
+  setting_ar: "السيد ريان يتقدم لوظيفة موزع طرود في مركز توزيع. مسؤول المحطة يجري معه محادثة قصيرة.",
+  speakers: { A: { name: "Herr Möller", role: "مسؤول المحطة", g: "m" }, B: { name: "Herr Rayan", role: "متقدم", g: "m" } },
+  lines: [
+    ["A", "Herr Rayan, haben Sie einen Führerschein?", "سيد ريان، هل عندك رخصة قيادة؟"],
+    ["B", "Ja, Klasse B, seit drei Jahren in Deutschland.", "نعم، فئة B، منذ ثلاث سنوات في ألمانيا."],
+    ["A", "Gut. | Unsere Transporter dürfen Sie damit fahren. | Kennen Sie sich in Wesel aus?", "جيد. | يمكنك بها قيادة شاحنات النقل الصغيرة عندنا. | هل تعرف فيزل جيداً؟"],
+    ["B", "Ja, ich wohne seit fünf Jahren hier. | Und ich benutze das Navi auf dem Scanner.", "نعم، أسكن هنا منذ خمس سنوات. | وأستخدم الملاحة على جهاز المسح."],
+    ["A", "Der Job ist körperlich anstrengend. | Pro Tag liefern Sie über hundert Pakete aus, manche sind schwer.", "العمل مرهق جسدياً. | في اليوم توزع أكثر من مئة طرد، وبعضها ثقيل."],
+    ["B", "Das macht mir nichts aus. | Ich bin sportlich und gern draußen.", "لا يزعجني ذلك. | أنا رياضي وأحب أن أكون في الخارج."],
+    ["A", "Was machen Sie, wenn niemand zu Hause ist?", "ماذا تفعل إذا لم يكن أحد في البيت؟"],
+    ["B", "Ich frage bei einem Nachbarn, ob er das Paket annimmt. | Sonst werfe ich eine Benachrichtigungskarte ein.", "أسأل جاراً إن كان يستلم الطرد. | وإلا أضع بطاقة إشعار في صندوق البريد."],
+    ["A", "Genau. | Und immer im Scanner eintragen, wo das Paket ist!", "بالضبط. | ودائماً سجّل في الجهاز أين الطرد!"],
+    ["B", "Natürlich. | Wann beginnt die Schicht?", "طبعاً. | متى تبدأ الوردية؟"],
+    ["A", "Um halb sieben wird der Wagen beladen. | Fertig sind Sie meistens am Nachmittag.", "الساعة السادسة والنصف تُحمَّل السيارة. | وتنتهي غالباً بعد الظهر."]
+  ],
+  phrases: [
+    ["Kennen Sie sich in Wesel aus?", "هل تعرف فيزل جيداً؟"],
+    ["Der Job ist körperlich anstrengend", "العمل مرهق جسدياً"],
+    ["Das macht mir nichts aus", "لا يزعجني ذلك"],
+    ["Ich bin gern draußen", "أحب أن أكون في الخارج"],
+    ["wenn niemand zu Hause ist", "إذا لم يكن أحد في البيت"],
+    ["ob er das Paket annimmt", "إن كان يستلم الطرد"],
+    ["Wann beginnt die Schicht?", "متى تبدأ الوردية؟"],
+    ["um halb sieben", "الساعة السادسة والنصف"]
+  ],
+  vocab: [
+    ["der Paketzusteller, -", "موزع الطرود"],
+    ["der Transporter, -", "شاحنة النقل الصغيرة"],
+    ["das Navi", "جهاز الملاحة"],
+    ["der Scanner, -", "جهاز المسح"],
+    ["ausliefern", "يوزّع / يسلّم"],
+    ["die Benachrichtigungskarte", "بطاقة الإشعار"],
+    ["beladen", "يحمّل"]
+  ],
+  tip: "انتبه: «halb sieben» = السادسة والنصف (نصف ساعة قبل السابعة)، لا السابعة والنصف! هذا خطأ شائع جداً.",
+  quiz: [
+    { q: "Welchen Führerschein hat Herr Rayan?", qa: "أي رخصة؟", o: ["A", "B", "C"], a: 1, e: "«Klasse B»." },
+    { q: "Wie viele Pakete liefert man pro Tag?", qa: "كم طرداً في اليوم؟", o: ["Etwa zehn", "Über hundert", "Tausend"], a: 1, e: "«über hundert Pakete»." },
+    { q: "Was macht er, wenn niemand da ist?", qa: "ماذا يفعل إذا لم يكن أحد؟", o: ["Er nimmt es wieder mit, immer", "Er fragt einen Nachbarn oder wirft eine Karte ein", "Er lässt es vor der Tür"], a: 1, e: "هذا ما قاله." },
+    { q: "Wann wird der Wagen beladen?", qa: "متى تُحمَّل السيارة؟", o: ["7:30", "6:30", "5:30"], a: 1, e: "«halb sieben» = 6:30." },
+    { q: "Was bedeutet „halb sieben“ als Uhrzeit? (z. B. 6:30)", qa: "ما معناها كوقت؟", t: 1, a: ["6:30", "6.30", "sechs uhr dreißig"], s: "6:30", e: "نصف ساعة قبل السابعة." }
+  ]
+},
+{
+  id: "int22", col: "int", level: 1, topic: "bewerbung",
+  title: "Im Friseursalon", title_ar: "في صالون الحلاقة",
+  setting_ar: "السيد جود كان حلاقاً في حلب. يتقدم لصالون حلاقة رجالي في فيزل. صاحب الصالون يريد أن يرى كيف يعمل.",
+  speakers: { A: { name: "Herr Demir", role: "صاحب الصالون", g: "m" }, B: { name: "Herr Joud", role: "حلاق", g: "m" }, C: { name: "Kunde", role: "زبون", g: "m" } },
+  lines: [
+    ["A", "Salam, Joud! | Du warst Friseur in Aleppo, richtig?", "سلام يا جود! | كنت حلاقاً في حلب، صحيح؟"],
+    ["B", "Ja, zwölf Jahre, ich hatte meinen eigenen Laden.", "نعم، اثنتا عشرة سنة، كان عندي محلي الخاص."],
+    ["A", "Super. | Hier in Deutschland brauchst du für einen eigenen Salon einen Meister, aber als Angestellter kannst du bei mir arbeiten.", "رائع. | هنا في ألمانيا تحتاج لصالونك الخاص شهادة «Meister»، لكن كموظف يمكنك أن تعمل عندي."],
+    ["B", "Das weiß ich. | Vielleicht mache ich den Meister später.", "أعرف ذلك. | ربما أحصل على Meister لاحقاً."],
+    ["A", "Zeig mir mal, was du kannst. | Der Kunde da möchte einen Fade mit Bartrasur.", "أرني ماذا تستطيع. | الزبون هناك يريد تدرّجاً (Fade) مع حلاقة اللحية."],
+    ["B", "Kein Problem. | Hallo! | Wie kurz soll es an den Seiten sein?", "لا مشكلة. | مرحباً! | كم تريده قصيراً على الجانبين؟"],
+    ["C", "Ganz kurz, Null auf Null, und oben nur ein bisschen kürzer.", "قصير جداً، صفر على صفر، ومن فوق أقصر قليلاً فقط."],
+    ["B", "Alles klar. | Und den Bart nur trimmen oder die Konturen auch mit dem Messer?", "تمام. | واللحية تشذيب فقط أم الحواف أيضاً بالموس؟"],
+    ["C", "Mit Messer, bitte.", "بالموس، من فضلك."],
+    ["B", "Gern. | Sagen Sie Bescheid, wenn das Wasser zu heiß ist.", "بكل سرور. | أخبرني إذا كان الماء ساخناً جداً."],
+    ["A", "Sehr sauber gearbeitet, Joud. | Du kannst nächsten Montag anfangen.", "عمل نظيف جداً يا جود. | تستطيع أن تبدأ الإثنين القادم."]
+  ],
+  phrases: [
+    ["Zeig mir mal, was du kannst", "أرني ماذا تستطيع"],
+    ["Wie kurz soll es sein?", "كم تريده قصيراً؟"],
+    ["an den Seiten", "على الجانبين"],
+    ["oben nur ein bisschen kürzer", "من فوق أقصر قليلاً فقط"],
+    ["nur trimmen", "تشذيب فقط"],
+    ["Sagen Sie Bescheid, wenn …", "أخبرني إذا …"],
+    ["Sehr sauber gearbeitet", "عمل نظيف جداً"]
+  ],
+  vocab: [
+    ["der Friseur, -e", "الحلاق"],
+    ["der Salon", "الصالون"],
+    ["der Meister", "شهادة المعلم الحِرفي / المعلم"],
+    ["der Angestellte, -n", "الموظف"],
+    ["der Fade", "التدرج (قصة)"],
+    ["die Bartrasur", "حلاقة اللحية"],
+    ["das Messer", "الموس / السكين"],
+    ["die Kontur, -en", "الحافة / الخط"]
+  ],
+  tip: "«Sagen Sie Bescheid, wenn …» = أخبرني إذا … عبارة مفيدة في كل مهنة خدمية. لفتح صالون خاص في ألمانيا توجد قواعد للحرف، فاسأل غرفة الحرف عن وضعك.",
+  quiz: [
+    { q: "Wie lange war Joud Friseur?", qa: "كم سنة كان حلاقاً؟", o: ["Fünf", "Zwölf", "Zwanzig"], a: 1, e: "«zwölf Jahre»." },
+    { q: "Was möchte der Kunde?", qa: "ماذا يريد الزبون؟", o: ["Lange Haare", "Einen Fade mit Bartrasur", "Nur waschen"], a: 1, e: "هذا ما قاله صاحب الصالون." },
+    { q: "Wie kurz an den Seiten?", qa: "كم قصيراً على الجانبين؟", o: ["Lang", "Ganz kurz", "Mittel"], a: 1, e: "«Ganz kurz»." },
+    { q: "Wann kann Joud anfangen?", qa: "متى يبدأ؟", o: ["Heute", "Nächsten Montag", "Nächstes Jahr"], a: 1, e: "«nächsten Montag»." },
+    { q: "Womit soll Joud die Konturen machen? (mit dem …)", qa: "بماذا الحواف؟", t: 1, a: ["messer", "mit dem messer", "mit messer"], s: "Mit dem Messer.", e: "الموس." }
+  ]
+},
+{
+  id: "int23", col: "int", level: 3, topic: "bewerbung",
+  title: "Erzieherin mit Anerkennungsjahr", title_ar: "مربية مع سنة الاعتراف",
+  setting_ar: "السيدة سوزان كانت معلمة روضة في العراق. حصلت على اعتراف جزئي وتحتاج فترة تكيّف. تتحدث مع مسؤولة التربية في جهة حاضنة لعدة رياض.",
+  speakers: { A: { name: "Frau Dr. Albers", role: "مسؤولة التربية", g: "f" }, B: { name: "Frau Suzan", role: "مربية", g: "f" } },
+  lines: [
+    ["A", "Frau Suzan, Sie haben im Irak zehn Jahre im Kindergarten gearbeitet. | Was hat Ihnen die Anerkennungsstelle mitgeteilt?", "سيدة سوزان، عملت عشر سنوات في روضة في العراق. | ماذا أبلغتك جهة الاعتراف؟"],
+    ["B", "Mein Abschluss wurde als gleichwertig mit Auflagen eingestuft. | Ich muss eine Anpassungszeit in einer Kita machen, bevor ich die volle Anerkennung bekomme.", "صُنفت شهادتي كمعادلة بشروط. | يجب أن أقضي فترة تكيّف في روضة قبل أن أحصل على الاعتراف الكامل."],
+    ["A", "Genau dafür haben wir Plätze. | Was ist Ihnen in der pädagogischen Arbeit wichtig?", "لهذا بالضبط عندنا أماكن. | ما المهم لك في العمل التربوي؟"],
+    ["B", "Mir ist wichtig, dass Kinder sich sicher fühlen und selbstständig werden. | Ich beobachte viel und gebe den Kindern Raum, eigene Ideen auszuprobieren.", "المهم لي أن يشعر الأطفال بالأمان وأن يصبحوا مستقلين. | أراقب كثيراً وأعطي الأطفال مساحة ليجربوا أفكارهم."],
+    ["A", "In Deutschland dokumentieren wir die Entwicklung der Kinder sehr genau. | Haben Sie damit Erfahrung?", "في ألمانيا نوثّق تطور الأطفال بدقة كبيرة. | هل عندك خبرة في ذلك؟"],
+    ["B", "Noch wenig. | Im Irak war das weniger üblich. | Ich habe aber eine Fortbildung zur Bildungsdokumentation gebucht.", "ما زالت قليلة. | في العراق كان ذلك أقل شيوعاً. | لكنني حجزت دورة عن توثيق التعلم."],
+    ["A", "Sehr gut. | Wie würden Sie mit Eltern sprechen, die kaum Deutsch können?", "ممتاز. | كيف ستتكلمين مع أهل بالكاد يعرفون الألمانية؟"],
+    ["B", "Mit einfachen Sätzen, Bildern und, wenn möglich, mit einem Dolmetscher. | Arabisch und Kurdisch kann ich selbst. | Wichtig ist, dass Eltern Vertrauen bekommen.", "بجمل بسيطة وصور، وإذا أمكن بمترجم. | العربية والكردية أتكلمهما بنفسي. | المهم أن يكتسب الأهل الثقة."],
+    ["A", "Das ist für unsere Kitas ein großer Gewinn. | Ich schlage Ihnen die Kita am Lippeufer vor.", "هذا مكسب كبير لرياضنا. | أقترح عليك روضة «Am Lippeufer»."],
+    ["B", "Darf ich vorher einen Tag hospitieren, um das Team kennenzulernen?", "هل يمكنني قبل ذلك أن أحضر يوماً كمراقبة لأتعرف على الفريق؟"],
+    ["A", "Selbstverständlich, das ist sogar sehr sinnvoll.", "طبعاً، هذا في الحقيقة مفيد جداً."]
+  ],
+  phrases: [
+    ["Was hat Ihnen … mitgeteilt?", "ماذا أبلغك …؟"],
+    ["gleichwertig mit Auflagen", "معادل بشروط"],
+    ["Was ist Ihnen wichtig?", "ما المهم لك؟"],
+    ["dass Kinder sich sicher fühlen", "أن يشعر الأطفال بالأمان"],
+    ["Raum geben, … auszuprobieren", "إعطاء مساحة لتجربة …"],
+    ["Das war weniger üblich", "كان ذلك أقل شيوعاً"],
+    ["dass Eltern Vertrauen bekommen", "أن يكتسب الأهل الثقة"],
+    ["ein großer Gewinn", "مكسب كبير"]
+  ],
+  vocab: [
+    ["die Erzieherin, -nen", "المربية"],
+    ["die Anerkennungsstelle", "جهة الاعتراف"],
+    ["gleichwertig", "معادل"],
+    ["die Auflage, -n", "الشرط"],
+    ["die Anpassungszeit", "فترة التكيّف"],
+    ["pädagogisch", "تربوي"],
+    ["selbstständig", "مستقل"],
+    ["hospitieren", "يحضر كمراقب / زائر"]
+  ],
+  tip: "«gleichwertig mit Auflagen» يعني أن شهادتك قريبة من الألمانية لكن ينقصك جزء. اطلب «Hospitation» (يوم مراقبة) قبل البدء — هذا يُظهر اهتماماً ويساعدك على معرفة الفريق.",
+  quiz: [
+    { q: "Wo hat Frau Suzan gearbeitet?", qa: "أين عملت؟", o: ["In Syrien", "Im Irak", "In der Türkei"], a: 1, e: "«im Irak»." },
+    { q: "Was muss sie für die volle Anerkennung machen?", qa: "ماذا يجب لاعتراف كامل؟", o: ["Eine Prüfung in Mathe", "Eine Anpassungszeit in einer Kita", "Nichts"], a: 1, e: "هذا ما قالته." },
+    { q: "Wie spricht sie mit Eltern ohne Deutsch?", qa: "كيف تتكلم مع الأهل؟", o: ["Gar nicht", "Einfache Sätze, Bilder, Dolmetscher", "Nur schriftlich"], a: 1, e: "هذا ما قالته." },
+    { q: "Was möchte sie vorher machen?", qa: "ماذا تريد قبل البدء؟", o: ["Urlaub", "Einen Tag hospitieren", "Einen Test"], a: 1, e: "«einen Tag hospitieren»." },
+    { q: "Welche Sprachen spricht sie außer Deutsch? (… und Kurdisch)", qa: "ما اللغات؟", t: 1, a: ["arabisch", "arabisch und kurdisch"], s: "Arabisch und Kurdisch.", e: "هذا ما قالته." }
+  ]
+},
+{
+  id: "int24", col: "int", level: 2, topic: "bewerbung",
+  title: "Im Sicherheitsdienst", title_ar: "في خدمات الأمن والحراسة",
+  setting_ar: "السيد مراد يتقدم كحارس أمن في مركز تسوق. مدير الفرع يسأل عن الشهادة والسلوك في المواقف الصعبة.",
+  speakers: { A: { name: "Herr Kaiser", role: "مدير الفرع", g: "m" }, B: { name: "Herr Murad", role: "متقدم", g: "m" } },
+  lines: [
+    ["A", "Herr Murad, haben Sie die Unterrichtung nach Paragraf 34a?", "سيد مراد، هل عندك شهادة التأهيل حسب المادة 34a؟"],
+    ["B", "Ja, ich habe sie bei der IHK gemacht. | Hier ist die Bescheinigung.", "نعم، قمت بها في غرفة الصناعة والتجارة. | هذه الشهادة."],
+    ["A", "Danke. | Außerdem brauchen wir ein Führungszeugnis. | Das prüft dann noch das Ordnungsamt.", "شكراً. | نحتاج أيضاً شهادة حسن سيرة وسلوك. | وسيتحقق منها مكتب النظام العام."],
+    ["B", "Das habe ich schon beantragt.", "طلبتها بالفعل."],
+    ["A", "Gut. | Stellen Sie sich vor, ein Jugendlicher klaut etwas und rennt weg. | Was tun Sie?", "جيد. | تخيّل أن شاباً يسرق شيئاً ويهرب. | ماذا تفعل؟"],
+    ["B", "Ich bleibe ruhig und sichere mich zuerst selbst. | Ich spreche ihn laut und klar an, informiere über Funk die Kollegen und rufe wenn nötig die Polizei.", "أبقى هادئاً وأحمي نفسي أولاً. | أخاطبه بصوت عالٍ وواضح، وأبلغ الزملاء عبر اللاسلكي، وأتصل بالشرطة عند الحاجة."],
+    ["A", "Dürfen Sie ihn festhalten?", "هل يحق لك أن تمسكه؟"],
+    ["B", "Nur in engen Grenzen, wie jeder Bürger bei einer frischen Tat, und nur bis die Polizei kommt. | Gewalt vermeide ich, Deeskalation ist das Wichtigste.", "فقط ضمن حدود ضيقة، مثل أي مواطن في حالة تلبس، وفقط حتى تأتي الشرطة. | أتجنب العنف، وتهدئة الموقف هي الأهم."],
+    ["A", "Sehr gute Antwort. | Wie gehen Sie mit Beleidigungen um?", "جواب ممتاز. | كيف تتعامل مع الإهانات؟"],
+    ["B", "Ich nehme sie nicht persönlich. | Ich bleibe sachlich und dokumentiere den Vorfall.", "لا آخذها بشكل شخصي. | أبقى موضوعياً وأوثّق الحادثة."],
+    ["A", "Das ist genau die Haltung, die wir brauchen.", "هذا بالضبط الموقف الذي نحتاجه."]
+  ],
+  phrases: [
+    ["Das habe ich schon beantragt", "طلبتها بالفعل"],
+    ["Stellen Sie sich vor, …", "تخيّل أن …"],
+    ["Was tun Sie?", "ماذا تفعل؟"],
+    ["Ich sichere mich zuerst selbst", "أحمي نفسي أولاً"],
+    ["wenn nötig", "عند الحاجة"],
+    ["in engen Grenzen", "ضمن حدود ضيقة"],
+    ["Ich nehme sie nicht persönlich", "لا آخذها بشكل شخصي"],
+    ["Ich bleibe sachlich", "أبقى موضوعياً"]
+  ],
+  vocab: [
+    ["der Sicherheitsdienst", "خدمات الأمن"],
+    ["die Unterrichtung", "التأهيل / الدورة الإلزامية"],
+    ["die IHK (Industrie- und Handelskammer)", "غرفة الصناعة والتجارة"],
+    ["das Führungszeugnis", "شهادة حسن السيرة والسلوك"],
+    ["klauen", "يسرق (عامية)"],
+    ["der Funk", "اللاسلكي"],
+    ["die Deeskalation", "تهدئة الموقف"],
+    ["der Vorfall, Vorfälle", "الحادثة"]
+  ],
+  tip: "في وظائف الأمن يسألون كثيراً عن المواقف الصعبة. الكلمات المفتاحية: «ruhig bleiben», «Deeskalation», «Polizei rufen», «dokumentieren». لا تقل أبداً إنك ستستخدم القوة — الحقوق محدودة جداً.",
+  quiz: [
+    { q: "Wo hat Herr Murad die Unterrichtung gemacht?", qa: "أين قام بالتأهيل؟", o: ["Beim Jobcenter", "Bei der IHK", "In der Schule"], a: 1, e: "«bei der IHK»." },
+    { q: "Was macht er zuerst, wenn jemand klaut?", qa: "ماذا يفعل أولاً؟", o: ["Er rennt sofort hinterher", "Er bleibt ruhig und sichert sich", "Er schreit"], a: 1, e: "هذا ما قاله." },
+    { q: "Was ist für ihn das Wichtigste?", qa: "ما الأهم؟", o: ["Gewalt", "Deeskalation", "Geld"], a: 1, e: "«Deeskalation ist das Wichtigste»." },
+    { q: "Wie reagiert er auf Beleidigungen?", qa: "كيف يتصرف مع الإهانات؟", o: ["Er beleidigt zurück", "Er bleibt sachlich und dokumentiert", "Er kündigt"], a: 1, e: "هذا ما قاله." },
+    { q: "Welches Dokument hat er beantragt? (das …)", qa: "أي وثيقة طلب؟", t: 1, a: ["führungszeugnis", "das führungszeugnis", "fuehrungszeugnis"], s: "Das Führungszeugnis.", e: "شهادة حسن السيرة." }
+  ]
+},
+{
+  id: "int25", col: "int", level: 1, topic: "arbeit",
+  title: "Sich beim Chef krankmelden", title_ar: "الإبلاغ عن المرض للمدير",
+  setting_ar: "السيد عبدالله استيقظ بحمى عالية. يتصل بمديره قبل بدء الوردية.",
+  speakers: { A: { name: "Herr Abdullah", role: "عامل", g: "m" }, B: { name: "Frau Winter", role: "المديرة", g: "f" } },
+  lines: [
+    ["A", "Guten Morgen, Frau Winter, hier ist Abdullah. | Ich kann heute leider nicht zur Arbeit kommen. | Ich habe hohes Fieber.", "صباح الخير يا سيدة فينتر، هنا عبدالله. | للأسف لا أستطيع أن آتي إلى العمل اليوم. | عندي حمى عالية."],
+    ["B", "Oh, das tut mir leid. | Gute Besserung! | Gehen Sie zum Arzt?", "أوه، آسفة لذلك. | سلامتك! | هل ستذهب إلى الطبيب؟"],
+    ["A", "Ja, ich habe um zehn Uhr einen Termin. | Ich melde mich danach und sage Ihnen, wie lange ich krank bin.", "نعم، عندي موعد الساعة العاشرة. | سأتصل بعدها وأخبرك كم من الوقت سأكون مريضاً."],
+    ["B", "Gut. | Die Krankmeldung bekommen wir ja elektronisch von der Krankenkasse.", "جيد. | شهادة المرض نحصل عليها إلكترونياً من شركة التأمين."],
+    ["A", "Ja, genau. | Muss ich Ihnen trotzdem etwas schicken?", "نعم، بالضبط. | هل يجب أن أرسل لك شيئاً مع ذلك؟"],
+    ["B", "Nein, aber sagen Sie mir bitte heute noch, bis wann der Arzt Sie krankschreibt.", "لا، لكن أخبرني من فضلك اليوم حتى متى يكتبك الطبيب مريضاً."],
+    ["A", "Mache ich. | Ich hatte heute die Lieferung von der Firma Müller eingeplant. | Kann Dennis das übernehmen?", "سأفعل. | كنت قد خططت اليوم لتوصيل طلبية شركة مولر. | هل يمكن لدينيس أن يتولى ذلك؟"],
+    ["B", "Ich frage ihn. | Danke, dass Sie daran gedacht haben.", "سأسأله. | شكراً لأنك فكرت في ذلك."],
+    ["A", "Die Papiere liegen in der blauen Mappe auf meinem Schreibtisch.", "الأوراق في الملف الأزرق على مكتبي."],
+    ["B", "Alles klar. | Jetzt kurieren Sie sich erst mal aus!", "تمام. | الآن اعتنِ بنفسك حتى تتعافى!"]
+  ],
+  phrases: [
+    ["Ich kann heute nicht zur Arbeit kommen", "لا أستطيع المجيء إلى العمل اليوم"],
+    ["Gute Besserung!", "سلامتك! / أتمنى لك الشفاء"],
+    ["Ich melde mich danach", "سأتصل بعدها"],
+    ["wie lange ich krank bin", "كم من الوقت سأكون مريضاً"],
+    ["bis wann der Arzt Sie krankschreibt", "حتى متى يكتبك الطبيب مريضاً"],
+    ["Kann … das übernehmen?", "هل يمكن لـ … أن يتولى ذلك؟"],
+    ["Danke, dass Sie daran gedacht haben", "شكراً لأنك فكرت في ذلك"],
+    ["Kurieren Sie sich aus!", "اعتنِ بنفسك حتى تتعافى!"]
+  ],
+  vocab: [
+    ["sich krankmelden", "يبلّغ عن المرض"],
+    ["das Fieber", "الحمى"],
+    ["die Krankmeldung", "شهادة المرض / الإبلاغ عن المرض"],
+    ["elektronisch", "إلكتروني"],
+    ["krankschreiben", "يكتب إجازة مرضية"],
+    ["die Lieferung, -en", "التوصيل / الطلبية"],
+    ["die Mappe, -n", "الملف"]
+  ],
+  tip: "أبلغ مديرك بالمرض فوراً قبل بدء العمل — بالهاتف، لا برسالة متأخرة. شهادة المرض الإلكترونية (eAU) تصل لصاحب العمل، لكن عليك أنت أن تخبره بأنك مريض وكم المدة.",
+  quiz: [
+    { q: "Was hat Herr Abdullah?", qa: "ما به؟", o: ["Zahnschmerzen", "Hohes Fieber", "Einen Unfall"], a: 1, e: "«hohes Fieber»." },
+    { q: "Wann hat er einen Arzttermin?", qa: "متى موعده؟", o: ["Um acht", "Um zehn", "Am Nachmittag"], a: 1, e: "«um zehn Uhr»." },
+    { q: "Wie bekommt die Firma die Krankmeldung?", qa: "كيف تحصل الشركة على الشهادة؟", o: ["Per Post vom Mitarbeiter", "Elektronisch von der Krankenkasse", "Gar nicht"], a: 1, e: "«elektronisch von der Krankenkasse»." },
+    { q: "Wo liegen die Papiere?", qa: "أين الأوراق؟", o: ["Im Auto", "In der blauen Mappe auf dem Schreibtisch", "Zu Hause"], a: 1, e: "هذا ما قاله." },
+    { q: "Was sagt man zu einem kranken Menschen? (Gute …)", qa: "ماذا يُقال للمريض؟", t: 1, a: ["besserung", "gute besserung"], s: "Gute Besserung!", e: "سلامتك." }
+  ]
+},
+{
+  id: "int26", col: "int", level: 2, topic: "polizei",
+  title: "Allgemeine Verkehrskontrolle", title_ar: "تفتيش مروري عام",
+  setting_ar: "السيد سامي يقود سيارته مساءً في فيزل. توقفه دورية شرطة لتفتيش مروري عادي. يبقى هادئاً ومهذباً.",
+  speakers: { A: { name: "Polizeikommissarin Lang", role: "شرطية", g: "f" }, B: { name: "Herr Sami", role: "سائق", g: "m" } },
+  lines: [
+    ["A", "Guten Abend. | Allgemeine Verkehrskontrolle. | Bitte schalten Sie den Motor aus.", "مساء الخير. | تفتيش مروري عام. | أطفئ المحرك من فضلك."],
+    ["B", "Guten Abend. | Ja, natürlich.", "مساء الخير. | نعم، طبعاً."],
+    ["A", "Ihren Führerschein und die Fahrzeugpapiere, bitte.", "رخصة القيادة وأوراق السيارة من فضلك."],
+    ["B", "Die Papiere sind im Handschuhfach. | Darf ich sie herausnehmen?", "الأوراق في درج السيارة. | هل يمكنني أن أخرجها؟"],
+    ["A", "Ja, bitte.", "نعم، من فضلك."],
+    ["B", "Hier, bitte: mein Führerschein und der Fahrzeugschein.", "تفضّلي: رخصتي ورخصة السيارة."],
+    ["A", "Danke. | Haben Sie heute Alkohol getrunken?", "شكراً. | هل شربت كحولاً اليوم؟"],
+    ["B", "Nein, ich trinke keinen Alkohol.", "لا، أنا لا أشرب الكحول."],
+    ["A", "Gut. | Können Sie mir bitte noch das Warndreieck und den Verbandskasten zeigen?", "جيد. | هل يمكنك أن تريني أيضاً مثلث التحذير وحقيبة الإسعافات؟"],
+    ["B", "Ja, die sind im Kofferraum. | Soll ich aussteigen?", "نعم، هما في صندوق السيارة. | هل أنزل؟"],
+    ["A", "Ja, bitte, und ziehen Sie die Warnweste an.", "نعم، من فضلك، والبس سترة التحذير."],
+    ["B", "Hier ist alles. | Der Verbandskasten ist neu.", "هذا كل شيء. | حقيبة الإسعافات جديدة."],
+    ["A", "Alles in Ordnung. | Ihr rechtes Rücklicht ist allerdings kaputt. | Bitte lassen Sie es reparieren. | Gute Fahrt!", "كل شيء على ما يرام. | لكن الضوء الخلفي الأيمن معطّل. | أصلحه من فضلك. | رحلة موفقة!"]
+  ],
+  phrases: [
+    ["Bitte schalten Sie den Motor aus", "أطفئ المحرك من فضلك"],
+    ["Ihren Führerschein, bitte", "رخصتك من فضلك"],
+    ["Darf ich sie herausnehmen?", "هل يمكنني أن أخرجها؟"],
+    ["Haben Sie Alkohol getrunken?", "هل شربت كحولاً؟"],
+    ["Soll ich aussteigen?", "هل أنزل؟"],
+    ["Ziehen Sie die Warnweste an", "البس سترة التحذير"],
+    ["Alles in Ordnung", "كل شيء على ما يرام"],
+    ["Lassen Sie es reparieren", "أصلحه (عند مختص)"]
+  ],
+  vocab: [
+    ["die Verkehrskontrolle", "التفتيش المروري"],
+    ["die Fahrzeugpapiere (Pl.)", "أوراق السيارة"],
+    ["das Handschuhfach", "درج السيارة الأمامي"],
+    ["der Fahrzeugschein", "رخصة السيارة (وثيقة التسجيل الجزء I)"],
+    ["das Warndreieck", "مثلث التحذير"],
+    ["der Verbandskasten", "حقيبة الإسعافات الأولية"],
+    ["die Warnweste", "سترة التحذير"],
+    ["das Rücklicht", "الضوء الخلفي"]
+  ],
+  tip: "في التفتيش: ابقَ في السيارة، ويداك على المقود، وقل قبل أي حركة ماذا ستفعل («Darf ich …?»). كن هادئاً ومهذباً. إذا لم تفهم شيئاً قل: «Können Sie das bitte wiederholen?»",
+  quiz: [
+    { q: "Was soll Herr Sami zuerst machen?", qa: "ماذا يفعل أولاً؟", o: ["Aussteigen", "Den Motor ausschalten", "Hupen"], a: 1, e: "«Bitte schalten Sie den Motor aus»." },
+    { q: "Wo sind die Papiere?", qa: "أين الأوراق؟", o: ["Im Kofferraum", "Im Handschuhfach", "Zu Hause"], a: 1, e: "«im Handschuhfach»." },
+    { q: "Was will die Polizistin noch sehen?", qa: "ماذا تريد أن ترى أيضاً؟", o: ["Das Radio", "Warndreieck und Verbandskasten", "Den Reifen"], a: 1, e: "هذا ما طلبته." },
+    { q: "Was ist kaputt?", qa: "ما المعطّل؟", o: ["Der Blinker", "Das rechte Rücklicht", "Der Spiegel"], a: 1, e: "«Ihr rechtes Rücklicht ist kaputt»." },
+    { q: "Was zieht man an, wenn man aussteigt? (die …)", qa: "ماذا يلبس عند النزول؟", t: 1, a: ["warnweste", "die warnweste"], s: "Die Warnweste.", e: "سترة التحذير." }
+  ]
+},
+{
+  id: "int27", col: "int", level: 1, topic: "polizei",
+  title: "Anzeige: Das Fahrrad ist gestohlen", title_ar: "بلاغ: الدراجة مسروقة",
+  setting_ar: "سُرقت دراجة السيدة بشرى من أمام المحطة. تذهب إلى مركز الشرطة لتقديم بلاغ.",
+  speakers: { A: { name: "Herr Polizeihauptmeister Graf", role: "شرطي", g: "m" }, B: { name: "Frau Bushra", role: "مُبلِّغة", g: "f" } },
+  lines: [
+    ["A", "Guten Tag. | Wie kann ich Ihnen helfen?", "نهارك سعيد. | كيف يمكنني مساعدتك؟"],
+    ["B", "Guten Tag. | Mein Fahrrad wurde gestohlen. | Ich möchte Anzeige erstatten.", "نهارك سعيد. | سُرقت دراجتي. | أريد أن أقدم بلاغاً."],
+    ["A", "Das tut mir leid. | Wann und wo ist das passiert?", "آسف لذلك. | متى وأين حدث ذلك؟"],
+    ["B", "Heute zwischen acht und vierzehn Uhr, am Bahnhof Wesel. | Es war abgeschlossen.", "اليوم بين الثامنة والرابعة عشرة، في محطة فيزل. | كانت مقفلة."],
+    ["A", "Wie sieht das Fahrrad aus?", "كيف شكل الدراجة؟"],
+    ["B", "Ein schwarzes Damenrad, Marke Gazelle, mit einem braunen Korb vorne.", "دراجة نسائية سوداء، ماركة Gazelle، مع سلة بنية في الأمام."],
+    ["A", "Haben Sie die Rahmennummer oder einen Fahrradpass?", "هل عندك رقم الإطار أو جواز الدراجة؟"],
+    ["B", "Ja, ich habe die Rechnung mit der Rahmennummer fotografiert. | Hier auf dem Handy.", "نعم، صورت الفاتورة مع رقم الإطار. | هنا على الهاتف."],
+    ["A", "Sehr gut, das hilft uns sehr. | Ich nehme die Anzeige jetzt auf. | Sie bekommen eine Vorgangsnummer.", "ممتاز، هذا يساعدنا كثيراً. | سأسجل البلاغ الآن. | ستحصلين على رقم ملف."],
+    ["B", "Brauche ich die Nummer für die Versicherung?", "هل أحتاج الرقم لشركة التأمين؟"],
+    ["A", "Ja, wenn Sie eine Hausratversicherung mit Fahrraddiebstahl haben, brauchen Sie die Nummer. | Und wenn wir das Rad finden, melden wir uns bei Ihnen.", "نعم، إذا كان عندك تأمين على محتويات المنزل يشمل سرقة الدراجات، فأنت تحتاج الرقم. | وإذا وجدنا الدراجة، نتواصل معك."]
+  ],
+  phrases: [
+    ["Wie kann ich Ihnen helfen?", "كيف يمكنني مساعدتك؟"],
+    ["Mein Fahrrad wurde gestohlen", "سُرقت دراجتي"],
+    ["Anzeige erstatten", "تقديم بلاغ"],
+    ["Wann und wo ist das passiert?", "متى وأين حدث ذلك؟"],
+    ["Es war abgeschlossen", "كانت مقفلة"],
+    ["Wie sieht … aus?", "كيف شكل …؟"],
+    ["Das hilft uns sehr", "هذا يساعدنا كثيراً"],
+    ["Wir melden uns bei Ihnen", "نتواصل معك"]
+  ],
+  vocab: [
+    ["die Anzeige, -n", "البلاغ"],
+    ["stehlen (gestohlen)", "يسرق (مسروق)"],
+    ["abschließen", "يقفل"],
+    ["das Damenrad", "الدراجة النسائية"],
+    ["der Korb, Körbe", "السلة"],
+    ["die Rahmennummer", "رقم الإطار (للدراجة)"],
+    ["die Vorgangsnummer", "رقم الملف"],
+    ["die Hausratversicherung", "تأمين محتويات المنزل"]
+  ],
+  tip: "صوّر رقم إطار دراجتك (Rahmennummer) وفاتورتها الآن! بدونه يصعب جداً على الشرطة أن تعيدها. يمكن في NRW تقديم بلاغات بسيطة أيضاً عبر «Internetwache».",
+  quiz: [
+    { q: "Wo wurde das Fahrrad gestohlen?", qa: "أين سُرقت؟", o: ["Vor der Schule", "Am Bahnhof Wesel", "Im Keller"], a: 1, e: "«am Bahnhof Wesel»." },
+    { q: "Welche Farbe hat das Fahrrad?", qa: "ما لون الدراجة؟", o: ["Rot", "Schwarz", "Blau"], a: 1, e: "«Ein schwarzes Damenrad»." },
+    { q: "Was hat Frau Bushra fotografiert?", qa: "ماذا صوّرت؟", o: ["Den Dieb", "Die Rechnung mit der Rahmennummer", "Den Bahnhof"], a: 1, e: "هذا ما قالته." },
+    { q: "Wofür braucht sie die Vorgangsnummer?", qa: "لماذا تحتاج الرقم؟", o: ["Für die Schule", "Für die Versicherung", "Für den Bus"], a: 1, e: "هذا ما قاله الشرطي." },
+    { q: "Was möchte sie erstatten?", qa: "ماذا تريد أن تقدّم؟", t: 1, a: ["anzeige", "eine anzeige"], s: "Anzeige", e: "Anzeige erstatten = تقديم بلاغ." }
+  ]
+},
+{
+  id: "int28", col: "int", level: 2, topic: "polizei",
+  title: "Zeuge eines Unfalls", title_ar: "شاهد على حادث",
+  setting_ar: "رأى السيد زياد حادثاً صغيراً عند تقاطع. الشرطة تسأله كشاهد.",
+  speakers: { A: { name: "Polizeioberkommissar Wolf", role: "شرطي", g: "m" }, B: { name: "Herr Ziad", role: "شاهد", g: "m" } },
+  lines: [
+    ["A", "Sie haben den Unfall gesehen?", "أنت رأيت الحادث؟"],
+    ["B", "Ja, ich stand hier an der Ampel.", "نعم، كنت واقفاً هنا عند الإشارة."],
+    ["A", "Können Sie mir bitte genau erzählen, was passiert ist?", "هل يمكنك أن تحكي لي بالضبط ماذا حدث؟"],
+    ["B", "Der rote Kleinwagen wollte links abbiegen. | Der weiße Lieferwagen kam von rechts und ist bei Rot über die Ampel gefahren.", "السيارة الصغيرة الحمراء أرادت أن تنعطف يساراً. | وشاحنة التوصيل البيضاء جاءت من اليمين وعبرت الإشارة وهي حمراء."],
+    ["A", "Sind Sie sicher, dass die Ampel für den Lieferwagen rot war?", "هل أنت متأكد أن الإشارة كانت حمراء للشاحنة؟"],
+    ["B", "Ja, ganz sicher. | Für die Fußgänger auf meiner Seite war es schon grün.", "نعم، متأكد تماماً. | للمشاة على جهتي كانت قد أصبحت خضراء."],
+    ["A", "Wie schnell war der Lieferwagen ungefähr?", "كم كانت سرعة الشاحنة تقريباً؟"],
+    ["B", "Das kann ich nicht genau sagen. | Ich schätze, etwas schneller als die anderen Autos.", "لا أستطيع أن أقول بالضبط. | أقدّر أنها كانت أسرع قليلاً من السيارات الأخرى."],
+    ["A", "Danke, das ist eine ehrliche Aussage. | Wurde jemand verletzt?", "شكراً، هذه إفادة صادقة. | هل أُصيب أحد؟"],
+    ["B", "Die Fahrerin des Kleinwagens hat über Schmerzen im Nacken geklagt. | Ich habe ihr Wasser gegeben.", "سائقة السيارة الصغيرة اشتكت من ألم في الرقبة. | أعطيتها ماء."],
+    ["A", "Gut. | Ich brauche noch Ihre Personalien. | Vielleicht müssen Sie später noch eine schriftliche Aussage machen.", "جيد. | أحتاج أيضاً بياناتك الشخصية. | ربما يجب عليك لاحقاً أن تقدم إفادة مكتوبة."]
+  ],
+  phrases: [
+    ["Ich stand an der Ampel", "كنت واقفاً عند الإشارة"],
+    ["Erzählen Sie genau, was passiert ist", "احكِ بالضبط ماذا حدث"],
+    ["links abbiegen", "الانعطاف يساراً"],
+    ["bei Rot über die Ampel fahren", "تجاوز الإشارة الحمراء"],
+    ["Sind Sie sicher, dass …?", "هل أنت متأكد أن …؟"],
+    ["Das kann ich nicht genau sagen", "لا أستطيع أن أقول بالضبط"],
+    ["Ich schätze, …", "أقدّر أن …"],
+    ["über Schmerzen klagen", "يشتكي من ألم"]
+  ],
+  vocab: [
+    ["der Zeuge, -n", "الشاهد"],
+    ["der Unfall, Unfälle", "الحادث"],
+    ["die Ampel, -n", "الإشارة الضوئية"],
+    ["der Kleinwagen", "السيارة الصغيرة"],
+    ["der Lieferwagen", "شاحنة التوصيل"],
+    ["der Fußgänger, -", "المشاة"],
+    ["die Aussage, -n", "الإفادة"],
+    ["die Personalien (Pl.)", "البيانات الشخصية"]
+  ],
+  tip: "كشاهد: قل فقط ما رأيته فعلاً. إذا لم تكن متأكداً قل: «Das kann ich nicht genau sagen» — هذا أفضل من التخمين. «Ich schätze …» = أقدّر …",
+  quiz: [
+    { q: "Wo stand Herr Ziad?", qa: "أين كان واقفاً؟", o: ["Im Auto", "An der Ampel", "Im Geschäft"], a: 1, e: "«an der Ampel»." },
+    { q: "Welches Auto ist bei Rot gefahren?", qa: "أي سيارة عبرت الإشارة الحمراء؟", o: ["Der rote Kleinwagen", "Der weiße Lieferwagen", "Ein Bus"], a: 1, e: "هذا ما قاله الشاهد." },
+    { q: "Weiß er die Geschwindigkeit genau?", qa: "هل يعرف السرعة بالضبط؟", o: ["Ja, 80 km/h", "Nein, er schätzt nur", "Ja, 30 km/h"], a: 1, e: "«Das kann ich nicht genau sagen»." },
+    { q: "Wo hatte die Fahrerin Schmerzen?", qa: "أين كان ألمها؟", o: ["Im Bein", "Im Nacken", "Im Bauch"], a: 1, e: "«Schmerzen im Nacken»." },
+    { q: "Was braucht der Polizist noch von ihm? (seine …)", qa: "ماذا يحتاج الشرطي؟", t: 1, a: ["personalien", "seine personalien", "die personalien"], s: "Seine Personalien.", e: "البيانات الشخصية." }
+  ]
+},
+{
+  id: "int29", col: "int", level: 3, topic: "polizei",
+  title: "Geblitzt: Der Anhörungsbogen", title_ar: "تم التصوير بالرادار: استمارة الاستماع",
+  setting_ar: "وصلت السيد أنور رسالة «Anhörungsbogen» لأنه صُوّر وهو يتجاوز السرعة. يسأل في مكتب النظام العام ماذا يعني ذلك.",
+  speakers: { A: { name: "Herr Anwar", role: "سائق", g: "m" }, B: { name: "Frau Seidel", role: "موظفة في Bußgeldstelle", g: "f" } },
+  lines: [
+    ["A", "Guten Tag. | Ich habe diesen Brief bekommen, einen Anhörungsbogen. | Ich verstehe nicht genau, was ich machen soll.", "نهارك سعيد. | وصلتني هذه الرسالة، استمارة استماع. | لا أفهم بالضبط ماذا يجب أن أفعل."],
+    ["B", "Ich erkläre es Ihnen. | Ihr Auto wurde in einer 50er-Zone mit 68 Kilometern pro Stunde geblitzt. | Wir wollen wissen, wer gefahren ist.", "سأشرح لك. | سيارتك صُوّرت في منطقة سرعتها 50 بسرعة 68 كيلومتراً في الساعة. | نريد أن نعرف من كان يقود."],
+    ["A", "Ich bin selbst gefahren. | Das Foto zeigt mich.", "أنا من كان يقود. | الصورة تظهرني."],
+    ["B", "Dann füllen Sie bitte die Angaben zur Person aus. | Diese Angaben sind Pflicht.", "إذن املأ من فضلك البيانات الشخصية. | هذه البيانات إلزامية."],
+    ["A", "Und muss ich auch etwas zum Vorwurf schreiben?", "وهل يجب أن أكتب شيئاً عن التهمة أيضاً؟"],
+    ["B", "Nein, Angaben zur Sache sind freiwillig. | Sie können etwas erklären, müssen aber nicht.", "لا، البيانات عن الواقعة طوعية. | يمكنك أن تشرح شيئاً، لكنك لست مجبراً."],
+    ["A", "Was passiert danach?", "ماذا يحدث بعد ذلك؟"],
+    ["B", "Danach bekommen Sie einen Bußgeldbescheid. | Wie hoch das Bußgeld ist und ob es Punkte gibt, steht im Bußgeldkatalog.", "بعدها يصلك قرار الغرامة. | قيمة الغرامة وإن كانت هناك نقاط مكتوبة في كتالوج الغرامات."],
+    ["A", "Bekomme ich ein Fahrverbot?", "هل سأُمنع من القيادة؟"],
+    ["B", "Das kann ich Ihnen jetzt nicht verbindlich sagen. | Sie sind aber noch in der Probezeit, oder? | Dann kann es zusätzlich ein Aufbauseminar geben.", "لا أستطيع أن أقول لك ذلك الآن بشكل ملزم. | لكنك ما زلت في فترة التجربة للرخصة، صحيح؟ | عندها قد تكون هناك أيضاً دورة تأهيلية."],
+    ["A", "Oh je. | Ab jetzt fahre ich vorsichtiger.", "يا إلهي. | من الآن سأقود بحذر أكثر."],
+    ["B", "Das ist die beste Entscheidung. | Schicken Sie den Bogen bitte innerhalb der Frist zurück.", "هذا أفضل قرار. | أرسل الاستمارة من فضلك ضمن المهلة."]
+  ],
+  phrases: [
+    ["Ich verstehe nicht genau, was ich machen soll", "لا أفهم بالضبط ماذا أفعل"],
+    ["Ich erkläre es Ihnen", "سأشرح لك"],
+    ["Wir wollen wissen, wer gefahren ist", "نريد أن نعرف من كان يقود"],
+    ["Diese Angaben sind Pflicht", "هذه البيانات إلزامية"],
+    ["Angaben zur Sache sind freiwillig", "البيانات عن الواقعة طوعية"],
+    ["Das kann ich nicht verbindlich sagen", "لا أستطيع أن أقول ذلك بشكل ملزم"],
+    ["Ab jetzt fahre ich vorsichtiger", "من الآن أقود بحذر أكثر"],
+    ["innerhalb der Frist", "ضمن المهلة"]
+  ],
+  vocab: [
+    ["blitzen (geblitzt)", "يصوّر بالرادار"],
+    ["der Anhörungsbogen", "استمارة الاستماع"],
+    ["der Vorwurf, Vorwürfe", "التهمة / المؤاخذة"],
+    ["der Bußgeldbescheid", "قرار الغرامة"],
+    ["der Bußgeldkatalog", "كتالوج الغرامات"],
+    ["der Punkt, -e (in Flensburg)", "النقطة (في سجل المخالفات)"],
+    ["das Fahrverbot", "المنع من القيادة"],
+    ["das Aufbauseminar", "الدورة التأهيلية (للسائقين الجدد)"]
+  ],
+  tip: "في استمارة الاستماع: البيانات الشخصية إلزامية، أما الكلام عن المخالفة فطوعي. الغرامات والنقاط تتغير — تحقق دائماً من الكتالوج الرسمي الحالي. في فترة التجربة (Probezeit) تكون العواقب أشد.",
+  quiz: [
+    { q: "Wie schnell ist Herr Anwar gefahren?", qa: "بأي سرعة قاد؟", o: ["50 km/h", "68 km/h", "86 km/h"], a: 1, e: "«mit 68 Kilometern pro Stunde»." },
+    { q: "Welche Angaben sind Pflicht?", qa: "أي بيانات إلزامية؟", o: ["Zur Sache", "Zur Person", "Keine"], a: 1, e: "«Angaben zur Person … Pflicht»." },
+    { q: "Wo steht die Höhe des Bußgelds?", qa: "أين قيمة الغرامة؟", o: ["Im Pass", "Im Bußgeldkatalog", "Im Mietvertrag"], a: 1, e: "«im Bußgeldkatalog»." },
+    { q: "Was kann es in der Probezeit zusätzlich geben?", qa: "ماذا قد يكون إضافياً في فترة التجربة؟", o: ["Einen Preis", "Ein Aufbauseminar", "Ein neues Auto"], a: 1, e: "«ein Aufbauseminar»." },
+    { q: "Wie heißt der Brief, den er bekommen hat? (der …)", qa: "ما اسم الرسالة؟", t: 1, a: ["anhörungsbogen", "der anhörungsbogen", "anhoerungsbogen"], s: "Der Anhörungsbogen.", e: "استمارة الاستماع." }
+  ]
+},
+{
+  id: "int30", col: "int", level: 2, topic: "polizei",
+  title: "Ausweiskontrolle am Bahnhof", title_ar: "تفتيش الهويات في المحطة",
+  setting_ar: "في محطة دويسبورغ الرئيسية تطلب الشرطة الاتحادية من السيد يحيى إبراز هويته. يبقى هادئاً ويسأل بأدب عن السبب.",
+  speakers: { A: { name: "Bundespolizist Hahn", role: "شرطي اتحادي", g: "m" }, B: { name: "Herr Yahya", role: "مسافر", g: "m" } },
+  lines: [
+    ["A", "Guten Tag, Bundespolizei. | Ausweiskontrolle. | Können Sie sich bitte ausweisen?", "نهارك سعيد، الشرطة الاتحادية. | تفتيش هويات. | هل يمكنك أن تبرز هويتك من فضلك؟"],
+    ["B", "Guten Tag. | Ja, einen Moment, ich hole meinen Aufenthaltstitel aus der Tasche.", "نهارك سعيد. | نعم، لحظة، سأخرج وثيقة إقامتي من الحقيبة."],
+    ["A", "Danke. | Wohin sind Sie unterwegs?", "شكراً. | إلى أين أنت ذاهب؟"],
+    ["B", "Nach Wesel, nach Hause. | Ich war bei meinem Bruder in Köln. | Darf ich fragen, warum Sie gerade mich kontrollieren?", "إلى فيزل، إلى البيت. | كنت عند أخي في كولونيا. | هل يمكنني أن أسأل لماذا تفتشني أنا بالذات؟"],
+    ["A", "Wir kontrollieren heute stichprobenartig hier im Bahnhof. | Das betrifft viele Reisende.", "نحن نفتش اليوم بشكل عشوائي هنا في المحطة. | وهذا يشمل مسافرين كثيرين."],
+    ["B", "Verstehe. | Danke für die Erklärung.", "فهمت. | شكراً على التوضيح."],
+    ["A", "Ihr Dokument ist gültig. | Ich gleiche nur kurz die Daten ab.", "وثيقتك سارية. | سأطابق البيانات فقط بسرعة."],
+    ["B", "Kein Problem. | Mein Zug fährt in zehn Minuten.", "لا مشكلة. | قطاري يغادر بعد عشر دقائق."],
+    ["A", "Das schaffen Sie. | So, alles in Ordnung. | Hier ist Ihr Dokument zurück. | Gute Fahrt!", "ستلحق به. | هكذا، كل شيء على ما يرام. | تفضّل وثيقتك. | رحلة موفقة!"],
+    ["B", "Danke, Ihnen auch einen schönen Tag.", "شكراً، ولك أيضاً يوماً جميلاً."]
+  ],
+  phrases: [
+    ["Können Sie sich ausweisen?", "هل يمكنك إبراز هويتك؟"],
+    ["Wohin sind Sie unterwegs?", "إلى أين أنت ذاهب؟"],
+    ["Darf ich fragen, warum …?", "هل يمكنني أن أسأل لماذا …؟"],
+    ["Das betrifft viele Reisende", "هذا يشمل مسافرين كثيرين"],
+    ["Danke für die Erklärung", "شكراً على التوضيح"],
+    ["Ich gleiche die Daten ab", "أطابق البيانات"],
+    ["Das schaffen Sie", "ستلحق / ستنجح"],
+    ["Ihnen auch einen schönen Tag", "ولك أيضاً يوماً جميلاً"]
+  ],
+  vocab: [
+    ["die Bundespolizei", "الشرطة الاتحادية"],
+    ["die Ausweiskontrolle", "تفتيش الهويات"],
+    ["sich ausweisen", "يبرز هويته"],
+    ["unterwegs", "في الطريق"],
+    ["stichprobenartig", "بشكل عشوائي (عينات)"],
+    ["der Reisende, -n", "المسافر"],
+    ["gültig", "ساري المفعول"]
+  ],
+  tip: "كأجنبي يجب أن تحمل جوازك أو وثيقة إقامتك وأن تبرزها عند الطلب. ابقَ هادئاً، ويمكنك أن تسأل بأدب: «Darf ich fragen, warum?» إذا شعرت بمعاملة غير عادلة، دوّن اسم الشرطي أو رقمه واطلب استشارة لاحقاً.",
+  quiz: [
+    { q: "Wer kontrolliert Herrn Yahya?", qa: "من يفتشه؟", o: ["Der Zoll", "Die Bundespolizei", "Das Ordnungsamt"], a: 1, e: "«Bundespolizei»." },
+    { q: "Woher kommt er?", qa: "من أين جاء؟", o: ["Aus Düsseldorf", "Aus Köln, von seinem Bruder", "Aus Essen"], a: 1, e: "«bei meinem Bruder in Köln»." },
+    { q: "Warum wird er kontrolliert?", qa: "لماذا يُفتَّش؟", o: ["Er hat etwas gestohlen", "Stichprobenartige Kontrolle", "Sein Ticket fehlt"], a: 1, e: "«stichprobenartig»." },
+    { q: "Ist sein Dokument gültig?", qa: "هل وثيقته سارية؟", o: ["Nein", "Ja", "Das weiß man nicht"], a: 1, e: "«Ihr Dokument ist gültig»." },
+    { q: "Wann fährt sein Zug? (in … Minuten)", qa: "متى قطاره؟", t: 1, a: ["zehn", "10", "in zehn minuten"], s: "in zehn Minuten", e: "«in zehn Minuten»." }
+  ]
+},
+{
+  id: "int31", col: "int", level: 2, topic: "schule",
+  title: "Elternsprechtag", title_ar: "يوم لقاء الأهل بالمعلمين",
+  setting_ar: "السيد بلال يتحدث مع معلمة ابنته (الصف الرابع) في يوم لقاء الأهل. الموضوع: التوصية للمدرسة الثانوية.",
+  speakers: { A: { name: "Frau Lehmann", role: "معلمة الصف", g: "f" }, B: { name: "Herr Bilal", role: "أب", g: "m" } },
+  lines: [
+    ["A", "Schön, dass Sie gekommen sind, Herr Bilal. | Ich möchte mit Ihnen über Lina sprechen.", "جميل أنك أتيت يا سيد بلال. | أريد أن أتحدث معك عن لينا."],
+    ["B", "Gern. | Wie geht es ihr in der Schule?", "بكل سرور. | كيف حالها في المدرسة؟"],
+    ["A", "Lina ist sehr fleißig und hilfsbereit. | In Mathe ist sie eine der Besten in der Klasse.", "لينا مجتهدة جداً وتحب المساعدة. | في الرياضيات هي من أفضل التلاميذ في الصف."],
+    ["B", "Das freut mich sehr! | Und in Deutsch?", "هذا يسعدني جداً! | وفي الألمانية؟"],
+    ["A", "Beim Lesen hat sie große Fortschritte gemacht. | Beim Schreiben macht sie noch einige Rechtschreibfehler.", "في القراءة أحرزت تقدماً كبيراً. | في الكتابة ما زالت ترتكب بعض الأخطاء الإملائية."],
+    ["B", "Wie können wir sie zu Hause unterstützen?", "كيف يمكننا أن ندعمها في البيت؟"],
+    ["A", "Lassen Sie sie jeden Tag eine Viertelstunde laut lesen. | Und die Stadtbibliothek hat tolle Kinderbücher, kostenlos für Kinder.", "دعوها تقرأ بصوت عالٍ ربع ساعة كل يوم. | ومكتبة المدينة فيها كتب أطفال رائعة، مجانية للأطفال."],
+    ["B", "Das machen wir. | Was ist mit der weiterführenden Schule? | Wir wissen nicht, welche Schule die richtige ist.", "سنفعل ذلك. | وماذا عن المدرسة الثانوية؟ | لا نعرف أي مدرسة هي المناسبة."],
+    ["A", "Ich empfehle für Lina die Realschule oder die Gesamtschule. | Mit guten Leistungen kann sie später auch Abitur machen.", "أوصي للينا بالمدرسة الإعدادية Realschule أو المدرسة الشاملة. | مع نتائج جيدة يمكنها لاحقاً أن تحصل على الثانوية العامة (Abitur)."],
+    ["B", "Und wer entscheidet am Ende?", "ومن يقرر في النهاية؟"],
+    ["A", "In NRW entscheiden die Eltern. | Die Empfehlung ist nur eine Beratung. | Besuchen Sie am besten die Tage der offenen Tür.", "في NRW يقرر الأهل. | التوصية مجرد استشارة. | الأفضل أن تزوروا أيام الأبواب المفتوحة."]
+  ],
+  phrases: [
+    ["Schön, dass Sie gekommen sind", "جميل أنك أتيت"],
+    ["Wie geht es ihr in der Schule?", "كيف حالها في المدرسة؟"],
+    ["eine der Besten in der Klasse", "من أفضل التلاميذ في الصف"],
+    ["große Fortschritte machen", "إحراز تقدم كبير"],
+    ["Wie können wir sie unterstützen?", "كيف ندعمها؟"],
+    ["eine Viertelstunde laut lesen", "القراءة بصوت عالٍ ربع ساعة"],
+    ["Wer entscheidet am Ende?", "من يقرر في النهاية؟"],
+    ["die Tage der offenen Tür", "أيام الأبواب المفتوحة"]
+  ],
+  vocab: [
+    ["der Elternsprechtag", "يوم لقاء الأهل"],
+    ["fleißig", "مجتهد"],
+    ["hilfsbereit", "يحب المساعدة"],
+    ["der Fortschritt, -e", "التقدم"],
+    ["der Rechtschreibfehler, -", "الخطأ الإملائي"],
+    ["die weiterführende Schule", "المدرسة الثانوية (بعد الابتدائية)"],
+    ["die Gesamtschule", "المدرسة الشاملة"],
+    ["die Empfehlung", "التوصية"]
+  ],
+  tip: "بعد الصف الرابع يختار الأهل في NRW المدرسة الثانوية. التوصية من المعلمة مهمة لكنها غير ملزمة هناك. زوروا أيام الأبواب المفتوحة واسألوا عن الدعم اللغوي.",
+  quiz: [
+    { q: "In welchem Fach ist Lina sehr gut?", qa: "في أي مادة لينا ممتازة؟", o: ["Sport", "Mathe", "Musik"], a: 1, e: "«In Mathe ist sie eine der Besten»." },
+    { q: "Was soll Lina zu Hause machen?", qa: "ماذا تفعل في البيت؟", o: ["Fernsehen", "Jeden Tag laut lesen", "Mehr Mathe"], a: 1, e: "«eine Viertelstunde laut lesen»." },
+    { q: "Welche Schulen empfiehlt die Lehrerin?", qa: "أي مدارس توصي؟", o: ["Nur Hauptschule", "Realschule oder Gesamtschule", "Nur Gymnasium"], a: 1, e: "هذا ما قالته." },
+    { q: "Wer entscheidet in NRW?", qa: "من يقرر في NRW؟", o: ["Die Lehrerin", "Die Eltern", "Die Stadt"], a: 1, e: "«In NRW entscheiden die Eltern»." },
+    { q: "Wo gibt es kostenlose Kinderbücher? (die …)", qa: "أين الكتب المجانية؟", t: 1, a: ["stadtbibliothek", "die stadtbibliothek", "bibliothek"], s: "Die Stadtbibliothek.", e: "مكتبة المدينة." }
+  ]
+},
+{
+  id: "int32", col: "int", level: 1, topic: "schule",
+  title: "Eingewöhnung in der Kita", title_ar: "فترة التعوّد في الروضة",
+  setting_ar: "ابن السيدة إسراء (سنة ونصف) يبدأ في الروضة. المربية تشرح كيف تسير فترة التعوّد.",
+  speakers: { A: { name: "Frau Jansen", role: "مربية", g: "f" }, B: { name: "Frau Israa", role: "أم", g: "f" } },
+  lines: [
+    ["A", "Herzlich willkommen, Frau Israa, und hallo, kleiner Adam!", "أهلاً وسهلاً يا سيدة إسراء، ومرحباً يا آدم الصغير!"],
+    ["B", "Hallo. | Adam ist ein bisschen schüchtern. | Er war noch nie ohne mich.", "مرحباً. | آدم خجول قليلاً. | لم يكن أبداً بدوني."],
+    ["A", "Das ist ganz normal. | Deshalb machen wir eine Eingewöhnung. | In den ersten Tagen bleiben Sie die ganze Zeit dabei.", "هذا طبيعي تماماً. | لذلك نقوم بفترة تعوّد. | في الأيام الأولى تبقين معه طوال الوقت."],
+    ["B", "Wie lange dauert das?", "كم يستغرق ذلك؟"],
+    ["A", "Meistens zwei bis vier Wochen. | Das hängt von Adam ab.", "غالباً من أسبوعين إلى أربعة. | يتوقف ذلك على آدم."],
+    ["B", "Und wann gehe ich das erste Mal weg?", "ومتى أذهب أول مرة؟"],
+    ["A", "Vielleicht am vierten Tag, nur für zehn Minuten. | Verabschieden Sie sich bitte immer kurz und klar, nicht heimlich gehen.", "ربما في اليوم الرابع، لعشر دقائق فقط. | ودّعيه دائماً من فضلك بشكل قصير وواضح، لا تذهبي خفية."],
+    ["B", "Okay. | Was soll ich mitbringen?", "حسناً. | ماذا يجب أن أحضر؟"],
+    ["A", "Wechselkleidung, Windeln, Hausschuhe und gern ein Kuscheltier von zu Hause.", "ملابس احتياطية، وحفاضات، وخفاً، ويُستحسن دمية محبوبة من البيت."],
+    ["B", "Er isst kein Schweinefleisch. | Ist das ein Problem?", "هو لا يأكل لحم الخنزير. | هل هذه مشكلة؟"],
+    ["A", "Überhaupt nicht. | Das notieren wir, und es gibt immer eine Alternative.", "أبداً. | نسجل ذلك، ويوجد دائماً بديل."]
+  ],
+  phrases: [
+    ["Er ist ein bisschen schüchtern", "هو خجول قليلاً"],
+    ["Er war noch nie ohne mich", "لم يكن أبداً بدوني"],
+    ["Das ist ganz normal", "هذا طبيعي تماماً"],
+    ["Sie bleiben die ganze Zeit dabei", "تبقين معه طوال الوقت"],
+    ["Das hängt von Adam ab", "يتوقف على آدم"],
+    ["nicht heimlich gehen", "لا تذهبي خفية"],
+    ["Was soll ich mitbringen?", "ماذا أحضر؟"],
+    ["Überhaupt nicht", "أبداً / إطلاقاً"]
+  ],
+  vocab: [
+    ["die Eingewöhnung", "فترة التعوّد"],
+    ["schüchtern", "خجول"],
+    ["sich verabschieden", "يودّع"],
+    ["heimlich", "خفية / سراً"],
+    ["die Wechselkleidung", "الملابس الاحتياطية"],
+    ["die Windel, -n", "الحفاضة"],
+    ["das Kuscheltier", "الدمية المحبوبة"],
+    ["die Alternative", "البديل"]
+  ],
+  tip: "الوداع القصير والواضح أفضل للطفل من الذهاب خفية. وأخبري الروضة بالحساسيات أو أمور الطعام الدينية — هذا عادي جداً.",
+  quiz: [
+    { q: "Wie alt ist Adam ungefähr?", qa: "كم عمر آدم تقريباً؟", o: ["Ein halbes Jahr", "Anderthalb Jahre", "Drei Jahre"], a: 1, e: "في المقدمة: سنة ونصف." },
+    { q: "Wie lange dauert die Eingewöhnung meistens?", qa: "كم تستغرق غالباً؟", o: ["Ein Tag", "Zwei bis vier Wochen", "Drei Monate"], a: 1, e: "هذا ما قالته المربية." },
+    { q: "Wie soll sich die Mutter verabschieden?", qa: "كيف تودّع الأم؟", o: ["Heimlich", "Kurz und klar", "Gar nicht"], a: 1, e: "«kurz und klar»." },
+    { q: "Was soll sie NICHT unbedingt mitbringen?", qa: "ماذا ليس في القائمة؟", o: ["Windeln", "Hausschuhe", "Einen Fernseher"], a: 2, e: "القائمة: ملابس، حفاضات، خف، دمية." },
+    { q: "Was darf Adam von zu Hause mitbringen? (ein …)", qa: "ماذا يحضر من البيت؟", t: 1, a: ["kuscheltier", "ein kuscheltier"], s: "Ein Kuscheltier.", e: "الدمية المحبوبة." }
+  ]
+},
+{
+  id: "int33", col: "int", level: 3, topic: "schule",
+  title: "Gespräch mit der Schulsozialarbeiterin", title_ar: "حديث مع الأخصائية الاجتماعية في المدرسة",
+  setting_ar: "ابن السيدة وفاء (12 سنة) يتعرض للمضايقة في المدرسة. تتحدث مع الأخصائية الاجتماعية في المدرسة.",
+  speakers: { A: { name: "Frau Wafaa", role: "أم", g: "f" }, B: { name: "Frau Pohl", role: "أخصائية اجتماعية مدرسية", g: "f" } },
+  lines: [
+    ["A", "Ich mache mir große Sorgen um meinen Sohn Ali. | Er will morgens nicht mehr zur Schule gehen.", "أنا قلقة جداً على ابني علي. | لم يعد يريد الذهاب إلى المدرسة صباحاً."],
+    ["B", "Danke, dass Sie gekommen sind. | Hat er Ihnen erzählt, was los ist?", "شكراً لأنك أتيت. | هل حكى لك ماذا يحدث؟"],
+    ["A", "Ein paar Jungen aus der Klasse lachen ihn aus und schreiben gemeine Sachen in der Klassengruppe im Handy.", "بعض الأولاد في الصف يسخرون منه ويكتبون أشياء مؤذية في مجموعة الصف على الهاتف."],
+    ["B", "Das klingt nach Mobbing, auch Cybermobbing. | Das nehmen wir sehr ernst. | Haben Sie Screenshots von den Nachrichten?", "يبدو هذا تنمّراً، وتنمّراً إلكترونياً أيضاً. | نحن نأخذ ذلك بجدية كبيرة. | هل عندك لقطات شاشة للرسائل؟"],
+    ["A", "Ja, ich habe sie gespeichert. | Soll ich die Eltern der Jungen anrufen?", "نعم، حفظتها. | هل أتصل بأهالي الأولاد؟"],
+    ["B", "Ich würde Ihnen davon abraten, das kann die Situation verschärfen. | Besser ist, wenn wir als Schule das Gespräch führen.", "أنصحك بعدم فعل ذلك، فقد يزيد الموقف سوءاً. | الأفضل أن نتولى نحن كمدرسة الحديث."],
+    ["A", "Was werden Sie konkret tun?", "ماذا ستفعلون بالتحديد؟"],
+    ["B", "Zuerst spreche ich allein mit Ali. | Dann informiere ich die Klassenlehrerin, und wir sprechen mit den beteiligten Schülern. | Bei Bedarf gibt es auch ein Gespräch mit allen Eltern.", "أولاً أتكلم مع علي وحده. | ثم أبلغ معلمة الصف، ونتكلم مع التلاميذ المعنيين. | وعند الحاجة يوجد أيضاً لقاء مع كل الأهالي."],
+    ["A", "Und wenn es nicht aufhört?", "وإذا لم يتوقف؟"],
+    ["B", "Dann gibt es weitere Maßnahmen, bis hin zu Ordnungsmaßnahmen der Schule. | Bei Bedrohungen kann man auch die Polizei einschalten.", "عندها توجد إجراءات أخرى، تصل إلى إجراءات تأديبية من المدرسة. | وفي حالة التهديد يمكن أيضاً إشراك الشرطة."],
+    ["A", "Danke. | Ich fühle mich nicht mehr so allein damit.", "شكراً. | لم أعد أشعر أنني وحيدة في هذا الأمر."]
+  ],
+  phrases: [
+    ["Ich mache mir Sorgen um …", "أنا قلق على …"],
+    ["Was ist los?", "ماذا يحدث؟"],
+    ["jemanden auslachen", "يسخر من أحد"],
+    ["Das klingt nach …", "يبدو هذا …"],
+    ["Das nehmen wir sehr ernst", "نأخذ ذلك بجدية كبيرة"],
+    ["Ich würde Ihnen davon abraten", "أنصحك بعدم فعل ذلك"],
+    ["die Situation verschärfen", "يزيد الموقف سوءاً"],
+    ["bei Bedarf", "عند الحاجة"]
+  ],
+  vocab: [
+    ["die Schulsozialarbeiterin", "الأخصائية الاجتماعية المدرسية"],
+    ["das Mobbing", "التنمر"],
+    ["das Cybermobbing", "التنمر الإلكتروني"],
+    ["gemein", "مؤذٍ / لئيم"],
+    ["der Screenshot, -s", "لقطة الشاشة"],
+    ["beteiligt", "معني / مشارك"],
+    ["die Ordnungsmaßnahme, -n", "الإجراء التأديبي"],
+    ["die Bedrohung, -en", "التهديد"]
+  ],
+  tip: "عند التنمر: احفظ الأدلة (لقطات شاشة)، وتكلم مع المدرسة، ولا تواجه الأهالي الآخرين وحدك. «Ich mache mir Sorgen um …» عبارة مهمة لكل حديث مع المدرسة أو الطبيب.",
+  quiz: [
+    { q: "Wie heißt der Sohn?", qa: "ما اسم الابن؟", o: ["Omar", "Ali", "Adam"], a: 1, e: "«meinen Sohn Ali»." },
+    { q: "Wo schreiben die Jungen gemeine Sachen?", qa: "أين يكتبون الأشياء المؤذية؟", o: ["An die Tafel", "In der Klassengruppe im Handy", "In Briefe"], a: 1, e: "هذا ما قالته الأم." },
+    { q: "Was rät die Sozialarbeiterin zu den Eltern der Jungen?", qa: "بماذا تنصح بخصوص الأهالي؟", o: ["Sofort anrufen", "Nicht selbst anrufen", "Einen Brief schreiben"], a: 1, e: "«Ich würde Ihnen davon abraten»." },
+    { q: "Mit wem spricht sie zuerst?", qa: "مع من تتكلم أولاً؟", o: ["Mit der Polizei", "Mit Ali allein", "Mit dem Direktor"], a: 1, e: "«Zuerst spreche ich allein mit Ali»." },
+    { q: "Was hat die Mutter gespeichert?", qa: "ماذا حفظت الأم؟", t: 1, a: ["screenshots", "die screenshots", "screenshot"], s: "Screenshots", e: "لقطات الشاشة." }
+  ]
+},
+{
+  id: "int34", col: "int", level: 1, topic: "schule",
+  title: "Das Kind in der Schule krankmelden", title_ar: "الإبلاغ عن مرض الطفل للمدرسة",
+  setting_ar: "ابنة السيد جمال مريضة. يتصل صباحاً بسكرتارية المدرسة.",
+  speakers: { A: { name: "Frau Kurz", role: "سكرتيرة المدرسة", g: "f" }, B: { name: "Herr Jamal", role: "أب", g: "m" } },
+  lines: [
+    ["A", "Gesamtschule Wesel, Kurz am Apparat, guten Morgen.", "المدرسة الشاملة في فيزل، كورتس على الخط، صباح الخير."],
+    ["B", "Guten Morgen, hier ist Jamal. | Ich möchte meine Tochter Sara krankmelden. | Sie ist in der Klasse 6b.", "صباح الخير، هنا جمال. | أريد أن أبلغ عن مرض ابنتي سارة. | هي في الصف 6b."],
+    ["A", "Gute Besserung an Sara. | Was hat sie denn?", "الشفاء لسارة. | ما بها؟"],
+    ["B", "Sie hat Bauchschmerzen und hat sich in der Nacht übergeben.", "عندها ألم في البطن وتقيأت في الليل."],
+    ["A", "Oh, die arme. | Wie lange bleibt sie voraussichtlich zu Hause?", "أوه، المسكينة. | كم ستبقى في البيت على الأرجح؟"],
+    ["B", "Ich denke, heute und morgen. | Ich melde mich, wenn es länger dauert.", "أعتقد اليوم وغداً. | سأتصل إذا طالت المدة."],
+    ["A", "Gut. | Bitte geben Sie ihr eine schriftliche Entschuldigung mit, wenn sie wiederkommt.", "جيد. | أعطها من فضلك عذراً مكتوباً عندما تعود."],
+    ["B", "Reicht ein Zettel von mir oder braucht sie ein Attest vom Arzt?", "هل تكفي ورقة مني أم تحتاج شهادة طبية من الطبيب؟"],
+    ["A", "Bei ein paar Tagen reicht Ihre Entschuldigung. | Bei längerer Krankheit oder vor Klassenarbeiten kann die Schule ein Attest verlangen.", "لبضعة أيام يكفي عذرك. | في المرض الأطول أو قبل الامتحانات الصفية قد تطلب المدرسة شهادة طبية."],
+    ["B", "Morgen schreibt sie eine Mathearbeit. | Was passiert dann?", "غداً عندها امتحان رياضيات. | ماذا يحدث عندها؟"],
+    ["A", "Dann bringen Sie bitte ein Attest mit, dann darf sie die Arbeit nachschreiben. | Ich gebe der Klassenlehrerin Bescheid.", "إذن أحضر من فضلك شهادة طبية، عندها يُسمح لها بأن تعيد الامتحان لاحقاً. | سأبلغ معلمة الصف."]
+  ],
+  phrases: [
+    ["Kurz am Apparat", "كورتس على الخط"],
+    ["Ich möchte meine Tochter krankmelden", "أريد الإبلاغ عن مرض ابنتي"],
+    ["Was hat sie denn?", "ما بها؟"],
+    ["Sie hat sich übergeben", "تقيأت"],
+    ["Wie lange bleibt sie voraussichtlich zu Hause?", "كم ستبقى في البيت على الأرجح؟"],
+    ["Ich melde mich, wenn es länger dauert", "سأتصل إذا طالت المدة"],
+    ["eine schriftliche Entschuldigung", "عذر مكتوب"],
+    ["Ich gebe … Bescheid", "سأبلغ …"]
+  ],
+  vocab: [
+    ["krankmelden", "يبلّغ عن المرض"],
+    ["sich übergeben", "يتقيأ"],
+    ["voraussichtlich", "على الأرجح / من المتوقع"],
+    ["die Entschuldigung", "العذر (المكتوب)"],
+    ["das Attest", "الشهادة الطبية"],
+    ["die Klassenarbeit", "الامتحان الصفي"],
+    ["nachschreiben", "يعيد الامتحان لاحقاً"]
+  ],
+  tip: "أبلغ المدرسة بالمرض في الصباح نفسه قبل بدء الدروس. وعند الامتحانات اسأل دائماً إن كانت المدرسة تحتاج «Attest». القواعد تختلف قليلاً بين المدارس.",
+  quiz: [
+    { q: "In welcher Klasse ist Sara?", qa: "في أي صف سارة؟", o: ["5a", "6b", "7c"], a: 1, e: "«Klasse 6b»." },
+    { q: "Was hat Sara?", qa: "ما بها؟", o: ["Zahnschmerzen", "Bauchschmerzen und Erbrechen", "Fieber"], a: 1, e: "هذا ما قاله الأب." },
+    { q: "Wann braucht man ein Attest?", qa: "متى تُحتاج الشهادة الطبية؟", o: ["Immer", "Bei längerer Krankheit oder vor Klassenarbeiten", "Nie"], a: 1, e: "هذا ما قالته السكرتيرة." },
+    { q: "Was darf Sara mit Attest machen?", qa: "ماذا يُسمح لها مع الشهادة؟", o: ["Früher gehen", "Die Arbeit nachschreiben", "Ferien machen"], a: 1, e: "«die Arbeit nachschreiben»." },
+    { q: "Was schreibt Sara morgen? (eine …)", qa: "ماذا عندها غداً؟", t: 1, a: ["mathearbeit", "eine mathearbeit"], s: "Eine Mathearbeit.", e: "امتحان رياضيات." }
+  ]
+},
+{
+  id: "int35", col: "int", level: 2, topic: "schule",
+  title: "Fragen zur Klassenfahrt", title_ar: "أسئلة عن الرحلة المدرسية",
+  setting_ar: "ابن السيدة منى سيذهب في رحلة مدرسية لثلاثة أيام. الأم عندها أسئلة وتتحدث مع المعلم.",
+  speakers: { A: { name: "Frau Mona", role: "أم", g: "f" }, B: { name: "Herr Arnold", role: "معلم الصف", g: "m" } },
+  lines: [
+    ["A", "Herr Arnold, ich habe ein paar Fragen zur Klassenfahrt nach Xanten.", "سيد أرنولد، عندي بعض الأسئلة عن الرحلة المدرسية إلى كسانتن."],
+    ["B", "Gern, fragen Sie.", "بكل سرور، اسألي."],
+    ["A", "Wo schlafen die Kinder, und schlafen Jungen und Mädchen getrennt?", "أين ينام الأطفال، وهل ينام الأولاد والبنات بشكل منفصل؟"],
+    ["B", "In einer Jugendherberge. | Jungen und Mädchen haben natürlich getrennte Zimmer, und wir Lehrkräfte sind immer dabei.", "في بيت شباب. | للأولاد والبنات طبعاً غرف منفصلة، ونحن المعلمين موجودون دائماً."],
+    ["A", "Das beruhigt mich. | Und das Essen? | Mein Sohn isst halal.", "هذا يطمئنني. | والطعام؟ | ابني يأكل حلالاً."],
+    ["B", "Das haben wir der Jugendherberge schon gemeldet. | Es gibt vegetarische Alternativen und kein Schweinefleisch für ihn.", "أبلغنا بيت الشباب بذلك. | توجد بدائل نباتية ولا لحم خنزير له."],
+    ["A", "Danke. | Die Fahrt kostet 180 Euro. | Das ist für uns gerade sehr viel.", "شكراً. | الرحلة تكلف 180 يورو. | هذا كثير جداً علينا حالياً."],
+    ["B", "Das verstehe ich. | Wenn Sie Grundsicherungsgeld, Wohngeld oder Kinderzuschlag bekommen, können Sie Bildung und Teilhabe beantragen. | Dann werden die Kosten übernommen.", "أفهم ذلك. | إذا كنتم تحصلون على Grundsicherungsgeld أو بدل السكن أو علاوة الأطفال، يمكنكم طلب مساعدات التعليم والمشاركة. | عندها تُتحمّل التكاليف."],
+    ["A", "Wir bekommen Wohngeld. | Wo stelle ich den Antrag?", "نحن نحصل على بدل السكن. | أين أقدم الطلب؟"],
+    ["B", "Bei der Stadt, im Bürgerbüro oder online. | Ich gebe Ihnen eine Bestätigung über die Kosten der Fahrt mit.", "في البلدية، في مكتب المواطنين أو عبر الإنترنت. | سأعطيك تأكيداً بتكاليف الرحلة."],
+    ["A", "Super, vielen Dank für Ihre Hilfe!", "ممتاز، شكراً جزيلاً على مساعدتك!"]
+  ],
+  phrases: [
+    ["ein paar Fragen zu …", "بعض الأسئلة عن …"],
+    ["getrennte Zimmer", "غرف منفصلة"],
+    ["Das beruhigt mich", "هذا يطمئنني"],
+    ["Mein Sohn isst halal", "ابني يأكل حلالاً"],
+    ["Das haben wir schon gemeldet", "أبلغنا بذلك"],
+    ["Das ist für uns gerade sehr viel", "هذا كثير علينا حالياً"],
+    ["Dann werden die Kosten übernommen", "عندها تُتحمّل التكاليف"],
+    ["eine Bestätigung über die Kosten", "تأكيد بالتكاليف"]
+  ],
+  vocab: [
+    ["die Klassenfahrt", "الرحلة المدرسية"],
+    ["die Jugendherberge", "بيت الشباب"],
+    ["getrennt", "منفصل"],
+    ["die Lehrkraft, -kräfte", "المعلم / الكادر التعليمي"],
+    ["vegetarisch", "نباتي"],
+    ["Bildung und Teilhabe (BuT)", "التعليم والمشاركة"],
+    ["die Bestätigung", "التأكيد"]
+  ],
+  tip: "الرحلات المدرسية مهمة للاندماج. إذا كان المال مشكلة فلا تمنع طفلك — اسأل عن «Bildung und Teilhabe». وأخبر المدرسة بأمور الطعام مبكراً.",
+  quiz: [
+    { q: "Wohin geht die Klassenfahrt?", qa: "إلى أين الرحلة؟", o: ["Köln", "Xanten", "Berlin"], a: 1, e: "«nach Xanten»." },
+    { q: "Wo schlafen die Kinder?", qa: "أين ينامون؟", o: ["Im Hotel", "In einer Jugendherberge", "Im Zelt"], a: 1, e: "«In einer Jugendherberge»." },
+    { q: "Was kostet die Fahrt?", qa: "كم تكلف؟", o: ["80 Euro", "180 Euro", "280 Euro"], a: 1, e: "«180 Euro»." },
+    { q: "Welche Leistung bekommt die Familie?", qa: "أي مساعدة تحصل العائلة؟", o: ["Kinderzuschlag", "Wohngeld", "Grundsicherungsgeld"], a: 1, e: "«Wir bekommen Wohngeld»." },
+    { q: "Was isst der Sohn?", qa: "ماذا يأكل الابن؟", t: 1, a: ["halal"], s: "halal", e: "«Mein Sohn isst halal»." }
+  ]
+},
+{
+  id: "int36", col: "int", level: 2, topic: "amt",
+  title: "Es fehlen Unterlagen", title_ar: "أوراق ناقصة",
+  setting_ar: "السيد مهند في موعد لتمديد إقامته في مكتب الأجانب. الموظفة تلاحظ أن بعض الأوراق ناقصة.",
+  speakers: { A: { name: "Frau Brandes", role: "موظفة في مكتب الأجانب", g: "f" }, B: { name: "Herr Muhannad", role: "مُراجع", g: "m" } },
+  lines: [
+    ["A", "Guten Tag, Herr Muhannad. | Ich schaue mir Ihre Unterlagen an.", "نهارك سعيد يا سيد مهند. | سأنظر في أوراقك."],
+    ["B", "Gern. | Ich hoffe, alles ist vollständig.", "بكل سرور. | أتمنى أن يكون كل شيء كاملاً."],
+    ["A", "Leider fehlen noch zwei Dinge: | Ihre aktuelle Gehaltsabrechnung und der Nachweis über Ihre Krankenversicherung.", "للأسف ما زال ينقص شيئان: | كشف راتبك الحالي وإثبات تأمينك الصحي."],
+    ["B", "Oh, die Gehaltsabrechnung habe ich auf dem Handy. | Kann ich sie Ihnen zeigen?", "أوه، كشف الراتب عندي على الهاتف. | هل يمكنني أن أريك إياه؟"],
+    ["A", "Zeigen reicht leider nicht, wir brauchen eine Kopie für die Akte. | Sie können sie mir aber per E-Mail schicken.", "العرض للأسف لا يكفي، نحتاج نسخة للملف. | لكن يمكنك أن ترسلها لي بالبريد الإلكتروني."],
+    ["B", "Das mache ich sofort. | Und die Bescheinigung von der Krankenkasse?", "سأفعل ذلك فوراً. | وشهادة شركة التأمين الصحي؟"],
+    ["A", "Die können Sie bei Ihrer Krankenkasse anfordern, oft geht das online in der App.", "يمكنك أن تطلبها من شركة التأمين، وغالباً يمكن ذلك عبر الإنترنت في التطبيق."],
+    ["B", "Bis wann muss ich sie nachreichen? | Meine Aufenthaltserlaubnis läuft nächste Woche ab.", "حتى متى يجب أن أقدمها لاحقاً؟ | إقامتي تنتهي الأسبوع القادم."],
+    ["A", "Bitte innerhalb von 14 Tagen. | Weil Sie den Antrag rechtzeitig gestellt haben, bekommen Sie heute eine Fiktionsbescheinigung.", "من فضلك خلال 14 يوماً. | لأنك قدمت الطلب في الوقت المناسب، ستحصل اليوم على شهادة الاستمرار المؤقت."],
+    ["B", "Darf ich damit weiter arbeiten?", "هل يُسمح لي بها أن أستمر في العمل؟"],
+    ["A", "Ja, die bisherige Erlaubnis gilt weiter, bis wir entschieden haben. | Das steht auch auf der Bescheinigung.", "نعم، التصريح السابق يبقى سارياً حتى نقرر. | وهذا مكتوب أيضاً على الشهادة."],
+    ["B", "Vielen Dank, dann schicke ich alles so schnell wie möglich.", "شكراً جزيلاً، إذن سأرسل كل شيء بأسرع ما يمكن."]
+  ],
+  phrases: [
+    ["Ich schaue mir … an", "سأنظر في …"],
+    ["Ich hoffe, alles ist vollständig", "أتمنى أن يكون كل شيء كاملاً"],
+    ["Leider fehlen noch zwei Dinge", "للأسف ينقص شيئان"],
+    ["Zeigen reicht leider nicht", "العرض للأسف لا يكفي"],
+    ["Bis wann muss ich sie nachreichen?", "حتى متى أقدمها لاحقاً؟"],
+    ["Meine Erlaubnis läuft ab", "إقامتي تنتهي"],
+    ["rechtzeitig gestellt", "قُدّم في الوقت المناسب"],
+    ["so schnell wie möglich", "بأسرع ما يمكن"]
+  ],
+  vocab: [
+    ["vollständig", "كامل"],
+    ["die Akte, -n", "الملف"],
+    ["anfordern", "يطلب"],
+    ["nachreichen", "يقدّم لاحقاً"],
+    ["ablaufen", "ينتهي (صلاحية)"],
+    ["die Fiktionsbescheinigung", "شهادة الاستمرار المؤقت"],
+    ["bisherig", "السابق / الحالي حتى الآن"]
+  ],
+  tip: "قدّم طلب التمديد دائماً قبل انتهاء الإقامة! إذا قدمته في الوقت المناسب تحصل عادة على «Fiktionsbescheinigung». واسأل دائماً: «Bis wann muss ich das nachreichen?»",
+  quiz: [
+    { q: "Was fehlt?", qa: "ماذا ينقص؟", o: ["Pass und Foto", "Gehaltsabrechnung und Krankenversicherungsnachweis", "Mietvertrag"], a: 1, e: "هذا ما قالته الموظفة." },
+    { q: "Reicht es, die Abrechnung auf dem Handy zu zeigen?", qa: "هل يكفي العرض على الهاتف؟", o: ["Ja", "Nein, man braucht eine Kopie", "Nur mit Stempel"], a: 1, e: "«Zeigen reicht leider nicht»." },
+    { q: "Bis wann muss er die Papiere nachreichen?", qa: "حتى متى؟", o: ["3 Tage", "14 Tage", "3 Monate"], a: 1, e: "«innerhalb von 14 Tagen»." },
+    { q: "Darf er mit der Fiktionsbescheinigung arbeiten?", qa: "هل يعمل بها؟", o: ["Nein", "Ja, die bisherige Erlaubnis gilt weiter", "Nur Minijob"], a: 1, e: "هذا ما قالته." },
+    { q: "Was bekommt er heute? (eine …)", qa: "ماذا يحصل اليوم؟", t: 1, a: ["fiktionsbescheinigung", "eine fiktionsbescheinigung"], s: "Eine Fiktionsbescheinigung.", e: "شهادة الاستمرار المؤقت." }
+  ]
+},
+{
+  id: "int37", col: "int", level: 2, topic: "amt",
+  title: "Einen Reiseausweis beantragen", title_ar: "طلب وثيقة سفر",
+  setting_ar: "السيدة جنى لاجئة معترف بها وتريد زيارة أختها في هولندا. تطلب «وثيقة السفر للاجئين» في مكتب الأجانب.",
+  speakers: { A: { name: "Frau Jana", role: "مُراجعة", g: "f" }, B: { name: "Herr Lorenz", role: "موظف في مكتب الأجانب", g: "m" } },
+  lines: [
+    ["A", "Guten Tag. | Ich möchte einen Reiseausweis beantragen. | Ich möchte meine Schwester in den Niederlanden besuchen.", "نهارك سعيد. | أريد أن أطلب وثيقة سفر. | أريد أن أزور أختي في هولندا."],
+    ["B", "Guten Tag. | Sie sind als Flüchtling anerkannt?", "نهارك سعيد. | أنت معترف بك كلاجئة؟"],
+    ["A", "Ja, hier ist mein Aufenthaltstitel.", "نعم، هذه وثيقة إقامتي."],
+    ["B", "Gut. | Dann bekommen Sie den blauen Reiseausweis für Flüchtlinge. | Haben Sie ein biometrisches Passfoto dabei?", "جيد. | إذن تحصلين على وثيقة السفر الزرقاء للاجئين. | هل معك صورة شخصية بيومترية؟"],
+    ["A", "Ja, hier.", "نعم، تفضّل."],
+    ["B", "Ich nehme jetzt noch Ihre Fingerabdrücke. | Bitte legen Sie den linken Zeigefinger auf das Gerät.", "سآخذ الآن بصمات أصابعك. | ضعي من فضلك سبابتك اليسرى على الجهاز."],
+    ["A", "So?", "هكذا؟"],
+    ["B", "Ja, genau, und jetzt den rechten. | Die Gebühr bezahlen Sie bitte an der Kasse im Erdgeschoss.", "نعم، بالضبط، والآن اليمنى. | الرسوم ادفعيها من فضلك عند الصندوق في الطابق الأرضي."],
+    ["A", "Wie lange dauert es, bis der Ausweis fertig ist?", "كم يستغرق حتى تجهز الوثيقة؟"],
+    ["B", "Ungefähr vier bis sechs Wochen. | Sie bekommen eine SMS, wenn Sie ihn abholen können.", "تقريباً من أربعة إلى ستة أسابيع. | ستصلك رسالة نصية عندما يمكنك استلامها."],
+    ["A", "Darf ich damit auch in mein Herkunftsland reisen?", "هل يُسمح لي بها أن أسافر إلى بلدي الأصلي؟"],
+    ["B", "Nein, das ist ausdrücklich ausgeschlossen und steht auch im Ausweis. | Eine Reise dorthin kann Ihren Schutzstatus gefährden. | Lassen Sie sich im Zweifel beraten.", "لا، هذا مستثنى صراحة ومكتوب في الوثيقة أيضاً. | السفر إلى هناك قد يعرّض وضع الحماية للخطر. | عند الشك اطلبي استشارة."]
+  ],
+  phrases: [
+    ["Ich möchte … besuchen", "أريد أن أزور …"],
+    ["Sie sind als Flüchtling anerkannt?", "أنت معترف بك كلاجئ؟"],
+    ["Haben Sie … dabei?", "هل معك …؟"],
+    ["Bitte legen Sie … auf das Gerät", "ضع … على الجهاز"],
+    ["Wie lange dauert es, bis …?", "كم يستغرق حتى …؟"],
+    ["wenn Sie ihn abholen können", "عندما يمكنك استلامها"],
+    ["Das ist ausdrücklich ausgeschlossen", "هذا مستثنى صراحة"],
+    ["Lassen Sie sich im Zweifel beraten", "عند الشك اطلب استشارة"]
+  ],
+  vocab: [
+    ["der Reiseausweis", "وثيقة السفر"],
+    ["die Niederlande", "هولندا"],
+    ["biometrisch", "بيومتري"],
+    ["der Fingerabdruck, -abdrücke", "بصمة الإصبع"],
+    ["der Zeigefinger", "السبابة"],
+    ["die Gebühr, -en", "الرسوم"],
+    ["das Herkunftsland", "البلد الأصلي"],
+    ["der Schutzstatus", "وضع الحماية"]
+  ],
+  tip: "معلومة مهمة: وثيقة السفر للاجئين لا تصلح للسفر إلى البلد الأصلي، والسفر إليه قد يعرّض الحماية للخطر. اسأل دائماً استشارة قبل أي سفر غير واضح.",
+  quiz: [
+    { q: "Wen möchte Frau Jana besuchen?", qa: "من تريد أن تزور؟", o: ["Ihre Mutter", "Ihre Schwester", "Ihre Freundin"], a: 1, e: "«meine Schwester»." },
+    { q: "Welche Farbe hat der Reiseausweis für Flüchtlinge?", qa: "ما لون الوثيقة؟", o: ["Rot", "Blau", "Grün"], a: 1, e: "«den blauen Reiseausweis»." },
+    { q: "Wie lange dauert es?", qa: "كم يستغرق؟", o: ["Ein Tag", "Vier bis sechs Wochen", "Ein Jahr"], a: 1, e: "هذا ما قاله الموظف." },
+    { q: "Darf sie in ihr Herkunftsland reisen?", qa: "هل تسافر إلى بلدها؟", o: ["Ja", "Nein", "Nur kurz"], a: 1, e: "«ausdrücklich ausgeschlossen»." },
+    { q: "Wo bezahlt sie die Gebühr? (an der …)", qa: "أين تدفع الرسوم؟", t: 1, a: ["kasse", "an der kasse"], s: "An der Kasse.", e: "الصندوق." }
+  ]
+},
+{
+  id: "int38", col: "int", level: 2, topic: "familie",
+  title: "Die Geburt beim Standesamt anmelden", title_ar: "تسجيل الولادة في مكتب الأحوال المدنية",
+  setting_ar: "وُلدت ابنة السيد محمود قبل أربعة أيام. يذهب إلى مكتب الأحوال المدنية لتسجيل الولادة.",
+  speakers: { A: { name: "Herr Mahmoud", role: "أب", g: "m" }, B: { name: "Frau Zimmermann", role: "موظفة في Standesamt", g: "f" } },
+  lines: [
+    ["A", "Guten Tag. | Meine Tochter ist am Montag geboren. | Ich möchte die Geburt anmelden.", "نهارك سعيد. | ابنتي وُلدت يوم الإثنين. | أريد أن أسجل الولادة."],
+    ["B", "Herzlichen Glückwunsch! | Das Krankenhaus hat uns die Geburt schon gemeldet. | Ich brauche jetzt noch Ihre Unterlagen.", "مبروك! | المستشفى أبلغنا بالولادة. | أحتاج الآن أوراقكم."],
+    ["A", "Ich habe unsere Pässe, die Aufenthaltstitel und unsere Heiratsurkunde dabei.", "معي جوازاتنا، ووثائق الإقامة، وعقد زواجنا."],
+    ["B", "Ist die Heiratsurkunde übersetzt?", "هل عقد الزواج مترجم؟"],
+    ["A", "Ja, von einem vereidigten Übersetzer.", "نعم، من مترجم محلّف."],
+    ["B", "Sehr gut. | Welchen Vornamen bekommt Ihre Tochter?", "ممتاز. | ما الاسم الأول لابنتك؟"],
+    ["A", "Sie heißt Rima. | R-I-M-A.", "اسمها ريما. | R-I-M-A."],
+    ["B", "Ein schöner Name. | Und welchen Familiennamen soll sie tragen?", "اسم جميل. | وأي اسم عائلة ستحمل؟"],
+    ["A", "Meinen Familiennamen, Al-Hassan, mit Bindestrich.", "اسم عائلتي، Al-Hassan، مع شرطة."],
+    ["B", "Gut, ich trage das so ein. | Sie bekommen mehrere Geburtsurkunden, eine davon für das Kindergeld und eine für die Krankenkasse.", "جيد، سأسجله هكذا. | ستحصلون على عدة شهادات ميلاد، واحدة لمخصصات الأطفال وواحدة لشركة التأمين الصحي."],
+    ["A", "Muss ich die Tochter auch beim Bürgerbüro anmelden?", "هل يجب أن أسجل ابنتي في مكتب المواطنين أيضاً؟"],
+    ["B", "Nein, das machen wir automatisch. | Aber denken Sie an die Ausländerbehörde, wegen eines Aufenthaltstitels für Ihre Tochter.", "لا، نحن نفعل ذلك تلقائياً. | لكن لا تنسَ مكتب الأجانب، من أجل وثيقة إقامة لابنتك."]
+  ],
+  phrases: [
+    ["Meine Tochter ist am Montag geboren", "ابنتي وُلدت يوم الإثنين"],
+    ["die Geburt anmelden", "تسجيل الولادة"],
+    ["Herzlichen Glückwunsch!", "مبروك!"],
+    ["Ist … übersetzt?", "هل … مترجم؟"],
+    ["Welchen Vornamen bekommt sie?", "ما الاسم الأول لها؟"],
+    ["mit Bindestrich", "مع شرطة"],
+    ["Ich trage das so ein", "سأسجله هكذا"],
+    ["Denken Sie an …", "لا تنسَ …"]
+  ],
+  vocab: [
+    ["das Standesamt", "مكتب الأحوال المدنية"],
+    ["die Geburt", "الولادة"],
+    ["die Heiratsurkunde", "عقد الزواج / وثيقة الزواج"],
+    ["der vereidigte Übersetzer", "المترجم المحلّف"],
+    ["der Vorname, -n", "الاسم الأول"],
+    ["der Familienname", "اسم العائلة"],
+    ["die Geburtsurkunde", "شهادة الميلاد"],
+    ["eintragen", "يسجّل"]
+  ],
+  tip: "الولادة تُسجّل خلال أسبوع في مكتب الأحوال المدنية (غالباً بمساعدة المستشفى). أحضر الأوراق المترجمة. بعدها: مخصصات الأطفال، التأمين الصحي، ومكتب الأجانب.",
+  quiz: [
+    { q: "Wann ist die Tochter geboren?", qa: "متى وُلدت؟", o: ["Am Freitag", "Am Montag", "Gestern"], a: 1, e: "«am Montag»." },
+    { q: "Wer hat die Geburt schon gemeldet?", qa: "من أبلغ عن الولادة؟", o: ["Der Vater", "Das Krankenhaus", "Die Hebamme"], a: 1, e: "«Das Krankenhaus hat uns die Geburt schon gemeldet»." },
+    { q: "Wie heißt die Tochter?", qa: "ما اسمها؟", o: ["Rana", "Rima", "Rasha"], a: 1, e: "«Sie heißt Rima»." },
+    { q: "Wohin muss der Vater noch gehen?", qa: "إلى أين يجب أن يذهب أيضاً؟", o: ["Zum Bürgerbüro", "Zur Ausländerbehörde", "Zur Schule"], a: 1, e: "«denken Sie an die Ausländerbehörde»." },
+    { q: "Buchstabieren Sie den Namen der Tochter.", qa: "تهجّى الاسم", t: 1, a: ["rima", "r-i-m-a"], s: "R-I-M-A", e: "Rima." }
+  ]
+},
+{
+  id: "int39", col: "int", level: 3, topic: "amt",
+  title: "Heiraten in Deutschland: die Anmeldung", title_ar: "الزواج في ألمانيا: التسجيل",
+  setting_ar: "السيد أيمن وخطيبته الألمانية يريدان الزواج في مكتب الأحوال المدنية. يسألان عن الأوراق المطلوبة.",
+  speakers: { A: { name: "Herr Ayman", role: "خطيب", g: "m" }, B: { name: "Frau Hesse", role: "موظفة في Standesamt", g: "f" } },
+  lines: [
+    ["A", "Guten Tag. | Meine Verlobte und ich möchten heiraten. | Was müssen wir dafür tun?", "نهارك سعيد. | خطيبتي وأنا نريد أن نتزوج. | ماذا يجب أن نفعل لذلك؟"],
+    ["B", "Herzlichen Glückwunsch! | Zuerst melden Sie die Eheschließung bei uns an. | Ihre Verlobte ist Deutsche, Sie haben die syrische Staatsangehörigkeit, richtig?", "مبروك! | أولاً تسجلان الزواج عندنا. | خطيبتك ألمانية، وأنت تحمل الجنسية السورية، صحيح؟"],
+    ["A", "Ja, genau.", "نعم، بالضبط."],
+    ["B", "Dann ist es etwas aufwendiger. | Sie brauchen in der Regel ein Ehefähigkeitszeugnis oder eine Befreiung davon. | Die Befreiung beantragen wir für Sie beim Oberlandesgericht.", "إذن الأمر أكثر تعقيداً قليلاً. | تحتاج عادة شهادة أهلية للزواج أو إعفاء منها. | الإعفاء نطلبه لك من المحكمة الإقليمية العليا."],
+    ["A", "Was heißt Ehefähigkeitszeugnis?", "ماذا تعني «شهادة أهلية الزواج»؟"],
+    ["B", "Ein Dokument aus Ihrem Heimatland, das bestätigt, dass Sie heiraten dürfen, also zum Beispiel nicht schon verheiratet sind. | Wenn Ihr Land so etwas nicht ausstellt, kommt die Befreiung in Frage.", "وثيقة من بلدك تؤكد أنه يُسمح لك بالزواج، مثلاً أنك لست متزوجاً بالفعل. | إذا كان بلدك لا يصدر شيئاً كهذا، فالإعفاء هو الحل."],
+    ["A", "Welche Unterlagen brauche ich noch?", "ما الأوراق الأخرى التي أحتاجها؟"],
+    ["B", "Ihren Pass, die Geburtsurkunde mit Übersetzung und eine Meldebescheinigung mit Familienstand. | Ich gebe Ihnen eine Liste mit, weil es je nach Fall Unterschiede gibt.", "جوازك، وشهادة الميلاد مع ترجمة، وشهادة السكن مع الحالة الاجتماعية. | سأعطيك قائمة، لأنه توجد فروق حسب الحالة."],
+    ["A", "Wie lange dauert das alles?", "كم يستغرق كل ذلك؟"],
+    ["B", "Mit Befreiung oft einige Monate. | Planen Sie deshalb Ihren Hochzeitstermin nicht zu knapp.", "مع الإعفاء غالباً بضعة أشهر. | لذلك لا تحددا موعد الزفاف قريباً جداً."],
+    ["A", "Danke für den Hinweis. | Dann sammeln wir zuerst alle Dokumente.", "شكراً على التنبيه. | إذن نجمع أولاً كل الوثائق."]
+  ],
+  phrases: [
+    ["Was müssen wir dafür tun?", "ماذا يجب أن نفعل لذلك؟"],
+    ["die Eheschließung anmelden", "تسجيل الزواج"],
+    ["Das ist etwas aufwendiger", "هذا أكثر تعقيداً قليلاً"],
+    ["Was heißt …?", "ماذا تعني …؟"],
+    ["das bestätigt, dass …", "يؤكد أن …"],
+    ["kommt in Frage", "هو الحل / ممكن"],
+    ["je nach Fall", "حسب الحالة"],
+    ["nicht zu knapp planen", "لا تخطط بوقت ضيق"]
+  ],
+  vocab: [
+    ["die Verlobte", "الخطيبة"],
+    ["die Eheschließung", "عقد الزواج"],
+    ["die Staatsangehörigkeit", "الجنسية"],
+    ["aufwendig", "معقد / يتطلب جهداً"],
+    ["das Ehefähigkeitszeugnis", "شهادة أهلية الزواج"],
+    ["das Oberlandesgericht", "المحكمة الإقليمية العليا"],
+    ["der Familienstand", "الحالة الاجتماعية"],
+    ["knapp", "ضيق / قليل"]
+  ],
+  tip: "الزواج مع جنسية أجنبية يحتاج أوراقاً كثيرة ووقتاً. اسأل مكتب الأحوال المدنية عن قائمتك الخاصة («je nach Fall»)، ولا تحدد موعد الحفل قبل أن تكتمل الأوراق.",
+  quiz: [
+    { q: "Welche Staatsangehörigkeit hat Herr Ayman?", qa: "ما جنسيته؟", o: ["Deutsch", "Syrisch", "Irakisch"], a: 1, e: "«die syrische Staatsangehörigkeit»." },
+    { q: "Was bestätigt das Ehefähigkeitszeugnis?", qa: "ماذا تؤكد الشهادة؟", o: ["Das Einkommen", "Dass man heiraten darf", "Die Adresse"], a: 1, e: "هذا ما شرحته." },
+    { q: "Wer entscheidet über die Befreiung?", qa: "من يقرر الإعفاء؟", o: ["Das Jobcenter", "Das Oberlandesgericht", "Die Botschaft"], a: 1, e: "«beim Oberlandesgericht»." },
+    { q: "Wie lange dauert es mit Befreiung oft?", qa: "كم يستغرق؟", o: ["Eine Woche", "Einige Monate", "Zwei Tage"], a: 1, e: "«oft einige Monate»." },
+    { q: "Wie nennt man die Frau, die man heiraten will? (die …)", qa: "ماذا تسمى؟", t: 1, a: ["verlobte", "die verlobte"], s: "Die Verlobte.", e: "الخطيبة." }
+  ]
+},
+{
+  id: "int40", col: "int", level: 3, topic: "jobcenter",
+  title: "Anhörung wegen eines verpassten Termins", title_ar: "الاستماع بسبب موعد فائت",
+  setting_ar: "وصلت السيد رامي رسالة «Anhörung» من الجوب سنتر لأنه لم يحضر موعداً. يذهب إلى الاستشارة ليفهم ويكتب الرد.",
+  speakers: { A: { name: "Herr Rami", role: "مستفيد", g: "m" }, B: { name: "Frau Krüger", role: "مستشارة اجتماعية", g: "f" } },
+  lines: [
+    ["A", "Ich habe diesen Brief vom Jobcenter bekommen: „Anhörung“. | Ich habe Angst, dass sie mir das Geld kürzen.", "وصلتني هذه الرسالة من الجوب سنتر: «استماع». | أخاف أن يخفّضوا مالي."],
+    ["B", "Lassen Sie uns das zusammen anschauen. | Eine Anhörung bedeutet: Sie dürfen erklären, warum Sie nicht gekommen sind, bevor das Jobcenter entscheidet.", "دعنا ننظر فيها معاً. | الاستماع يعني: يُسمح لك أن تشرح لماذا لم تأتِ، قبل أن يقرر الجوب سنتر."],
+    ["A", "Ich war an dem Tag im Krankenhaus mit meinem Sohn. | Er hatte einen Asthmaanfall.", "كنت في ذلك اليوم في المستشفى مع ابني. | كانت عنده نوبة ربو."],
+    ["B", "Das ist ein wichtiger Grund. | Haben Sie einen Nachweis, zum Beispiel eine Bescheinigung vom Krankenhaus?", "هذا سبب مهم. | هل عندك إثبات، مثلاً شهادة من المستشفى؟"],
+    ["A", "Ja, ich habe den Entlassungsbrief.", "نعم، عندي تقرير الخروج."],
+    ["B", "Sehr gut. | Wir schreiben jetzt eine kurze Antwort: | Datum, was passiert ist, und den Nachweis als Anlage.", "ممتاز. | سنكتب الآن رداً قصيراً: | التاريخ، وما حدث، والإثبات كمرفق."],
+    ["A", "Muss ich dem Jobcenter auch die Krankheit meines Sohnes genau erklären?", "هل يجب أن أشرح للجوب سنتر مرض ابني بالتفصيل؟"],
+    ["B", "Nein, so viel Detail ist nicht nötig. | Es reicht, dass ein medizinischer Notfall Ihres Kindes vorlag und Sie es belegen können.", "لا، هذا القدر من التفاصيل ليس ضرورياً. | يكفي أنه كانت هناك حالة طبية طارئة لطفلك وأنك تستطيع إثباتها."],
+    ["A", "Und warum habe ich nicht angerufen? | Ich habe es ehrlich gesagt vergessen.", "ولماذا لم أتصل؟ | بصراحة نسيت."],
+    ["B", "Schreiben Sie das ehrlich: dass Sie in der Notsituation nicht daran gedacht haben. | Und bitten Sie um einen neuen Termin.", "اكتب ذلك بصدق: أنك في الموقف الطارئ لم تفكر في ذلك. | واطلب موعداً جديداً."],
+    ["A", "Bis wann muss die Antwort dort sein?", "حتى متى يجب أن يصل الرد؟"],
+    ["B", "Die Frist steht im Brief: zwei Wochen. | Schicken Sie die Antwort aber am besten heute noch über das Online-Postfach.", "المهلة مكتوبة في الرسالة: أسبوعان. | لكن الأفضل أن ترسل الرد اليوم عبر صندوق البريد الإلكتروني."]
+  ],
+  phrases: [
+    ["Ich habe Angst, dass …", "أخاف أن …"],
+    ["Lassen Sie uns das zusammen anschauen", "دعنا ننظر فيها معاً"],
+    ["bevor das Jobcenter entscheidet", "قبل أن يقرر الجوب سنتر"],
+    ["Das ist ein wichtiger Grund", "هذا سبب مهم"],
+    ["als Anlage", "كمرفق"],
+    ["So viel Detail ist nicht nötig", "هذا القدر من التفاصيل ليس ضرورياً"],
+    ["ehrlich gesagt", "بصراحة"],
+    ["um einen neuen Termin bitten", "طلب موعد جديد"]
+  ],
+  vocab: [
+    ["die Anhörung", "الاستماع (فرصة للتوضيح)"],
+    ["kürzen", "يخفّض"],
+    ["der Asthmaanfall", "نوبة الربو"],
+    ["der Nachweis, -e", "الإثبات"],
+    ["der Entlassungsbrief", "تقرير الخروج من المستشفى"],
+    ["die Anlage, -n", "المرفق"],
+    ["die Notsituation", "الموقف الطارئ"],
+    ["das Online-Postfach", "صندوق البريد الإلكتروني (في البوابة)"]
+  ],
+  tip: "«Anhörung» ليست عقوبة بعد، بل فرصة للتوضيح. أجب دائماً ضمن المهلة، بإيجاز وصدق، وأرفق الإثباتات. واحتفظ بنسخة. القواعد والعواقب الدقيقة تتغير — اطلب استشارة.",
+  quiz: [
+    { q: "Warum hat Herr Rami den Termin verpasst?", qa: "لماذا فاته الموعد؟", o: ["Er hat verschlafen", "Er war mit seinem Sohn im Krankenhaus", "Er war im Urlaub"], a: 1, e: "هذا ما قاله." },
+    { q: "Was ist eine Anhörung?", qa: "ما الاستماع؟", o: ["Eine Strafe", "Eine Möglichkeit, sich zu erklären", "Ein Termin beim Arzt"], a: 1, e: "هذا ما شرحته المستشارة." },
+    { q: "Welchen Nachweis hat er?", qa: "أي إثبات عنده؟", o: ["Ein Foto", "Den Entlassungsbrief", "Nichts"], a: 1, e: "«den Entlassungsbrief»." },
+    { q: "Wie lange ist die Frist?", qa: "كم المهلة؟", o: ["Drei Tage", "Zwei Wochen", "Ein Monat"], a: 1, e: "«zwei Wochen»." },
+    { q: "Was soll er am Ende der Antwort erbitten? (einen neuen …)", qa: "ماذا يطلب؟", t: 1, a: ["termin", "einen neuen termin"], s: "Einen neuen Termin.", e: "موعد جديد." }
+  ]
+},
+{
+  id: "int41", col: "int", level: 3, topic: "amt",
+  title: "Widerspruch zur Niederschrift", title_ar: "تقديم الاعتراض شفهياً للتسجيل",
+  setting_ar: "السيد حمزة يرى أن قرار بدل السكن خاطئ. لا يعرف كيف يكتب الاعتراض، فيذهب إلى البلدية ليقدّمه شفهياً ويُسجَّل.",
+  speakers: { A: { name: "Herr Hamza", role: "مُراجع", g: "m" }, B: { name: "Frau Peters", role: "موظفة في Wohngeldstelle", g: "f" } },
+  lines: [
+    ["A", "Guten Tag. | Ich möchte gegen meinen Wohngeldbescheid Widerspruch einlegen. | Ich kann aber keinen guten Brief auf Deutsch schreiben.", "نهارك سعيد. | أريد أن أعترض على قرار بدل السكن. | لكنني لا أستطيع أن أكتب رسالة جيدة بالألمانية."],
+    ["B", "Das ist kein Problem. | Sie können den Widerspruch hier bei mir zur Niederschrift erklären. | Ich schreibe auf, was Sie sagen, und Sie unterschreiben.", "هذه ليست مشكلة. | يمكنك أن تقدّم الاعتراض هنا عندي شفهياً للتسجيل. | أكتب ما تقوله، وأنت توقّع."],
+    ["A", "Sehr gut, danke. | Der Bescheid ist vom 3. November.", "ممتاز، شكراً. | القرار بتاريخ 3 تشرين الثاني."],
+    ["B", "Dann ist die Frist von einem Monat noch nicht vorbei. | Was ist Ihrer Meinung nach falsch?", "إذن مهلة الشهر لم تنتهِ بعد. | ما الخاطئ برأيك؟"],
+    ["A", "Sie haben mit fünf Personen gerechnet. | Aber seit September wohnt auch meine Schwiegermutter bei uns, also sind wir sechs.", "حسبتم خمسة أشخاص. | لكن منذ أيلول تسكن عندنا حماتي أيضاً، إذن نحن ستة."],
+    ["B", "Haben Sie uns das damals mitgeteilt?", "هل أبلغتنا بذلك آنذاك؟"],
+    ["A", "Ich dachte, die Stadt weiß das durch die Anmeldung.", "ظننت أن البلدية تعرف ذلك من تسجيل السكن."],
+    ["B", "Leider nicht automatisch. | Ich schreibe: „Seit September lebt eine weitere Person im Haushalt, die Anmeldung liegt bei.“ | Haben Sie die Meldebescheinigung dabei?", "للأسف ليس تلقائياً. | سأكتب: «منذ أيلول يعيش شخص إضافي في البيت، وشهادة السكن مرفقة». | هل معك شهادة السكن؟"],
+    ["A", "Ja, hier. | Und hat ihr Einkommen einen Einfluss? | Sie bekommt eine kleine Rente.", "نعم، تفضّلي. | وهل لدخلها تأثير؟ | هي تحصل على معاش صغير."],
+    ["B", "Ja, das muss auch angegeben werden. | Bitte reichen Sie den Rentenbescheid nach. | Lesen Sie jetzt die Niederschrift durch und unterschreiben Sie, wenn alles stimmt.", "نعم، يجب ذكر ذلك أيضاً. | قدّم من فضلك قرار المعاش لاحقاً. | اقرأ الآن التسجيل ووقّع إذا كان كل شيء صحيحاً."],
+    ["A", "Alles richtig. | Kann ich eine Kopie bekommen?", "كل شيء صحيح. | هل يمكنني الحصول على نسخة؟"],
+    ["B", "Selbstverständlich, mit Eingangsstempel.", "طبعاً، مع ختم الاستلام."]
+  ],
+  phrases: [
+    ["Widerspruch einlegen", "تقديم اعتراض"],
+    ["zur Niederschrift erklären", "التصريح شفهياً للتسجيل"],
+    ["Die Frist ist noch nicht vorbei", "المهلة لم تنتهِ بعد"],
+    ["Was ist Ihrer Meinung nach falsch?", "ما الخاطئ برأيك؟"],
+    ["Haben Sie uns das mitgeteilt?", "هل أبلغتنا بذلك؟"],
+    ["Die Anmeldung liegt bei", "شهادة السكن مرفقة"],
+    ["einen Einfluss haben", "يكون له تأثير"],
+    ["wenn alles stimmt", "إذا كان كل شيء صحيحاً"]
+  ],
+  vocab: [
+    ["die Niederschrift", "التسجيل الكتابي (لكلام شفهي)"],
+    ["der Wohngeldbescheid", "قرار بدل السكن"],
+    ["die Schwiegermutter", "الحماة"],
+    ["der Haushalt", "البيت / الأسرة المعيشية"],
+    ["beiliegen", "يكون مرفقاً"],
+    ["der Rentenbescheid", "قرار المعاش"],
+    ["der Eingangsstempel", "ختم الاستلام"]
+  ],
+  tip: "إذا لم تستطع كتابة الاعتراض، يمكنك في كثير من الدوائر تقديمه شفهياً «zur Niederschrift». انتبه للمهلة (غالباً شهر، مكتوبة في القرار)، وخذ دائماً نسخة مختومة.",
+  quiz: [
+    { q: "Gegen welchen Bescheid legt Herr Hamza Widerspruch ein?", qa: "على أي قرار يعترض؟", o: ["Jobcenter", "Wohngeld", "Kindergeld"], a: 1, e: "«gegen meinen Wohngeldbescheid»." },
+    { q: "Mit wie vielen Personen hat die Stadt gerechnet?", qa: "كم شخصاً حسبت البلدية؟", o: ["Vier", "Fünf", "Sechs"], a: 1, e: "«mit fünf Personen»." },
+    { q: "Wer wohnt seit September bei ihm?", qa: "من يسكن عنده منذ أيلول؟", o: ["Sein Bruder", "Seine Schwiegermutter", "Ein Freund"], a: 1, e: "«meine Schwiegermutter»." },
+    { q: "Was muss er nachreichen?", qa: "ماذا يقدم لاحقاً؟", o: ["Den Pass", "Den Rentenbescheid", "Den Mietvertrag"], a: 1, e: "«den Rentenbescheid»." },
+    { q: "Welchen Stempel hat die Kopie? (mit …)", qa: "أي ختم؟", t: 1, a: ["eingangsstempel", "mit eingangsstempel"], s: "Mit Eingangsstempel.", e: "ختم الاستلام." }
+  ]
+},
+{
+  id: "int42", col: "int", level: 1, topic: "amt",
+  title: "Ein Paket beim Zoll abholen", title_ar: "استلام طرد من الجمارك",
+  setting_ar: "أرسلت والدة السيدة ريم طرداً من خارج الاتحاد الأوروبي. يجب أن تستلمه من مكتب الجمارك.",
+  speakers: { A: { name: "Frau Reem", role: "مُستلِمة", g: "f" }, B: { name: "Herr Ziegler", role: "موظف جمارك", g: "m" } },
+  lines: [
+    ["A", "Guten Tag. | Ich habe diese Benachrichtigung bekommen. | Mein Paket ist hier beim Zoll.", "نهارك سعيد. | وصلني هذا الإشعار. | طردي هنا عند الجمارك."],
+    ["B", "Guten Tag. | Ihren Ausweis bitte. | Danke, hier ist Ihr Paket. | Wissen Sie, was drin ist?", "نهارك سعيد. | هويتك من فضلك. | شكراً، هذا طردك. | هل تعرفين ماذا بداخله؟"],
+    ["A", "Ja, meine Mutter hat mir Kleidung für die Kinder, Gewürze und Süßigkeiten geschickt.", "نعم، أمي أرسلت لي ملابس للأطفال، وتوابل، وحلويات."],
+    ["B", "Ist es ein Geschenk oder haben Sie etwas gekauft?", "هل هو هدية أم اشتريتِ شيئاً؟"],
+    ["A", "Es ist ein Geschenk. | Ich habe nichts bezahlt.", "إنه هدية. | لم أدفع شيئاً."],
+    ["B", "Bitte öffnen Sie das Paket hier vor mir.", "افتحي الطرد من فضلك هنا أمامي."],
+    ["A", "Natürlich. | Hier sind die Sachen.", "طبعاً. | هذه الأشياء."],
+    ["B", "Danke. | Für private Geschenke bis zu einem bestimmten Wert fallen keine Abgaben an. | Das hier liegt darunter.", "شكراً. | للهدايا الخاصة حتى قيمة معينة لا تُدفع رسوم. | وهذا أقل من ذلك."],
+    ["A", "Also muss ich nichts bezahlen?", "إذن لا يجب أن أدفع شيئاً؟"],
+    ["B", "Genau. | Aber Achtung: Fleisch- und Milchprodukte aus Nicht-EU-Ländern dürfen grundsätzlich nicht verschickt werden. | Sagen Sie das Ihrer Mutter beim nächsten Mal.", "بالضبط. | لكن انتبهي: منتجات اللحوم والحليب من دول خارج الاتحاد الأوروبي ممنوع إرسالها من حيث المبدأ. | قولي ذلك لأمك في المرة القادمة."]
+  ],
+  phrases: [
+    ["Ich habe diese Benachrichtigung bekommen", "وصلني هذا الإشعار"],
+    ["Wissen Sie, was drin ist?", "هل تعرف ماذا بداخله؟"],
+    ["Ist es ein Geschenk?", "هل هو هدية؟"],
+    ["Bitte öffnen Sie das Paket", "افتح الطرد من فضلك"],
+    ["Es fallen keine Abgaben an", "لا تُدفع رسوم"],
+    ["Das liegt darunter", "هذا أقل من ذلك"],
+    ["Muss ich nichts bezahlen?", "ألا يجب أن أدفع شيئاً؟"],
+    ["beim nächsten Mal", "في المرة القادمة"]
+  ],
+  vocab: [
+    ["der Zoll", "الجمارك"],
+    ["die Benachrichtigung", "الإشعار"],
+    ["das Gewürz, -e", "التوابل"],
+    ["die Süßigkeiten (Pl.)", "الحلويات"],
+    ["das Geschenk, -e", "الهدية"],
+    ["die Abgabe, -n", "الرسم / الضريبة"],
+    ["der Wert", "القيمة"],
+    ["die Milchprodukte (Pl.)", "منتجات الحليب"]
+  ],
+  tip: "الطرود من خارج الاتحاد الأوروبي قد تبقى في الجمارك. أحضر الإشعار والهوية، وإذا أمكن إثبات القيمة. حدود القيمة والقواعد تتغير — تحقق على موقع zoll.de.",
+  quiz: [
+    { q: "Woher kommt das Paket?", qa: "من أين الطرد؟", o: ["Aus Frankreich", "Von der Mutter, außerhalb der EU", "Aus einem Online-Shop"], a: 1, e: "المقدمة: من خارج الاتحاد الأوروبي." },
+    { q: "Was ist im Paket?", qa: "ماذا في الطرد؟", o: ["Elektronik", "Kleidung, Gewürze und Süßigkeiten", "Medikamente"], a: 1, e: "هذا ما قالته." },
+    { q: "Muss Frau Reem etwas bezahlen?", qa: "هل تدفع؟", o: ["Ja, viel", "Nein", "Ja, 10 Euro"], a: 1, e: "«Genau» = لا تدفع." },
+    { q: "Was darf man grundsätzlich nicht schicken?", qa: "ماذا ممنوع؟", o: ["Kleidung", "Fleisch- und Milchprodukte", "Bücher"], a: 1, e: "هذا ما قاله الموظف." },
+    { q: "Was soll sie vor dem Beamten machen? (das Paket …)", qa: "ماذا تفعل أمامه؟", t: 1, a: ["öffnen", "das paket öffnen", "oeffnen"], s: "öffnen", e: "«Bitte öffnen Sie das Paket»." }
+  ]
+},
+{
+  id: "int43", col: "int", level: 2, topic: "wohnung",
+  title: "Beim Ordnungsamt: Lärm in der Nacht", title_ar: "في مكتب النظام العام: ضجيج في الليل",
+  setting_ar: "منذ أسابيع يقيم جار السيدة رحاب حفلات صاخبة في الليل. الحديث معه لم يساعد. تتصل بمكتب النظام العام.",
+  speakers: { A: { name: "Frau Rehab", role: "جارة", g: "f" }, B: { name: "Herr Brinkmann", role: "موظف في Ordnungsamt", g: "m" } },
+  lines: [
+    ["A", "Guten Tag, ich möchte mich über Lärm beschweren. | Mein Nachbar feiert fast jedes Wochenende bis drei Uhr morgens.", "نهارك سعيد، أريد أن أشتكي من الضجيج. | جاري يحتفل تقريباً كل عطلة أسبوع حتى الساعة الثالثة صباحاً."],
+    ["B", "Das ist sehr unangenehm. | Haben Sie schon mit ihm gesprochen?", "هذا مزعج جداً. | هل تكلمتِ معه؟"],
+    ["A", "Ja, zweimal, freundlich. | Er hat sich entschuldigt, aber es ist wieder passiert.", "نعم، مرتين، بلطف. | اعتذر، لكن ذلك تكرر."],
+    ["B", "Haben Sie auch den Vermieter informiert?", "هل أبلغتِ المؤجر أيضاً؟"],
+    ["A", "Ja, per E-Mail, aber er hat nicht geantwortet.", "نعم، بالبريد الإلكتروني، لكنه لم يرد."],
+    ["B", "Ich empfehle Ihnen, ein Lärmprotokoll zu führen: | Datum, Uhrzeit, was für ein Lärm und wie lange. | Wenn möglich, mit Zeugen aus dem Haus.", "أنصحك أن تكتبي سجلاً للضجيج: | التاريخ، والوقت، ونوع الضجيج، وكم استمر. | وإذا أمكن مع شهود من العمارة."],
+    ["A", "Und was mache ich, wenn es mitten in der Nacht laut ist?", "وماذا أفعل إذا كان الصوت عالياً في منتصف الليل؟"],
+    ["B", "Bei akuter nächtlicher Ruhestörung können Sie die Polizei unter der 110 rufen, wenn wir nicht erreichbar sind. | Das ist kein Missbrauch des Notrufs.", "عند الإزعاج الليلي الحاد يمكنك الاتصال بالشرطة على 110 إذا لم نكن متاحين. | وهذا ليس إساءة لاستخدام رقم الطوارئ."],
+    ["A", "Gut zu wissen. | Ab wann gilt die Nachtruhe?", "جيد أن أعرف. | من متى يبدأ وقت الهدوء الليلي؟"],
+    ["B", "Grundsätzlich ab 22 Uhr. | Genaue Ruhezeiten stehen auch in Ihrer Hausordnung.", "من حيث المبدأ من الساعة 22. | وأوقات الهدوء الدقيقة مكتوبة أيضاً في نظام العمارة."],
+    ["A", "Danke, dann fange ich heute mit dem Protokoll an.", "شكراً، إذن أبدأ اليوم بالسجل."]
+  ],
+  phrases: [
+    ["sich über Lärm beschweren", "الشكوى من الضجيج"],
+    ["bis drei Uhr morgens", "حتى الثالثة صباحاً"],
+    ["Haben Sie schon mit ihm gesprochen?", "هل تكلمت معه؟"],
+    ["Es ist wieder passiert", "تكرر ذلك"],
+    ["ein Lärmprotokoll führen", "كتابة سجل للضجيج"],
+    ["mitten in der Nacht", "في منتصف الليل"],
+    ["wenn wir nicht erreichbar sind", "إذا لم نكن متاحين"],
+    ["Ab wann gilt …?", "من متى يسري …؟"]
+  ],
+  vocab: [
+    ["das Ordnungsamt", "مكتب النظام العام"],
+    ["der Lärm", "الضجيج"],
+    ["feiern", "يحتفل"],
+    ["unangenehm", "مزعج"],
+    ["das Lärmprotokoll", "سجل الضجيج"],
+    ["die Ruhestörung", "إزعاج الهدوء"],
+    ["die Nachtruhe", "الهدوء الليلي"],
+    ["die Hausordnung", "نظام العمارة"]
+  ],
+  tip: "الترتيب الصحيح: تكلم مع الجار بلطف ← أبلغ المؤجر ← اكتب سجل الضجيج ← مكتب النظام العام. في الإزعاج الليلي الحاد يمكن الاتصال بالشرطة. ابقَ دائماً مهذباً.",
+  quiz: [
+    { q: "Bis wann feiert der Nachbar?", qa: "حتى متى يحتفل؟", o: ["Mitternacht", "Drei Uhr morgens", "Sechs Uhr"], a: 1, e: "«bis drei Uhr morgens»." },
+    { q: "Wie oft hat Frau Rehab mit ihm gesprochen?", qa: "كم مرة تكلمت معه؟", o: ["Nie", "Zweimal", "Zehnmal"], a: 1, e: "«Ja, zweimal»." },
+    { q: "Was soll sie führen?", qa: "ماذا تكتب؟", o: ["Ein Tagebuch über sich", "Ein Lärmprotokoll", "Eine Liste mit Nachbarn"], a: 1, e: "«ein Lärmprotokoll»." },
+    { q: "Ab wann gilt grundsätzlich die Nachtruhe?", qa: "من متى؟", o: ["20 Uhr", "22 Uhr", "24 Uhr"], a: 1, e: "«ab 22 Uhr»." },
+    { q: "Welche Nummer kann sie bei akuter Ruhestörung nachts rufen?", qa: "أي رقم؟", t: 1, a: ["110"], s: "110", e: "الشرطة." }
+  ]
+},
+{
+  id: "int44", col: "int", level: 1, topic: "amt",
+  title: "Im Fundbüro", title_ar: "في مكتب المفقودات",
+  setting_ar: "نسيت السيدة نور حقيبتها في الحافلة. تذهب إلى مكتب المفقودات في البلدية.",
+  speakers: { A: { name: "Frau Nour", role: "زائرة", g: "f" }, B: { name: "Herr Fink", role: "موظف في Fundbüro", g: "m" } },
+  lines: [
+    ["A", "Guten Tag. | Ich habe gestern meine Tasche im Bus vergessen. | Wurde sie vielleicht abgegeben?", "نهارك سعيد. | نسيت أمس حقيبتي في الحافلة. | هل سلّمها أحد ربما؟"],
+    ["B", "Guten Tag. | Welche Buslinie war das, und um wie viel Uhr?", "نهارك سعيد. | أي خط حافلة كان، وفي أي ساعة؟"],
+    ["A", "Die Linie 81, gegen 17 Uhr, Richtung Bahnhof.", "الخط 81، نحو الساعة 17، باتجاه المحطة."],
+    ["B", "Wie sieht die Tasche aus?", "كيف شكل الحقيبة؟"],
+    ["A", "Es ist eine braune Lederhandtasche mit einem goldenen Reißverschluss.", "هي حقيبة يد جلدية بنية مع سحّاب ذهبي."],
+    ["B", "Was war drin?", "ماذا كان فيها؟"],
+    ["A", "Mein Geldbeutel mit etwa 30 Euro, eine Sonnenbrille und mein Schlüssel mit einem roten Anhänger.", "محفظتي مع نحو 30 يورو، ونظارة شمسية، ومفتاحي مع ميدالية حمراء."],
+    ["B", "Einen Moment, ich schaue im Regal nach. | Ist das Ihre Tasche?", "لحظة، سأبحث في الرف. | هل هذه حقيبتك؟"],
+    ["A", "Ja! | Das ist sie! | Ich bin so erleichtert.", "نعم! | هذه هي! | أنا مرتاحة جداً."],
+    ["B", "Ein Fahrgast hat sie beim Busfahrer abgegeben. | Bitte unterschreiben Sie hier. | Es gibt eine kleine Gebühr.", "راكب سلّمها لسائق الحافلة. | وقّعي هنا من فضلك. | توجد رسوم صغيرة."],
+    ["A", "Kein Problem. | Kann ich dem Finder danken?", "لا مشكلة. | هل يمكنني أن أشكر من وجدها؟"],
+    ["B", "Er wollte anonym bleiben, aber ich kann Ihren Dank weitergeben.", "أراد أن يبقى مجهولاً، لكن يمكنني أن أنقل شكرك."]
+  ],
+  phrases: [
+    ["Ich habe … vergessen", "نسيت …"],
+    ["Wurde sie abgegeben?", "هل سلّمها أحد؟"],
+    ["Um wie viel Uhr?", "في أي ساعة؟"],
+    ["Wie sieht die Tasche aus?", "كيف شكل الحقيبة؟"],
+    ["Was war drin?", "ماذا كان فيها؟"],
+    ["Ich schaue im Regal nach", "أبحث في الرف"],
+    ["Ich bin so erleichtert", "أنا مرتاح جداً"],
+    ["Ihren Dank weitergeben", "نقل شكرك"]
+  ],
+  vocab: [
+    ["das Fundbüro", "مكتب المفقودات"],
+    ["die Buslinie", "خط الحافلة"],
+    ["die Lederhandtasche", "حقيبة اليد الجلدية"],
+    ["der Reißverschluss", "السحّاب"],
+    ["der Geldbeutel", "المحفظة"],
+    ["der Anhänger", "الميدالية / المعلّقة"],
+    ["der Fahrgast, -gäste", "الراكب"],
+    ["der Finder", "من يجد الشيء"]
+  ],
+  tip: "الأشياء المفقودة في الحافلة أو القطار تذهب غالباً أولاً إلى شركة النقل، ثم إلى مكتب المفقودات في البلدية. صف الشيء بدقة: اللون، المادة، المحتوى.",
+  quiz: [
+    { q: "Wo hat Frau Nour die Tasche vergessen?", qa: "أين نسيت الحقيبة؟", o: ["Im Zug", "Im Bus", "Im Café"], a: 1, e: "«im Bus»." },
+    { q: "Welche Farbe hat die Tasche?", qa: "ما لونها؟", o: ["Schwarz", "Braun", "Rot"], a: 1, e: "«braune Lederhandtasche»." },
+    { q: "Wie viel Geld war im Geldbeutel?", qa: "كم المال؟", o: ["10 Euro", "Etwa 30 Euro", "100 Euro"], a: 1, e: "«etwa 30 Euro»." },
+    { q: "Wer hat die Tasche abgegeben?", qa: "من سلّمها؟", o: ["Die Polizei", "Ein Fahrgast beim Busfahrer", "Ihr Nachbar"], a: 1, e: "هذا ما قاله الموظف." },
+    { q: "Welche Buslinie war es?", qa: "أي خط؟", t: 1, a: ["81", "linie 81"], s: "81", e: "«Die Linie 81»." }
+  ]
+},
+{
+  id: "int45", col: "int", level: 2, topic: "fuehrerschein",
+  title: "Ein Auto zulassen", title_ar: "تسجيل سيارة",
+  setting_ar: "اشترى السيد عادل سيارة مستعملة. يذهب إلى مكتب تسجيل السيارات لتسجيلها باسمه.",
+  speakers: { A: { name: "Herr Adel", role: "مالك السيارة", g: "m" }, B: { name: "Frau Hübner", role: "موظفة في Zulassungsstelle", g: "f" } },
+  lines: [
+    ["A", "Guten Tag. | Ich habe ein gebrauchtes Auto gekauft und möchte es auf mich zulassen.", "نهارك سعيد. | اشتريت سيارة مستعملة وأريد أن أسجلها باسمي."],
+    ["B", "Gern. | Haben Sie die Zulassungsbescheinigung Teil eins und Teil zwei dabei?", "بكل سرور. | هل معك شهادة التسجيل الجزء الأول والجزء الثاني؟"],
+    ["A", "Ja, beide, und den Kaufvertrag.", "نعم، كلاهما، وعقد الشراء."],
+    ["B", "Gut. | Ich brauche noch Ihre eVB-Nummer von der Versicherung.", "جيد. | أحتاج أيضاً رقم تأكيد التأمين الإلكتروني (eVB) من شركة التأمين."],
+    ["A", "Die habe ich hier auf dem Handy. | Und eine Bescheinigung für das SEPA-Lastschriftmandat für die Kfz-Steuer.", "عندي هنا على الهاتف. | وتفويض الخصم المباشر لضريبة السيارة."],
+    ["B", "Prima. | Ist die Hauptuntersuchung noch gültig?", "ممتاز. | هل الفحص الفني الدوري ما زال سارياً؟"],
+    ["A", "Ja, der TÜV ist bis nächstes Jahr im Mai.", "نعم، الفحص (TÜV) حتى أيار من السنة القادمة."],
+    ["B", "Möchten Sie ein Wunschkennzeichen?", "هل تريد لوحة أرقام مختارة؟"],
+    ["A", "Wenn das geht, gern mit meinen Initialen: WES-AA.", "إذا كان ممكناً، فمع الحروف الأولى من اسمي: WES-AA."],
+    ["B", "Ich schaue nach, ob es frei ist. | Ja, WES-AA mit der Nummer 2019 ist frei. | Die Schilder lassen Sie bitte nebenan beim Schilderdienst prägen.", "سأتحقق إن كانت متاحة. | نعم، WES-AA مع الرقم 2019 متاحة. | اللوحات اصنعها من فضلك بجانبنا عند خدمة اللوحات."],
+    ["A", "Und danach komme ich wieder hierher?", "وبعدها أعود إلى هنا؟"],
+    ["B", "Genau, dann bekommen Sie die Plaketten auf die Schilder und Ihre Papiere. | Danach dürfen Sie losfahren.", "بالضبط، عندها تحصل على الملصقات على اللوحات وأوراقك. | بعد ذلك يُسمح لك أن تنطلق."]
+  ],
+  phrases: [
+    ["auf mich zulassen", "تسجيلها باسمي"],
+    ["Haben Sie … dabei?", "هل معك …؟"],
+    ["Ist … noch gültig?", "هل … ما زال سارياً؟"],
+    ["Wenn das geht", "إذا كان ممكناً"],
+    ["Ich schaue nach, ob es frei ist", "سأتحقق إن كانت متاحة"],
+    ["Danach dürfen Sie losfahren", "بعدها يُسمح لك أن تنطلق"]
+  ],
+  vocab: [
+    ["zulassen", "يسجّل (سيارة)"],
+    ["gebraucht", "مستعمل"],
+    ["die Zulassungsbescheinigung", "شهادة تسجيل السيارة"],
+    ["der Kaufvertrag", "عقد الشراء"],
+    ["die eVB-Nummer", "رقم تأكيد التأمين الإلكتروني"],
+    ["die Kfz-Steuer", "ضريبة السيارة"],
+    ["die Hauptuntersuchung (HU) / der TÜV", "الفحص الفني الدوري"],
+    ["das Kennzeichen", "لوحة الأرقام"],
+    ["die Plakette, -n", "الملصق (على اللوحة)"]
+  ],
+  tip: "قبل التسجيل تحتاج: الجزأين من شهادة التسجيل، رقم eVB من التأمين، تفويض الخصم لضريبة السيارة، والهوية. «WES» هي رمز مدينة فيزل على اللوحات.",
+  quiz: [
+    { q: "Was hat Herr Adel gekauft?", qa: "ماذا اشترى؟", o: ["Ein neues Auto", "Ein gebrauchtes Auto", "Ein Motorrad"], a: 1, e: "«ein gebrauchtes Auto»." },
+    { q: "Woher kommt die eVB-Nummer?", qa: "من أين رقم eVB؟", o: ["Vom TÜV", "Von der Versicherung", "Von der Bank"], a: 1, e: "«von der Versicherung»." },
+    { q: "Bis wann ist der TÜV gültig?", qa: "حتى متى الفحص؟", o: ["Dieses Jahr", "Nächstes Jahr im Mai", "Gar nicht"], a: 1, e: "هذا ما قاله." },
+    { q: "Wo lässt er die Schilder machen?", qa: "أين يصنع اللوحات؟", o: ["In der Werkstatt", "Nebenan beim Schilderdienst", "Zu Hause"], a: 1, e: "«nebenan beim Schilderdienst»." },
+    { q: "Welches Wunschkennzeichen bekommt er? (Buchstaben, z. B. WES-…)", qa: "أي لوحة؟", t: 1, a: ["wes-aa", "wes-aa 2019", "wes aa"], s: "WES-AA 2019", e: "الحروف الأولى من اسمه." }
+  ]
+},
+{
+  id: "int46", col: "int", level: 3, topic: "fuehrerschein",
+  title: "Den ausländischen Führerschein umschreiben", title_ar: "تحويل الرخصة الأجنبية",
+  setting_ar: "السيد قصي يقود في ألمانيا برخصته السورية. صديقه قال له إن ذلك قد لا يكون مسموحاً. يسأل في مكتب رخص القيادة.",
+  speakers: { A: { name: "Herr Qusai", role: "سائق", g: "m" }, B: { name: "Herr Bauer", role: "موظف في Führerscheinstelle", g: "m" } },
+  lines: [
+    ["A", "Guten Tag. | Ich habe einen syrischen Führerschein. | Darf ich damit hier noch fahren?", "نهارك سعيد. | عندي رخصة سورية. | هل يُسمح لي أن أقود بها هنا؟"],
+    ["B", "Seit wann wohnen Sie in Deutschland?", "منذ متى تسكن في ألمانيا؟"],
+    ["A", "Seit acht Monaten.", "منذ ثمانية أشهر."],
+    ["B", "Dann leider nicht mehr. | Ein Führerschein aus einem Nicht-EU-Land gilt in der Regel nur sechs Monate nach der Anmeldung des Wohnsitzes.", "إذن للأسف لم يعد مسموحاً. | رخصة من دولة خارج الاتحاد الأوروبي تسري عادة فقط ستة أشهر بعد تسجيل السكن."],
+    ["A", "Oh, das wusste ich nicht! | Ich bin also ohne gültige Fahrerlaubnis gefahren?", "أوه، لم أكن أعرف ذلك! | إذن كنت أقود بدون رخصة سارية؟"],
+    ["B", "Ja, und das ist eine Straftat. | Bitte fahren Sie ab sofort nicht mehr, bis Sie den deutschen Führerschein haben.", "نعم، وهذه جريمة يعاقب عليها القانون. | من فضلك لا تقد من الآن حتى تحصل على الرخصة الألمانية."],
+    ["A", "Verstanden. | Was muss ich tun, um ihn umzuschreiben?", "فهمت. | ماذا يجب أن أفعل لتحويلها؟"],
+    ["B", "Sie stellen einen Antrag bei uns mit einer Übersetzung Ihres Führerscheins, einem Sehtest, einem Erste-Hilfe-Kurs und einem biometrischen Foto. | Bei Syrien müssen Sie in der Regel die theoretische und die praktische Prüfung machen.", "تقدم طلباً عندنا مع ترجمة لرخصتك، وفحص نظر، ودورة إسعافات أولية، وصورة بيومترية. | بالنسبة لسوريا يجب عادة أن تقوم بالامتحان النظري والعملي."],
+    ["A", "Muss ich wieder alle Fahrstunden machen?", "هل يجب أن آخذ كل دروس القيادة من جديد؟"],
+    ["B", "Pflichtstunden wie bei Anfängern gibt es dann normalerweise nicht. | Aber Sie melden sich über eine Fahrschule zur Prüfung an, und ein paar Stunden sind sehr sinnvoll, wegen der deutschen Regeln.", "الحصص الإلزامية مثل المبتدئين لا توجد عادة في هذه الحالة. | لكنك تسجل للامتحان عبر مدرسة قيادة، وبعض الحصص مفيدة جداً بسبب القواعد الألمانية."],
+    ["A", "Kann ich die Theorieprüfung auf Arabisch machen?", "هل يمكنني أن أقوم بالامتحان النظري بالعربية؟"],
+    ["B", "Die Prüfung wird in mehreren Fremdsprachen angeboten, fragen Sie bei der Fahrschule, welche aktuell möglich sind. | Ihre Regeln gelten für Ihren Fall – die genaue Liste bekommen Sie schriftlich von mir.", "الامتحان يُقدَّم بعدة لغات أجنبية، اسأل مدرسة القيادة أيها متاح حالياً. | القواعد تختلف حسب الحالة — القائمة الدقيقة ستحصل عليها مني كتابياً."]
+  ],
+  phrases: [
+    ["Darf ich damit hier noch fahren?", "هل يُسمح لي أن أقود بها هنا؟"],
+    ["Seit wann wohnen Sie in Deutschland?", "منذ متى تسكن في ألمانيا؟"],
+    ["Das wusste ich nicht!", "لم أكن أعرف ذلك!"],
+    ["ab sofort", "من الآن"],
+    ["einen Führerschein umschreiben", "تحويل الرخصة"],
+    ["in der Regel", "عادة"],
+    ["Ein paar Stunden sind sinnvoll", "بعض الحصص مفيدة"],
+    ["Fragen Sie, welche aktuell möglich sind", "اسأل أيها متاح حالياً"]
+  ],
+  vocab: [
+    ["die Führerscheinstelle", "مكتب رخص القيادة"],
+    ["die Fahrerlaubnis", "رخصة القيادة (الإذن)"],
+    ["gültig", "ساري المفعول"],
+    ["die Straftat", "الجريمة / المخالفة الجنائية"],
+    ["der Sehtest", "فحص النظر"],
+    ["der Erste-Hilfe-Kurs", "دورة الإسعافات الأولية"],
+    ["die theoretische Prüfung", "الامتحان النظري"],
+    ["die praktische Prüfung", "الامتحان العملي"]
+  ],
+  tip: "مهم جداً: رخصة من خارج الاتحاد الأوروبي تسري عادة 6 أشهر فقط بعد السكن في ألمانيا. القيادة بعدها بدون رخصة ألمانية جريمة. اسأل مكتب الرخص مبكراً — التفاصيل تختلف حسب البلد.",
+  quiz: [
+    { q: "Seit wann wohnt Herr Qusai in Deutschland?", qa: "منذ متى يسكن؟", o: ["Drei Monate", "Acht Monate", "Zwei Jahre"], a: 1, e: "«Seit acht Monaten»." },
+    { q: "Wie lange gilt ein Nicht-EU-Führerschein in der Regel?", qa: "كم تسري الرخصة؟", o: ["Ein Monat", "Sechs Monate", "Für immer"], a: 1, e: "«nur sechs Monate»." },
+    { q: "Welche Prüfungen muss er bei Syrien in der Regel machen?", qa: "أي امتحانات؟", o: ["Keine", "Theorie und Praxis", "Nur Sehtest"], a: 1, e: "هذا ما قاله الموظف." },
+    { q: "Was soll er ab sofort tun?", qa: "ماذا يفعل من الآن؟", o: ["Weiter fahren", "Nicht mehr fahren", "Nur nachts fahren"], a: 1, e: "«fahren Sie ab sofort nicht mehr»." },
+    { q: "Welchen Kurs braucht er neben dem Sehtest? (Erste-…)", qa: "أي دورة؟", t: 1, a: ["erste-hilfe-kurs", "erste hilfe kurs", "erste-hilfe"], s: "Erste-Hilfe-Kurs", e: "الإسعافات الأولية." }
+  ]
+},
+{
+  id: "int47", col: "int", level: 1, topic: "fuehrerschein",
+  title: "Anmeldung in der Fahrschule", title_ar: "التسجيل في مدرسة القيادة",
+  setting_ar: "السيدة حنين تريد أن تتعلم القيادة. تذهب إلى مدرسة قيادة في فيزل لتسأل عن كل شيء.",
+  speakers: { A: { name: "Frau Hanin", role: "متعلمة جديدة", g: "f" }, B: { name: "Herr Kessler", role: "معلم قيادة", g: "m" } },
+  lines: [
+    ["A", "Hallo! | Ich möchte den Führerschein Klasse B machen. | Wie läuft das ab?", "مرحباً! | أريد أن آخذ رخصة الفئة B. | كيف تسير الأمور؟"],
+    ["B", "Herzlich willkommen! | Zuerst melden Sie sich bei uns an und stellen den Antrag beim Straßenverkehrsamt. | Dafür brauchen Sie einen Sehtest, einen Erste-Hilfe-Kurs und ein biometrisches Foto.", "أهلاً وسهلاً! | أولاً تسجلين عندنا وتقدمين الطلب في مكتب المرور. | لذلك تحتاجين فحص نظر، ودورة إسعافات أولية، وصورة بيومترية."],
+    ["A", "Wo mache ich den Sehtest?", "أين أقوم بفحص النظر؟"],
+    ["B", "Bei einem Optiker, das dauert nur ein paar Minuten.", "عند أخصائي النظارات، وهذا يستغرق بضع دقائق فقط."],
+    ["A", "Und wie ist der Unterricht?", "وكيف الدروس؟"],
+    ["B", "Es gibt Theorieunterricht hier bei uns, zweimal pro Woche abends. | Dazu lernen Sie mit einer App für die Theorieprüfung.", "يوجد درس نظري هنا عندنا، مرتين في الأسبوع مساءً. | وإلى جانب ذلك تتعلمين بتطبيق للامتحان النظري."],
+    ["A", "Wie viele Fahrstunden brauche ich?", "كم حصة قيادة أحتاج؟"],
+    ["B", "Es gibt Pflichtstunden, zum Beispiel auf der Autobahn und in der Nacht. | Wie viele normale Übungsstunden Sie dazu brauchen, ist bei jedem verschieden.", "توجد حصص إلزامية، مثلاً على الطريق السريع وفي الليل. | وكم حصة تدريب عادية تحتاجين إضافة لذلك، يختلف من شخص لآخر."],
+    ["A", "Was kostet das ungefähr?", "كم يكلف ذلك تقريباً؟"],
+    ["B", "Das hängt von den Fahrstunden ab. | Ich gebe Ihnen unsere Preisliste mit. | Viele Fahrschulen bieten auch Ratenzahlung an.", "يتوقف على عدد حصص القيادة. | سأعطيك قائمة أسعارنا. | وكثير من مدارس القيادة تعرض الدفع بالتقسيط."],
+    ["A", "Kann ich auch mit Automatik lernen?", "هل يمكنني أن أتعلم على سيارة أوتوماتيك؟"],
+    ["B", "Ja. | Bei uns gibt es die Möglichkeit, hauptsächlich mit Automatik zu fahren und trotzdem auch Schaltwagen fahren zu dürfen. | Die Details erkläre ich Ihnen gern beim nächsten Termin.", "نعم. | عندنا إمكانية أن تقودي بشكل أساسي سيارة أوتوماتيك ومع ذلك يُسمح لك بقيادة سيارة يدوية. | سأشرح لك التفاصيل بكل سرور في الموعد القادم."]
+  ],
+  phrases: [
+    ["Wie läuft das ab?", "كيف تسير الأمور؟"],
+    ["einen Antrag stellen", "تقديم طلب"],
+    ["Das dauert nur ein paar Minuten", "يستغرق بضع دقائق فقط"],
+    ["zweimal pro Woche abends", "مرتين في الأسبوع مساءً"],
+    ["Das ist bei jedem verschieden", "يختلف من شخص لآخر"],
+    ["Was kostet das ungefähr?", "كم يكلف تقريباً؟"],
+    ["Das hängt von … ab", "يتوقف على …"],
+    ["Ratenzahlung anbieten", "عرض الدفع بالتقسيط"]
+  ],
+  vocab: [
+    ["die Fahrschule", "مدرسة القيادة"],
+    ["das Straßenverkehrsamt", "مكتب المرور"],
+    ["der Optiker", "أخصائي النظارات"],
+    ["der Theorieunterricht", "الدرس النظري"],
+    ["die Fahrstunde, -n", "حصة القيادة"],
+    ["die Pflichtstunde, -n", "الحصة الإلزامية"],
+    ["die Automatik", "ناقل الحركة الأوتوماتيكي"],
+    ["der Schaltwagen", "السيارة اليدوية"]
+  ],
+  tip: "ابدأ مبكراً بفحص النظر ودورة الإسعافات الأولية لأن الطلب يستغرق وقتاً. قارن أسعار عدة مدارس قيادة. انظر أيضاً قائمة «مدرسة القيادة» في التطبيق لكل ما يقوله المعلم.",
+  quiz: [
+    { q: "Welche Klasse möchte Frau Hanin machen?", qa: "أي فئة؟", o: ["A", "B", "C"], a: 1, e: "«Klasse B»." },
+    { q: "Wo macht man den Sehtest?", qa: "أين فحص النظر؟", o: ["Beim Hausarzt", "Beim Optiker", "In der Fahrschule"], a: 1, e: "«Bei einem Optiker»." },
+    { q: "Wie oft ist Theorieunterricht?", qa: "كم مرة الدرس النظري؟", o: ["Jeden Tag", "Zweimal pro Woche", "Einmal im Monat"], a: 1, e: "«zweimal pro Woche»." },
+    { q: "Wovon hängen die Kosten ab?", qa: "على ماذا تتوقف التكاليف؟", o: ["Vom Wetter", "Von den Fahrstunden", "Vom Alter"], a: 1, e: "«von den Fahrstunden»." },
+    { q: "Wie heißt ein Auto mit Kupplung und Gangschaltung? (der …)", qa: "ما اسم السيارة اليدوية؟", t: 1, a: ["schaltwagen", "der schaltwagen"], s: "Der Schaltwagen.", e: "السيارة اليدوية." }
+  ]
+},
+{
+  id: "int48", col: "int", level: 1, topic: "amt",
+  title: "Anmeldung zum Einbürgerungstest", title_ar: "التسجيل لامتحان التجنّس",
+  setting_ar: "السيد طلال يريد التسجيل في امتحان التجنس «Leben in Deutschland». يذهب إلى مدرسة تعليم الكبار (VHS).",
+  speakers: { A: { name: "Herr Talal", role: "مُراجع", g: "m" }, B: { name: "Frau Schäfer", role: "موظفة في VHS", g: "f" } },
+  lines: [
+    ["A", "Guten Tag. | Ich möchte mich zum Einbürgerungstest anmelden.", "نهارك سعيد. | أريد أن أسجل في امتحان التجنس."],
+    ["B", "Gern. | Haben Sie schon den Test „Leben in Deutschland“ im Integrationskurs gemacht?", "بكل سرور. | هل قمت بامتحان «الحياة في ألمانيا» في دورة الاندماج؟"],
+    ["A", "Ja, aber ich weiß nicht, ob das reicht.", "نعم، لكنني لا أعرف إن كان ذلك يكفي."],
+    ["B", "Wenn Sie den Test „Leben in Deutschland“ bestanden haben, wird er in der Regel als Nachweis anerkannt. | Haben Sie das Zertifikat?", "إذا نجحت في امتحان «الحياة في ألمانيا»، فإنه يُعترف به عادة كإثبات. | هل عندك الشهادة؟"],
+    ["A", "Hmm, ich habe nur die Teilnahmebestätigung vom Kurs.", "همم، عندي فقط تأكيد المشاركة في الدورة."],
+    ["B", "Dann machen Sie am besten den Einbürgerungstest. | Er hat 33 Fragen, und Sie brauchen mindestens 17 richtige Antworten.", "إذن الأفضل أن تقوم بامتحان التجنس. | فيه 33 سؤالاً، وتحتاج على الأقل 17 إجابة صحيحة."],
+    ["A", "Wie kann ich mich vorbereiten?", "كيف أستعد؟"],
+    ["B", "Alle möglichen Fragen sind online beim BAMF veröffentlicht. | Es gibt auch Apps zum Üben.", "كل الأسئلة الممكنة منشورة على الإنترنت عند المكتب الاتحادي للهجرة واللاجئين. | وتوجد أيضاً تطبيقات للتدريب."],
+    ["A", "Was kostet der Test?", "كم يكلف الامتحان؟"],
+    ["B", "Die aktuelle Gebühr steht auf unserem Anmeldeformular. | Sie bezahlen sie bei der Anmeldung.", "الرسوم الحالية مكتوبة على استمارة التسجيل. | تدفعها عند التسجيل."],
+    ["A", "Und der nächste Termin?", "والموعد القادم؟"],
+    ["B", "Am 14. des nächsten Monats um 10 Uhr. | Bringen Sie bitte Ihren Pass oder Aufenthaltstitel mit.", "في 14 من الشهر القادم الساعة 10. | أحضر من فضلك جوازك أو وثيقة إقامتك."]
+  ],
+  phrases: [
+    ["Ich möchte mich zum … anmelden", "أريد أن أسجل في …"],
+    ["Ich weiß nicht, ob das reicht", "لا أعرف إن كان ذلك يكفي"],
+    ["als Nachweis anerkannt", "يُعترف به كإثبات"],
+    ["mindestens 17 richtige Antworten", "على الأقل 17 إجابة صحيحة"],
+    ["Wie kann ich mich vorbereiten?", "كيف أستعد؟"],
+    ["online veröffentlicht", "منشور على الإنترنت"],
+    ["Sie bezahlen sie bei der Anmeldung", "تدفعها عند التسجيل"]
+  ],
+  vocab: [
+    ["die Einbürgerung", "التجنس"],
+    ["der Einbürgerungstest", "امتحان التجنس"],
+    ["die VHS (Volkshochschule)", "مدرسة تعليم الكبار"],
+    ["das Zertifikat", "الشهادة"],
+    ["die Teilnahmebestätigung", "تأكيد المشاركة"],
+    ["sich vorbereiten", "يستعد"],
+    ["das BAMF", "المكتب الاتحادي للهجرة واللاجئين"],
+    ["das Anmeldeformular", "استمارة التسجيل"]
+  ],
+  tip: "الأسئلة الرسمية لامتحان التجنس منشورة على موقع BAMF — تدرّب عليها كلها. احتفظ بكل الشهادات الأصلية (B1، Leben in Deutschland) في ملف واحد.",
+  quiz: [
+    { q: "Wo meldet sich Herr Talal an?", qa: "أين يسجل؟", o: ["Beim Jobcenter", "Bei der VHS", "Bei der Polizei"], a: 1, e: "المقدمة: VHS." },
+    { q: "Was hat er vom Kurs?", qa: "ماذا عنده من الدورة؟", o: ["Das Zertifikat", "Nur die Teilnahmebestätigung", "Nichts"], a: 1, e: "هذا ما قاله." },
+    { q: "Wie viele Fragen hat der Test?", qa: "كم سؤالاً؟", o: ["17", "33", "50"], a: 1, e: "«33 Fragen»." },
+    { q: "Wo sind alle Fragen veröffentlicht?", qa: "أين الأسئلة منشورة؟", o: ["In der Zeitung", "Online beim BAMF", "Nirgends"], a: 1, e: "«online beim BAMF»." },
+    { q: "Wie viele richtige Antworten braucht man mindestens?", qa: "كم إجابة صحيحة على الأقل؟", t: 1, a: ["17", "siebzehn"], s: "17", e: "«mindestens 17»." }
+  ]
+},
+{
+  id: "int49", col: "int", level: 2, topic: "polizei",
+  title: "Notruf: Streit im Treppenhaus", title_ar: "اتصال طوارئ: شجار في درج العمارة",
+  setting_ar: "يسمع السيد صالح صراخاً قوياً وضرباً في الشقة المجاورة. يخاف أن يكون أحد في خطر. يتصل بالرقم 110.",
+  speakers: { A: { name: "Polizeinotruf", role: "الشرطة (110)", g: "f" }, B: { name: "Herr Saleh", role: "جار", g: "m" } },
+  lines: [
+    ["A", "Polizeinotruf. | Wo genau ist der Notfallort?", "طوارئ الشرطة. | أين مكان الطارئ بالضبط؟"],
+    ["B", "In Wesel, Feldstraße 12, zweiter Stock. | Ich bin der Nachbar.", "في فيزل، شارع فيلد 12، الطابق الثاني. | أنا الجار."],
+    ["A", "Was ist passiert?", "ماذا حدث؟"],
+    ["B", "In der Wohnung neben mir schreit eine Frau um Hilfe. | Ich höre, wie Möbel umfallen, und ein Mann brüllt.", "في الشقة المجاورة لي تصرخ امرأة طالبة النجدة. | أسمع أثاثاً يسقط، ورجلاً يصرخ بشدة."],
+    ["A", "Sind Kinder in der Wohnung?", "هل يوجد أطفال في الشقة؟"],
+    ["B", "Ich glaube ja, ein kleines Kind weint auch.", "أعتقد ذلك، طفل صغير يبكي أيضاً."],
+    ["A", "Ein Streifenwagen ist unterwegs. | Bitte gehen Sie nicht selbst in die Wohnung. | Bleiben Sie in Sicherheit.", "سيارة دورية في الطريق. | من فضلك لا تدخل الشقة بنفسك. | ابقَ في أمان."],
+    ["B", "Okay. | Soll ich unten die Haustür öffnen?", "حسناً. | هل أفتح باب العمارة في الأسفل؟"],
+    ["A", "Ja, das wäre gut, wenn es für Sie sicher ist. | Wie ist Ihr Name und Ihre Telefonnummer?", "نعم، سيكون ذلك جيداً، إذا كان آمناً لك. | ما اسمك ورقم هاتفك؟"],
+    ["B", "Saleh, 0176 23456789.", "صالح، 0176 23456789."],
+    ["A", "Danke, Herr Saleh. | Bleiben Sie in der Nähe des Telefons, falls wir Fragen haben. | Sie haben richtig gehandelt.", "شكراً يا سيد صالح. | ابقَ قريباً من الهاتف إذا كانت لدينا أسئلة. | لقد تصرفت بشكل صحيح."]
+  ],
+  phrases: [
+    ["Wo genau ist der Notfallort?", "أين مكان الطارئ بالضبط؟"],
+    ["Was ist passiert?", "ماذا حدث؟"],
+    ["Eine Frau schreit um Hilfe", "امرأة تصرخ طالبة النجدة"],
+    ["Ein Streifenwagen ist unterwegs", "سيارة دورية في الطريق"],
+    ["Bleiben Sie in Sicherheit", "ابقَ في أمان"],
+    ["wenn es für Sie sicher ist", "إذا كان آمناً لك"],
+    ["falls wir Fragen haben", "إذا كانت لدينا أسئلة"],
+    ["Sie haben richtig gehandelt", "تصرفت بشكل صحيح"]
+  ],
+  vocab: [
+    ["der Notruf", "اتصال الطوارئ"],
+    ["der Notfallort", "مكان الطارئ"],
+    ["der Stock / das Stockwerk", "الطابق"],
+    ["schreien", "يصرخ"],
+    ["brüllen", "يصرخ بشدة / يزمجر"],
+    ["der Streifenwagen", "سيارة الدورية"],
+    ["das Treppenhaus", "درج العمارة"],
+    ["die häusliche Gewalt", "العنف المنزلي"]
+  ],
+  tip: "عند الاتصال بالطوارئ أجب على «الأسئلة الخمسة»: أين؟ ماذا حدث؟ كم شخصاً؟ من يتصل؟ انتظر الأسئلة. لا تعرّض نفسك للخطر. خط مساعدة العنف ضد المرأة: 116 016 (بعدة لغات).",
+  quiz: [
+    { q: "Wo ist der Notfallort?", qa: "أين المكان؟", o: ["Bahnhofstraße 5", "Feldstraße 12, zweiter Stock", "Marktplatz"], a: 1, e: "هذا ما قاله صالح." },
+    { q: "Wer schreit um Hilfe?", qa: "من تصرخ؟", o: ["Ein Kind", "Eine Frau", "Ein Hund"], a: 1, e: "«schreit eine Frau um Hilfe»." },
+    { q: "Was soll Herr Saleh nicht tun?", qa: "ماذا لا يفعل؟", o: ["Anrufen", "Selbst in die Wohnung gehen", "Die Haustür öffnen"], a: 1, e: "«gehen Sie nicht selbst in die Wohnung»." },
+    { q: "Was ist ein Streifenwagen?", qa: "ما Streifenwagen؟", o: ["Ein Krankenwagen", "Ein Polizeiauto", "Ein Taxi"], a: 1, e: "سيارة دورية الشرطة." },
+    { q: "Welche Nummer ruft man für die Polizei?", qa: "أي رقم للشرطة؟", t: 1, a: ["110"], s: "110", e: "110 = الشرطة، 112 = الإسعاف والإطفاء." }
+  ]
+},
+{
+  id: "int50", col: "int", level: 3, topic: "schule",
+  title: "Beurlaubung vor den Ferien", title_ar: "إجازة قبل العطلة المدرسية",
+  setting_ar: "السيد حسام يريد السفر مع عائلته لحضور عرس في تركيا، وتذاكر الطيران أرخص قبل العطلة بأسبوع. يسأل مديرة المدرسة إن كان يمكن إعطاء ابنه إجازة.",
+  speakers: { A: { name: "Herr Hussam", role: "أب", g: "m" }, B: { name: "Frau Dr. Nowak", role: "مديرة المدرسة", g: "f" } },
+  lines: [
+    ["A", "Frau Dr. Nowak, ich habe eine Bitte. | Wir möchten zu einer Hochzeit in der Türkei fliegen. | Könnte mein Sohn die letzte Woche vor den Sommerferien frei bekommen?", "سيدة نوفاك، عندي طلب. | نريد أن نسافر إلى عرس في تركيا. | هل يمكن أن يحصل ابني على إجازة في الأسبوع الأخير قبل العطلة الصيفية؟"],
+    ["B", "Ich verstehe den Wunsch, Herr Hussam. | Aber direkt vor und nach den Ferien darf die Schule in NRW grundsätzlich nicht beurlauben.", "أفهم الرغبة يا سيد حسام. | لكن مباشرة قبل العطلة وبعدها لا يُسمح للمدرسة في NRW من حيث المبدأ بإعطاء إجازة."],
+    ["A", "Auch nicht für eine Familienfeier? | Es ist die Hochzeit meines Bruders.", "ولا حتى لاحتفال عائلي؟ | إنه عرس أخي."],
+    ["B", "Das ist ein schöner Anlass, aber leider ist das kein Ausnahmegrund vor den Ferien. | Ausnahmen gibt es nur in ganz besonderen Härtefällen, und die müssen nachgewiesen werden.", "هذه مناسبة جميلة، لكن للأسف ليست سبباً استثنائياً قبل العطلة. | الاستثناءات توجد فقط في حالات قاسية خاصة جداً، ويجب إثباتها."],
+    ["A", "Und was passiert, wenn wir trotzdem fliegen?", "وماذا يحدث إذا سافرنا مع ذلك؟"],
+    ["B", "Dann fehlt Ihr Sohn unentschuldigt. | Die Schule muss das melden, und es kann ein Bußgeld geben. | Ich rate Ihnen wirklich davon ab.", "عندها يكون ابنك غائباً بدون عذر. | يجب على المدرسة أن تبلغ عن ذلك، وقد تكون هناك غرامة. | أنصحك حقاً بعدم فعل ذلك."],
+    ["A", "Verstehe. | Gibt es eine andere Lösung?", "فهمت. | هل يوجد حل آخر؟"],
+    ["B", "Vielleicht kann Ihr Sohn mit seiner Mutter in den Ferien nachfliegen? | Oder Sie fliegen allein vor und die Familie kommt am ersten Ferientag.", "ربما يمكن لابنك أن يلحق بكم مع أمه في العطلة؟ | أو تسافر أنت وحدك قبلهم وتأتي العائلة في أول يوم من العطلة."],
+    ["A", "Die Hochzeit ist leider am Samstag vor den Ferien.", "العرس للأسف يوم السبت قبل العطلة."],
+    ["B", "Ein Samstag ist ja schulfrei. | Wenn Sie am Freitagnachmittag nach dem Unterricht fliegen, verpasst er nichts.", "السبت يوم بلا مدرسة. | إذا سافرتم يوم الجمعة بعد الظهر بعد الدروس، فلن يفوته شيء."],
+    ["A", "Stimmt, daran habe ich nicht gedacht! | Dann buchen wir einen Flug am Freitagabend.", "صحيح، لم أفكر في ذلك! | إذن نحجز رحلة مساء الجمعة."]
+  ],
+  phrases: [
+    ["Ich habe eine Bitte", "عندي طلب"],
+    ["Könnte er frei bekommen?", "هل يمكن أن يحصل على إجازة؟"],
+    ["Ich verstehe den Wunsch", "أفهم الرغبة"],
+    ["ein schöner Anlass", "مناسبة جميلة"],
+    ["kein Ausnahmegrund", "ليس سبباً استثنائياً"],
+    ["Ich rate Ihnen davon ab", "أنصحك بعدم فعل ذلك"],
+    ["Gibt es eine andere Lösung?", "هل يوجد حل آخر؟"],
+    ["Daran habe ich nicht gedacht", "لم أفكر في ذلك"]
+  ],
+  vocab: [
+    ["die Beurlaubung", "الإجازة (من المدرسة)"],
+    ["die Sommerferien (Pl.)", "العطلة الصيفية"],
+    ["die Familienfeier", "الاحتفال العائلي"],
+    ["der Härtefall, -fälle", "الحالة القاسية"],
+    ["unentschuldigt", "بدون عذر"],
+    ["das Bußgeld", "الغرامة"],
+    ["nachfliegen", "يلحق بالطائرة لاحقاً"],
+    ["schulfrei", "بلا مدرسة"]
+  ],
+  tip: "في ألمانيا التعليم إلزامي. السفر قبل العطلة أو بعدها بدون إذن قد يؤدي إلى غرامة. اسأل المدرسة مبكراً وابحث عن حل مع المدرسة، لا ضدها.",
+  quiz: [
+    { q: "Warum möchte die Familie fliegen?", qa: "لماذا السفر؟", o: ["Urlaub am Meer", "Hochzeit des Bruders", "Arzttermin"], a: 1, e: "«die Hochzeit meines Bruders»." },
+    { q: "Darf die Schule direkt vor den Ferien beurlauben?", qa: "هل تعطي المدرسة إجازة قبل العطلة؟", o: ["Ja, immer", "Grundsätzlich nicht", "Nur im Winter"], a: 1, e: "«grundsätzlich nicht»." },
+    { q: "Was kann passieren, wenn man trotzdem fliegt?", qa: "ماذا قد يحدث؟", o: ["Nichts", "Ein Bußgeld", "Eine Belohnung"], a: 1, e: "«es kann ein Bußgeld geben»." },
+    { q: "Welche Lösung finden sie am Ende?", qa: "ما الحل؟", o: ["Nicht zur Hochzeit fliegen", "Freitagabend nach dem Unterricht fliegen", "Eine Woche früher fliegen"], a: 1, e: "هذا ما قرره الأب." },
+    { q: "An welchem Tag ist die Hochzeit?", qa: "في أي يوم العرس؟", t: 1, a: ["samstag", "am samstag"], s: "Am Samstag.", e: "«am Samstag vor den Ferien»." }
+  ]
+}
+]);

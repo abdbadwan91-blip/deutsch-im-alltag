@@ -1,0 +1,694 @@
+# Umgangssprache – Format: Straße || Standarddeutsch || Arabisch || Hinweis [|| Flags r,x,o,j]
+# r = regional (NRW/Ruhr/Niederrhein/Rheinland), x = derb (nicht im Amt/Interview), o = beleidigend/feindlich: nur verstehen, j = Jugendsprache
+## gruss | hand-heart | Begrüßen und Verabschieden | التحية والوداع | كيف يحيّي الناس بعضهم فعلاً في الشارع والعمل.
+Moin! || Guten Morgen / Guten Tag / Hallo || مرحباً / صباح الخير || من الشمال، لكنها منتشرة الآن في NRW، وتُقال في أي وقت من اليوم
+Moin moin! || Hallo! || مرحباً! || الشمال؛ بعضهم يرى أن «Moin moin» ثرثرة زائدة 😄
+Tach! || Guten Tag! || نهارك سعيد || قصيرة وودّية، شائعة جداً في الرور
+Tach auch! || Ihnen/dir auch einen guten Tag! || ولك أيضاً نهار سعيد || رد شائع في الرور || r
+Hallöchen! || Hallo! || أهلاً! || لطيفة ومازحة قليلاً
+Na? || Hallo, wie geht's? || هاه؟ كيف الحال؟ || تحية قصيرة جداً بين المعارف، الجواب: «Na?» أو «Gut, und selbst?»
+Na, alles klar? || Hallo, geht es dir gut? || كيف الحال، كل شيء تمام؟ || ليس سؤالاً حقيقياً غالباً — الجواب «Ja, alles klar, und bei dir?»
+Na, alles fit? || Hallo, geht es dir gut? || كيف حالك، كله تمام؟ || ودية جداً
+Wie läuft's? || Wie geht es dir? / Wie läuft es? || كيف الأمور؟ || عامية عادية
+Was geht? || Wie geht es dir? Was machst du? || شو الأخبار؟ || شبابية || j
+Was geht ab? || Was ist los? / Was machst du? || شو صاير؟ || شبابية || j
+Alles gut bei dir? || Geht es dir gut? || كل شيء بخير عندك؟ || عادية جداً
+Lange nicht gesehen! || Wir haben uns lange nicht gesehen! || زمان ما شفتك! || ودية
+Servus! || Hallo / Tschüss || مرحباً / مع السلامة || من الجنوب (بافاريا والنمسا) — ستسمعها من الجنوبيين
+Grüß Gott! || Guten Tag! || نهارك سعيد || الجنوب — ليست دينية في الاستعمال اليومي
+Tschüss! || Auf Wiedersehen! || مع السلامة! || العادية لكل الناس
+Tschö! || Tschüss! || باي! || الرور والراين — شائعة جداً في فيزل || r
+Tschökes! || Tschüss! || باي باي! || الراين والنيدرراين، ودية جداً || r
+Tschüssikowski! || Tschüss! || باي! || مازحة
+Ciao! || Tschüss! || تشاو! || من الإيطالية، شائعة جداً
+Bis denne! || Bis dann! || إلى اللقاء! || ودية، شمال وغرب
+Bis später! || Bis später! || أراك لاحقاً! || عادية
+Bis gleich! || Bis gleich! || أراك بعد قليل! || عادية
+Bis die Tage! || Bis bald (in den nächsten Tagen)! || أراك في الأيام القادمة! || شائعة جداً في الرور || r
+Man sieht sich! || Wir sehen uns (irgendwann)! || نشوف بعض! || غير رسمية
+Mach's gut! || Pass auf dich auf, alles Gute! || انتبه لحالك / الله معك || ودية
+Mach et jut! || Mach es gut! || الله معك! || لهجة الراين/الرور (et = es، jut = gut) || r
+Hau rein! || Mach's gut / Gib Gas! || يلّا، الله معك! || شبابية ودية جداً || j
+Schönen Feierabend! || Ich wünsche dir einen schönen Abend nach der Arbeit! || مساء سعيد بعد الدوام! || تُقال في العمل عند الذهاب
+Mahlzeit! || Guten Appetit / Guten Tag (mittags) || صحتين / مرحباً وقت الظهر || في العمل حول وقت الغداء تُستخدم كتحية!
+Gute Nacht! || Gute Nacht! || تصبح على خير! || عادية
+Schlaf gut! || Schlaf gut! || نوم هنيء! || عادية
+Gute Besserung! || Ich wünsche dir, dass du schnell gesund wirst. || سلامتك! || للمريض
+Schönes Wochenende! || Ich wünsche dir ein schönes Wochenende! || عطلة سعيدة! || يوم الجمعة في كل مكان
+Gleichfalls! || Das wünsche ich dir auch! || وأنت كذلك! || الرد على أي أمنية
+Dir auch! || Das wünsche ich dir auch! || ولك أيضاً! || رد قصير
+## kurz | message-circle | Gesprochene Kurzformen | الكلمات المختصرة في الكلام | الألمان «يأكلون» الحروف. هذه أهم الأشكال.
+haste || hast du || هل عندك / عندك || «Haste Zeit?» = Hast du Zeit?
+biste || bist du || هل أنت / أنت || «Biste müde?»
+kannste || kannst du || هل تستطيع || «Kannste mir helfen?»
+willste || willst du || هل تريد || «Willste was trinken?»
+weißte || weißt du || هل تعرف / تعرف؟ || «Weißte was?» = تعرف شو؟
+machste || machst du || هل تفعل / تعمل || «Was machste?»
+gehste || gehst du || هل تذهب || «Gehste mit?»
+siehste || siehst du || هل ترى / شفت؟ || «Siehste!» = شفت؟ قلتلك!
+guckste || guckst du || تنظر / بتشوف || «Guckste mal?» = بتشوف شوي؟
+haste mal || hast du mal || هل عندك (من فضلك) || «Haste mal 'nen Stift?»
+gibt's || gibt es || يوجد || «Was gibt's?» = شو في؟
+geht's || geht es || هل يمشي / كيف الحال || «Wie geht's?»
+is || ist || هو / يكون || «Das is gut.»
+nich || nicht || لا / ليس || «Weiß ich nich.»
+nix || nichts || لا شيء || «Ich hab nix gemacht.»
+was || etwas || شيء || «Willste was?» = بدك شي؟ (وليس «ماذا»!)
+'n / 'ne / 'nen || ein / eine / einen || واحد / واحدة || «Haste 'nen Euro?»
+hab || habe || عندي / لدي || «Hab ich nich.»
+ham || haben || عندنا / لديهم || «Ham wir nich.»
+simma || sind wir || هل نحن / نحن || «Simma fertig?» — جنوبية أكثر
+gehn wa || gehen wir || هل نذهب / يلّا نذهب || «Gehn wa?» = يلّا؟ — الرور وبرلين || r
+ne? / ne || nicht wahr? || صح؟ أليس كذلك؟ || في آخر الجملة: «Schön hier, ne?»
+oder? || nicht wahr? || صح؟ || في آخر الجملة، عادية جداً
+gell? || nicht wahr? || صح؟ || الجنوب
+wa? || nicht wahr? || صح؟ مو هيك؟ || برلين والرور || r
+nö || nein || لا || عامية ودية
+nee || nein || لا || عامية ودية
+jo / joa || ja || أيوه / إيه || عامية — «joa» = نعم بتردد
+jau || ja || أيوه! || الشمال والرور || r
+jepp || ja || أيوه || عامية
+mal || einmal / bitte (Abschwächung) || شوي / مرة || «Komm mal her» = تعال لهون (ألطف من «Komm her»)
+grad || gerade || الآن / توّاً || «Ich bin grad beschäftigt.»
+eben || gerade eben / kurz || توّاً / بسرعة || «Ich geh eben einkaufen» = أروح بسرعة أتسوق — الرور || r
+gleich || in ein paar Minuten || بعد قليل || قد تعني 5 دقائق أو ساعة 😄
+gestern Abend || gestern Abend || البارحة مساءً || —
+heut || heute || اليوم || «Heut nich.»
+## partikeln | sparkles | Kleine Wörter mit großer Wirkung | كلمات صغيرة بتأثير كبير | هذه الكلمات تغيّر نبرة الجملة كلها.
+doch! || Doch (Widerspruch zu einer negativen Frage) || بلى! || جواب على سؤال منفي: «Kommst du nicht?» — «Doch!»
+Komm doch mit! || Komm bitte mit! (freundlich) || تعال معنا! (بتشجيع) || doch هنا تجعل الدعوة ودية
+halt || eben, nun mal || هيك / خلص هيك الوضع || «Ist halt so.» = هيك الوضع
+Ist halt so. || So ist es nun einmal. || هيك الحال. || استسلام لطيف
+eben! || genau! || بالضبط! || موافقة قوية
+ja || (Betonung: wie bekannt) || طبعاً / كما تعرف || «Das ist ja toll!» = هذا رائع فعلاً!
+eh || sowieso || على كل حال || «Ich komm eh später.»
+sowieso || sowieso || على أي حال || عادية
+schon || (Beruhigung) || أكيد / إن شاء الله || «Das klappt schon.» = رح تزبط
+eigentlich || eigentlich || في الحقيقة / المفروض || «Eigentlich wollte ich…» = كنت ناوي…
+irgendwie || auf irgendeine Art || بطريقة ما / نوعاً ما || «Irgendwie komisch.» = غريب نوعاً ما
+echt || wirklich || حقاً || «Echt jetzt?» = جد؟
+voll || sehr || كتير / مرة || «voll gut» = كتير منيح
+total || sehr || جداً || «total müde»
+mega || sehr || جداً جداً || «mega lecker» || j
+richtig || sehr || فعلاً / كتير || «richtig gut»
+ziemlich || recht, eher || نوعاً ما / إلى حد كبير || «ziemlich teuer»
+so || ungefähr / so wie || تقريباً / يعني || «so um acht» = حوالي الثامنة
+so ein / so 'ne || ein solcher / eine solche || واحد هيك || «so 'ne Sache» = شغلة من هالنوع
+ach so! || Jetzt verstehe ich! || آه هيك! / فهمت! || مهمة جداً
+na ja || nun ja (Zweifel) || يعني… مش أكيد || تردد أو عدم رضا
+na gut || einverstanden (nicht begeistert) || طيب ماشي || موافقة بدون حماس
+na und? || Und was ist daran schlimm? || وإذا؟ / شو يعني؟ || قد تكون وقحة قليلاً
+genau || ja, richtig || بالضبط / إيه صح || الألمان يقولونها كثيراً جداً كـ «نعم»
+also || also / nun || طيب / إذن || في بداية الجملة: «Also, …»
+quasi || sozusagen || تقريباً / بمعنى || «Das ist quasi fertig.»
+sozusagen || sozusagen || إن صح التعبير || —
+übrigens || übrigens || على فكرة || —
+apropos || apropos || بمناسبة الحديث عن || —
+## reaktion | messages-square | Reaktionen: Ja, Nein, Überraschung | ردود الفعل: نعم، لا، مفاجأة | كيف يرد الناس في الحديث اليومي.
+Klar! || Natürlich! || أكيد! || عادية
+Na klar! || Selbstverständlich! || طبعاً! || ودية
+Logo! || Logisch, natürlich! || أكيد! || مرحة
+Klaro! || Natürlich! || أكيد! || مرحة
+Geht klar! || In Ordnung, mache ich! || تمام، ماشي! || شائعة جداً
+Passt! || Das ist in Ordnung! || تمام! / مناسب! || شائعة جداً
+Passt schon. || Ist schon in Ordnung. || ما في مشكلة. || رد على الاعتذار أو الشكر
+Alles klar! || Verstanden, in Ordnung! || تمام! / فهمت! || أكثر كلمة تسمعها
+Läuft! || Es funktioniert gut! / Einverstanden! || ماشي الحال! / تمام! || j
+Läuft bei dir! || Du hast Erfolg! || ماشي حالك! / مبسوط إلك! || مدح شبابي || j
+Kein Ding! || Kein Problem! / Gern geschehen! || ولا يهمك! || رد على «شكراً»
+Kein Stress! || Kein Problem, keine Eile! || ولا يهمك، على راحتك! || ودية
+Kein Thema! || Kein Problem! || ولا يهمك! || ودية
+Gern geschehen! || Gern geschehen! || عفواً! || عادية
+Bitte, bitte! || Gern geschehen! || ولو، عفواً! || ودية
+Nicht dafür! || Keine Ursache! || ولو! لا شكر على واجب || الشمال
+Auf jeden Fall! || Ganz sicher! || أكيد مية بالمية! || عادية
+Auf jeden! || Auf jeden Fall! || أكيد! || مختصرة || j
+Safe! || Sicher! / Ja! || أكيد! || j
+Ja, eh! || Ja, sowieso! || إيه أكيد! || عادية
+Eben! || Genau! || بالضبط! || —
+Stimmt! || Das ist richtig! || صحيح! || عادية
+Stimmt doch gar nicht! || Das ist nicht wahr! || مو صحيح أبداً! || اعتراض قوي
+Nee, lass mal. || Nein, danke. || لا، خليها. || رفض لطيف
+Vergiss es! || Auf keinen Fall! || انسَ الموضوع! || رفض قوي
+Auf keinen Fall! || Nein, sicher nicht! || مستحيل! || —
+Nie im Leben! || Niemals! || ولا بحياتي! || —
+Kommt nicht in Frage! || Das ist ausgeschlossen! || ما في مجال! || —
+Mal sehen. || Vielleicht, ich entscheide später. || منشوف. || غالباً تعني «ربما لا»
+Mir egal. || Das ist mir gleichgültig. || ما بتفرق معي. || قد تبدو باردة
+Ist mir wurscht. || Das ist mir egal. || ما بيهمني. || الجنوب والعامية
+Ist mir Wumpe. || Das ist mir egal. || ما بيفرق. || عامية
+Echt? || Wirklich? || جد؟ || عادية
+Echt jetzt? || Meinst du das ernst? || عن جد هلق؟ || استغراب
+Ernsthaft? || Meinst du das ernst? || جدياً؟ || —
+Im Ernst? || Wirklich? || بجد؟ || —
+Krass! || Unglaublich! / Heftig! || يا ساتر! / قوية! || إيجابية أو سلبية || j
+Boah! || (Staunen) || ووه! || تعجب
+Wow! || (Staunen) || واو! || —
+Oha! || Oh, das ist überraschend! || أوه! || مفاجأة
+Ach was! || Wirklich? / Unsinn! || لا والله! / ولو! || حسب النبرة
+Ach du Schande! || Oh nein! || يا للمصيبة! || مازحة
+Ach du meine Güte! || Oh mein Gott! || يا إلهي! || عند الكبار
+Oh Gott! || Oh mein Gott! || يا الله! || عادية، ليست دينية
+Du liebe Zeit! || Oh je! || يا إلهي! || كبار السن
+Oh je! / Oje! || Oh nein! || يا ويلي! || تعاطف
+Mist! || So ein Pech! || يا للهول / تباً! || ألطف من Scheiße
+So ein Pech! || Das ist Pech! || يا للحظ السيء! || —
+Hä? || Wie bitte? Was? || هاه؟ شو؟ || غير مهذبة مع الغرباء — قل «Wie bitte?»
+Wat? || Was? || شو؟ || الرور والنيدرراين || r
+Hammer! || Toll! || خرافي! || —
+Der Hammer! || Das ist fantastisch! || شي خرافي! || —
+Wahnsinn! || Unglaublich! || جنون! || إيجابية غالباً
+Geil! || Toll! || رهيب! || شائعة عند الشباب لكن أصلها جنسي — لا تقلها مع المدير أو في الدائرة || x
+Cool! || Toll! || حلو! / كول! || عادية
+Nice! || Schön! || حلو! || j
+Super! || Sehr gut! || ممتاز! || عادية
+Spitze! || Hervorragend! || ممتاز! || —
+Sauber! || Gut gemacht! || نظيف! / أحسنت! || مدح عامي
+Toll! || Sehr gut! || رائع! || —
+Schade! || Das ist schade! || خسارة! || —
+Na toll! || (ironisch) Das ist schlecht! || يا سلام! (بسخرية) || انتبه للنبرة — تعني العكس
+Das gibt's doch nicht! || Das ist unglaublich! || مش معقول! || —
+Ich glaub's nicht! || Das ist unglaublich! || ما بصدق! || —
+Ich glaub, ich spinne! || Das ist unglaublich (und ärgerlich)! || عن جد؟ شو هالشي! || غضب أو دهشة
+Ich glaub, mein Schwein pfeift! || Ich bin sehr überrascht! || ما بصدق اللي عم شوف! || مازحة
+Das darf doch nicht wahr sein! || Das ist unfassbar! || مش معقول هالشي! || غضب
+## gefuehl | heart | Gefühle und Stimmung | المشاعر والمزاج | كيف يعبّر الناس عن التعب والغضب والفرح.
+Ich bin fertig. || Ich bin sehr müde / erschöpft. || أنا مهدود / خلصت. || ليس «انتهيت» فقط — تعني متعب جداً
+Ich bin platt. || Ich bin sehr müde. || أنا مكسّر. || عامية
+Ich bin k.o. || Ich bin erschöpft. || أنا منهك. || —
+Ich bin total kaputt. || Ich bin sehr erschöpft. || أنا مكسّر تماماً. || kaputt للإنسان = متعب جداً
+Ich bin durch. || Ich bin erschöpft. || أنا خلصان. || —
+Ich bin müde wie Sau. || Ich bin extrem müde. || نعسان كتير. || «wie Sau» تقوية خشنة || x
+Ich hab Bock. || Ich habe Lust. || عندي مزاج / بدّي. || عامية جداً
+Ich hab keinen Bock. || Ich habe keine Lust. || ما إلي خلق. || عامية — لا تقلها للمدير
+Null Bock! || Überhaupt keine Lust! || ما إلي أي خلق! || شبابية || j
+Bock auf Kino? || Hast du Lust auf Kino? || بدك سينما؟ || —
+Ich bin gut drauf. || Ich habe gute Laune. || مزاجي حلو. || —
+Ich bin schlecht drauf. || Ich habe schlechte Laune. || مزاجي معكّر. || —
+Ich bin sauer. || Ich bin verärgert. || أنا زعلان / معصّب. || sauer = حامض، وتعني غاضب
+Ich bin stinksauer. || Ich bin sehr wütend. || أنا معصّب كتير. || —
+Ich bin angepisst. || Ich bin sehr verärgert. || أنا مقهور كتير. || خشنة || x
+Ich bin genervt. || Ich bin irritiert / gestört. || أنا متضايق. || —
+Das nervt! || Das stört mich sehr! || هالشي بيضايق! || شائعة جداً
+Du nervst! || Du störst mich! || أنت مزعج! || وقحة قليلاً
+Das geht mir auf den Keks. || Das nervt mich. || هالشي طالع على راسي. || مقبولة ومازحة
+Das geht mir auf den Sack. || Das nervt mich sehr. || هالشي قرفني. || خشنة || x
+Ich hab die Schnauze voll. || Ich habe genug davon. || طفح الكيل معي. || خشنة قليلاً || x
+Ich hab die Nase voll. || Ich habe genug davon. || زهقت. || مقبولة
+Ich krieg die Krise! || Ich werde verrückt! || رح أنجن! || مبالغة مازحة
+Ich raste gleich aus! || Ich verliere gleich die Kontrolle! || رح أفقد أعصابي! || —
+Reg dich ab! || Beruhige dich! || هدّي حالك! || قد تكون وقحة
+Chill mal! || Beruhige dich! || روّق! || شبابية || j
+Bleib locker! || Bleib ruhig! || خليك رايق! || —
+Mach dir keinen Kopf. || Mach dir keine Sorgen. || لا تشغل بالك. || ودية
+Kopf hoch! || Sei nicht traurig! || ارفع راسك! / لا تزعل! || تشجيع
+Das wird schon! || Es wird gut werden! || رح تزبط! || تشجيع
+Ich bin aufgeregt. || Ich bin nervös. || أنا متوتر / متحمس. || حسب السياق
+Ich hab Schiss. || Ich habe Angst. || أنا خايف. || عامية خشنة قليلاً || x
+Mir ist langweilig. || Ich langweile mich. || أنا زهقان. || —
+Ich bin verknallt. || Ich bin verliebt. || أنا مغروم. || —
+Ich freu mich riesig! || Ich freue mich sehr! || أنا مبسوط كتير! || —
+Ich bin happy. || Ich bin glücklich. || أنا مبسوط. || —
+Ich bin baff. || Ich bin sprachlos. || انصدمت. || —
+Ich bin platt wie 'ne Flunder. || Ich bin völlig überrascht/erschöpft. || انهديت / انصدمت. || مازحة
+Ich hab 'nen Kater. || Ich fühle mich schlecht nach Alkohol. || عندي صداع بعد السهر/الشرب. || Kater = قط، لكن هنا آثار الكحول
+Mir ist schlecht. || Ich fühle mich übel. || حاسس بغثيان. || مهمة: تعني غثيان وليس «سيئ»
+Mir geht's dreckig. || Mir geht es sehr schlecht. || حالتي تعبانة كتير. || —
+## alltag | shopping-bag | Alltagswörter | كلمات الحياة اليومية | كلمات عامية تسمعها كل يوم بدل الكلمة الرسمية.
+die Kohle || das Geld || المصاري || عامية عادية
+die Knete || das Geld || المصاري || —
+die Kröten || das Geld || المصاري || مازحة
+die Mäuse || das Geld (Euro) || المصاري || «50 Mäuse» = 50 يورو
+die Tacken || Euro || يورو / مصاري || الرور || r
+die Ocken || Euro || يورو || عامية
+ein Zehner || ein Zehn-Euro-Schein || ورقة عشرة || —
+ein Zwanni || ein Zwanzig-Euro-Schein || ورقة عشرين || —
+ein Fuffi || ein Fünfzig-Euro-Schein || ورقة خمسين || —
+ein Hunni || ein Hundert-Euro-Schein || ورقة مية || —
+Ich bin pleite. || Ich habe kein Geld. || أنا مفلس. || —
+Ich bin blank. || Ich habe kein Geld mehr. || ما معي ولا قرش. || —
+Das ist schweineteuer. || Das ist sehr teuer. || غالي كتير. || تقوية عامية
+Das kostet 'ne Stange Geld. || Das kostet viel Geld. || كلّف كتير. || —
+Das ist ein Schnäppchen! || Das ist sehr günstig! || هاي لقطة! || إيجابية
+die Klamotten || die Kleidung || الثياب || عادية جداً
+die Bude || die Wohnung / das Zimmer || البيت / الغرفة || —
+die Karre / die Kiste || das Auto || السيارة || عامية
+die Glotze || der Fernseher || التلفزيون || —
+das Handy || das Mobiltelefon || الموبايل || كلمة ألمانية «إنجليزية» لا يفهمها الإنجليز 😄
+der Kumpel || der Freund || الصاحب / الرفيق || في الرور أيضاً: عامل المنجم
+die Kippe || die Zigarette || السيجارة / عقب السيجارة || —
+pennen || schlafen || ينام || —
+die Penne || die Schule || المدرسة || قديمة قليلاً
+quatschen || reden || يحكي / يدردش || —
+labern || (viel/unnötig) reden || يثرثر || غير لطيفة قليلاً
+Laber nicht! || Rede keinen Unsinn! || لا تحكي خرط! || وقحة || x
+abhängen || Zeit ohne Ziel verbringen || يتسكع / يقضي الوقت || —
+chillen || entspannen || يسترخي / يروّق || j
+zocken || (Computer)spiele spielen || يلعب ألعاب فيديو || —
+futtern || essen || ياكل || مازحة
+saufen || (viel Alkohol) trinken || يسكر / يشرب كثير || خشنة || x
+kapieren || verstehen || يفهم || «Kapiert?» = فهمت؟
+checken || verstehen / prüfen || يفهم / يتحقق || «Checkst du das?» = فاهم؟
+peilen || verstehen || يفهم || «Ich peil das nicht.» || j
+Kein Plan. || Ich weiß es nicht. || ما عندي فكرة. || عامية شائعة
+Keine Ahnung. || Ich weiß es nicht. || ما بعرف. || عادية
+hauen || schlagen || يضرب || —
+klauen || stehlen || يسرق || —
+abhauen || weggehen / fliehen || يهرب / يفل || «Ich hau ab.» = أنا ماشي
+Ich mach mich vom Acker. || Ich gehe jetzt. || أنا رايح. || مازحة
+Ich bin dann mal weg. || Ich gehe jetzt. || أنا رايح هلق. || شائعة
+dauernd || ständig || طول الوقت || —
+'ne Runde || eine Runde / ein bisschen || جولة / شوي || «'ne Runde spazieren»
+der Typ || der Mann || الزلمة / الشب || محايدة
+die Tussi || die Frau (abwertend) || البنت (بتحقير) || مهينة للنساء || o
+der Spießer || konservativer, kleinlicher Mensch || شخص متزمت || —
+der Nachbar von nebenan || der Nachbar || الجار اللي جنبنا || —
+## arbeit | briefcase-business | Arbeit und Kollegen | العمل والزملاء | ما يقوله الزملاء فعلاً في الوردية والاستراحة.
+malochen || hart arbeiten || يشتغل بجد || الرور، كلمة فخر للعامل || r
+die Maloche || die (harte) Arbeit || الشغل الصعب || الرور || r
+der Malocher || der hart arbeitende Arbeiter || العامل الكادح || الرور || r
+schuften || hart arbeiten || يكدح || —
+ackern || hart arbeiten || يشتغل كتير || —
+Feierabend! || Ende der Arbeit! || خلص الدوام! || أجمل كلمة 😄
+Schicht im Schacht! || Feierabend! / Schluss! || خلص! انتهينا! || من لغة المناجم في الرور || r
+Ich hab Spätschicht. || Ich arbeite in der Spätschicht. || عندي وردية مسائية. || —
+blaumachen || ohne Grund nicht zur Arbeit gehen || يغيب بدون عذر || تحذير: قد يؤدي إلى الفصل
+krankfeiern || (angeblich) krank zu Hause bleiben || يعمل حاله مريض || سلبية
+Überstunden schieben || Überstunden machen || يعمل ساعات إضافية || —
+der Chef / die Chefin || der/die Vorgesetzte || المدير / المديرة || —
+der Boss || der Chef || المعلّم / الرئيس || —
+der Azubi || der Auszubildende || المتدرّب المهني || —
+der Kollege || der Arbeitskollege || الزميل || في الشارع أيضاً: «Ey Kollege!» = يا صاحبي
+rausfliegen || entlassen werden || ينطرد || —
+gefeuert werden || entlassen werden || ينطرد من الشغل || —
+Ich hab den Job! || Ich habe die Stelle bekommen! || أخذت الشغل! || —
+Das ist nicht mein Bier. || Das ist nicht meine Aufgabe/Sache. || هاد مش شغلي. || —
+Das ist nicht auf meinem Mist gewachsen. || Das war nicht meine Idee. || هاي مش فكرتي. || —
+Hand anlegen || mithelfen || يساعد / يمد إيده || «Kannste mal mit anlegen?»
+Mach mal Pause! || Mach eine Pause! || خذلك استراحة! || —
+Wir machen 'ne Raucherpause. || Wir machen eine kurze Pause zum Rauchen. || استراحة دخان. || —
+Das geht ruckzuck. || Das geht sehr schnell. || هاد بخلص بلمح البصر. || —
+Das kriegen wir hin. || Das schaffen wir. || منظبطها. || تشجيع
+Das passt so. || Das ist in Ordnung so. || هيك منيح. || —
+Pi mal Daumen || ungefähr || تقريباً (بالعين) || «Pi mal Daumen 20 Minuten»
+Das ist Pfusch. || Das ist schlecht gemacht. || هاد شغل خربان. || —
+pfuschen || schlecht/unsauber arbeiten || يغش بالشغل / يخربط || —
+Der hat zwei linke Hände. || Er ist handwerklich ungeschickt. || إيديه ما بتعرف تشتغل. || مازحة
+Der ist 'ne Schlaftablette. || Er ist langsam / langweilig. || هاد بطيء كتير. || غير لطيفة
+Der Laden läuft. || Das Geschäft geht gut. || الشغل ماشي. || —
+Dienst nach Vorschrift || nur das Nötigste arbeiten || يشتغل بالحد الأدنى || —
+## essen | utensils | Essen, Bude, Kneipe | الأكل والكشك والمقهى | في الرور والراين للأكل كلماته الخاصة.
+die Bude / das Büdchen || der Kiosk || الكشك || الرور والراين — مكان اجتماع الحي! || r
+die Trinkhalle || der Kiosk || الكشك || الرور || r
+Pommes Schranke || Pommes mit Mayo und Ketchup || بطاطا مع مايونيز وكاتشب || الرور || r
+Pommes rot-weiß || Pommes mit Ketchup und Mayo || بطاطا مع كاتشب ومايونيز || منتشرة
+die Currywurst || Bratwurst mit Currysoße || نقانق بصلصة الكاري || انتبه: غالباً لحم خنزير
+die Fritten || die Pommes frites || البطاطا المقلية || الراين وهولندا القريبة || r
+das Bütterken || das Butterbrot || ساندويش خبز وزبدة || الرور || r
+die Stulle || das belegte Brot || ساندويش || برلين والشمال
+die Schnitte || die Brotscheibe || شريحة خبز || —
+die Frikadelle || der Bratklops || كفتة مقلية || انتبه: غالباً فيها لحم خنزير
+Einmal Döner mit alles! || Einen Döner mit allen Zutaten, bitte! || دونر واحد مع كل شي! || «mit alles» خطأ نحوي مقصود ومشهور
+Mit scharf? || Möchten Sie es scharf? || حار؟ || عند الدونر
+Zum Mitnehmen oder hier essen? || Möchten Sie es mitnehmen oder hier essen? || سفري أو هون؟ || —
+Ich hab Kohldampf. || Ich habe großen Hunger. || أنا جوعان كتير. || —
+Ich hab 'nen Bärenhunger. || Ich habe sehr großen Hunger. || جوعان متل الدب. || —
+Ich bin pappsatt. || Ich bin völlig satt. || شبعت كتير. || —
+Lecker! || Das schmeckt gut! || طيّب! || عادية جداً
+Hammer lecker! || Sehr lecker! || طيّب كتير! || —
+Das schmeckt nach nix. || Das hat keinen Geschmack. || ما إلو طعم. || —
+Das ist ja eklig! || Das ist widerlich! || يع! مقرف! || —
+Igitt! || (Ekel) || يع! || —
+Mampf! || (Essen, lautmalerisch) || نم نم! || مازحة
+'ne Pulle || eine Flasche || قنينة || —
+'n Pils || ein Glas Bier (Pilsner) || كاس بيرة || —
+'n Alt || ein Altbier || بيرة Alt || دوسلدورف والنيدرراين || r
+'n Kölsch || ein Kölsch-Bier || بيرة كولش || كولونيا || r
+die Kneipe || die Gaststätte / Bar || الحانة / البار || —
+die Plörre || dünner, schlechter Kaffee/Getränk || قهوة خفيفة سيئة || الرور والنيدرراين || r
+Prost! || Zum Wohl! || صحة! || عند رفع الكؤوس — يمكنك قولها بالعصير أيضاً
+Guten Hunger! || Guten Appetit! || صحتين! || عامية
+Lass es dir schmecken! || Guten Appetit! || بالهنا والشفا! || ودية
+Ich lad dich ein. || Ich bezahle für dich. || أنا عازمك. || تعني أنه سيدفع
+Getrennt oder zusammen? || Zahlen Sie getrennt oder zusammen? || كل واحد لحاله أو سوا؟ || النادل يسأل دائماً
+Stimmt so. || Den Rest können Sie als Trinkgeld behalten. || خلي الباقي. || الإكرامية
+Passt so. || Der Rest ist Trinkgeld. || خلي الباقي. || —
+## ruhr | map-pin | Ruhrpott, Niederrhein und Rheinland | لهجة الرور والنيدرراين والراين | ما ستسمعه في فيزل وما حولها. كلها إقليمية — افهمها، ولا تحتاج أن تقولها.
+dat || das || هذا / الـ || dat بدل das — في كل الرور والنيدرراين || r
+wat || was || شو / ماذا || «Wat is dat denn?» = شو هاد؟ || r
+et || es || هو (للأشياء) || «Et regnet.» = عم تمطر || r
+isset || ist es || هل هو || «Isset weit?» = هل هو بعيد؟ || r
+getz / gezz || jetzt || هلق / الآن || «Getz reicht's aber!» = هلق بكفي! || r
+Hömma! || Hör mal! || اسمع! / شوف! || بداية جملة نموذجية في الرور || r
+Sach ma! || Sag mal! || قلّي! || غالباً قبل سؤال متعجب || r
+Kumma! || Guck mal! || شوف! || r
+hasse || hast du || هل عندك || «Hasse ma Feuer?» = عندك ولاعة؟ || r
+kannze || kannst du || هل تستطيع || «Kannze dat?» || r
+bisse || bist du || هل أنت || «Bisse bekloppt?» = انجنيت؟ (مازحة/وقحة) || r
+weisse || weißt du || بتعرف || «Weisse Bescheid.» = إنت بتعرف || r
+Wat willze? || Was willst du? || شو بدك؟ || قد تكون وقحة حسب النبرة || r
+auffe Arbeit || auf der Arbeit || عالشغل || الرور يدمج الحروف || r
+inne Stadt || in die Stadt || عالمدينة / للسوق || r
+anne Bude || an der Bude / zum Kiosk || عند الكشك || r
+vonne Arbeit || von der Arbeit || من الشغل || r
+Woll? || Nicht wahr? || صح؟ || السويرلاند وأطراف الرور || r
+Dat kannze vergessen! || Das kannst du vergessen! || انسى الموضوع! || r
+Mach ma halblang! || Übertreib nicht! || لا تبالغ! || r
+Dat is' mir zu fummelig. || Das ist mir zu kompliziert/feinmotorisch. || هاد شغل دقيق كتير علي. || r
+Wo kommse wech? || Woher kommst du? || من وين إنت؟ || «wech» = weg || r
+Is' nich' wahr! || Das ist nicht wahr! || مش معقول! || r
+die Omma / der Oppa || die Oma / der Opa || الجدة / الجد || الرور يشدد الحرف || r
+der Pott || das Ruhrgebiet || منطقة الرور || «im Pott» = في الرور || r
+der Pütt || die Zeche, das Bergwerk || المنجم || تاريخ الرور || r
+der Kumpel || Bergmann / Freund || عامل المنجم / الصاحب || r
+die Döppen || die Augen || العيون || النيدرراين والرور || r
+Mach die Döppen auf! || Pass auf! / Schau hin! || فتّح عيونك! || r
+die Plümo / der Plümmo || die Bettdecke || اللحاف || النيدرراين || r
+der Pottkieker || neugieriger Mensch || شخص فضولي (بيتطلّع بالطناجر) || r
+Butter bei die Fische! || Komm zur Sache! / Sag es klar! || احكي عالمكشوف! / بلا لف ودوران! || الشمال والرور || r
+Tschüsskes! || Tschüss! || باي! || النيدرراين، لطيفة || r
+nä || nein || لا || الراين || r
+jo / jau || ja || أيوه || r
+dä / die || der / die (Artikel) || الـ || لهجة كولونيا || r
+jet || etwas || شي / شوية || الراين: «Willste jet?» || r
+jut || gut || منيح || الراين وبرلين: g ← j || r
+Jeck || Narr / Karnevalsfan || مهرّج / مجنون الكرنفال || الراين — ليست إهانة قوية || r
+Kölle Alaaf! || Hoch lebe Köln! (Karnevalsruf) || تحيا كولونيا! || نداء الكرنفال في كولونيا || r
+Helau! || (Karnevalsruf) || هلاو! || نداء الكرنفال في دوسلدورف — لا تقلها في كولونيا 😄 || r
+die Pänz || die Kinder || الأولاد || كولونيا || r
+der Klüngel || Vetternwirtschaft, Seilschaft || الواسطة والمحسوبيات || الراين || r
+Et kütt wie et kütt. || Es kommt, wie es kommt. || اللي بدو يصير بصير. || «قانون كولونيا» المشهور || r
+Et hätt noch immer jot jejange. || Es ist bisher immer gut gegangen. || دايماً كانت تزبط بالآخر. || تفاؤل كولونيا || r
+Wat fott es, es fott. || Was weg ist, ist weg. || اللي راح راح. || كولونيا || r
+Hasse Töne?! || Das ist unglaublich! || شو هالحكي؟! / يا سلام! || الرور، دهشة || r
+Boah, ey! || (Staunen/Ärger) || ووه يا زلمة! || الرور، كلاسيكية || r
+Da machse nix! || Da kann man nichts machen! || ما في شي بينعمل! || استسلام مازح || r
+Wat is' los? || Was ist los? || شو صاير؟ || r
+Lass ma! || Lass mal! / Nein danke! || خليها! / لا شكراً! || r
+Komm, getz! || Jetzt komm schon! / Beeil dich! || يلّا هلق! || r
+Ich geh ma eben anne Bude. || Ich gehe kurz zum Kiosk. || رايح لحظة عالكشك. || جملة رورية نموذجية || r
+Gezz is' aber Schicht! || Jetzt ist aber Schluss! || هلق خلص، بكفي! || r
+Wie isset? || Wie geht es? || كيف الحال؟ || r
+Muss ja. || Es muss ja gehen. (Antwort auf "Wie geht's?") || ماشية / الحمد لله. || رد رورية نموذجية على «كيف الحال؟» || r
+## jugend | users | Jugendsprache und Straße | لغة الشباب والشارع | ستسمعها من الشباب في المدرسة والباص — كثير منها من العربية والتركية!
+Digga! || Kumpel! / Mann! || يا زلمة! / يا صاحبي! || مخاطبة بين الشباب || j
+Diggi || Freund || صاحبي || j
+Bro! / Bruder! || Freund! || يا أخي! || j
+Brudi || Freund || خيّو || j
+Alter! || Mann! / (Staunen) || يا رجل! / ووه! || مخاطبة أو تعجب — ليست عن العمر || j
+Ey! || Hey! || هاي! / يا! || غير مهذبة مع الغرباء
+Wallah! / Vallah! || Ich schwöre! / Wirklich! || والله! || من العربية — منتشرة جداً بين الشباب الألمان || j
+Ischwör! || Ich schwöre! || بحلف! || j
+Yalla! || Los! Schnell! || يلّا! || من العربية || j
+Habibi || Liebling / Freund || حبيبي || من العربية، بين الأصدقاء || j
+Lan || Mann / Kumpel || ولك || من التركية || j
+Moruk || Alter / Kumpel || يا عجوز / يا صاحبي || من التركية || j
+Ehrenmann! / Ehrenfrau! || anständiger, hilfsbereiter Mensch || زلمة محترم! / ست محترمة! || مدح شبابي || j
+Ehre! || Respekt! Danke! || احترامي! / تسلم! || j
+Respekt! || Das ist anerkennenswert! || برافو! / احترام! || —
+Babo || der Boss, der Chef || الزعيم || j
+cringe || peinlich, fremdschämen || محرج / بيكسف || «Das ist so cringe.» || j
+lost || ahnungslos, verwirrt || ضايع / مش فاهم شي || «Ich bin komplett lost.» || j
+sus || verdächtig || مشبوه || من الإنجليزية || j
+wild || verrückt, extrem || مجنون / فظيع || «Das ist wild!» || j
+lit || super, aufregend || نار! / رهيب || j
+nice || schön, gut || حلو || j
+gönn dir! || Genieß es! / Mach ruhig! || تهنّى! / خود راحتك! || j
+Ich feier das! || Das gefällt mir sehr! || عاجبني كتير! || j
+Ich fühl das. || Ich verstehe das, geht mir auch so. || حاسس فيك. || j
+flexen || angeben || يتفاخر || «Der flext mit seinem Auto.» || j
+der Lauch || schwacher, dünner Junge || ضعيف / نحيف || استهزاء خفيف || j
+Du Opfer! || Du Verlierer! (Beleidigung) || يا فاشل! (حرفياً: ضحية) || إهانة بين الشباب — للفهم فقط || o
+Bist du behindert? || Bist du dumm? (Beleidigung) || إنت متخلف؟ || مهينة جداً ومؤذية لذوي الإعاقة — للفهم فقط || o
+Was guckst du? || Warum schaust du mich an? || شو بتطلّع؟ || استفزاز — تجاهل وامشِ || o
+Mach kein Auge! || Übertreib nicht! / Mach kein Theater! || لا تعمل حالك! / لا تبالغ! || j
+Kein Ding, Bruder. || Kein Problem, Freund. || ولا يهمك يا خيي. || j
+Was los? || Was ist los? || شو في؟ || j
+Bin dabei! || Ich mache mit! || أنا معكم! || —
+Sheesh! || (Staunen) || واو! || j
+No front! || Nicht böse gemeint! || بلا زعل! || من الإنجليزية || j
+Das ist so ein NPC. || Er/Sie ist ohne eigene Meinung, langweilig. || هاد بلا شخصية. || مصطلح ألعاب || j
+Mashallah! || (Bewunderung) || ما شاء الله! || شائعة بين الشباب من خلفيات مختلفة || j
+Ich bin raus. || Ich mache nicht mehr mit. || أنا طالع منها. || —
+Lass mal chillen. || Lass uns entspannen / Zeit verbringen. || خلينا نروّق. || j
+Ich geh mal kurz was holen. || Ich hole kurz etwas. || رايح جيب شي. || —
+Gib ihm! || Los, mach es mit voller Kraft! || يلا اعطيه! / شد حيلك! || تشجيع || j
+Läuft bei dir! || Bei dir klappt alles! || ماشي حالك! || j
+Jugendwort des Jahres || von Jugendlichen gewähltes Wort || كلمة الشباب لهذا العام || تُختار كل سنة — اسأل الشباب عن الحالية
+## idiom | lightbulb | Redewendungen | التعابير الشائعة | تعابير لا تُفهم حرفياً لكنها تُقال كل يوم.
+Ich verstehe nur Bahnhof. || Ich verstehe gar nichts. || ما فهمت ولا كلمة. || حرفياً: أفهم فقط «محطة»
+Ich steh auf dem Schlauch. || Ich verstehe es gerade nicht. || مش قادر أستوعب هلق. || —
+Das ist nicht mein Bier. || Das ist nicht meine Sache. || مش شغلتي. || —
+Das ist mir Wurst. || Das ist mir egal. || ما بتفرق معي. || —
+Hast du Tomaten auf den Augen? || Siehst du das nicht? || ما عم تشوف؟ || مازحة
+Daumen drücken! || Viel Glück! (Ich wünsche es dir) || بتمنالك التوفيق! || «Ich drück dir die Daumen.»
+Hals- und Beinbruch! || Viel Glück! || بالتوفيق! || لا تعني الكسر فعلاً 😄
+Toi, toi, toi! || Viel Glück! || بالتوفيق! || —
+Schwein gehabt! || Glück gehabt! || كان معك حظ! || —
+Pech gehabt! || Leider kein Glück! || خلص، ما زبطت! || أحياناً بدون تعاطف
+Da steppt der Bär! || Da ist viel los, tolle Party! || هناك الحفلة نار! || —
+Ich hab die Nase voll. || Ich habe genug. || زهقت. || —
+Das ist ein Katzensprung. || Das ist ganz nah. || قريب كتير. || —
+Das kostet ein Vermögen. || Das ist sehr teuer. || كلّف ثروة. || —
+Das ist Schnee von gestern. || Das ist alt, vorbei. || هاد صار قديم. || —
+Alles in Butter. || Alles in Ordnung. || كل شي تمام. || —
+Alles im grünen Bereich. || Alles in Ordnung. || كل شي تمام. || —
+Lass die Kirche im Dorf! || Übertreib nicht! || لا تبالغ! || —
+Mach keinen Zirkus! || Mach kein Theater! || لا تعمل مشكلة كبيرة! || —
+Das ist ein Klacks. || Das ist ganz leicht. || سهلة كتير. || —
+Das mach ich mit links. || Das ist ganz leicht für mich. || بعملها بإيدي الشمال. || —
+Ich bin auf hundertachtzig. || Ich bin sehr wütend. || أنا معصّب لآخر حد. || —
+Der hat 'nen Vogel. || Der ist verrückt. || هاد مجنون. || —
+Du hast sie wohl nicht alle! || Du bist verrückt! || إنت مجنون! || وقحة قليلاً || x
+Jemandem einen Bären aufbinden || jemanden anlügen || يضحك على أحد بكذبة || —
+Du nimmst mich auf den Arm! || Du machst dich lustig über mich! || عم تضحك علي! || —
+Ins Fettnäpfchen treten || etwas Peinliches sagen/tun || يقول شي محرج || —
+Den Nagel auf den Kopf treffen || genau das Richtige sagen || يصيب كبد الحقيقة || —
+Es ist mir peinlich. || Ich schäme mich. || محرج مني. || —
+Ich bin ganz Ohr. || Ich höre dir genau zu. || كلي آذان صاغية. || —
+Das geht auf meine Kappe. || Ich bin verantwortlich / Ich bezahle. || على حسابي / على مسؤوليتي. || —
+Da liegt der Hund begraben. || Das ist das eigentliche Problem. || هون أصل المشكلة. || —
+Jetzt mal Butter bei die Fische! || Jetzt sag es konkret! || احكي بوضوح! || —
+Ende Gelände! || Schluss, aus! || خلص، انتهى! || —
+Nicht mehr alle Tassen im Schrank haben || verrückt sein || مجنون || —
+Auf Wolke sieben sein || sehr verliebt/glücklich sein || طاير من الفرح / مغروم || —
+Die Katze im Sack kaufen || etwas ungeprüft kaufen || يشتري سمك بالبحر || —
+Den Faden verlieren || nicht mehr wissen, was man sagen wollte || ينسى شو كان بدو يقول || —
+Die Kurve kriegen || es rechtzeitig schaffen || يلحق حاله || —
+Aus dem Häuschen sein || sehr aufgeregt/begeistert sein || طاير من الفرح || —
+Über den Berg sein || das Schlimmste überstanden haben || عدّى الأصعب || —
+Es ist fünf vor zwölf. || Es ist höchste Zeit. || الوقت ضيق كتير. || —
+Das ist das Gelbe vom Ei. || Das ist das Beste. || هاد أحسن شي. || غالباً بالنفي: «nicht das Gelbe vom Ei»
+Ich glaub, ich hör nicht richtig! || Das kann nicht dein Ernst sein! || شو عم إسمع؟! || غضب
+Wer's glaubt, wird selig! || Das glaube ich nicht! || صدّق وما بتخسر 😄 (ما بصدق) || سخرية
+## spass | party-popper | Witze, Sprüche, Small Talk | المزاح والعبارات والدردشة | كيف يمزح الألمان، وكيف تفهم أن أحداً «يمزح».
+Kleiner Scherz! || Das war nur ein Witz! || عم بمزح! || —
+Spaß beiseite. || Jetzt mal ernsthaft. || بلا مزح هلق. || —
+Ich mach nur Spaß. || Ich scherze nur. || عم بمزح بس. || —
+War nur Spaß! || Das war nicht ernst gemeint! || كان مزح بس! || —
+Nimm's nicht so ernst! || Sei nicht beleidigt! || لا تاخدها جد! || —
+Verarsch mich nicht! || Mach dich nicht über mich lustig! || لا تضحك علي! || خشنة || x
+Willst du mich veräppeln? || Willst du mich auf den Arm nehmen? || عم تضحك علي؟ || ألطف من verarschen
+Der war gut! || Das war ein guter Witz! || حلوة هاي! || —
+Ich lach mich tot! || Das ist extrem lustig! || رح موت من الضحك! || —
+Ich schmeiß mich weg! || Ich lache sehr! || متت من الضحك! || —
+Ich kann nicht mehr! || Ich muss so lachen! / Ich bin erschöpft! || ما عاد فيني! || من الضحك أو التعب
+Haha, sehr witzig. || (ironisch) Das ist nicht lustig. || هه، كتير مضحك (بسخرية). || انتبه للنبرة
+der Flachwitz || einfacher, dummer Witz || نكتة بايخة || الألمان يحبونها 😄
+Was ist orange und läuft durch den Wald? – Eine Wanderine! || (Wortspiel: Mandarine + wandern) || شو برتقالي وبيمشي بالغابة؟ «مندلينة متنزهة»! || مثال على Flachwitz
+Na, du alte Socke! || Hallo, alter Freund! || أهلين يا عتيق! || مزح بين أصدقاء قدامى
+Du Witzbold! || Du Spaßvogel! || يا مهضوم! || ودية
+Das ist ja zum Mäusemelken! || Das ist zum Verzweifeln! || شي بجنن! || مازحة قديمة
+Typisch deutsch! || Das ist sehr typisch für Deutsche! || ألماني تماماً! || مزح عن الدقة والقواعد
+Ordnung muss sein! || Es muss alles ordentlich sein! || النظام لازم! || مزح نموذجي عن الألمان
+Wetter ist ja wieder super, ne? || (Small Talk über das Wetter) || الطقس حلو اليوم، صح؟ || غالباً بسخرية عند المطر
+Schietwetter! || Sehr schlechtes Wetter! || طقس سيء! || الشمال
+Es pisst. || Es regnet stark. || عم تشتي بقوة. || خشنة || x
+Es schüttet wie aus Eimern. || Es regnet sehr stark. || عم تشتي متل السطل. || —
+Arschkalt heute! || Heute ist es sehr kalt! || برد كتير اليوم! || خشنة || x
+Saukalt! / Schweinekalt! || Sehr kalt! || برد بيقص! || عامية
+Affenhitze! || Sehr heiß! || شوب كتير! || —
+Wie war dein Wochenende? || Wie war dein Wochenende? || كيف كانت عطلتك؟ || سؤال الإثنين في كل مكان
+Und selbst? || Und wie geht es dir? || وإنت؟ || رد شائع
+Gesundheit! || (nach dem Niesen) || صحة! / يرحمك الله || بعد العطاس
+Zum Wohl! || Prost! || بصحتك! || رسمية أكثر
+Viel Spaß! || Ich wünsche dir viel Spaß! || انبسط! || —
+Mahlzeit! || (Gruß mittags in der Firma) || صحتين / مرحبا الظهر || في الشركات
+Tu mir den Gefallen. || Bitte tu das für mich. || اعملي هالمعروف. || —
+Danke dir! || Danke! || شكراً إلك! || ودية
+Sorry! || Entschuldigung! || آسف! || عادية جداً
+Tut mir leid, mein Fehler. || Entschuldigung, das war mein Fehler. || آسف، غلطتي. || —
+Alles gut! || Kein Problem! || ولا يهمك! || رد على الاعتذار
+Schwamm drüber! || Vergessen wir das! || خلص، انسَ الموضوع! || مصالحة
+## freunde | heart-handshake | Freunde, Liebe, Familie | الأصدقاء والحب والعائلة | كلمات العلاقات في الحياة اليومية.
+der Kumpel / die Kumpeline || der Freund / die Freundin (platonisch) || الصاحب / الصاحبة || —
+mein bester Freund || mein bester Freund || أعز صاحب || —
+die Clique || die Freundesgruppe || الشلة || —
+die Leute || die Freunde / die Gruppe || الجماعة / الشباب || «Die Leute kommen auch.»
+Ich hab 'ne Freundin. || Ich habe eine Partnerin. || عندي حبيبة. || «Freundin» قد تعني صديقة أو حبيبة!
+Wir sind zusammen. || Wir sind ein Paar. || نحن مع بعض (مرتبطين). || —
+Schluss machen || eine Beziehung beenden || ينهي العلاقة || —
+Sie hat mit ihm Schluss gemacht. || Sie hat die Beziehung beendet. || تركته. || —
+verknallt sein || verliebt sein || مغروم || —
+Ich steh auf dich. || Ich finde dich attraktiv. || عاجبني / بحبك. || غير رسمية
+anbaggern || (aufdringlich) flirten || يتحرش بالكلام / يغازل بإلحاح || سلبية
+Er macht sie an. || Er flirtet (aufdringlich) mit ihr. || عم يتغزل فيها. || انتبه: «anmachen» أيضاً = يشغّل (الضوء)
+Lass mich in Ruhe! || Bitte stör mich nicht! || اتركني بحالي! || جملة مهمة جداً عند الإزعاج
+Hast du Lust auf 'nen Kaffee? || Möchtest du einen Kaffee trinken gehen? || بدك نشرب قهوة؟ || دعوة ودية
+Lass uns mal was machen! || Wir sollten uns treffen! || خلينا نطلع سوا! || أحياناً مجرد مجاملة
+Schatz / Schatzi || Liebling || حبيبي / حبيبتي || بين الأزواج
+Süße / Süßer || Liebling || حلوة / حلو || من الغرباء قد تكون وقحة
+Mama / Papa / Oma / Opa || Mutter / Vater / Großmutter / Großvater || ماما / بابا / تيتا / جدو || —
+die Schwiegereltern || die Eltern des Partners || أهل الزوج/الزوجة || —
+die Alten || die Eltern || الأهل || عامية شبابية، غير محترمة قليلاً || j
+mein Alter / meine Alte || mein Mann / meine Frau / mein Vater || زوجي / زوجتي / أبوي || غير محترمة — لا تقلها || x
+der Nachwuchs || die Kinder || الأولاد / الذرية || مازحة
+die Kids || die Kinder || الأولاد || —
+das Baby / der Zwerg || das kleine Kind || الصغير / القزم (للطفل) || ودية
+Grüß deine Familie! || Liebe Grüße an deine Familie! || سلّملي على أهلك! || —
+## chat | smartphone | WhatsApp und Chat | واتساب والرسائل | الاختصارات في الرسائل.
+lol || laut lachen || ضحك كتير || —
+OMG || Oh mein Gott || يا إلهي || —
+vllt || vielleicht || ربما || —
+kp || kein Plan (keine Ahnung) || ما بعرف || —
+ka || keine Ahnung || ما بعرف || —
+hdl || hab dich lieb || بحبك (بين الأصدقاء والعائلة) || —
+hdgdl || hab dich ganz doll lieb || بحبك كتير || —
+wmd? || Was machst du? || شو عم تعمل؟ || —
+wg || wegen || بسبب || —
+mfg || mit freundlichen Grüßen || مع التحيات || رسمية
+lg || liebe Grüße || تحياتي || ودية
+vg || viele Grüße || تحيات كثيرة || نصف رسمية
+bb || bis bald || أشوفك قريباً || —
+gn8 || gute Nacht || تصبح على خير || —
+np || no problem / kein Problem || ولا يهمك || —
+thx || danke || شكراً || —
+sry || sorry / Entschuldigung || آسف || —
+k / ok / oki || okay || تمام || «k» وحدها قد تبدو باردة
+iwie || irgendwie || نوعاً ما || —
+idk || ich weiß nicht (Englisch) || ما بعرف || —
+btw || übrigens (by the way) || على فكرة || —
+Schreib mir! || Schick mir eine Nachricht! || ابعتلي رسالة! || —
+Ich meld mich. || Ich melde mich bei dir. || بحكيك / برجعلك. || —
+Ruf mal durch! || Ruf mich mal an! || اتصل فيني! || —
+Bin gleich da. || Ich bin in wenigen Minuten da. || واصل بعد شوي. || —
+Bin unterwegs. || Ich bin auf dem Weg. || أنا بالطريق. || —
+Komme 'n bisschen später. || Ich komme etwas später. || رح اتأخر شوي. || —
+Schick mal 'ne Sprachi. || Schick eine Sprachnachricht. || ابعت فويس. || j
+die Sprachnachricht / die Sprachi || Sprachnachricht || الرسالة الصوتية || —
+Lass mal telen. || Lass uns telefonieren. || خلينا نحكي بالتلفون. || j
+Hast du meine Nachricht gesehen? || Hast du meine Nachricht gelesen? || شفت رسالتي؟ || —
+Du hast mich auf gelesen gelassen. || Du hast meine Nachricht gelesen und nicht geantwortet. || قريت رسالتي وما رديت. || —
+## unterwegs | train-front | Unterwegs, Einkaufen, Bus und Bahn | في الطريق والتسوق والمواصلات | جمل سريعة تسمعها في المتجر والحافلة والشارع.
+Darf ich mal durch? || Darf ich bitte vorbei? || ممكن أمرق؟ || مهذبة
+Vorsicht! || Achtung! || انتبه! || —
+Pass auf! || Achtung! || دير بالك! || —
+Nach Ihnen! || Gehen Sie bitte zuerst! || تفضل قبلي! || مهذبة
+Ist hier noch frei? || Ist dieser Platz frei? || هالمكان فاضي؟ || في الباص والمقهى
+Rück mal 'n Stück! || Bitte rutsch ein bisschen! || زيح شوي! || —
+Der Nächste, bitte! || Wer ist als Nächstes dran? || اللي بعده! || في الدوائر والمحلات
+Wer ist dran? || Wer ist jetzt an der Reihe? || دور مين؟ || —
+Ich bin dran. || Ich bin an der Reihe. || دوري. || —
+Sie waren vor mir. || Sie sind vor mir an der Reihe. || إنت قبلي. || لطيفة
+Hinten anstellen, bitte! || Bitte stellen Sie sich hinten in die Schlange! || عالدور من ورا لو سمحت! || عندما يتجاوز أحد الطابور
+Sonst noch was? || Möchten Sie noch etwas? || شي تاني؟ || البائع يسأل
+Das war's. || Das ist alles. || هيك بس. || —
+Mit Karte, bitte. || Ich bezahle mit Karte. || بالبطاقة لو سمحت. || —
+Kartenzahlung geht? || Kann man mit Karte bezahlen? || بتقبلوا بطاقة؟ || —
+Nur bar. || Nur Barzahlung. || كاش فقط. || —
+Brauchen Sie 'ne Tüte? || Möchten Sie eine Tüte? || بدك كيس؟ || الكيس غالباً بمقابل
+Bon? / Kassenzettel? || Möchten Sie den Kassenbeleg? || بدك الفاتورة؟ || —
+Haste mal Feuer? || Hast du ein Feuerzeug? || معك ولاعة؟ || —
+Haste mal 'n Euro? || Kannst du mir einen Euro geben? || معك يورو؟ || طلب مال في الشارع — يمكنك قول «Nee, sorry»
+Nee, sorry. || Nein, tut mir leid. || لا، آسف. || رفض مهذب
+Der Bus ist gerammelt voll. || Der Bus ist sehr voll. || الباص مليان عالآخر. || —
+Die Bahn hat mal wieder Verspätung. || Der Zug ist wieder verspätet. || القطار متأخر كالعادة. || شكوى وطنية 😄
+Zug fällt aus. || Der Zug fährt nicht. || القطار ملغي. || —
+Schienenersatzverkehr || Busse statt Zügen || باصات بدل القطار || ستسمعها كثيراً
+Ticket, bitte! / Fahrkarten, bitte! || Fahrkartenkontrolle || التذاكر لو سمحتوا! || المراقب
+Schwarzfahren || ohne Ticket fahren || الركوب بدون تذكرة || غرامة — لا تفعلها
+Der Laden hat zu. || Das Geschäft ist geschlossen. || المحل مسكّر. || —
+Hat der noch auf? || Ist das Geschäft noch geöffnet? || لسا فاتح؟ || —
+Bis wann habt ihr auf? || Bis wann haben Sie geöffnet? || لأي ساعة فاتحين؟ || —
+Ist das im Angebot? || Ist das reduziert? || عليه عرض؟ || —
+Was kostet der Spaß? || Wie viel kostet das? || قديش هالشي؟ || مازحة
+Das ist geschenkt. || Das ist sehr billig. || ببلاش تقريباً. || —
+Abzocke! || Betrug! / Viel zu teuer! || نصب! / غالي كتير! || —
+## zeit | clock | Zeit und Zahlen im Alltag | الوقت والأرقام في الحياة اليومية | كيف يقول الناس الوقت فعلاً.
+Viertel nach acht || 8:15 || الثامنة والربع || —
+Viertel vor neun || 8:45 || التاسعة إلا ربع || —
+halb neun || 8:30 || الثامنة والنصف || انتبه: halb neun = 8:30 وليس 9:30!
+fünf nach halb neun || 8:35 || الثامنة وخمس وثلاثون || —
+dreiviertel neun || 8:45 || التاسعة إلا ربع || الشرق والجنوب — نادرة في NRW
+viertel neun || 8:15 || الثامنة والربع || الشرق والجنوب
+gegen acht || ungefähr um acht || حوالي الثامنة || —
+so gegen sieben || ungefähr um sieben || شي سبعة || —
+um acht rum || ungefähr um acht || حوالي الثامنة || —
+Punkt acht || genau um acht || الثامنة تماماً || —
+gleich || in ein paar Minuten || بعد شوي || —
+nachher || später heute || بعدين / لاحقاً اليوم || —
+vorhin || vor kurzer Zeit || قبل شوي || —
+eben / grad eben || gerade jetzt / vor einem Moment || هلق قبل شوي || —
+ewig || sehr lange || زمان طويل || «Ich warte schon ewig!»
+'ne Ewigkeit || sehr lange Zeit || دهر || مبالغة
+ruckzuck || sehr schnell || بسرعة البرق || —
+Das dauert. || Das dauert lange. || بدها وقت. || —
+Zack, zack! || Schnell! || يلّا بسرعة! || وقحة قليلاً
+der Brückentag || Arbeitstag zwischen Feiertag und Wochenende || يوم عمل بين عطلة ونهاية الأسبوع || كثيرون يأخذونه إجازة
+am Wochenende || Samstag und Sonntag || في عطلة الأسبوع || —
+unter der Woche || von Montag bis Freitag || خلال أيام الأسبوع || —
+## schimpf | triangle-alert | Fluchen und derbe Wörter | الشتائم الخفيفة والكلمات الخشنة | افهمها لأنك ستسمعها كثيراً. لا تستخدمها في الدوائر أو المقابلات أو مع المدير.
+Scheiße! || Mist! (sehr ärgerlich) || تباً! / خرا! || أكثر شتيمة شائعة || x
+So 'ne Scheiße! || So ein Mist! || شو هالمصيبة! || x
+Scheißegal! || Völlig egal! || ما بتفرق أبداً! || x
+Das ist scheiße. || Das ist sehr schlecht. || هاد زفت. || x
+Verdammt! || Mist! || اللعنة! || أقل خشونة || x
+Verdammt noch mal! || So ein Mist! || اللعنة! || x
+Mann, ey! || (Ärger) || ولك يا رجل! || ليست شتيمة لكن نبرتها غاضبة
+Mist! || So ein Pech! || تباً! || مقبولة نسبياً
+Mensch! || (Ärger oder Staunen) || يا ناس! || مقبولة
+Mensch Meier! || (Staunen) || يا سلام! || قديمة ومازحة
+Schei…benkleister! || (verharmlost: Scheiße) || يا للهول! || طريقة لطيفة لتجنب الشتيمة
+Halt die Klappe! || Sei still! || سكّر تمك! || وقحة || x
+Halt's Maul! || Sei still! || اخرس! || مهينة جداً — للفهم فقط || o
+Leck mich! || Lass mich in Ruhe! (sehr grob) || حل عني! (بقلة أدب) || o
+Verpiss dich! || Geh weg! (sehr grob) || انقلع! || o
+Hau ab! || Geh weg! || روح من هون! || عدوانية || x
+Zieh Leine! || Geh weg! || انقلع! || x
+Du Idiot! || Du Dummkopf! || يا غبي! || إهانة || x
+Blödmann! || Dummkopf! || يا أهبل! || إهانة خفيفة || x
+Depp! || Dummkopf! || أهبل! || الجنوب || x
+Spinner! || verrückter Mensch || مجنون / بيخرّف || خفيفة || x
+Du spinnst wohl! || Du bist wohl verrückt! || إنت أكيد مجنون! || x
+Bist du bekloppt? || Bist du verrückt? || انجنيت؟ || x
+Bist du blöd? || Bist du dumm? || إنت غبي؟ || x
+Arsch / Arschloch || gemeiner Mensch (sehr grob) || حقير / سافل || مهينة جداً، قد تؤدي إلى غرامة إذا قلتها لشرطي || o
+Vollidiot || sehr dummer Mensch || غبي كبير || مهينة || o
+Penner || Obdachloser / Versager (Beleidigung) || متشرد / فاشل || مهينة || o
+Hurensohn || (schwerste Beleidigung) || ابن ... (شتيمة شديدة جداً) || من أسوأ الشتائم — للفهم فقط، وقولها جريمة إهانة يعاقب عليها || o
+Fick dich! || (sehr vulgär) || شتيمة جنسية بذيئة || للفهم فقط — بذيئة جداً || o
+Was für ein Scheißtag! || Was für ein schlechter Tag! || شو هاليوم الزفت! || x
+Ich hab mich verarscht gefühlt. || Ich habe mich betrogen gefühlt. || حسيت حالي انضحك علي. || x
+Der Typ ist ätzend. || Der Mann ist unangenehm. || هالشب بيقرف. || —
+Das ist Kacke. || Das ist schlecht. || هاد زفت. || أخف من Scheiße || x
+## konflikt | shield-alert | Streit und Bedrohung erkennen – und ruhig antworten | التعرف على الشجار والتهديد — والرد بهدوء | العبارات المعادية هنا للفهم فقط. والردود الهادئة تحتها يمكنك قولها.
+Was willst du? || Was willst du von mir? (aggressiv) || شو بدك؟ || حسب النبرة قد تكون عدوانية || o
+Hast du ein Problem? || Gibt es ein Problem? (aggressiv) || عندك مشكلة؟ || بداية شجار — لا تجاوب بعدوانية || o
+Willst du Stress? || Willst du Streit? || بدك مشاكل؟ || تهديد — ابتعد || o
+Komm doch her! || (Aufforderung zum Kampf) || تعال لهون إذا فيك! || تهديد — ابتعد واتصل 110 عند الخطر || o
+Ich mach dich fertig! || Ich verletze dich! (Drohung) || رح خلّص عليك! || تهديد — اتصل بالشرطة || o
+Pass bloß auf! || Sei vorsichtig! (Drohung) || انتبه لحالك! (تهديد) || o
+Geh dahin, wo du herkommst! || (rassistische Beleidigung) || ارجع من وين ما جيت! || عبارة عنصرية — للفهم فقط. يمكنك التبليغ عنها؛ انظر حوارات «مواجهة العنصرية» || o
+Sprich gefälligst Deutsch! || (unhöfliche Forderung) || احكي ألماني! (بوقاحة) || تمييز — للفهم فقط || o
+Was glotzt du so? || Warum starrst du mich an? || شو عم تبحلق؟ || استفزاز || o
+Lassen Sie mich bitte in Ruhe. || Lassen Sie mich bitte in Ruhe. || اتركني بحالي من فضلك. || رد هادئ وواضح — قل هذا
+Ich möchte keinen Streit. || Ich möchte keinen Streit. || ما بدي مشاكل. || رد هادئ
+Fassen Sie mich nicht an! || Berühren Sie mich nicht! || لا تلمسني! || بصوت عالٍ وواضح
+Hören Sie sofort auf! || Hören Sie sofort auf! || وقّف حالاً! || —
+Ich rufe jetzt die Polizei. || Ich rufe jetzt die Polizei. || رح اتصل بالشرطة هلق. || —
+Hilfe! || Hilfe! || النجدة! || —
+Können Sie mir bitte helfen? || Können Sie mir bitte helfen? || ممكن تساعدني؟ || اطلب من شخص محدد: «Sie, mit der blauen Jacke!»
+Das ist eine Beleidigung, das zeige ich an. || Das ist eine Beleidigung, ich erstatte Anzeige. || هاي إهانة، رح أشتكي. || بهدوء — الإهانة يعاقب عليها القانون
+Ich gehe jetzt. || Ich gehe jetzt. || أنا رايح هلق. || الابتعاد هو الأذكى غالباً
+Beruhigen Sie sich bitte. || Bitte beruhigen Sie sich. || اهدأ من فضلك. || —
+Wir können normal reden. || Wir können ruhig miteinander sprechen. || فينا نحكي بشكل طبيعي. || تهدئة

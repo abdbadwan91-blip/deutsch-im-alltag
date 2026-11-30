@@ -1,0 +1,188 @@
+=== amt11 | 3 | jobcenter | Umzug: Erst fragen, dann unterschreiben | الانتقال: اسأل أولاً ثم وقّع
+@ السيد وليد وجد شقة أكبر لعائلته. قبل أن يوقّع العقد يسأل الجوب سنتر.
+A = Herr Walid | مستفيد | m
+B = Frau Hartmann | موظفة قسم المساعدات المالية | f
+A: Guten Tag. | Wir haben eine neue Wohnung gefunden, weil unsere jetzige mit drei Kindern zu klein ist. | Kann ich den Mietvertrag unterschreiben? || نهارك سعيد. | وجدنا شقة جديدة، لأن شقتنا الحالية صغيرة على ثلاثة أطفال. | هل أستطيع توقيع عقد الإيجار؟
+B: Gut, dass Sie vorher kommen. | Bitte unterschreiben Sie noch nicht. | Wir müssen erst prüfen, ob die Miete angemessen ist. || جيد أنك جئت قبل ذلك. | من فضلك لا توقّع بعد. | يجب أولاً أن نتحقق إن كان الإيجار مناسباً.
+A: Was bedeutet „angemessen“? || ماذا تعني «مناسب»؟
+B: Es gibt Grenzen für Größe und Miete, je nach Anzahl der Personen und Stadt. | Wenn die Wohnung zu teuer ist, übernehmen wir eventuell nicht die ganze Miete. || هناك حدود للمساحة والإيجار، حسب عدد الأشخاص والمدينة. | إذا كانت الشقة غالية جداً، قد لا نتكفل بالإيجار كاملاً.
+A: Ich habe das Wohnungsangebot dabei. | 95 Quadratmeter, vier Zimmer. || معي عرض الشقة. | 95 متراً مربعاً، أربع غرف.
+B: Danke. | Ich leite das weiter, und Sie bekommen schriftlich eine Antwort, die Zusicherung. || شكراً. | سأحوّل ذلك، وستحصل على جواب مكتوب، أي «الموافقة المسبقة».
+A: Wie lange dauert das? | Der Vermieter will schnell eine Antwort. || كم يستغرق ذلك؟ | المؤجر يريد جواباً بسرعة.
+B: Normalerweise ein paar Tage. | Sagen Sie dem Vermieter, dass Sie auf die Zusicherung vom Jobcenter warten. | Das kennen viele Vermieter. || عادة بضعة أيام. | قل للمؤجر إنك تنتظر موافقة الجوب سنتر. | كثير من المؤجرين يعرفون ذلك.
+A: Und die Kaution? | Die ist drei Monatsmieten. || والتأمين (الكفالة)؟ | هو إيجار ثلاثة أشهر.
+B: Dafür können Sie einen Antrag auf ein Darlehen stellen. | Das zahlen Sie dann in kleinen Raten zurück. || لذلك يمكنك تقديم طلب قرض. | ثم تسدده بأقساط صغيرة.
+A: Gut, dann warte ich auf Ihre Antwort. || جيد، إذن أنتظر جوابكم.
+p: Gut, dass Sie vorher kommen = جيد أنك جئت قبل ذلك
+p: Bitte unterschreiben Sie noch nicht = من فضلك لا توقّع بعد
+p: ob die Miete angemessen ist = إن كان الإيجار مناسباً
+p: je nach Anzahl der Personen = حسب عدد الأشخاص
+p: die ganze Miete übernehmen = التكفل بالإيجار كاملاً
+p: Ich leite das weiter = سأحوّل ذلك
+p: auf die Zusicherung warten = انتظار الموافقة المسبقة
+p: in kleinen Raten zurückzahlen = السداد بأقساط صغيرة
+v: der Umzug, Umzüge = الانتقال (من سكن)
+v: angemessen = مناسب / معقول
+v: übernehmen = يتكفّل / يتحمّل
+v: der Quadratmeter, - = المتر المربع
+v: die Zusicherung = الموافقة المسبقة (التعهد)
+v: die Kaution = التأمين / الكفالة
+v: das Darlehen, - = القرض
+v: die Rate, -n = القسط
+tip: قبل توقيع عقد سكن جديد وأنت تحصل على المساعدة، اطلب «Zusicherung» من الجوب سنتر. حدود «المناسب» تختلف حسب المدينة، فلا تعتمد على أرقام من الإنترنت.
+q: Warum will Familie Walid umziehen? || لماذا يريدون الانتقال؟ || Die Miete ist zu hoch ;; *Die Wohnung ist zu klein ;; Der Nachbar ist laut || «zu klein».
+q: Was soll Herr Walid noch nicht tun? || ماذا لا يفعل بعد؟ || Die Wohnung ansehen ;; *Den Mietvertrag unterschreiben ;; Mit dem Vermieter sprechen || «Bitte unterschreiben Sie noch nicht».
+q: Wie kann er die Kaution bezahlen? || كيف يدفع الكفالة؟ || Gar nicht ;; *Mit einem Darlehen vom Jobcenter ;; Der Vermieter zahlt || «einen Antrag auf ein Darlehen».
+q: Was ist eine „Zusicherung“? || ما هي Zusicherung؟ || *موافقة مسبقة مكتوبة ;; فاتورة ;; عقد عمل || «Sie bekommen schriftlich eine Antwort, die Zusicherung».
+t: Wie viele Quadratmeter hat die neue Wohnung? || كم متراً مربعاً؟ || 95 ;; fünfundneunzig || 95 Quadratmeter. || «95 Quadratmeter, vier Zimmer».
+
+=== amt12 | 3 | jobcenter | Nachzahlung bei den Nebenkosten | مبلغ إضافي في التكاليف الإضافية للسكن
+@ السيدة عائشة وصلتها فاتورة التدفئة والتكاليف الإضافية، وعليها دفع مبلغ إضافي كبير. تسأل الجوب سنتر.
+A = Frau Aisha | مستفيدة | f
+B = Frau Hartmann | موظفة قسم المساعدات المالية | f
+A: Ich habe die Nebenkostenabrechnung bekommen. | Ich muss 412 Euro nachzahlen. | Das kann ich nicht bezahlen. || وصلتني فاتورة التكاليف الإضافية. | يجب أن أدفع 412 يورو إضافية. | لا أستطيع دفع ذلك.
+B: Keine Sorge. | Nachzahlungen für Heizung und Nebenkosten können wir übernehmen, wenn sie angemessen sind. || لا تقلقي. | المبالغ الإضافية للتدفئة والتكاليف الإضافية يمكن أن نتكفّل بها إن كانت معقولة.
+A: Was muss ich dafür tun? || ماذا يجب أن أفعل لذلك؟
+B: Reichen Sie die Abrechnung bitte schnell bei uns ein. | Am besten innerhalb der Frist, die der Vermieter nennt. || قدّمي الفاتورة لدينا بسرعة من فضلك. | الأفضل خلال المهلة التي يذكرها المؤجر.
+A: Hier steht, ich soll bis zum 15. März zahlen. || هنا مكتوب أنه يجب أن أدفع حتى 15 مارس.
+B: Dann geben Sie uns die Abrechnung heute noch. | Wir zahlen dann, wenn alles bewilligt ist, direkt an den Vermieter. || إذن أعطينا الفاتورة اليوم. | وعندما تتم الموافقة ندفع مباشرة إلى المؤجر.
+A: Und meine Abschläge? | Der Vermieter will ab April 40 Euro mehr pro Monat. || والدفعات الشهرية؟ | المؤجر يريد ابتداءً من أبريل 40 يورو أكثر كل شهر.
+B: Das ist auch eine Veränderung. | Legen Sie das Schreiben bei, dann passen wir Ihre Leistungen an. || هذا أيضاً تغيير. | أرفقي الرسالة، وعندها نعدّل مساعدتك.
+A: Was ist, wenn ich eine Gutschrift bekomme statt einer Nachzahlung? || وماذا إذا حصلت على مبلغ مُسترد بدل الدفع الإضافي؟
+B: Dann müssen Sie das auch melden, denn das Guthaben wird angerechnet. || عندها يجب أن تبلّغي عن ذلك أيضاً، لأن الرصيد المسترد يُحتسب.
+A: Verstanden. | Danke, jetzt bin ich viel ruhiger. || فهمت. | شكراً، الآن أنا أهدأ بكثير.
+p: Ich muss 412 Euro nachzahlen = يجب أن أدفع 412 يورو إضافية
+p: Keine Sorge = لا تقلقي
+p: wenn sie angemessen sind = إن كانت معقولة
+p: Reichen Sie die Abrechnung ein = قدّمي الفاتورة
+p: innerhalb der Frist = خلال المهلة
+p: direkt an den Vermieter zahlen = الدفع مباشرة إلى المؤجر
+p: 40 Euro mehr pro Monat = 40 يورو أكثر كل شهر
+p: Jetzt bin ich viel ruhiger = الآن أنا أهدأ بكثير
+v: die Nachzahlung, -en = الدفعة الإضافية (المتأخرة)
+v: die Heizung = التدفئة
+v: einreichen = يقدّم (أوراقاً)
+v: die Frist, -en = المهلة
+v: bewilligen = يوافق (على طلب)
+v: der Abschlag, Abschläge = الدفعة الشهرية المسبقة
+v: die Gutschrift / das Guthaben = المبلغ المسترد / الرصيد
+tip: فاتورة التكاليف الإضافية (Nebenkostenabrechnung) تأتي مرة في السنة. قدّمها فوراً للجوب سنتر — سواء كانت دفعاً إضافياً أو مبلغاً مسترداً.
+q: Wie viel muss Frau Aisha nachzahlen? || كم يجب أن تدفع إضافياً؟ || 40 Euro ;; *412 Euro ;; 15 Euro || «Ich muss 412 Euro nachzahlen».
+q: An wen zahlt das Jobcenter? || لمن يدفع الجوب سنتر؟ || An Frau Aisha ;; *Direkt an den Vermieter ;; An die Bank || «direkt an den Vermieter».
+q: Was will der Vermieter ab April? || ماذا يريد المؤجر من أبريل؟ || Weniger Geld ;; *40 Euro mehr pro Monat ;; Eine neue Kaution || «ab April 40 Euro mehr pro Monat».
+q: Muss sie eine Gutschrift melden? || هل تبلّغ عن المبلغ المسترد؟ || Nein ;; *Ja ;; Nur wenn sie will || «Dann müssen Sie das auch melden».
+t: Bis wann soll sie bezahlen? || حتى متى تدفع؟ || 15. märz ;; 15 märz ;; bis zum 15. märz ;; fünfzehnten märz ;; 15.03. || Bis zum 15. März. || «bis zum 15. März».
+
+=== amt13 | 2 | jobcenter | Mehrbedarf in der Schwangerschaft | احتياج إضافي أثناء الحمل
+@ السيدة لينا حامل في الشهر الخامس، وتسأل الجوب سنتر عن المساعدة الإضافية.
+A = Frau Lina | مستفيدة | f
+B = Herr Schulte | موظف قسم المساعدات المالية | m
+A: Guten Tag, ich bin schwanger, im fünften Monat. | Eine Bekannte hat gesagt, dass ich mehr Geld bekommen kann. || نهارك سعيد، أنا حامل في الشهر الخامس. | قالت لي معارفة إنني أستطيع الحصول على مال أكثر.
+B: Herzlichen Glückwunsch! | Ja, ab der 13. Schwangerschaftswoche gibt es einen Mehrbedarf. || تهانينا! | نعم، ابتداءً من الأسبوع 13 من الحمل يوجد احتياج إضافي.
+A: Was brauchen Sie dafür von mir? || ماذا تحتاجون مني لذلك؟
+B: Eine Kopie aus dem Mutterpass mit dem errechneten Geburtstermin oder eine Bescheinigung von Ihrer Frauenärztin. || نسخة من دفتر الأمومة فيها موعد الولادة المتوقع، أو شهادة من طبيبة النساء.
+A: Und gibt es auch Hilfe für Babysachen? | Wir haben noch gar nichts. || وهل توجد مساعدة لأغراض الطفل أيضاً؟ | ليس عندنا شيء بعد.
+B: Ja, Sie können eine Erstausstattung bei Schwangerschaft und Geburt beantragen. | Zum Beispiel für Kleidung, einen Kinderwagen und ein Bett. || نعم، يمكنك طلب «التجهيز الأول» عند الحمل والولادة. | مثلاً للملابس، وعربة الطفل، والسرير.
+A: Muss ich dafür Rechnungen sammeln? || هل يجب أن أجمع فواتير لذلك؟
+B: Meistens zahlen wir eine Pauschale. | Das steht dann in Ihrem Bescheid. || غالباً ندفع مبلغاً مقطوعاً. | وهذا يُكتب في قرارك.
+A: Gibt es noch andere Stellen, die helfen? || هل هناك جهات أخرى تساعد؟
+B: Ja, die Schwangerschaftsberatung, zum Beispiel bei der Caritas oder pro familia. | Dort gibt es auch Hilfe bei Anträgen wie Kindergeld und Elterngeld. || نعم، استشارة الحمل، مثلاً عند كاريتاس أو pro familia. | وهناك أيضاً مساعدة في طلبات مثل Kindergeld وElterngeld.
+A: Das ist sehr hilfreich, danke. || هذا مفيد جداً، شكراً.
+p: im fünften Monat = في الشهر الخامس
+p: ab der 13. Schwangerschaftswoche = ابتداءً من الأسبوع 13 من الحمل
+p: Was brauchen Sie dafür von mir? = ماذا تحتاجون مني لذلك؟
+p: der errechnete Geburtstermin = موعد الولادة المتوقع
+p: Wir haben noch gar nichts = ليس عندنا شيء بعد
+p: eine Erstausstattung beantragen = طلب التجهيز الأول
+p: eine Pauschale zahlen = دفع مبلغ مقطوع
+p: Hilfe bei Anträgen = مساعدة في الطلبات
+v: der Mehrbedarf = الاحتياج الإضافي (مبلغ إضافي)
+v: die Bekannte, -n = المعارفة / الصديقة
+v: der Geburtstermin = موعد الولادة
+v: die Erstausstattung = التجهيز الأول
+v: der Kinderwagen, - = عربة الطفل
+v: die Pauschale, -n = المبلغ المقطوع
+v: der Bescheid, -e = القرار الرسمي
+v: hilfreich = مفيد
+tip: «Mehrbedarf» = مبلغ إضافي لحالات خاصة (حمل، أب/أم وحيد، مرض معين). المبالغ تتغيّر، فاسأل في الجوب سنتر أو مركز الاستشارة عن وضعك.
+q: Im wievielten Monat ist Frau Lina? || في أي شهر هي؟ || Im dritten ;; *Im fünften ;; Im achten || «im fünften Monat».
+q: Ab wann gibt es den Mehrbedarf? || متى يبدأ الاحتياج الإضافي؟ || Ab der Geburt ;; *Ab der 13. Schwangerschaftswoche ;; Ab dem 1. Monat || «ab der 13. Schwangerschaftswoche».
+q: Wofür ist die Erstausstattung? || لماذا التجهيز الأول؟ || Für Urlaub ;; *Für Babysachen wie Kleidung und Kinderwagen ;; Für ein Auto || أمثلة: Kleidung, Kinderwagen, Bett.
+q: Wo gibt es noch Beratung? || أين توجد استشارة أخرى؟ || Bei der Polizei ;; *Bei der Schwangerschaftsberatung ;; Im Supermarkt || «Caritas oder pro familia».
+t: Was soll sie aus dem Mutterpass kopieren? (den …) || ماذا تنسخ من دفتر الأمومة؟ || geburtstermin ;; den geburtstermin ;; den errechneten geburtstermin || Den errechneten Geburtstermin. || der Geburtstermin = موعد الولادة.
+
+=== amt14 | 2 | jobcenter | Ich verstehe meinen Bescheid nicht | لا أفهم القرار الذي وصلني
+@ السيد أنس وصله «قرار» (Bescheid) من الجوب سنتر فيه أرقام كثيرة. يذهب ليسأل.
+A = Herr Anas | مستفيد | m
+B = Frau Hartmann | موظفة قسم المساعدات المالية | f
+A: Entschuldigung, ich habe diesen Bescheid bekommen und verstehe ihn nicht ganz. | Können Sie mir helfen? || عذراً، وصلني هذا القرار ولا أفهمه تماماً. | هل يمكنك أن تساعديني؟
+B: Gern. | Schauen wir zusammen. | Auf der ersten Seite steht, für welchen Zeitraum Sie Geld bekommen. || بكل سرور. | لننظر معاً. | في الصفحة الأولى مكتوب لأي فترة تحصل على المال.
+A: Ah, von Januar bis Dezember. | Und was ist der „Regelbedarf“? || آه، من يناير حتى ديسمبر. | وما هو «Regelbedarf»؟
+B: Das ist das Geld für Ihren Alltag: Essen, Kleidung, Strom, Handy. || هذا هو المال لحياتك اليومية: الأكل، الملابس، الكهرباء، الهاتف.
+A: Und hier „Kosten der Unterkunft“? || وهنا «تكاليف السكن»؟
+B: Das ist Ihre Miete mit Heizung und Nebenkosten. | Die überweisen wir in Ihrem Fall direkt an den Vermieter. || هذا إيجارك مع التدفئة والتكاليف الإضافية. | في حالتك نحوّلها مباشرة إلى المؤجر.
+A: Warum ist der Betrag im März kleiner? || لماذا المبلغ في مارس أقل؟
+B: Im März hatten Sie Einkommen von Ihrem Minijob. | Ein Teil davon wurde angerechnet. || في مارس كان لديك دخل من عملك الصغير. | وجزء منه احتُسب.
+A: Ach so. | Und was ist das hier unten, „Rechtsbehelfsbelehrung“? || آه، فهمت. | وما هذا هنا في الأسفل، «Rechtsbehelfsbelehrung»؟
+B: Da steht, wie Sie Widerspruch einlegen können, wenn Sie nicht einverstanden sind, und bis wann. || هناك مكتوب كيف تقدّم اعتراضاً إن لم تكن موافقاً، وحتى متى.
+A: Gut zu wissen. | Jetzt verstehe ich es viel besser. || جيد أن أعرف. | الآن أفهمه أفضل بكثير.
+p: Ich verstehe ihn nicht ganz = لا أفهمه تماماً
+p: Schauen wir zusammen = لننظر معاً
+p: für welchen Zeitraum = لأي فترة
+p: das Geld für Ihren Alltag = المال لحياتك اليومية
+p: Miete mit Heizung und Nebenkosten = الإيجار مع التدفئة والتكاليف الإضافية
+p: Warum ist der Betrag kleiner? = لماذا المبلغ أقل؟
+p: Widerspruch einlegen = تقديم اعتراض
+p: wenn Sie nicht einverstanden sind = إن لم تكن موافقاً
+v: der Bescheid, -e = القرار الرسمي
+v: der Zeitraum = الفترة الزمنية
+v: der Regelbedarf = المبلغ الأساسي (لاحتياجات الحياة)
+v: die Kosten der Unterkunft (KdU) = تكاليف السكن
+v: überweisen = يحوّل (مالاً)
+v: der Betrag, Beträge = المبلغ
+v: die Rechtsbehelfsbelehrung = توضيح طرق الاعتراض القانونية
+v: einverstanden = موافق
+tip: اقرأ دائماً آخر جزء من أي قرار: «Rechtsbehelfsbelehrung» — فيه مهلة الاعتراض (غالباً شهر واحد). لا تخجل من السؤال: «Können Sie mir den Bescheid bitte erklären?»
+q: Was ist der „Regelbedarf“? || ما هو Regelbedarf؟ || Die Miete ;; *Geld für Essen, Kleidung, Strom usw. ;; Eine Strafe || «das Geld für Ihren Alltag».
+q: Wohin geht das Geld für die Miete? || إلى أين يذهب مال الإيجار؟ || Auf sein Konto ;; *Direkt an den Vermieter ;; Zur Krankenkasse || «direkt an den Vermieter».
+q: Warum ist der Betrag im März kleiner? || لماذا مبلغ مارس أقل؟ || Strafe ;; *Einkommen vom Minijob ;; Fehler || «Im März hatten Sie Einkommen von Ihrem Minijob».
+q: Was steht in der Rechtsbehelfsbelehrung? || ماذا في Rechtsbehelfsbelehrung؟ || Die Adresse vom Arzt ;; *Wie und bis wann man Widerspruch einlegt ;; Die Öffnungszeiten || هذا ما شرحته الموظفة.
+t: Für welche Monate bekommt er Geld? (von … bis …) || لأي أشهر؟ || januar bis dezember ;; von januar bis dezember || Von Januar bis Dezember. || «von Januar bis Dezember».
+
+=== amt15 | 3 | jobcenter | Widerspruch einlegen | تقديم اعتراض
+@ السيد مصطفى يرى أن الجوب سنتر حسب إيجاره بشكل خاطئ. يذهب إلى استشارة اجتماعية ليكتب اعتراضاً.
+A = Herr Mustafa | مستفيد | m
+B = Frau Graf | مستشارة اجتماعية | f
+A: Das Jobcenter zahlt nur 520 Euro Miete, aber meine Miete ist 580 Euro. | Ich glaube, das ist ein Fehler. || الجوب سنتر يدفع 520 يورو إيجاراً فقط، لكن إيجاري 580 يورو. | أظن أن هذا خطأ.
+B: Wann haben Sie den Bescheid bekommen? || متى وصلك القرار؟
+A: Vor ungefähr zwei Wochen, hier ist der Umschlag mit dem Datum. || قبل أسبوعين تقريباً، هذا هو الظرف مع التاريخ.
+B: Gut, dann haben Sie noch Zeit. | Gegen einen Bescheid können Sie innerhalb eines Monats Widerspruch einlegen. || جيد، إذن عندك وقت. | يمكنك الاعتراض على القرار خلال شهر واحد.
+A: Muss ich einen Anwalt nehmen? || هل يجب أن أوكّل محامياً؟
+B: Für den Widerspruch nicht. | Wir schreiben ihn zusammen. | Wichtig sind Ihr Name, die Kunden- oder BG-Nummer, das Datum des Bescheids und Ihre Begründung. || للاعتراض لا. | سنكتبه معاً. | المهم اسمك، ورقم الزبون أو الأسرة، وتاريخ القرار، وسببك.
+A: Was schreibe ich als Begründung? || ماذا أكتب كسبب؟
+B: Zum Beispiel: Die Miete wurde falsch berechnet, laut Mietvertrag beträgt sie 580 Euro. | Legen Sie eine Kopie vom Mietvertrag bei. || مثلاً: الإيجار حُسب بشكل خاطئ، حسب عقد الإيجار هو 580 يورو. | أرفق نسخة من عقد الإيجار.
+A: Und muss ich den Widerspruch unterschreiben? || وهل يجب أن أوقّع الاعتراض؟
+B: Ja, unbedingt. | Geben Sie ihn persönlich ab und lassen Sie sich den Eingang auf einer Kopie bestätigen. || نعم، بالتأكيد. | سلّمه شخصياً واطلب ختم الاستلام على نسخة.
+A: Sehr gut, dann habe ich einen Beweis. | Vielen Dank für Ihre Hilfe. || ممتاز، هكذا يكون عندي دليل. | شكراً جزيلاً على مساعدتك.
+p: Ich glaube, das ist ein Fehler = أظن أن هذا خطأ
+p: Dann haben Sie noch Zeit = إذن عندك وقت
+p: innerhalb eines Monats Widerspruch einlegen = الاعتراض خلال شهر
+p: Muss ich einen Anwalt nehmen? = هل أوكّل محامياً؟
+p: Wir schreiben ihn zusammen = سنكتبه معاً
+p: Die Miete wurde falsch berechnet = الإيجار حُسب بشكل خاطئ
+p: laut Mietvertrag = حسب عقد الإيجار
+p: den Eingang bestätigen lassen = طلب تأكيد الاستلام
+v: der Widerspruch, -sprüche = الاعتراض
+v: der Fehler, - = الخطأ
+v: der Umschlag, -schläge = الظرف
+v: der Anwalt, Anwälte = المحامي
+v: die Begründung, -en = التعليل / السبب
+v: berechnen = يحسب
+v: der Eingang = الاستلام / الوصول
+v: der Beweis, -e = الدليل
+tip: الاعتراض (Widerspruch) مجاني ومن حقك. اكتبه كتابياً ووقّعه، وسلّمه قبل نهاية المهلة المذكورة في القرار، واطلب ختم «Eingangsstempel» على نسختك.
+q: Was ist das Problem? || ما المشكلة؟ || Er hat kein Geld bekommen ;; *Das Jobcenter zahlt zu wenig Miete ;; Er hat keine Wohnung || 520 statt 580 Euro.
+q: Wie lange hat man Zeit für einen Widerspruch? || كم المهلة للاعتراض؟ || Eine Woche ;; *Einen Monat ;; Ein Jahr || «innerhalb eines Monats».
+q: Was soll er beilegen? || ماذا يرفق؟ || Ein Foto ;; *Eine Kopie vom Mietvertrag ;; Seinen Pass || «Legen Sie eine Kopie vom Mietvertrag bei».
+q: Warum soll er sich den Eingang bestätigen lassen? || لماذا تأكيد الاستلام؟ || Für die Bank ;; *Damit er einen Beweis hat ;; Weil es Pflicht ist || «dann habe ich einen Beweis».
+t: Wie hoch ist seine Miete laut Mietvertrag? || كم إيجاره حسب العقد؟ || 580 ;; 580 euro ;; fünfhundertachtzig || 580 Euro. || «laut Mietvertrag beträgt sie 580 Euro».

@@ -1,0 +1,182 @@
+=== med11 | 2 | arzt | Blutdruck messen | قياس ضغط الدم
+@ فحص روتيني. الممرضة تقيس ضغط السيد صالح، ثم يتحدث مع الطبيب عن النتيجة.
+A = Dr. Neumann | طبيب العائلة | m
+B = Herr Saleh | مريض | m
+A: Herr Saleh, Ihr Blutdruck ist heute 160 zu 95. | Das ist zu hoch. || سيد صالح، ضغط دمك اليوم 160 على 95. | هذا مرتفع جداً.
+B: Oh. | Ich fühle mich aber eigentlich ganz gut. || أوه. | لكنني في الحقيقة أشعر بأنني بخير.
+A: Das ist typisch. | Hoher Blutdruck tut oft nicht weh, aber er kann auf Dauer Herz und Gefäße schädigen. || هذا نموذجي. | الضغط المرتفع لا يؤلم غالباً، لكنه قد يضر بالقلب والأوعية على المدى الطويل.
+B: Vielleicht war ich nur aufgeregt. | Ich bin schnell hierhergelaufen. || ربما كنت متوتراً فقط. | جئت إلى هنا مسرعاً.
+A: Das kann sein. | Deshalb möchte ich, dass Sie zu Hause eine Woche lang messen, morgens und abends. || ممكن. | لذلك أريدك أن تقيس في البيت لمدة أسبوع، صباحاً ومساءً.
+B: Ich habe aber kein Messgerät. || لكن ليس عندي جهاز قياس.
+A: Ein Gerät für den Oberarm bekommen Sie in der Apotheke. | Schreiben Sie die Werte bitte in eine Tabelle. || تحصل على جهاز للعضد من الصيدلية. | اكتب القيم من فضلك في جدول.
+B: Was kann ich selbst für einen besseren Blutdruck tun? || ماذا يمكنني أن أفعل بنفسي لضغط أفضل؟
+A: Weniger Salz, mehr Bewegung, nicht rauchen und wenig Alkohol. | Rauchen Sie? || ملح أقل، حركة أكثر، عدم التدخين، وقليل من الكحول. | هل تدخّن؟
+B: Ja, leider, ungefähr zehn Zigaretten am Tag. || نعم، للأسف، حوالي عشر سجائر في اليوم.
+A: Dann wäre Aufhören das Beste für Ihr Herz. | Wir sprechen in einer Woche über die Werte. || إذن التوقف هو الأفضل لقلبك. | سنتحدث عن القيم بعد أسبوع.
+p: 160 zu 95 = 160 على 95 (قراءة الضغط)
+p: Das ist zu hoch = هذا مرتفع جداً
+p: auf Dauer = على المدى الطويل
+p: Ich war nur aufgeregt = كنت متوتراً فقط
+p: eine Woche lang messen = القياس لمدة أسبوع
+p: morgens und abends = صباحاً ومساءً
+p: die Werte in eine Tabelle schreiben = كتابة القيم في جدول
+p: Was kann ich selbst tun? = ماذا يمكنني أن أفعل بنفسي؟
+v: der Blutdruck = ضغط الدم
+v: das Gefäß, -e = الوعاء الدموي
+v: schädigen = يضر / يؤذي
+v: aufgeregt = متوتر / منفعل
+v: das Messgerät, -e = جهاز القياس
+v: der Oberarm, -e = العضد (الجزء العلوي من الذراع)
+v: der Wert, -e = القيمة
+tip: قراءة الضغط تُقال: «hundertsechzig zu fünfundneunzig». وإذا قال الطبيب «Ihre Werte sind gut» فهذا يعني أن النتائج جيدة.
+q: Wie ist der Blutdruck von Herrn Saleh? || كيف ضغط السيد صالح؟ || Zu niedrig ;; Normal ;; *Zu hoch || «Das ist zu hoch».
+q: Was soll er eine Woche lang machen? || ماذا يفعل لمدة أسبوع؟ || Nichts essen ;; *Zu Hause Blutdruck messen ;; Im Bett bleiben || «zu Hause eine Woche lang messen».
+q: Wo bekommt er ein Messgerät? || أين يحصل على جهاز القياس؟ || Im Jobcenter ;; *In der Apotheke ;; Beim Bäcker || «bekommen Sie in der Apotheke».
+q: Was ist NICHT gut für den Blutdruck? || ما الذي ليس جيداً للضغط؟ || Bewegung ;; *Viel Salz ;; Nicht rauchen || «Weniger Salz».
+t: Wie viele Zigaretten raucht er am Tag? || كم سيجارة يدخن يومياً؟ || zehn ;; 10 ;; ungefähr zehn ;; zehn zigaretten || Ungefähr zehn. || «ungefähr zehn Zigaretten am Tag».
+
+=== med12 | 2 | arzt | Blutabnahme und Laborwerte | سحب الدم ونتائج المختبر
+@ السيدة عمر جاءت لسحب الدم صباحاً، وبعد أسبوع تسأل عن النتائج.
+A = Frau Omar | مريضة | f
+B = Frau Krüger | مساعدة طبية | f
+A: Guten Morgen, ich habe heute einen Termin zur Blutabnahme. || صباح الخير، عندي اليوم موعد لسحب الدم.
+B: Guten Morgen. | Sind Sie nüchtern? | Haben Sie heute schon etwas gegessen oder getrunken? || صباح الخير. | هل أنت صائمة؟ | هل أكلتِ أو شربتِ شيئاً اليوم؟
+A: Nur Wasser, so wie man mir gesagt hat. || ماء فقط، كما قيل لي.
+B: Sehr gut. | Bitte machen Sie den linken Arm frei und machen Sie eine Faust. || ممتاز. | من فضلك اكشفي الذراع اليسرى واقبضي يدك.
+A: Ich muss ehrlich sagen, ich habe ein bisschen Angst vor Spritzen. || يجب أن أقول بصراحة، أخاف قليلاً من الإبر.
+B: Das sagen viele. | Schauen Sie einfach weg, es piekst nur kurz. || كثيرون يقولون ذلك. | انظري بعيداً فقط، إنها وخزة قصيرة.
+A: Wann bekomme ich die Ergebnisse? || متى أحصل على النتائج؟
+B: In etwa einer Woche. | Rufen Sie dann bitte an oder machen Sie einen Termin zur Besprechung. || بعد أسبوع تقريباً. | اتصلي عندها أو احجزي موعداً لمناقشتها.
+A: Und wenn etwas nicht in Ordnung ist? || وإذا كان هناك شيء غير سليم؟
+B: Dann meldet sich die Praxis bei Ihnen. | So, fertig. | Drücken Sie bitte zwei Minuten auf das Pflaster. || عندها تتصل بك العيادة. | هكذا، انتهينا. | اضغطي من فضلك دقيقتين على اللاصق.
+A: Das ging ja schnell. | Danke schön! || كان ذلك سريعاً. | شكراً جزيلاً!
+p: einen Termin zur Blutabnahme = موعد لسحب الدم
+p: Sind Sie nüchtern? = هل أنت صائمة (بلا أكل)؟
+p: machen Sie den Arm frei = اكشفي الذراع
+p: eine Faust machen = قبض اليد
+p: Angst vor Spritzen = الخوف من الإبر
+p: es piekst nur kurz = وخزة قصيرة فقط
+p: einen Termin zur Besprechung = موعد لمناقشة النتائج
+p: Dann meldet sich die Praxis bei Ihnen = عندها تتصل بك العيادة
+v: die Blutabnahme, -n = سحب الدم
+v: nüchtern = صائم (دون أكل قبل الفحص)
+v: die Faust, Fäuste = قبضة اليد
+v: die Spritze, -n = الإبرة / الحقنة
+v: pieksen = يخز
+v: das Ergebnis, -se = النتيجة
+v: das Pflaster, - = اللاصق الطبي
+tip: «nüchtern» عند الطبيب تعني: لا أكل ولا قهوة قبل الفحص، الماء غالباً مسموح. اسأل دائماً: «Darf ich vorher Wasser trinken?»
+q: Was hat Frau Omar heute getrunken? || ماذا شربت اليوم؟ || Kaffee ;; *Nur Wasser ;; Tee mit Zucker || «Nur Wasser».
+q: Wovor hat sie Angst? || ممّ تخاف؟ || Vor dem Arzt ;; *Vor Spritzen ;; Vor Hunden || «ich habe … Angst vor Spritzen».
+q: Wann kommen die Ergebnisse? || متى تأتي النتائج؟ || Morgen ;; *In etwa einer Woche ;; In einem Monat || «In etwa einer Woche».
+q: Was bedeutet „nüchtern“ hier? || ما معنى nüchtern هنا؟ || *دون أكل ;; دون نوم ;; دون دواء || قبل فحص الدم: لا تأكل.
+t: Wie lange soll sie auf das Pflaster drücken? || كم دقيقة تضغط على اللاصق؟ || zwei minuten ;; 2 minuten ;; zwei || Zwei Minuten. || «Drücken Sie bitte zwei Minuten auf das Pflaster».
+
+=== med13 | 3 | arzt | Diabetes-Kontrolle | فحص دوري للسكري
+@ السيد منصور مصاب بالسكري من النوع الثاني، ويأتي إلى الفحص الدوري كل ثلاثة أشهر.
+A = Dr. Neumann | طبيب العائلة | m
+B = Herr Mansour | مريض سكري | m
+A: Herr Mansour, Ihr Langzeitzucker ist leider etwas gestiegen. || سيد منصور، السكر التراكمي عندك ارتفع قليلاً للأسف.
+B: Ja, das habe ich befürchtet. | In den letzten Wochen hatte ich viel Stress und habe unregelmäßig gegessen. || نعم، كنت أخشى ذلك. | في الأسابيع الأخيرة كان عندي ضغط كثير وأكلت بشكل غير منتظم.
+A: Nehmen Sie Ihre Tabletten regelmäßig? || هل تأخذ حبوبك بانتظام؟
+B: Meistens schon. | Ehrlich gesagt vergesse ich die Abendtablette manchmal. || في الغالب نعم. | بصراحة، أنسى حبة المساء أحياناً.
+A: Danke für Ihre Ehrlichkeit. | Vielleicht hilft ein Wecker im Handy. || شكراً لصراحتك. | ربما يساعدك منبّه في الهاتف.
+B: Gute Idee. | Muss ich jetzt Insulin spritzen? || فكرة جيدة. | هل يجب أن أحقن الإنسولين الآن؟
+A: Nein, im Moment nicht. | Wir versuchen es zuerst mit regelmäßiger Einnahme und etwas mehr Bewegung. || لا، ليس الآن. | سنحاول أولاً بأخذ الدواء بانتظام وبحركة أكثر قليلاً.
+B: Was genau meinen Sie mit Bewegung? | Ich arbeite den ganzen Tag. || ماذا تقصد بالحركة بالضبط؟ | أنا أعمل طوال اليوم.
+A: Schon dreißig Minuten zügiges Gehen am Tag helfen. | Zum Beispiel eine Haltestelle früher aussteigen. || حتى ثلاثون دقيقة من المشي السريع يومياً تساعد. | مثلاً أن تنزل قبل محطة واحدة.
+B: Das kann ich machen. | Soll ich auch zum Augenarzt gehen? || أستطيع ذلك. | هل يجب أن أذهب أيضاً إلى طبيب العيون؟
+A: Ja, Diabetiker sollten die Augen regelmäßig kontrollieren lassen. | Und zeigen Sie mir bitte noch Ihre Füße. || نعم، يجب على مرضى السكري فحص أعينهم بانتظام. | وأرني من فضلك قدميك أيضاً.
+p: Der Langzeitzucker ist gestiegen = السكر التراكمي ارتفع
+p: Das habe ich befürchtet = كنت أخشى ذلك
+p: unregelmäßig gegessen = أكل بشكل غير منتظم
+p: Ehrlich gesagt = بصراحة
+p: Danke für Ihre Ehrlichkeit = شكراً لصراحتك
+p: Insulin spritzen = حقن الإنسولين
+p: eine Haltestelle früher aussteigen = النزول قبل محطة واحدة
+p: regelmäßig kontrollieren lassen = إجراء فحص منتظم
+v: der Diabetes = السكري
+v: der Langzeitzucker (HbA1c) = السكر التراكمي
+v: befürchten = يخشى
+v: die Einnahme = تناول (الدواء)
+v: zügig = سريع / بخطى سريعة
+v: der Diabetiker, - = مريض السكري
+v: das Insulin = الإنسولين
+tip: الصراحة مع الطبيب مهمة: «Ehrlich gesagt vergesse ich manchmal …». الطبيب في ألمانيا لا يلومك عادة، بل يبحث معك عن حل.
+q: Was ist gestiegen? || ما الذي ارتفع؟ || Der Blutdruck ;; *Der Langzeitzucker ;; Das Gewicht || «Ihr Langzeitzucker ist … gestiegen».
+q: Welche Tablette vergisst er manchmal? || أي حبة ينساها أحياناً؟ || Die Morgentablette ;; *Die Abendtablette ;; Keine || «vergesse ich die Abendtablette manchmal».
+q: Was schlägt der Arzt als Erinnerung vor? || ماذا يقترح الطبيب للتذكير؟ || *Einen Wecker im Handy ;; Einen Zettel im Auto ;; Seine Frau || «Vielleicht hilft ein Wecker im Handy».
+q: Was bedeutet „zügiges Gehen“? || ما معنى zügiges Gehen؟ || المشي البطيء ;; *المشي السريع ;; الجري || zügig = بسرعة.
+t: Zu welchem Facharzt soll er auch gehen? (zum …) || إلى أي طبيب مختص يذهب أيضاً؟ || augenarzt ;; zum augenarzt || Zum Augenarzt. || مرضى السكري يفحصون العيون بانتظام.
+
+=== med14 | 1 | arzt | Impfung | التطعيم
+@ السيدة سعيد تسأل طبيبة العائلة عن التطعيمات التي تحتاجها.
+A = Frau Said | مريضة | f
+B = Dr. Weber | طبيبة العائلة | f
+A: Frau Doktor, ich habe noch eine Frage zu Impfungen. | Brauche ich eine Grippeimpfung? || دكتورة، عندي سؤال آخر عن التطعيمات. | هل أحتاج لقاح الإنفلونزا؟
+B: Haben Sie Ihren Impfpass dabei? | Dann schaue ich gleich nach. || هل معك دفتر التطعيم؟ | عندها أنظر فوراً.
+A: Ja, hier. | Den habe ich aus meinem Heimatland mitgebracht, aber er ist auf Arabisch. || نعم، تفضّلي. | أحضرته من بلدي، لكنه بالعربية.
+B: Kein Problem, die Namen der Impfstoffe kann ich meistens lesen. | Ihre Tetanusimpfung ist schon über zehn Jahre alt. || لا مشكلة، أسماء اللقاحات أستطيع قراءتها غالباً. | لقاح الكزاز عندك مر عليه أكثر من عشر سنوات.
+A: Muss ich die auffrischen? || هل يجب أن أجدّده؟
+B: Ja, das empfehle ich. | Wir können das heute gleich machen. || نعم، أنصح بذلك. | يمكننا أن نفعل ذلك اليوم مباشرة.
+A: Hat die Impfung Nebenwirkungen? || هل للقاح آثار جانبية؟
+B: Der Arm kann ein, zwei Tage wehtun oder etwas rot werden. | Das ist normal. || قد يؤلم الذراع يوماً أو يومين أو يحمرّ قليلاً. | هذا طبيعي.
+A: Und die Grippeimpfung? || ولقاح الإنفلونزا؟
+B: Die gibt es jeden Herbst. | Für Sie ist sie nicht unbedingt nötig, aber Sie können sie gern bekommen. || يُعطى كل خريف. | ليس ضرورياً لكِ بالضرورة، لكن يمكنك أخذه إن أردتِ.
+A: Dann mache ich heute Tetanus und überlege mir die Grippeimpfung noch. || إذن آخذ اليوم لقاح الكزاز وأفكر بعد في لقاح الإنفلونزا.
+p: eine Frage zu Impfungen = سؤال عن التطعيمات
+p: Haben Sie Ihren Impfpass dabei? = هل معك دفتر التطعيم؟
+p: Dann schaue ich gleich nach = عندها أتحقق فوراً
+p: die Impfung auffrischen = تجديد اللقاح (جرعة منشطة)
+p: Das empfehle ich = أنصح بذلك
+p: Hat die Impfung Nebenwirkungen? = هل للقاح آثار جانبية؟
+p: nicht unbedingt nötig = ليس ضرورياً بالضرورة
+p: Ich überlege mir das noch = سأفكر في ذلك بعد
+v: die Impfung, -en = التطعيم / اللقاح
+v: der Impfpass, -pässe = دفتر التطعيم
+v: der Impfstoff, -e = مادة اللقاح
+v: der Tetanus = الكزاز
+v: auffrischen = يجدّد / ينشّط
+v: die Nebenwirkung, -en = الأثر الجانبي
+tip: احتفظ بدفتر التطعيم (Impfpass) الأصفر دائماً. وإذا لم يكن معك، اطلب من الطبيب أن يصدر لك واحداً جديداً: «Können Sie mir einen neuen Impfpass ausstellen?»
+q: Was hat Frau Said mitgebracht? || ماذا أحضرت معها؟ || Ihren Pass ;; *Ihren Impfpass ;; Ein Rezept || «Haben Sie Ihren Impfpass dabei?» – «Ja, hier».
+q: Welche Impfung bekommt sie heute? || أي لقاح تأخذ اليوم؟ || Grippe ;; *Tetanus ;; Keine || «Dann mache ich heute Tetanus».
+q: Welche Nebenwirkung ist normal? || أي أثر جانبي طبيعي؟ || Hohes Fieber eine Woche ;; *Der Arm tut ein, zwei Tage weh ;; Kopfschmerzen ein Monat || «Der Arm kann ein, zwei Tage wehtun».
+q: Was bedeutet „auffrischen“? || ما معنى auffrischen؟ || *يجدّد ;; يغسل ;; يلغي || تجديد اللقاح بجرعة جديدة.
+t: Wann gibt es die Grippeimpfung? (jeden …) || متى يُعطى لقاح الإنفلونزا؟ || herbst ;; jeden herbst ;; im herbst || Jeden Herbst. || der Herbst = الخريف.
+
+=== med15 | 1 | arzt | Neu in der Praxis: Anmeldung | مريض جديد: التسجيل في العيادة
+@ السيد يوسف انتقل إلى فيزل ويريد أن يسجّل كمريض جديد عند طبيب عائلة.
+A = Herr Youssef | مريض جديد | m
+B = Frau Lange | موظفة الاستقبال | f
+A: Guten Tag. | Ich bin neu in Wesel und suche einen Hausarzt. | Nehmen Sie noch neue Patienten auf? || نهارك سعيد. | أنا جديد في فيزل وأبحث عن طبيب عائلة. | هل ما زلتم تقبلون مرضى جدداً؟
+B: Ja, im Moment noch. | Bei welcher Krankenkasse sind Sie versichert? || نعم، حالياً ما زلنا. | لدى أي شركة تأمين صحي أنت مؤمَّن؟
+A: Bei der AOK. | Hier ist meine Karte. || لدى AOK. | هذه بطاقتي.
+B: Danke. | Bitte füllen Sie diesen Fragebogen aus: Adresse, Telefonnummer, Vorerkrankungen und Medikamente. || شكراً. | من فضلك املأ هذا الاستبيان: العنوان، ورقم الهاتف، والأمراض السابقة، والأدوية.
+A: Was bedeutet „Vorerkrankungen“? || ماذا تعني «Vorerkrankungen»؟
+B: Das sind Krankheiten, die Sie schon hatten oder haben, zum Beispiel Asthma oder Diabetes. || هي أمراض كانت عندك أو عندك الآن، مثلاً الربو أو السكري.
+A: Ah, verstehe. | Ich habe keine. | Nur eine Allergie gegen Penicillin. || آه، فهمت. | ليس عندي شيء. | فقط حساسية من البنسلين.
+B: Das ist sehr wichtig, schreiben Sie das bitte unbedingt auf. || هذا مهم جداً، اكتب ذلك بالتأكيد من فضلك.
+A: Mache ich. | Wie sind Ihre Sprechzeiten? || سأفعل. | ما هي أوقات الدوام عندكم؟
+B: Montag bis Freitag von acht bis zwölf, Montag und Donnerstag auch nachmittags. | Termine machen Sie am besten telefonisch oder online. || من الإثنين إلى الجمعة من الثامنة حتى الثانية عشرة، والإثنين والخميس بعد الظهر أيضاً. | الأفضل أن تحجز المواعيد هاتفياً أو عبر الإنترنت.
+A: Super, vielen Dank. || ممتاز، شكراً جزيلاً.
+p: Nehmen Sie noch neue Patienten auf? = هل ما زلتم تقبلون مرضى جدداً؟
+p: Bei welcher Krankenkasse sind Sie versichert? = لدى أي شركة تأمين أنت مؤمَّن؟
+p: einen Fragebogen ausfüllen = ملء استبيان
+p: eine Allergie gegen Penicillin = حساسية من البنسلين
+p: schreiben Sie das unbedingt auf = اكتب ذلك بالتأكيد
+p: Wie sind Ihre Sprechzeiten? = ما هي أوقات الدوام؟
+p: Termine telefonisch oder online = المواعيد هاتفياً أو عبر الإنترنت
+v: der Hausarzt, -ärzte = طبيب العائلة
+v: die Krankenkasse, -n = شركة التأمين الصحي
+v: versichert = مؤمَّن عليه
+v: der Fragebogen, - = الاستبيان / الاستمارة
+v: die Vorerkrankung, -en = مرض سابق / مزمن
+v: die Allergie, -n = الحساسية
+v: die Sprechzeiten (Pl.) = أوقات استقبال المرضى
+tip: بعض العيادات لا تقبل مرضى جدداً («Aufnahmestopp»). اسأل بأدب: «Nehmen Sie noch neue Patienten auf?». وإن لم تجد طبيباً، تساعد شركة التأمين أو الرقم 116 117.
+q: Was sucht Herr Youssef? || عمّ يبحث السيد يوسف؟ || Einen Zahnarzt ;; *Einen Hausarzt ;; Eine Apotheke || «suche einen Hausarzt».
+q: Was sind „Vorerkrankungen“? || ما هي Vorerkrankungen؟ || Neue Termine ;; *Krankheiten, die man schon hatte oder hat ;; Medikamente aus der Apotheke || الموظفة شرحت ذلك بأمثلة: Asthma, Diabetes.
+q: Wogegen ist er allergisch? || ممّ عنده حساسية؟ || Gegen Nüsse ;; *Gegen Penicillin ;; Gegen Katzen || «eine Allergie gegen Penicillin».
+q: Wann hat die Praxis nachmittags auf? || متى تفتح العيادة بعد الظهر؟ || Jeden Tag ;; *Montag und Donnerstag ;; Nie || «Montag und Donnerstag auch nachmittags».
+t: Bei welcher Krankenkasse ist er versichert? || لدى أي شركة تأمين هو؟ || aok ;; bei der aok || Bei der AOK. || AOK شركة تأمين صحي حكومية كبيرة.

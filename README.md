@@ -30,3 +30,12 @@ tools/                سكربتات: توليد الصوت، فحص الكلم�
 1. أضف حواراً إلى `data/levelX.js` (أو ملفاً جديداً `data/level4.js` وأضفه في index.html، وأزل `locked` من المستوى 4 في meta.js).
 2. `node tools/tokens.js` يطبع الكلمات غير الموجودة في القاموس → أضفها إلى lexicon.js.
 3. ولّد الصوت: `node -e '…'` لإنشاء lines.json ثم `python tools/gen_audio.py` (يحتاج venv فيه piper-tts وأصوات Piper في /workspace/deutsch-tools/voices).
+
+## الأقسام الجديدة (Sammlungen und Listen)
+- 3 أقسام × 50 حواراً: عند الطبيب (`#/list/med`)، الجوب سنتر والدوائر (`#/list/amt`)، المقابلات والمراجعات الرسمية (`#/list/int`).
+- قائمتان: تعليم السياقة (`#/list/fahrschule`) ولغة الشارع (`#/list/umgang`) مع تصنيفات، بحث، نطق، طباعة، وترجمة الكلمة/العبارة.
+- المصدر النصي في `content/` (صيغة مختصرة) ← `python3 tools/build_content.py` يولّد `data/med.js, amt.js, int.js, list_*.js`.
+- القاموس الإضافي: `content/lexicon2/*.txt` ← `python3 tools/build_lex2.py` يولّد `data/lexicon2.js`؛ `node tools/missing2.js` يعرض الكلمات الناقصة.
+- الصوت: `tools/gen_audio2.py` (Piper TTS + ffmpeg) يولّد `assets/audio/<id>/<i>.mp3` ويكتب `data/audio.js`.
+- الفحص: `node tools/validate.js` (البيانات) و `node tools/test2.js` (متصفح بدون واجهة، الصور في `screenshots/` غير مرفوعة).
+- المحتوى للتدريب اللغوي فقط — ليس نصيحة طبية أو قانونية.

@@ -1,0 +1,187 @@
+=== int16 | 2 | bewerbung | Vorstellungsgespräch per Video | مقابلة عمل عبر الفيديو
+@ السيدة ميار في مقابلة فيديو لوظيفة في خدمة العملاء. في البداية توجد مشكلة تقنية صغيرة.
+A = Frau Roth | مسؤولة التوظيف | f
+B = Frau Mayar | متقدمة | f
+A: Guten Morgen, Frau Mayar. | Können Sie mich gut hören? || صباح الخير يا سيدة ميار. | هل تسمعينني جيداً؟
+B: Guten Morgen! | Ich höre Sie, aber ich sehe Sie leider nicht. | Ihre Kamera ist vielleicht noch aus. || صباح الخير! | أسمعك، لكنني للأسف لا أراك. | ربما الكاميرا عندك ما زالت مطفأة.
+A: Oh, danke für den Hinweis. | Jetzt? || أوه، شكراً على التنبيه. | والآن؟
+B: Ja, jetzt sehe ich Sie. || نعم، الآن أراك.
+A: Schön. | Sie haben sich für den Kundenservice beworben. | Haben Sie Erfahrung mit Beschwerden? || جميل. | تقدمتِ لخدمة العملاء. | هل عندك خبرة مع الشكاوى؟
+B: Ja, ich habe zwei Jahre in einem Callcenter gearbeitet. | Wichtig ist mir, dass der Kunde sich ernst genommen fühlt. || نعم، عملت سنتين في مركز اتصالات. | المهم بالنسبة لي أن يشعر الزبون بأنه مأخوذ على محمل الجد.
+A: Können Sie ein Beispiel geben? || هل يمكنك أن تعطي مثالاً؟
+B: Ein Kunde war wütend, weil sein Paket nicht ankam. | Ich habe ihm zugehört, mich entschuldigt und sofort eine Lösung angeboten: einen neuen Versand mit Expresslieferung. || زبون كان غاضباً لأن طرده لم يصل. | استمعت إليه، واعتذرت، وعرضت فوراً حلاً: إرسال جديد بالتوصيل السريع.
+A: Sehr gut. | Die Stelle ist zu 50 Prozent im Homeoffice. | Haben Sie zu Hause einen ruhigen Arbeitsplatz? || ممتاز. | الوظيفة 50 بالمئة من المنزل. | هل عندك في البيت مكان عمل هادئ؟
+B: Ja, ich habe ein kleines Arbeitszimmer mit schnellem Internet. || نعم، عندي غرفة عمل صغيرة مع إنترنت سريع.
+A: Perfekt. | Wir melden uns innerhalb von einer Woche per E-Mail. || ممتاز. | سنتواصل معك خلال أسبوع بالبريد الإلكتروني.
+p: Können Sie mich gut hören? = هل تسمعني جيداً؟
+p: Ihre Kamera ist noch aus = الكاميرا عندك مطفأة
+p: Danke für den Hinweis = شكراً على التنبيه
+p: dass der Kunde sich ernst genommen fühlt = أن يشعر الزبون بأنه مأخوذ على محمل الجد
+p: Können Sie ein Beispiel geben? = هل تعطي مثالاً؟
+p: Ich habe ihm zugehört = استمعت إليه
+p: eine Lösung anbieten = عرض حل
+p: innerhalb von einer Woche = خلال أسبوع
+v: das Video-Interview = المقابلة عبر الفيديو
+v: die Kamera = الكاميرا
+v: der Kundenservice = خدمة العملاء
+v: die Beschwerde, -n = الشكوى
+v: wütend = غاضب
+v: der Versand = الإرسال / الشحن
+v: das Arbeitszimmer = غرفة العمل
+tip: قبل مقابلة الفيديو: جرّب الكاميرا والصوت، واجلس في مكان هادئ ومضيء. إذا كانت هناك مشكلة تقنية قلها بهدوء: «Ich höre Sie, aber ich sehe Sie nicht». واستخدم في الأمثلة البنية: الموقف — ما فعلته — النتيجة.
+q: Was ist das technische Problem? || ما المشكلة التقنية؟ || Kein Ton ;; *Die Kamera von Frau Roth ist aus ;; Kein Internet || هذا ما قالته ميار.
+q: Wo hat Frau Mayar gearbeitet? || أين عملت؟ || In einem Hotel ;; *In einem Callcenter ;; In einer Bank || «in einem Callcenter».
+q: Warum war der Kunde wütend? || لماذا كان الزبون غاضباً؟ || Die Rechnung war falsch ;; *Sein Paket kam nicht an ;; Er wartete lange || هذا ما حكته.
+q: Wie viel Prozent ist Homeoffice? || كم نسبة العمل من المنزل؟ || 20 ;; *50 ;; 100 || «zu 50 Prozent».
+t: Wie meldet sich die Firma? (per …) || كيف تتواصل الشركة؟ || e-mail ;; per e-mail ;; email || Per E-Mail. || البريد الإلكتروني.
+
+=== int17 | 1 | arbeit | Bei der Zeitarbeitsfirma | في شركة العمل المؤقت
+@ السيد علاء يسجل في شركة توظيف مؤقت (Zeitarbeit). الموظفة تشرح كيف يعمل ذلك.
+A = Frau Hensel | موظفة في شركة العمل المؤقت | f
+B = Herr Alaa | باحث عن عمل | m
+A: Hallo Herr Alaa. | Waren Sie schon mal bei einer Zeitarbeitsfirma? || مرحباً سيد علاء. | هل كنت في شركة عمل مؤقت من قبل؟
+B: Nein, noch nie. | Wie funktioniert das genau? || لا، أبداً. | كيف يعمل ذلك بالضبط؟
+A: Sie haben einen Arbeitsvertrag mit uns. | Wir schicken Sie dann zu verschiedenen Firmen, zum Beispiel in die Produktion oder ins Lager. || عندك عقد عمل معنا. | ثم نرسلك إلى شركات مختلفة، مثلاً في الإنتاج أو المستودع.
+B: Und wer bezahlt mich? || ومن يدفع لي؟
+A: Wir bezahlen Sie, jeden Monat. | Auch wenn Sie mal ein paar Tage keinen Einsatz haben. || نحن ندفع لك، كل شهر. | حتى إذا لم يكن عندك مهمة لبضعة أيام.
+B: Ah, gut zu wissen. | Wie lange dauert ein Einsatz? || آه، جيد أن أعرف. | كم تستغرق المهمة؟
+A: Das ist unterschiedlich, manchmal eine Woche, manchmal ein Jahr. | Manchmal übernimmt die Firma die Mitarbeiter auch fest. || هذا يختلف، أحياناً أسبوع، وأحياناً سنة. | وأحياناً توظّف الشركة العمال بشكل دائم.
+B: Das wäre mein Ziel. | Was brauchen Sie von mir? || هذا سيكون هدفي. | ماذا تحتاجون مني؟
+A: Ihren Lebenslauf, den Aufenthaltstitel, Ihre Steuer-ID und Ihre Sozialversicherungsnummer. | Haben Sie Sicherheitsschuhe? || سيرتك الذاتية، ووثيقة الإقامة، ورقمك الضريبي، ورقم التأمين الاجتماعي. | هل عندك أحذية سلامة؟
+B: Nein, leider nicht. || لا، للأسف.
+A: Die bekommen Sie von uns. | Lesen Sie den Vertrag in Ruhe zu Hause und bringen Sie ihn morgen unterschrieben mit. || ستحصل عليها منا. | اقرأ العقد بهدوء في البيت وأحضره غداً موقّعاً.
+p: Wie funktioniert das genau? = كيف يعمل ذلك بالضبط؟
+p: Wir schicken Sie zu verschiedenen Firmen = نرسلك إلى شركات مختلفة
+p: Wer bezahlt mich? = من يدفع لي؟
+p: gut zu wissen = جيد أن أعرف
+p: Das ist unterschiedlich = هذا يختلف
+p: Die Firma übernimmt Sie fest = الشركة توظفك بشكل دائم
+p: Was brauchen Sie von mir? = ماذا تحتاجون مني؟
+p: in Ruhe zu Hause lesen = القراءة بهدوء في البيت
+v: die Zeitarbeitsfirma = شركة العمل المؤقت
+v: der Einsatz, Einsätze = المهمة / فترة العمل
+v: die Produktion = الإنتاج
+v: übernehmen = يوظّف بشكل دائم / يتولى
+v: fest = دائم / ثابت
+v: die Sicherheitsschuhe (Pl.) = أحذية السلامة
+tip: في العمل المؤقت صاحب عملك هو شركة العمل المؤقت، لا الشركة التي تعمل فيها. اقرأ العقد دائماً قبل التوقيع، ولا توقّع شيئاً لا تفهمه.
+q: Mit wem hat man den Vertrag? || مع من العقد؟ || Mit der Produktionsfirma ;; *Mit der Zeitarbeitsfirma ;; Mit dem Jobcenter || «einen Arbeitsvertrag mit uns».
+q: Wer bezahlt Herrn Alaa? || من يدفع له؟ || Das Lager ;; *Die Zeitarbeitsfirma ;; Niemand ohne Einsatz || «Wir bezahlen Sie».
+q: Was ist sein Ziel? || ما هدفه؟ || Nur kurz arbeiten ;; *Fest übernommen werden ;; Selbstständig sein || «Das wäre mein Ziel».
+q: Was soll er mit dem Vertrag machen? || ماذا يفعل بالعقد؟ || Sofort unterschreiben ;; *Zu Hause lesen und morgen mitbringen ;; Wegwerfen || هذا ما قالته.
+t: Was bekommt er von der Firma für die Füße? || ماذا يحصل لقدميه؟ || sicherheitsschuhe ;; die sicherheitsschuhe || Sicherheitsschuhe || أحذية السلامة.
+
+=== int18 | 2 | arbeit | Den Arbeitsvertrag besprechen | مناقشة عقد العمل
+@ قُبل السيد نزار في وظيفة سائق توصيل. قبل التوقيع يسأل مسؤولة الموظفين عن بعض النقاط في العقد.
+A = Herr Nizar | موظف جديد | m
+B = Frau Kühn | مسؤولة الموظفين | f
+A: Ich habe den Vertrag gelesen und habe noch ein paar Fragen. || قرأت العقد وعندي بعض الأسئلة.
+B: Sehr gut, fragen Sie ruhig. || ممتاز، اسأل بلا تردد.
+A: Hier steht „befristet auf ein Jahr“. | Was passiert danach? || هنا مكتوب «محدد بسنة». | ماذا يحدث بعد ذلك؟
+B: Wenn alles gut läuft, möchten wir Sie danach unbefristet übernehmen. | Das können wir aber heute noch nicht versprechen. || إذا سار كل شيء جيداً، نريد بعدها أن نوظفك بعقد غير محدد. | لكن لا نستطيع أن نعد بذلك اليوم.
+A: Verstehe. | Und wie lange ist die Probezeit? || فهمت. | وكم فترة التجربة؟
+B: Sechs Monate. | In dieser Zeit kann man mit zwei Wochen Frist kündigen. || ستة أشهر. | في هذه الفترة يمكن إنهاء العقد بمهلة أسبوعين.
+A: Wie viele Urlaubstage habe ich? || كم يوم إجازة عندي؟
+B: Bei einer Fünf-Tage-Woche sind es 26 Tage im Jahr. | Das steht in Paragraf 7. || مع أسبوع عمل من خمسة أيام هي 26 يوماً في السنة. | هذا مكتوب في المادة 7.
+A: Und Überstunden? | Werden die bezahlt? || والساعات الإضافية؟ | هل تُدفع؟
+B: Überstunden werden auf einem Arbeitszeitkonto gesammelt. | Sie können sie später als Freizeit nehmen oder auszahlen lassen. || الساعات الإضافية تُجمع في حساب وقت العمل. | يمكنك أن تأخذها لاحقاً كوقت فراغ أو أن تطلب دفعها.
+A: Das klingt fair. | Dann unterschreibe ich jetzt. || هذا يبدو عادلاً. | إذن أوقّع الآن.
+B: Prima. | Hier bekommen Sie Ihre Kopie. | Willkommen im Team! || ممتاز. | هذه نسختك. | أهلاً بك في الفريق!
+p: Fragen Sie ruhig = اسأل بلا تردد
+p: Was passiert danach? = ماذا يحدث بعد ذلك؟
+p: Wenn alles gut läuft = إذا سار كل شيء جيداً
+p: Das können wir nicht versprechen = لا نستطيع أن نعد بذلك
+p: mit zwei Wochen Frist kündigen = إنهاء العقد بمهلة أسبوعين
+p: Das steht in Paragraf 7 = هذا مكتوب في المادة 7
+p: auszahlen lassen = طلب الدفع
+p: Willkommen im Team! = أهلاً بك في الفريق!
+v: der Arbeitsvertrag = عقد العمل
+v: befristet = محدد المدة
+v: unbefristet = غير محدد المدة
+v: die Probezeit = فترة التجربة
+v: kündigen = ينهي العقد / يستقيل
+v: der Urlaubstag, -e = يوم الإجازة
+v: die Überstunde, -n = الساعة الإضافية
+v: das Arbeitszeitkonto = حساب وقت العمل
+tip: أهم ما يُقرأ في العقد: المدة (befristet/unbefristet)، فترة التجربة، الأجر، ساعات العمل، الإجازة، والساعات الإضافية. خذ نسختك دائماً واحتفظ بها.
+q: Wie lange ist der Vertrag befristet? || كم مدة العقد؟ || Sechs Monate ;; *Ein Jahr ;; Zwei Jahre || «befristet auf ein Jahr».
+q: Wie lange ist die Probezeit? || كم فترة التجربة؟ || Drei Monate ;; *Sechs Monate ;; Ein Jahr || «Sechs Monate».
+q: Wie viele Urlaubstage hat er? || كم يوم إجازة؟ || 20 ;; *26 ;; 30 || «26 Tage im Jahr».
+q: Was passiert mit Überstunden? || ماذا يحدث للساعات الإضافية؟ || Sie verfallen ;; *Sie kommen auf ein Arbeitszeitkonto ;; Sie sind verboten || هذا ما شرحته.
+t: Wie heißt das Gegenteil von „befristet“? || ما عكس befristet؟ || unbefristet || unbefristet || unbefristet = غير محدد المدة.
+
+=== int19 | 2 | bewerbung | Nach einer Absage nachfragen | السؤال بعد الرفض
+@ تلقت السيدة رهف رفضاً لوظيفة في روضة أطفال. تتصل بأدب لتسأل عن الأسباب وتتعلم منها.
+A = Frau Rahaf | متقدمة | f
+B = Frau Scholz | مديرة الروضة | f
+A: Guten Tag, Frau Scholz, hier ist Rahaf. | Ich hatte mich bei Ihnen als Kinderpflegerin beworben und gestern Ihre Absage bekommen. || نهارك سعيد يا سيدة شولتس، هنا رهف. | كنت تقدمت عندكم كمساعدة تربوية ووصلني أمس رفضكم.
+B: Ach ja, Frau Rahaf, ich erinnere mich. | Das tut mir leid. || آه نعم، السيدة رهف، أتذكر. | آسفة لذلك.
+A: Kein Problem. | Ich wollte fragen, ob Sie mir kurz ein Feedback geben könnten. | Das würde mir für die nächsten Bewerbungen sehr helfen. || لا مشكلة. | أردت أن أسأل إن كان يمكنك أن تعطيني ملاحظات قصيرة. | هذا سيساعدني كثيراً في الطلبات القادمة.
+B: Gern. | Sie haben einen sehr freundlichen Eindruck gemacht. | Wir haben uns aber für jemanden mit mehr Erfahrung im U3-Bereich entschieden. || بكل سرور. | تركتِ انطباعاً لطيفاً جداً. | لكننا اخترنا شخصاً لديه خبرة أكثر في رعاية من هم دون الثالثة.
+A: Verstehe. | Gab es noch etwas, was ich verbessern kann? || فهمت. | هل يوجد شيء آخر يمكنني تحسينه؟
+B: Ihre Bewerbungsmappe war etwas unübersichtlich. | Es fehlten Ihre Zeugnisse vom Praktikum. || ملف طلبك كان غير منظم قليلاً. | كانت تنقص شهادات التدريب العملي.
+A: Oh, das ist ein wichtiger Hinweis. | Die hatte ich vergessen. || أوه، هذه ملاحظة مهمة. | كنت قد نسيتها.
+B: Wenn Sie möchten, behalten wir Ihre Unterlagen für zukünftige Stellen. | Im Sommer suchen wir oft Vertretungen. || إذا أردتِ، نحتفظ بأوراقك للوظائف المستقبلية. | في الصيف نبحث غالباً عن بدلاء.
+A: Ja, sehr gern! | Darf ich Ihnen meine vollständige Mappe noch einmal schicken? || نعم، بكل سرور! | هل يمكنني أن أرسل لك ملفي الكامل مرة أخرى؟
+B: Natürlich, gern per E-Mail. || طبعاً، بالبريد الإلكتروني بكل سرور.
+A: Vielen Dank für Ihre Zeit und Ihre Offenheit! || شكراً جزيلاً على وقتك وصراحتك!
+p: Ich hatte mich beworben = كنت قد تقدمت
+p: ob Sie mir ein Feedback geben könnten = إن كان يمكنك إعطائي ملاحظات
+p: Das würde mir sehr helfen = هذا سيساعدني كثيراً
+p: einen freundlichen Eindruck machen = ترك انطباع لطيف
+p: Wir haben uns für jemanden entschieden = اخترنا شخصاً
+p: Was kann ich verbessern? = ماذا أستطيع أن أحسّن؟
+p: für zukünftige Stellen = للوظائف المستقبلية
+p: Vielen Dank für Ihre Zeit = شكراً على وقتك
+v: die Absage, -n = الرفض
+v: die Kinderpflegerin = المساعدة التربوية
+v: das Feedback = الملاحظات / التقييم
+v: der Eindruck = الانطباع
+v: der U3-Bereich = رعاية من هم دون الثالثة
+v: die Bewerbungsmappe = ملف طلب التوظيف
+v: das Zeugnis, -se = الشهادة / التقييم
+v: die Vertretung, -en = البديل
+tip: الرفض ليس نهاية! الاتصال بأدب لطلب ملاحظات يترك انطباعاً جيداً جداً، وأحياناً يجلب فرصة لاحقة. تأكد دائماً أن ملفك كامل: سيرة ذاتية، رسالة، شهادات.
+q: Für welche Stelle hatte sich Frau Rahaf beworben? || لأي وظيفة تقدمت؟ || Lehrerin ;; *Kinderpflegerin ;; Köchin || «als Kinderpflegerin».
+q: Warum hat sie die Stelle nicht bekommen? || لماذا لم تحصل عليها؟ || Sie war unfreundlich ;; *Eine andere Person hatte mehr U3-Erfahrung ;; Sie war zu spät || هذا ما شرحته المديرة.
+q: Was fehlte in ihrer Mappe? || ماذا نقص في ملفها؟ || Ein Foto ;; *Zeugnisse vom Praktikum ;; Der Lebenslauf || «Es fehlten Ihre Zeugnisse vom Praktikum».
+q: Wann sucht die Kita oft Vertretungen? || متى تبحث عن بدلاء؟ || Im Winter ;; *Im Sommer ;; Nie || «Im Sommer».
+t: Was hat Frau Rahaf gestern bekommen? (eine …) || ماذا وصلها أمس؟ || absage ;; eine absage || Eine Absage. || الرفض.
+
+=== int20 | 1 | arbeit | Der erste Arbeitstag | يوم العمل الأول
+@ اليوم هو أول يوم عمل للسيدة لمى في مخبز كبير. زميلة تريها كل شيء.
+A = Frau Lama | موظفة جديدة | f
+B = Frau Schmitz | زميلة | f
+A: Guten Morgen! | Ich bin Lama, ich fange heute hier an. || صباح الخير! | أنا لمى، أبدأ العمل هنا اليوم.
+B: Morgen, Lama! | Ich bin Tanja. | Wir sagen hier alle „du“, okay? || صباح الخير يا لمى! | أنا تانيا. | كلنا نقول هنا «أنت»، اتفقنا؟
+A: Ja, gern. || نعم، بكل سرور.
+B: Komm, ich zeig dir alles. | Hier ist der Umkleideraum, dein Spind ist die Nummer 12. || تعالي، سأريك كل شيء. | هنا غرفة تبديل الملابس، وخزانتك رقم 12.
+A: Danke. | Wo kann ich mich einstempeln? || شكراً. | أين أسجّل وقت وصولي؟
+B: Da vorne an der Wand, mit deiner Karte. | Immer beim Kommen und beim Gehen. || هناك في الأمام على الحائط، ببطاقتك. | دائماً عند المجيء وعند الذهاب.
+A: Und wo ist der Pausenraum? || وأين غرفة الاستراحة؟
+B: Gleich hier links. | Die Kaffeemaschine darfst du benutzen, aber jeder spült seine Tasse selbst. || هنا مباشرة على اليسار. | يمكنك استخدام آلة القهوة، لكن كل واحد يغسل كوبه بنفسه.
+A: Alles klar. | Was mache ich heute? || تمام. | ماذا أفعل اليوم؟
+B: Heute bist du mit mir an der Theke. | Du schaust erst mal zu, und ab Mittag bedienst du selbst. || اليوم أنت معي عند الكاونتر. | تشاهدين أولاً، ومن الظهر تخدمين الزبائن بنفسك.
+A: Ich bin ein bisschen nervös. || أنا متوترة قليلاً.
+B: Das ist ganz normal. | Frag einfach, wenn du etwas nicht weißt. | Hier hilft jeder jedem. || هذا طبيعي تماماً. | اسألي ببساطة إذا لم تعرفي شيئاً. | هنا الكل يساعد الكل.
+p: Ich fange heute hier an = أبدأ العمل هنا اليوم
+p: Ich zeig dir alles = سأريك كل شيء
+p: Wo kann ich mich einstempeln? = أين أسجّل وقت وصولي؟
+p: beim Kommen und beim Gehen = عند المجيء وعند الذهاب
+p: Jeder spült seine Tasse selbst = كل واحد يغسل كوبه بنفسه
+p: Du schaust erst mal zu = تشاهد أولاً
+p: Ich bin ein bisschen nervös = أنا متوتر قليلاً
+p: Hier hilft jeder jedem = هنا الكل يساعد الكل
+v: der Arbeitstag = يوم العمل
+v: der Umkleideraum = غرفة تبديل الملابس
+v: der Spind, -e = الخزانة (للموظف)
+v: einstempeln = يسجّل وقت الوصول
+v: der Pausenraum = غرفة الاستراحة
+v: die Theke = الكاونتر
+v: bedienen = يخدم (الزبائن)
+tip: في اليوم الأول: كن دقيقاً في الموعد، واكتب أسماء الزملاء، واسأل كثيراً. «einstempeln/ausstempeln» = تسجيل الدخول والخروج — لا تنسَه أبداً، لأنه أساس ساعات عملك.
+q: Wie heißt die Kollegin? || ما اسم الزميلة؟ || Sabine ;; *Tanja ;; Petra || «Ich bin Tanja».
+q: Welche Nummer hat Lamas Spind? || ما رقم خزانتها؟ || 2 ;; *12 ;; 20 || «Nummer 12».
+q: Wann stempelt man? || متى يسجّل المرء؟ || Nur morgens ;; *Beim Kommen und beim Gehen ;; Einmal pro Woche || هذا ما قالته تانيا.
+q: Was macht Lama ab Mittag? || ماذا تفعل من الظهر؟ || Sie geht nach Hause ;; *Sie bedient selbst ;; Sie backt Brot || «ab Mittag bedienst du selbst».
+t: Wo ist der Pausenraum? (gleich hier …) || أين غرفة الاستراحة؟ || links ;; gleich hier links || links || «Gleich hier links».

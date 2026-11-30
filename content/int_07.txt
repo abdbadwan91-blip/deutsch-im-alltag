@@ -1,0 +1,187 @@
+=== int31 | 2 | schule | Elternsprechtag | يوم لقاء الأهل بالمعلمين
+@ السيد بلال يتحدث مع معلمة ابنته (الصف الرابع) في يوم لقاء الأهل. الموضوع: التوصية للمدرسة الثانوية.
+A = Frau Lehmann | معلمة الصف | f
+B = Herr Bilal | أب | m
+A: Schön, dass Sie gekommen sind, Herr Bilal. | Ich möchte mit Ihnen über Lina sprechen. || جميل أنك أتيت يا سيد بلال. | أريد أن أتحدث معك عن لينا.
+B: Gern. | Wie geht es ihr in der Schule? || بكل سرور. | كيف حالها في المدرسة؟
+A: Lina ist sehr fleißig und hilfsbereit. | In Mathe ist sie eine der Besten in der Klasse. || لينا مجتهدة جداً وتحب المساعدة. | في الرياضيات هي من أفضل التلاميذ في الصف.
+B: Das freut mich sehr! | Und in Deutsch? || هذا يسعدني جداً! | وفي الألمانية؟
+A: Beim Lesen hat sie große Fortschritte gemacht. | Beim Schreiben macht sie noch einige Rechtschreibfehler. || في القراءة أحرزت تقدماً كبيراً. | في الكتابة ما زالت ترتكب بعض الأخطاء الإملائية.
+B: Wie können wir sie zu Hause unterstützen? || كيف يمكننا أن ندعمها في البيت؟
+A: Lassen Sie sie jeden Tag eine Viertelstunde laut lesen. | Und die Stadtbibliothek hat tolle Kinderbücher, kostenlos für Kinder. || دعوها تقرأ بصوت عالٍ ربع ساعة كل يوم. | ومكتبة المدينة فيها كتب أطفال رائعة، مجانية للأطفال.
+B: Das machen wir. | Was ist mit der weiterführenden Schule? | Wir wissen nicht, welche Schule die richtige ist. || سنفعل ذلك. | وماذا عن المدرسة الثانوية؟ | لا نعرف أي مدرسة هي المناسبة.
+A: Ich empfehle für Lina die Realschule oder die Gesamtschule. | Mit guten Leistungen kann sie später auch Abitur machen. || أوصي للينا بالمدرسة الإعدادية Realschule أو المدرسة الشاملة. | مع نتائج جيدة يمكنها لاحقاً أن تحصل على الثانوية العامة (Abitur).
+B: Und wer entscheidet am Ende? || ومن يقرر في النهاية؟
+A: In NRW entscheiden die Eltern. | Die Empfehlung ist nur eine Beratung. | Besuchen Sie am besten die Tage der offenen Tür. || في NRW يقرر الأهل. | التوصية مجرد استشارة. | الأفضل أن تزوروا أيام الأبواب المفتوحة.
+p: Schön, dass Sie gekommen sind = جميل أنك أتيت
+p: Wie geht es ihr in der Schule? = كيف حالها في المدرسة؟
+p: eine der Besten in der Klasse = من أفضل التلاميذ في الصف
+p: große Fortschritte machen = إحراز تقدم كبير
+p: Wie können wir sie unterstützen? = كيف ندعمها؟
+p: eine Viertelstunde laut lesen = القراءة بصوت عالٍ ربع ساعة
+p: Wer entscheidet am Ende? = من يقرر في النهاية؟
+p: die Tage der offenen Tür = أيام الأبواب المفتوحة
+v: der Elternsprechtag = يوم لقاء الأهل
+v: fleißig = مجتهد
+v: hilfsbereit = يحب المساعدة
+v: der Fortschritt, -e = التقدم
+v: der Rechtschreibfehler, - = الخطأ الإملائي
+v: die weiterführende Schule = المدرسة الثانوية (بعد الابتدائية)
+v: die Gesamtschule = المدرسة الشاملة
+v: die Empfehlung = التوصية
+tip: بعد الصف الرابع يختار الأهل في NRW المدرسة الثانوية. التوصية من المعلمة مهمة لكنها غير ملزمة هناك. زوروا أيام الأبواب المفتوحة واسألوا عن الدعم اللغوي.
+q: In welchem Fach ist Lina sehr gut? || في أي مادة لينا ممتازة؟ || Sport ;; *Mathe ;; Musik || «In Mathe ist sie eine der Besten».
+q: Was soll Lina zu Hause machen? || ماذا تفعل في البيت؟ || Fernsehen ;; *Jeden Tag laut lesen ;; Mehr Mathe || «eine Viertelstunde laut lesen».
+q: Welche Schulen empfiehlt die Lehrerin? || أي مدارس توصي؟ || Nur Hauptschule ;; *Realschule oder Gesamtschule ;; Nur Gymnasium || هذا ما قالته.
+q: Wer entscheidet in NRW? || من يقرر في NRW؟ || Die Lehrerin ;; *Die Eltern ;; Die Stadt || «In NRW entscheiden die Eltern».
+t: Wo gibt es kostenlose Kinderbücher? (die …) || أين الكتب المجانية؟ || stadtbibliothek ;; die stadtbibliothek ;; bibliothek || Die Stadtbibliothek. || مكتبة المدينة.
+
+=== int32 | 1 | schule | Eingewöhnung in der Kita | فترة التعوّد في الروضة
+@ ابن السيدة إسراء (سنة ونصف) يبدأ في الروضة. المربية تشرح كيف تسير فترة التعوّد.
+A = Frau Jansen | مربية | f
+B = Frau Israa | أم | f
+A: Herzlich willkommen, Frau Israa, und hallo, kleiner Adam! || أهلاً وسهلاً يا سيدة إسراء، ومرحباً يا آدم الصغير!
+B: Hallo. | Adam ist ein bisschen schüchtern. | Er war noch nie ohne mich. || مرحباً. | آدم خجول قليلاً. | لم يكن أبداً بدوني.
+A: Das ist ganz normal. | Deshalb machen wir eine Eingewöhnung. | In den ersten Tagen bleiben Sie die ganze Zeit dabei. || هذا طبيعي تماماً. | لذلك نقوم بفترة تعوّد. | في الأيام الأولى تبقين معه طوال الوقت.
+B: Wie lange dauert das? || كم يستغرق ذلك؟
+A: Meistens zwei bis vier Wochen. | Das hängt von Adam ab. || غالباً من أسبوعين إلى أربعة. | يتوقف ذلك على آدم.
+B: Und wann gehe ich das erste Mal weg? || ومتى أذهب أول مرة؟
+A: Vielleicht am vierten Tag, nur für zehn Minuten. | Verabschieden Sie sich bitte immer kurz und klar, nicht heimlich gehen. || ربما في اليوم الرابع، لعشر دقائق فقط. | ودّعيه دائماً من فضلك بشكل قصير وواضح، لا تذهبي خفية.
+B: Okay. | Was soll ich mitbringen? || حسناً. | ماذا يجب أن أحضر؟
+A: Wechselkleidung, Windeln, Hausschuhe und gern ein Kuscheltier von zu Hause. || ملابس احتياطية، وحفاضات، وخفاً، ويُستحسن دمية محبوبة من البيت.
+B: Er isst kein Schweinefleisch. | Ist das ein Problem? || هو لا يأكل لحم الخنزير. | هل هذه مشكلة؟
+A: Überhaupt nicht. | Das notieren wir, und es gibt immer eine Alternative. || أبداً. | نسجل ذلك، ويوجد دائماً بديل.
+p: Er ist ein bisschen schüchtern = هو خجول قليلاً
+p: Er war noch nie ohne mich = لم يكن أبداً بدوني
+p: Das ist ganz normal = هذا طبيعي تماماً
+p: Sie bleiben die ganze Zeit dabei = تبقين معه طوال الوقت
+p: Das hängt von Adam ab = يتوقف على آدم
+p: nicht heimlich gehen = لا تذهبي خفية
+p: Was soll ich mitbringen? = ماذا أحضر؟
+p: Überhaupt nicht = أبداً / إطلاقاً
+v: die Eingewöhnung = فترة التعوّد
+v: schüchtern = خجول
+v: sich verabschieden = يودّع
+v: heimlich = خفية / سراً
+v: die Wechselkleidung = الملابس الاحتياطية
+v: die Windel, -n = الحفاضة
+v: das Kuscheltier = الدمية المحبوبة
+v: die Alternative = البديل
+tip: الوداع القصير والواضح أفضل للطفل من الذهاب خفية. وأخبري الروضة بالحساسيات أو أمور الطعام الدينية — هذا عادي جداً.
+q: Wie alt ist Adam ungefähr? || كم عمر آدم تقريباً؟ || Ein halbes Jahr ;; *Anderthalb Jahre ;; Drei Jahre || في المقدمة: سنة ونصف.
+q: Wie lange dauert die Eingewöhnung meistens? || كم تستغرق غالباً؟ || Ein Tag ;; *Zwei bis vier Wochen ;; Drei Monate || هذا ما قالته المربية.
+q: Wie soll sich die Mutter verabschieden? || كيف تودّع الأم؟ || Heimlich ;; *Kurz und klar ;; Gar nicht || «kurz und klar».
+q: Was soll sie NICHT unbedingt mitbringen? || ماذا ليس في القائمة؟ || Windeln ;; Hausschuhe ;; *Einen Fernseher || القائمة: ملابس، حفاضات، خف، دمية.
+t: Was darf Adam von zu Hause mitbringen? (ein …) || ماذا يحضر من البيت؟ || kuscheltier ;; ein kuscheltier || Ein Kuscheltier. || الدمية المحبوبة.
+
+=== int33 | 3 | schule | Gespräch mit der Schulsozialarbeiterin | حديث مع الأخصائية الاجتماعية في المدرسة
+@ ابن السيدة وفاء (12 سنة) يتعرض للمضايقة في المدرسة. تتحدث مع الأخصائية الاجتماعية في المدرسة.
+A = Frau Wafaa | أم | f
+B = Frau Pohl | أخصائية اجتماعية مدرسية | f
+A: Ich mache mir große Sorgen um meinen Sohn Ali. | Er will morgens nicht mehr zur Schule gehen. || أنا قلقة جداً على ابني علي. | لم يعد يريد الذهاب إلى المدرسة صباحاً.
+B: Danke, dass Sie gekommen sind. | Hat er Ihnen erzählt, was los ist? || شكراً لأنك أتيت. | هل حكى لك ماذا يحدث؟
+A: Ein paar Jungen aus der Klasse lachen ihn aus und schreiben gemeine Sachen in der Klassengruppe im Handy. || بعض الأولاد في الصف يسخرون منه ويكتبون أشياء مؤذية في مجموعة الصف على الهاتف.
+B: Das klingt nach Mobbing, auch Cybermobbing. | Das nehmen wir sehr ernst. | Haben Sie Screenshots von den Nachrichten? || يبدو هذا تنمّراً، وتنمّراً إلكترونياً أيضاً. | نحن نأخذ ذلك بجدية كبيرة. | هل عندك لقطات شاشة للرسائل؟
+A: Ja, ich habe sie gespeichert. | Soll ich die Eltern der Jungen anrufen? || نعم، حفظتها. | هل أتصل بأهالي الأولاد؟
+B: Ich würde Ihnen davon abraten, das kann die Situation verschärfen. | Besser ist, wenn wir als Schule das Gespräch führen. || أنصحك بعدم فعل ذلك، فقد يزيد الموقف سوءاً. | الأفضل أن نتولى نحن كمدرسة الحديث.
+A: Was werden Sie konkret tun? || ماذا ستفعلون بالتحديد؟
+B: Zuerst spreche ich allein mit Ali. | Dann informiere ich die Klassenlehrerin, und wir sprechen mit den beteiligten Schülern. | Bei Bedarf gibt es auch ein Gespräch mit allen Eltern. || أولاً أتكلم مع علي وحده. | ثم أبلغ معلمة الصف، ونتكلم مع التلاميذ المعنيين. | وعند الحاجة يوجد أيضاً لقاء مع كل الأهالي.
+A: Und wenn es nicht aufhört? || وإذا لم يتوقف؟
+B: Dann gibt es weitere Maßnahmen, bis hin zu Ordnungsmaßnahmen der Schule. | Bei Bedrohungen kann man auch die Polizei einschalten. || عندها توجد إجراءات أخرى، تصل إلى إجراءات تأديبية من المدرسة. | وفي حالة التهديد يمكن أيضاً إشراك الشرطة.
+A: Danke. | Ich fühle mich nicht mehr so allein damit. || شكراً. | لم أعد أشعر أنني وحيدة في هذا الأمر.
+p: Ich mache mir Sorgen um … = أنا قلق على …
+p: Was ist los? = ماذا يحدث؟
+p: jemanden auslachen = يسخر من أحد
+p: Das klingt nach … = يبدو هذا …
+p: Das nehmen wir sehr ernst = نأخذ ذلك بجدية كبيرة
+p: Ich würde Ihnen davon abraten = أنصحك بعدم فعل ذلك
+p: die Situation verschärfen = يزيد الموقف سوءاً
+p: bei Bedarf = عند الحاجة
+v: die Schulsozialarbeiterin = الأخصائية الاجتماعية المدرسية
+v: das Mobbing = التنمر
+v: das Cybermobbing = التنمر الإلكتروني
+v: gemein = مؤذٍ / لئيم
+v: der Screenshot, -s = لقطة الشاشة
+v: beteiligt = معني / مشارك
+v: die Ordnungsmaßnahme, -n = الإجراء التأديبي
+v: die Bedrohung, -en = التهديد
+tip: عند التنمر: احفظ الأدلة (لقطات شاشة)، وتكلم مع المدرسة، ولا تواجه الأهالي الآخرين وحدك. «Ich mache mir Sorgen um …» عبارة مهمة لكل حديث مع المدرسة أو الطبيب.
+q: Wie heißt der Sohn? || ما اسم الابن؟ || Omar ;; *Ali ;; Adam || «meinen Sohn Ali».
+q: Wo schreiben die Jungen gemeine Sachen? || أين يكتبون الأشياء المؤذية؟ || An die Tafel ;; *In der Klassengruppe im Handy ;; In Briefe || هذا ما قالته الأم.
+q: Was rät die Sozialarbeiterin zu den Eltern der Jungen? || بماذا تنصح بخصوص الأهالي؟ || Sofort anrufen ;; *Nicht selbst anrufen ;; Einen Brief schreiben || «Ich würde Ihnen davon abraten».
+q: Mit wem spricht sie zuerst? || مع من تتكلم أولاً؟ || Mit der Polizei ;; *Mit Ali allein ;; Mit dem Direktor || «Zuerst spreche ich allein mit Ali».
+t: Was hat die Mutter gespeichert? || ماذا حفظت الأم؟ || screenshots ;; die screenshots ;; screenshot || Screenshots || لقطات الشاشة.
+
+=== int34 | 1 | schule | Das Kind in der Schule krankmelden | الإبلاغ عن مرض الطفل للمدرسة
+@ ابنة السيد جمال مريضة. يتصل صباحاً بسكرتارية المدرسة.
+A = Frau Kurz | سكرتيرة المدرسة | f
+B = Herr Jamal | أب | m
+A: Gesamtschule Wesel, Kurz am Apparat, guten Morgen. || المدرسة الشاملة في فيزل، كورتس على الخط، صباح الخير.
+B: Guten Morgen, hier ist Jamal. | Ich möchte meine Tochter Sara krankmelden. | Sie ist in der Klasse 6b. || صباح الخير، هنا جمال. | أريد أن أبلغ عن مرض ابنتي سارة. | هي في الصف 6b.
+A: Gute Besserung an Sara. | Was hat sie denn? || الشفاء لسارة. | ما بها؟
+B: Sie hat Bauchschmerzen und hat sich in der Nacht übergeben. || عندها ألم في البطن وتقيأت في الليل.
+A: Oh, die arme. | Wie lange bleibt sie voraussichtlich zu Hause? || أوه، المسكينة. | كم ستبقى في البيت على الأرجح؟
+B: Ich denke, heute und morgen. | Ich melde mich, wenn es länger dauert. || أعتقد اليوم وغداً. | سأتصل إذا طالت المدة.
+A: Gut. | Bitte geben Sie ihr eine schriftliche Entschuldigung mit, wenn sie wiederkommt. || جيد. | أعطها من فضلك عذراً مكتوباً عندما تعود.
+B: Reicht ein Zettel von mir oder braucht sie ein Attest vom Arzt? || هل تكفي ورقة مني أم تحتاج شهادة طبية من الطبيب؟
+A: Bei ein paar Tagen reicht Ihre Entschuldigung. | Bei längerer Krankheit oder vor Klassenarbeiten kann die Schule ein Attest verlangen. || لبضعة أيام يكفي عذرك. | في المرض الأطول أو قبل الامتحانات الصفية قد تطلب المدرسة شهادة طبية.
+B: Morgen schreibt sie eine Mathearbeit. | Was passiert dann? || غداً عندها امتحان رياضيات. | ماذا يحدث عندها؟
+A: Dann bringen Sie bitte ein Attest mit, dann darf sie die Arbeit nachschreiben. | Ich gebe der Klassenlehrerin Bescheid. || إذن أحضر من فضلك شهادة طبية، عندها يُسمح لها بأن تعيد الامتحان لاحقاً. | سأبلغ معلمة الصف.
+p: Kurz am Apparat = كورتس على الخط
+p: Ich möchte meine Tochter krankmelden = أريد الإبلاغ عن مرض ابنتي
+p: Was hat sie denn? = ما بها؟
+p: Sie hat sich übergeben = تقيأت
+p: Wie lange bleibt sie voraussichtlich zu Hause? = كم ستبقى في البيت على الأرجح؟
+p: Ich melde mich, wenn es länger dauert = سأتصل إذا طالت المدة
+p: eine schriftliche Entschuldigung = عذر مكتوب
+p: Ich gebe … Bescheid = سأبلغ …
+v: krankmelden = يبلّغ عن المرض
+v: sich übergeben = يتقيأ
+v: voraussichtlich = على الأرجح / من المتوقع
+v: die Entschuldigung = العذر (المكتوب)
+v: das Attest = الشهادة الطبية
+v: die Klassenarbeit = الامتحان الصفي
+v: nachschreiben = يعيد الامتحان لاحقاً
+tip: أبلغ المدرسة بالمرض في الصباح نفسه قبل بدء الدروس. وعند الامتحانات اسأل دائماً إن كانت المدرسة تحتاج «Attest». القواعد تختلف قليلاً بين المدارس.
+q: In welcher Klasse ist Sara? || في أي صف سارة؟ || 5a ;; *6b ;; 7c || «Klasse 6b».
+q: Was hat Sara? || ما بها؟ || Zahnschmerzen ;; *Bauchschmerzen und Erbrechen ;; Fieber || هذا ما قاله الأب.
+q: Wann braucht man ein Attest? || متى تُحتاج الشهادة الطبية؟ || Immer ;; *Bei längerer Krankheit oder vor Klassenarbeiten ;; Nie || هذا ما قالته السكرتيرة.
+q: Was darf Sara mit Attest machen? || ماذا يُسمح لها مع الشهادة؟ || Früher gehen ;; *Die Arbeit nachschreiben ;; Ferien machen || «die Arbeit nachschreiben».
+t: Was schreibt Sara morgen? (eine …) || ماذا عندها غداً؟ || mathearbeit ;; eine mathearbeit || Eine Mathearbeit. || امتحان رياضيات.
+
+=== int35 | 2 | schule | Fragen zur Klassenfahrt | أسئلة عن الرحلة المدرسية
+@ ابن السيدة منى سيذهب في رحلة مدرسية لثلاثة أيام. الأم عندها أسئلة وتتحدث مع المعلم.
+A = Frau Mona | أم | f
+B = Herr Arnold | معلم الصف | m
+A: Herr Arnold, ich habe ein paar Fragen zur Klassenfahrt nach Xanten. || سيد أرنولد، عندي بعض الأسئلة عن الرحلة المدرسية إلى كسانتن.
+B: Gern, fragen Sie. || بكل سرور، اسألي.
+A: Wo schlafen die Kinder, und schlafen Jungen und Mädchen getrennt? || أين ينام الأطفال، وهل ينام الأولاد والبنات بشكل منفصل؟
+B: In einer Jugendherberge. | Jungen und Mädchen haben natürlich getrennte Zimmer, und wir Lehrkräfte sind immer dabei. || في بيت شباب. | للأولاد والبنات طبعاً غرف منفصلة، ونحن المعلمين موجودون دائماً.
+A: Das beruhigt mich. | Und das Essen? | Mein Sohn isst halal. || هذا يطمئنني. | والطعام؟ | ابني يأكل حلالاً.
+B: Das haben wir der Jugendherberge schon gemeldet. | Es gibt vegetarische Alternativen und kein Schweinefleisch für ihn. || أبلغنا بيت الشباب بذلك. | توجد بدائل نباتية ولا لحم خنزير له.
+A: Danke. | Die Fahrt kostet 180 Euro. | Das ist für uns gerade sehr viel. || شكراً. | الرحلة تكلف 180 يورو. | هذا كثير جداً علينا حالياً.
+B: Das verstehe ich. | Wenn Sie Grundsicherungsgeld, Wohngeld oder Kinderzuschlag bekommen, können Sie Bildung und Teilhabe beantragen. | Dann werden die Kosten übernommen. || أفهم ذلك. | إذا كنتم تحصلون على Grundsicherungsgeld أو بدل السكن أو علاوة الأطفال، يمكنكم طلب مساعدات التعليم والمشاركة. | عندها تُتحمّل التكاليف.
+A: Wir bekommen Wohngeld. | Wo stelle ich den Antrag? || نحن نحصل على بدل السكن. | أين أقدم الطلب؟
+B: Bei der Stadt, im Bürgerbüro oder online. | Ich gebe Ihnen eine Bestätigung über die Kosten der Fahrt mit. || في البلدية، في مكتب المواطنين أو عبر الإنترنت. | سأعطيك تأكيداً بتكاليف الرحلة.
+A: Super, vielen Dank für Ihre Hilfe! || ممتاز، شكراً جزيلاً على مساعدتك!
+p: ein paar Fragen zu … = بعض الأسئلة عن …
+p: getrennte Zimmer = غرف منفصلة
+p: Das beruhigt mich = هذا يطمئنني
+p: Mein Sohn isst halal = ابني يأكل حلالاً
+p: Das haben wir schon gemeldet = أبلغنا بذلك
+p: Das ist für uns gerade sehr viel = هذا كثير علينا حالياً
+p: Dann werden die Kosten übernommen = عندها تُتحمّل التكاليف
+p: eine Bestätigung über die Kosten = تأكيد بالتكاليف
+v: die Klassenfahrt = الرحلة المدرسية
+v: die Jugendherberge = بيت الشباب
+v: getrennt = منفصل
+v: die Lehrkraft, -kräfte = المعلم / الكادر التعليمي
+v: vegetarisch = نباتي
+v: Bildung und Teilhabe (BuT) = التعليم والمشاركة
+v: die Bestätigung = التأكيد
+tip: الرحلات المدرسية مهمة للاندماج. إذا كان المال مشكلة فلا تمنع طفلك — اسأل عن «Bildung und Teilhabe». وأخبر المدرسة بأمور الطعام مبكراً.
+q: Wohin geht die Klassenfahrt? || إلى أين الرحلة؟ || Köln ;; *Xanten ;; Berlin || «nach Xanten».
+q: Wo schlafen die Kinder? || أين ينامون؟ || Im Hotel ;; *In einer Jugendherberge ;; Im Zelt || «In einer Jugendherberge».
+q: Was kostet die Fahrt? || كم تكلف؟ || 80 Euro ;; *180 Euro ;; 280 Euro || «180 Euro».
+q: Welche Leistung bekommt die Familie? || أي مساعدة تحصل العائلة؟ || Kinderzuschlag ;; *Wohngeld ;; Grundsicherungsgeld || «Wir bekommen Wohngeld».
+t: Was isst der Sohn? || ماذا يأكل الابن؟ || halal || halal || «Mein Sohn isst halal».

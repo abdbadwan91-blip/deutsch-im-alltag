@@ -1,0 +1,189 @@
+=== med31 | 1 | arzt | Ohrenschmerzen beim HNO-Arzt | ألم الأذن عند طبيب الأنف والأذن
+@ السيد حمزة عنده ألم في الأذن وسمعه ضعيف منذ أيام بعد السباحة.
+A = Herr Hamza | مريض | m
+B = Dr. Klein | طبيبة أنف وأذن وحنجرة | f
+A: Mein rechtes Ohr tut weh und ich höre schlechter. | Es fühlt sich an wie Watte im Ohr. || أذني اليمنى تؤلمني وأسمع أسوأ. | أشعر كأن في أذني قطناً.
+B: Seit wann? | Waren Sie schwimmen? || منذ متى؟ | هل ذهبت للسباحة؟
+A: Seit vier Tagen. | Ja, am Wochenende war ich mit meinen Kindern im Schwimmbad. || منذ أربعة أيام. | نعم، في عطلة نهاية الأسبوع كنت مع أولادي في المسبح.
+B: Ich schaue mir das an. | Das kann kurz unangenehm sein. || سأفحص ذلك. | قد يكون مزعجاً للحظة.
+B: Der Gehörgang ist entzündet. | Das nennt man auch Badeotitis. || قناة الأذن ملتهبة. | يسمّى هذا أيضاً «التهاب أذن السباحين».
+A: Ist das schlimm? | Brauche ich Tabletten? || هل هذا خطير؟ | هل أحتاج حبوباً؟
+B: Nein, meistens reichen Ohrentropfen. | Ich verschreibe Ihnen Tropfen, dreimal täglich vier Tropfen. || لا، غالباً تكفي قطرات الأذن. | سأصف لك قطرات، ثلاث مرات يومياً أربع قطرات.
+A: Darf ich weiter schwimmen? || هل أستطيع مواصلة السباحة؟
+B: Bitte nicht, bis das Ohr gesund ist. | Und beim Duschen kein Wasser ins Ohr. || من فضلك لا، حتى تشفى الأذن. | وعند الاستحمام لا تدخل الماء إلى الأذن.
+A: Und mit Wattestäbchen sauber machen? || وأنظفها بأعواد القطن؟
+B: Lieber nicht. | Wattestäbchen schieben den Schmutz eher tiefer ins Ohr. || الأفضل لا. | أعواد القطن تدفع الوسخ أعمق في الأذن.
+p: Es fühlt sich an wie = أشعر كأن
+p: Ich höre schlechter = أسمع أسوأ
+p: Das kann kurz unangenehm sein = قد يكون مزعجاً للحظة
+p: Der Gehörgang ist entzündet = قناة الأذن ملتهبة
+p: meistens reichen Ohrentropfen = غالباً تكفي قطرات الأذن
+p: dreimal täglich vier Tropfen = ثلاث مرات يومياً أربع قطرات
+p: bis das Ohr gesund ist = حتى تشفى الأذن
+p: Lieber nicht = الأفضل لا
+v: das Ohr, -en = الأذن
+v: die Watte = القطن
+v: das Schwimmbad, -bäder = المسبح
+v: der Gehörgang = قناة الأذن
+v: entzündet = ملتهب
+v: der Tropfen, - = القطرة
+v: das Wattestäbchen, - = عود القطن
+tip: «Es fühlt sich an wie …» جملة رائعة لوصف أي شعور غريب في الجسم: «Es fühlt sich an wie ein Druck / wie Nadeln / wie Watte».
+q: Wie fühlt sich das Ohr an? || كيف يشعر بالأذن؟ || Wie Feuer ;; *Wie Watte ;; Wie Eis || «Es fühlt sich an wie Watte im Ohr».
+q: Wo war er am Wochenende? || أين كان في عطلة الأسبوع؟ || Im Park ;; *Im Schwimmbad ;; Beim Arzt || «im Schwimmbad».
+q: Was bekommt er? || ماذا يأخذ؟ || Tabletten ;; *Ohrentropfen ;; Eine Spritze || «Ich verschreibe Ihnen Tropfen».
+q: Warum keine Wattestäbchen? || لماذا لا أعواد القطن؟ || Sie sind teuer ;; *Sie schieben den Schmutz tiefer ;; Sie machen laut || «schieben den Schmutz eher tiefer ins Ohr».
+t: Welches Ohr tut weh? (das …) || أي أذن تؤلمه؟ || rechte ;; das rechte ;; rechts ;; das rechte ohr || Das rechte Ohr. || «Mein rechtes Ohr tut weh».
+
+=== med32 | 2 | arzt | Knieverletzung beim Fußball | إصابة الركبة في كرة القدم
+@ السيد إلياس التوت ركبته أثناء مباراة كرة قدم مع الأصدقاء، وذهب في اليوم التالي إلى الطبيب.
+A = Dr. Berger | طبيب عظام | m
+B = Herr Elias | مريض | m
+A: Erzählen Sie mal, wie ist das passiert? || احكِ لي، كيف حدث ذلك؟
+B: Beim Fußball bin ich mit dem Fuß stehen geblieben und habe mich gleichzeitig gedreht. | Dann hat es im Knie geknallt. || في كرة القدم علقت قدمي في الأرض ودُرت في نفس الوقت. | ثم سمعت فرقعة في الركبة.
+A: Konnten Sie danach weiterspielen? || هل استطعت متابعة اللعب بعد ذلك؟
+B: Nein, ich musste sofort aufhören. | Das Knie ist dann ganz dick geworden. || لا، اضطررت للتوقف فوراً. | ثم انتفخت الركبة كثيراً.
+A: Fühlt sich das Knie instabil an, als ob es wegknickt? || هل تشعر بأن الركبة غير ثابتة، كأنها تنثني فجأة؟
+B: Ja, beim Treppensteigen habe ich so ein unsicheres Gefühl. || نعم، عند صعود الدرج عندي شعور بعدم الثبات.
+A: Ich teste jetzt die Bänder. | Sagen Sie mir, wenn es wehtut. || سأفحص الأربطة الآن. | قل لي إذا آلمك.
+B: Au! Da, genau da tut es weh. || آي! هنا، بالضبط هنا يؤلم.
+A: Ich vermute eine Verletzung am Kreuzband oder Meniskus. | Um sicher zu sein, brauchen wir ein MRT. || أظن أن هناك إصابة في الرباط الصليبي أو الغضروف الهلالي. | لنكون متأكدين، نحتاج رنيناً مغناطيسياً.
+B: Was soll ich bis dahin machen? || ماذا أفعل حتى ذلك الحين؟
+A: Das Bein hochlegen, kühlen und Gehstützen benutzen. | Ich gebe Ihnen auch eine Schiene für das Knie. || ارفع الساق، برّدها، واستعمل العكازات. | وسأعطيك أيضاً جبيرة للركبة.
+p: Erzählen Sie mal = احكِ لي
+p: Es hat im Knie geknallt = سمعت فرقعة في الركبة
+p: Das Knie ist dick geworden = الركبة انتفخت
+p: als ob es wegknickt = كأنها تنثني فجأة
+p: ein unsicheres Gefühl = شعور بعدم الثبات
+p: Sagen Sie mir, wenn es wehtut = قل لي إذا آلمك
+p: Um sicher zu sein = لنكون متأكدين
+p: das Bein hochlegen und kühlen = رفع الساق وتبريدها
+v: das Knie, - = الركبة
+v: sich drehen = يدور / يلتفّ
+v: knallen = يفرقع
+v: instabil = غير ثابت
+v: das Band, Bänder = الرباط (في الجسم)
+v: das Kreuzband = الرباط الصليبي
+v: die Gehstützen (Pl.) = العكازات
+v: die Schiene, -n = الجبيرة
+tip: «Ich vermute …» = أظن / أشك في … الطبيب يستعملها قبل التأكد. اسأل: «Wann bekomme ich das Ergebnis?»
+q: Was ist beim Fußball passiert? || ماذا حدث في كرة القدم؟ || Er ist gefallen ;; *Er hat sich mit festem Fuß gedreht ;; Ein Ball hat ihn getroffen || «mit dem Fuß stehen geblieben und habe mich gleichzeitig gedreht».
+q: Was vermutet der Arzt? || بماذا يشك الطبيب؟ || Einen Knochenbruch ;; *Eine Verletzung am Kreuzband oder Meniskus ;; Nichts Schlimmes || «Ich vermute eine Verletzung am Kreuzband oder Meniskus».
+q: Was soll er NICHT tun? || ماذا لا يفعل؟ || Das Bein hochlegen ;; Kühlen ;; *Weiter Fußball spielen || الطبيب نصح بالراحة والتبريد والعكازات.
+q: Was bedeutet „Das Knie ist dick geworden“? || ما معنى الجملة؟ || *الركبة انتفخت ;; الركبة صارت قوية ;; الركبة صارت سمينة || dick هنا = منتفخ.
+t: Welche Untersuchung braucht er? (ein …) || أي فحص يحتاج؟ || mrt ;; ein mrt || Ein MRT. || das MRT = الرنين المغناطيسي.
+
+=== med33 | 3 | arzt | Schulterschmerzen durch die Arbeit | ألم الكتف بسبب العمل
+@ السيد سامي يعمل في المستودع ويرفع الصناديق فوق رأسه. كتفه يؤلمه منذ أسابيع، والطبيب يناقش معه العمل.
+A = Dr. Yilmaz | طبيب العائلة | m
+B = Herr Sami | مريض | m
+A: Wie lange haben Sie die Schulterschmerzen schon? || منذ متى عندك ألم الكتف؟
+B: Seit ungefähr sechs Wochen. | Am Anfang nur nach der Schicht, jetzt auch nachts, wenn ich auf der Seite liege. || منذ ستة أسابيع تقريباً. | في البداية بعد الوردية فقط، والآن في الليل أيضاً عندما أنام على جنبي.
+A: Was genau machen Sie bei der Arbeit? || ماذا تفعل بالضبط في العمل؟
+B: Ich räume Pakete in hohe Regale. | Oft muss ich die Arme über den Kopf heben, acht Stunden lang. || أرتب الطرود في رفوف عالية. | غالباً أرفع ذراعيّ فوق رأسي لمدة ثماني ساعات.
+A: Können Sie den Arm so seitlich hochheben? || هل تستطيع أن ترفع ذراعك هكذا جانبياً؟
+B: Bis hier geht es, dann sticht es. || حتى هنا يمكن، ثم يخز.
+A: Das spricht für eine Reizung der Sehnen in der Schulter. | Das entsteht oft durch Überlastung, also wenn man immer dieselbe Bewegung macht. || هذا يشير إلى تهيج في أوتار الكتف. | يحدث ذلك غالباً بسبب الإجهاد الزائد، أي عندما يكرر الإنسان نفس الحركة دائماً.
+B: Ich kann aber nicht einfach aufhören zu arbeiten. | Ich brauche das Geld. || لكنني لا أستطيع ببساطة أن أتوقف عن العمل. | أحتاج المال.
+A: Das verstehe ich gut. | Vielleicht können Sie mit Ihrem Teamleiter sprechen, ob Sie zeitweise unten im Lager arbeiten können. || أفهم ذلك جيداً. | ربما تستطيع أن تتحدث مع مسؤول الفريق إن كان بإمكانك العمل مؤقتاً في الأسفل في المستودع.
+B: Gute Idee, es gibt eine Leiter und einen Hubwagen, aber niemand benutzt sie. || فكرة جيدة، هناك سلّم ورافعة، لكن لا أحد يستعملهما.
+A: Dann benutzen Sie sie. | Ich verschreibe Ihnen Physiotherapie, und wenn es in vier Wochen nicht besser ist, machen wir einen Ultraschall. || إذن استعملهما أنت. | سأصف لك علاجاً طبيعياً، وإذا لم يتحسن خلال أربعة أسابيع، نعمل تصويراً بالموجات فوق الصوتية.
+p: nach der Schicht = بعد الوردية
+p: wenn ich auf der Seite liege = عندما أنام على جنبي
+p: die Arme über den Kopf heben = رفع الذراعين فوق الرأس
+p: Bis hier geht es = حتى هنا يمكن
+p: Das spricht für = هذا يشير إلى
+p: durch Überlastung = بسبب الإجهاد الزائد
+p: immer dieselbe Bewegung = دائماً نفس الحركة
+p: Ich brauche das Geld = أحتاج المال
+p: zeitweise unten arbeiten = العمل مؤقتاً في الأسفل
+v: die Schulter, -n = الكتف
+v: die Schicht, -en = الوردية
+v: das Regal, -e = الرف
+v: seitlich = جانبياً
+v: die Sehne, -n = الوتر (في الجسم)
+v: die Reizung, -en = التهيّج
+v: die Überlastung = الإجهاد الزائد
+v: der Hubwagen, - = الرافعة اليدوية (عربة الرفع)
+tip: إذا كان العمل سبب الألم، يمكن الحديث مع الطبيب أيضاً عن «Betriebsarzt» (طبيب الشركة). والطبيب قد يكتب لك توصية بعمل أخف مؤقتاً.
+q: Wann hat Herr Sami jetzt auch Schmerzen? || متى عنده ألم الآن أيضاً؟ || Beim Essen ;; *Nachts, wenn er auf der Seite liegt ;; Beim Autofahren || «jetzt auch nachts, wenn ich auf der Seite liege».
+q: Was ist wahrscheinlich die Ursache? || ما السبب على الأرجح؟ || Ein Unfall ;; *Überlastung durch immer dieselbe Bewegung ;; Eine Erkältung || «Das entsteht oft durch Überlastung».
+q: Was schlägt der Arzt vor? || ماذا يقترح الطبيب؟ || Sofort kündigen ;; *Mit dem Teamleiter sprechen ;; Nur nachts arbeiten || «mit Ihrem Teamleiter sprechen».
+q: Was bedeutet „Das spricht für …“? || ما معنى Das spricht für؟ || *هذا يشير إلى ;; هذا يتكلم عن ;; هذا ضد || تعبير يستعمله الأطباء كثيراً.
+t: Wie viele Stunden hebt er die Arme über den Kopf? || كم ساعة يرفع ذراعيه؟ || acht ;; 8 ;; acht stunden ;; 8 stunden || Acht Stunden. || «acht Stunden lang».
+
+=== med34 | 2 | arzt | Schlafprobleme | مشاكل النوم
+@ السيدة منى لا تنام جيداً منذ أشهر وتتحدث مع طبيبة العائلة.
+A = Frau Mona | مريضة | f
+B = Dr. Schulz | طبيبة العائلة | f
+A: Ich schlafe seit Monaten sehr schlecht. | Ich bin den ganzen Tag müde. || أنام بشكل سيئ جداً منذ أشهر. | أنا متعبة طوال اليوم.
+B: Haben Sie Probleme beim Einschlafen oder wachen Sie nachts auf? || هل عندك مشاكل في النوم في البداية أم تستيقظين في الليل؟
+A: Beides. | Ich liege lange wach und um drei Uhr bin ich wieder wach und denke an alles Mögliche. || الاثنان. | أبقى مستيقظة طويلاً، وفي الساعة الثالثة أستيقظ من جديد وأفكر في كل شيء.
+B: Gibt es gerade Sorgen, die Sie belasten? || هل هناك هموم تثقل عليك حالياً؟
+A: Ja, meine Familie ist noch in der Türkei und ich mache mir viele Sorgen. || نعم، عائلتي ما زالت في تركيا وأنا قلقة كثيراً.
+B: Das ist verständlich. | Wie ist es mit Handy oder Fernsehen vor dem Schlafen? || هذا مفهوم. | ماذا عن الهاتف أو التلفاز قبل النوم؟
+A: Ehrlich gesagt schaue ich im Bett oft Nachrichten auf dem Handy. || بصراحة أشاهد الأخبار على الهاتف في السرير كثيراً.
+B: Das hält den Kopf wach. | Versuchen Sie, eine Stunde vor dem Schlafen das Handy wegzulegen. || هذا يبقي الرأس مستيقظاً. | حاولي أن تضعي الهاتف جانباً قبل النوم بساعة.
+A: Können Sie mir keine Schlaftabletten geben? || ألا يمكنك أن تعطيني حبوب نوم؟
+B: Schlaftabletten helfen nur kurz und können abhängig machen. | Ich möchte Ihnen lieber eine Beratung empfehlen, zum Beispiel bei der Migrationsberatung oder einer Psychologin. || حبوب النوم تساعد لوقت قصير فقط وقد تسبب الإدمان. | أفضّل أن أنصحك باستشارة، مثلاً عند استشارة المهاجرين أو عند أخصائية نفسية.
+A: Ich überlege es mir. | Danke, dass Sie zuhören. || سأفكر في ذلك. | شكراً لأنك تستمعين.
+p: beim Einschlafen = عند بداية النوم
+p: nachts aufwachen = الاستيقاظ في الليل
+p: Ich liege lange wach = أبقى مستيقظة طويلاً
+p: an alles Mögliche denken = التفكير في كل شيء
+p: Sorgen, die Sie belasten = هموم تثقل عليك
+p: Ich mache mir viele Sorgen = أنا قلقة كثيراً
+p: Das hält den Kopf wach = هذا يبقي الرأس مستيقظاً
+p: das Handy weglegen = وضع الهاتف جانباً
+p: können abhängig machen = قد تسبب الإدمان
+v: einschlafen = ينام / يغفو
+v: aufwachen = يستيقظ
+v: die Sorge, -n = الهمّ / القلق
+v: belasten = يثقل / يرهق
+v: die Schlaftablette, -n = حبة النوم
+v: abhängig = مدمن / معتمد على
+v: die Beratung, -en = الاستشارة
+tip: «Ich mache mir Sorgen» = أنا قلق. الحديث عن الضغط النفسي عند الطبيب أمر طبيعي في ألمانيا، والطبيب ملزم بالسرية.
+q: Welches Schlafproblem hat Frau Mona? || ما مشكلة النوم عندها؟ || Nur Einschlafen ;; Nur Aufwachen ;; *Beides || «Beides».
+q: Warum macht sie sich Sorgen? || لماذا هي قلقة؟ || Wegen der Arbeit ;; *Ihre Familie ist in der Türkei ;; Wegen des Geldes || «meine Familie ist noch in der Türkei».
+q: Was soll sie vor dem Schlafen tun? || ماذا تفعل قبل النوم؟ || Nachrichten lesen ;; *Das Handy weglegen ;; Kaffee trinken || «eine Stunde vor dem Schlafen das Handy wegzulegen».
+q: Warum gibt die Ärztin keine Schlaftabletten? || لماذا لا تعطي حبوب نوم؟ || Sie sind zu teuer ;; *Sie helfen nur kurz und können abhängig machen ;; Sie sind verboten || هذا ما قالته الطبيبة.
+t: Um wie viel Uhr wacht sie nachts auf? || في أي ساعة تستيقظ ليلاً؟ || drei ;; 3 ;; um drei ;; drei uhr ;; um drei uhr ;; 3 uhr || Um drei Uhr. || «um drei Uhr bin ich wieder wach».
+
+=== med35 | 3 | arzt | Wenn die Seele leidet | عندما تتعب النفس
+@ السيد قاسم يشعر منذ أشهر بالحزن وفقدان الطاقة. يتحدث بحذر مع طبيبه. الحوار هادئ ومحترم.
+A = Herr Qasim | مريض | m
+B = Dr. Neumann | طبيب العائلة | m
+A: Herr Doktor, es fällt mir schwer, darüber zu sprechen. | Ich bin seit Monaten nicht mehr ich selbst. || دكتور، يصعب عليّ أن أتحدث عن ذلك. | منذ أشهر لم أعد أنا نفسي.
+B: Nehmen Sie sich Zeit. | Was hat sich verändert? || خذ وقتك. | ما الذي تغيّر؟
+A: Ich habe zu nichts mehr Lust, nicht einmal zu Dingen, die mir früher Spaß gemacht haben. | Ich ziehe mich von Freunden zurück. || لم تعد لدي رغبة في أي شيء، ولا حتى في الأشياء التي كانت تمتعني سابقاً. | أبتعد عن أصدقائي.
+B: Danke, dass Sie mir das sagen. | Das ist ein mutiger Schritt. | Wie schlafen und essen Sie? || شكراً لأنك تخبرني بذلك. | هذه خطوة شجاعة. | كيف نومك وأكلك؟
+A: Ich schlafe viel, aber ich bin trotzdem immer erschöpft. | Appetit habe ich kaum. || أنام كثيراً، لكنني مع ذلك منهك دائماً. | بالكاد عندي شهية.
+B: Ich muss Sie etwas Wichtiges fragen: | Haben Sie manchmal Gedanken, sich das Leben zu nehmen? || يجب أن أسألك شيئاً مهماً: | هل تأتيك أحياناً أفكار بإنهاء حياتك؟
+A: Nein, so weit ist es nicht. | Aber manchmal denke ich, alles ist sinnlos. || لا، لم يصل الأمر إلى هذا الحد. | لكنني أفكر أحياناً أن كل شيء بلا معنى.
+B: Ich bin froh, dass Sie gekommen sind. | Das klingt nach einer Depression, und die kann man gut behandeln. || أنا سعيد لأنك جئت. | هذا يبدو كاكتئاب، ويمكن علاجه جيداً.
+A: Muss ich in eine Klinik? || هل يجب أن أذهب إلى مصحة؟
+B: Nicht unbedingt. | Ich gebe Ihnen eine Überweisung zur Psychotherapie, und wir sehen uns in zwei Wochen wieder. | Wenn es Ihnen plötzlich viel schlechter geht, können Sie jederzeit die 112 rufen oder in die Notaufnahme gehen. || ليس بالضرورة. | سأعطيك تحويلاً إلى العلاج النفسي، ونلتقي بعد أسبوعين. | إذا ساءت حالتك فجأة كثيراً، يمكنك في أي وقت الاتصال بـ112 أو الذهاب إلى الطوارئ.
+A: Danke. | Es tut gut, dass mir jemand zuhört. || شكراً. | من الجيد أن أحداً يستمع إليّ.
+p: Es fällt mir schwer = يصعب عليّ
+p: nicht mehr ich selbst = لم أعد أنا نفسي
+p: Nehmen Sie sich Zeit = خذ وقتك
+p: zu nichts mehr Lust haben = لا رغبة في أي شيء
+p: sich zurückziehen = الانعزال / الابتعاد
+p: ein mutiger Schritt = خطوة شجاعة
+p: so weit ist es nicht = لم يصل الأمر إلى هذا الحد
+p: kann man gut behandeln = يمكن علاجه جيداً
+p: Es tut gut = هذا مريح / من الجيد
+v: die Seele, -n = النفس / الروح
+v: die Lust = الرغبة
+v: erschöpft = منهك
+v: der Appetit = الشهية
+v: sinnlos = بلا معنى
+v: die Depression, -en = الاكتئاب
+v: die Psychotherapie = العلاج النفسي
+tip: الحديث عن الحالة النفسية ليس عيباً. جمل مفيدة: «Ich bin seit Wochen sehr traurig», «Ich habe keine Energie». في حالة الخطر الشديد: 112 أو أقرب قسم طوارئ.
+q: Was ist das Problem von Herrn Qasim? || ما مشكلة السيد قاسم؟ || Rückenschmerzen ;; *Er hat zu nichts mehr Lust und ist immer erschöpft ;; Er hat Fieber || «Ich habe zu nichts mehr Lust».
+q: Wie reagiert der Arzt? || كيف يتصرف الطبيب؟ || Er lacht ;; *Er bedankt sich und nimmt es ernst ;; Er schickt ihn weg || «Danke, dass Sie mir das sagen … mutiger Schritt».
+q: Was bekommt er? || ماذا يأخذ؟ || Schlaftabletten ;; *Eine Überweisung zur Psychotherapie ;; Eine Krankmeldung für ein Jahr || «Überweisung zur Psychotherapie».
+q: Was bedeutet „Es fällt mir schwer“? || ما معنى Es fällt mir schwer؟ || *يصعب عليّ ;; وقعتُ ;; هو ثقيل || تعبير مهم للتعبير عن الصعوبة.
+t: Wann sehen sich Arzt und Patient wieder? (in zwei …) || متى يلتقيان مرة أخرى؟ || wochen ;; zwei wochen ;; in zwei wochen || In zwei Wochen. || «wir sehen uns in zwei Wochen wieder».

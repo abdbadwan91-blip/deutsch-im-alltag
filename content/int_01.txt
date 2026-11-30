@@ -1,0 +1,185 @@
+=== int01 | 1 | bewerbung | Vorstellungsgespräch im Lager | مقابلة عمل في مستودع
+@ السيد ماهر يتقدم لوظيفة عامل مستودع في شركة لوجستية قرب فيزل. يجلس مع رئيس الوردية.
+A = Herr Schröder | رئيس الوردية | m
+B = Herr Maher | متقدم للوظيفة | m
+A: Guten Tag, Herr Maher, schön, dass Sie da sind. | Bitte nehmen Sie Platz. || نهارك سعيد يا سيد ماهر، جميل أنك هنا. | تفضّل اجلس.
+B: Guten Tag, vielen Dank für die Einladung. || نهارك سعيد، شكراً جزيلاً على الدعوة.
+A: Erzählen Sie mal kurz: | Haben Sie schon im Lager gearbeitet? || احكِ لي باختصار: | هل عملت في مستودع من قبل؟
+B: Ja, ein Jahr bei einer Zeitarbeitsfirma. | Ich habe Pakete kommissioniert und Lkw beladen. || نعم، سنة في شركة عمل مؤقت. | جهّزت الطلبيات وحمّلت الشاحنات.
+A: Sehr gut. | Haben Sie einen Staplerschein? || ممتاز. | هل عندك رخصة الرافعة الشوكية؟
+B: Noch nicht, aber ich würde ihn gern machen. || ليس بعد، لكنني أود أن أحصل عليها.
+A: Das können wir intern organisieren. | Bei uns gibt es Schichtarbeit: Früh-, Spät- und manchmal Nachtschicht. | Ist das ein Problem für Sie? || يمكننا تنظيم ذلك داخلياً. | عندنا عمل بالورديات: صباحية ومسائية وأحياناً ليلية. | هل هذه مشكلة بالنسبة لك؟
+B: Nein, ich bin flexibel. | Wie komme ich nachts hierher? | Ich habe noch kein Auto. || لا، أنا مرن. | كيف أصل إلى هنا ليلاً؟ | ليس عندي سيارة بعد.
+A: Viele Kollegen bilden Fahrgemeinschaften. | Und es gibt einen Werksbus von Wesel Bahnhof. || كثير من الزملاء يشكّلون مجموعات سفر مشتركة. | ويوجد باص للشركة من محطة فيزل.
+B: Das ist super. | Darf ich fragen, wann ich anfangen könnte? || هذا رائع. | هل يمكنني أن أسأل متى يمكنني أن أبدأ؟
+A: Wenn alles passt, schon am Ersten nächsten Monats. | Sie hören bis Freitag von uns. || إذا كان كل شيء مناسباً، فمنذ أول الشهر القادم. | ستسمع منا حتى يوم الجمعة.
+p: Bitte nehmen Sie Platz = تفضّل اجلس
+p: Vielen Dank für die Einladung = شكراً على الدعوة
+p: Erzählen Sie mal kurz = احكِ باختصار
+p: Ich würde ihn gern machen = أود أن أحصل عليه
+p: Ist das ein Problem für Sie? = هل هذه مشكلة لك؟
+p: Ich bin flexibel = أنا مرن
+p: Darf ich fragen, wann ich anfangen könnte? = هل أستطيع أن أسأل متى أبدأ؟
+p: Sie hören bis Freitag von uns = ستسمع منا حتى الجمعة
+v: das Lager, - = المستودع
+v: kommissionieren = يجهّز الطلبيات
+v: beladen = يحمّل
+v: der Staplerschein = رخصة الرافعة الشوكية
+v: die Schichtarbeit = العمل بالورديات
+v: die Fahrgemeinschaft, -en = مجموعة سفر مشترك
+v: der Werksbus = باص الشركة
+tip: في المقابلة أجب بجمل قصيرة وواضحة واذكر خبرة عملية: «Ich habe … gemacht». وفي النهاية اسأل سؤالاً واحداً على الأقل — هذا يُظهر اهتماماً.
+q: Wo hat Herr Maher schon gearbeitet? || أين عمل من قبل؟ || In einem Restaurant ;; *Bei einer Zeitarbeitsfirma im Lager ;; In einer Schule || «ein Jahr bei einer Zeitarbeitsfirma».
+q: Hat er einen Staplerschein? || هل عنده رخصة الرافعة؟ || Ja ;; *Noch nicht ;; Er will keinen || «Noch nicht».
+q: Wie kommt er nachts zur Arbeit? || كيف يصل ليلاً؟ || Mit dem Taxi ;; *Mit dem Werksbus oder einer Fahrgemeinschaft ;; Zu Fuß || هذا ما قاله رئيس الوردية.
+q: Was bedeutet „Ich bin flexibel“? || ما معناها؟ || *أنا مرن ;; أنا متعب ;; أنا مشغول || flexibel = مرن.
+t: Bis wann hört er von der Firma? || حتى متى يسمع منهم؟ || freitag ;; bis freitag || Bis Freitag. || «Sie hören bis Freitag von uns».
+
+=== int02 | 2 | bewerbung | Bewerbung als Pflegehelferin | التقدم كمساعدة تمريض
+@ السيدة هالة تتقدم لوظيفة مساعدة تمريض في دار للمسنين. تتحدث مع مديرة قسم التمريض.
+A = Frau Wagner | مديرة التمريض | f
+B = Frau Hala | متقدمة | f
+A: Frau Hala, warum möchten Sie in der Pflege arbeiten? || سيدة هالة، لماذا تريدين العمل في التمريض؟
+B: Ich arbeite gern mit Menschen. | In Syrien habe ich meine Großmutter jahrelang gepflegt. | Das hat mir gezeigt, wie wichtig diese Arbeit ist. || أحب العمل مع الناس. | في سوريا اعتنيت بجدتي سنوات طويلة. | وهذا أظهر لي كم هذا العمل مهم.
+A: Das ist eine gute Motivation. | Haben Sie schon in Deutschland in der Pflege gearbeitet? || هذا دافع جيد. | هل عملتِ في التمريض في ألمانيا من قبل؟
+B: Ja, ich habe ein dreimonatiges Praktikum in einem Pflegeheim in Hamminkeln gemacht. || نعم، قمت بتدريب لمدة ثلاثة أشهر في دار رعاية في هامنكلن.
+A: Was waren dort Ihre Aufgaben? || ما كانت مهامك هناك؟
+B: Ich habe bei der Körperpflege geholfen, Essen verteilt und mit den Bewohnern gesprochen und gespielt. || ساعدت في العناية الجسدية، ووزعت الطعام، وتحدثت مع المقيمين ولعبت معهم.
+A: Wie gehen Sie mit Stress um, zum Beispiel wenn mehrere Bewohner gleichzeitig klingeln? || كيف تتعاملين مع الضغط، مثلاً إذا رنّ عدة مقيمين في الوقت نفسه؟
+B: Ich bleibe ruhig und überlege, was am dringendsten ist. | Wenn ich unsicher bin, frage ich eine Fachkraft. || أبقى هادئة وأفكر ما هو الأكثر إلحاحاً. | وإذا لم أكن متأكدة، أسأل ممرضة متخصصة.
+A: Sehr gut, das ist genau richtig. | Später könnten Sie auch eine Ausbildung zur Pflegefachfrau machen. || ممتاز، هذا صحيح تماماً. | لاحقاً يمكنك أيضاً أن تقومي بتدريب مهني لتصبحي ممرضة متخصصة.
+B: Das wäre mein Ziel. | Wie sind die Arbeitszeiten hier? || هذا سيكون هدفي. | كيف أوقات العمل هنا؟
+A: Wir arbeiten im Schichtdienst, auch am Wochenende, aber Sie bekommen den Dienstplan vier Wochen im Voraus. || نعمل بنظام الورديات، أيضاً في عطلة نهاية الأسبوع، لكنك تحصلين على جدول الدوام قبل أربعة أسابيع.
+p: Warum möchten Sie … arbeiten? = لماذا تريدين العمل في …؟
+p: Ich arbeite gern mit Menschen = أحب العمل مع الناس
+p: Das hat mir gezeigt, wie wichtig … ist = هذا أظهر لي كم … مهم
+p: Was waren Ihre Aufgaben? = ما كانت مهامك؟
+p: Wie gehen Sie mit Stress um? = كيف تتعامل مع الضغط؟
+p: was am dringendsten ist = ما هو الأكثر إلحاحاً
+p: Das wäre mein Ziel = هذا سيكون هدفي
+p: vier Wochen im Voraus = قبل أربعة أسابيع
+v: die Pflege = التمريض / الرعاية
+v: das Pflegeheim, -e = دار الرعاية
+v: die Körperpflege = العناية الجسدية
+v: der Bewohner, - = المقيم
+v: die Fachkraft, -kräfte = الموظف المتخصص
+v: der Schichtdienst = نظام الورديات
+v: der Dienstplan = جدول الدوام
+tip: سؤال «Wie gehen Sie mit Stress um?» شائع جداً. الجواب الجيد: مثال عملي + «Ich bleibe ruhig» + «Ich frage, wenn ich unsicher bin». الصدق مع الرغبة في التعلم يترك انطباعاً جيداً.
+q: Wen hat Frau Hala in Syrien gepflegt? || بمن اعتنت في سوريا؟ || Ihre Mutter ;; *Ihre Großmutter ;; Ihren Onkel || «meine Großmutter».
+q: Wie lange war ihr Praktikum? || كم كان تدريبها؟ || Ein Monat ;; *Drei Monate ;; Ein Jahr || «dreimonatiges Praktikum».
+q: Was macht sie, wenn sie unsicher ist? || ماذا تفعل إذا لم تكن متأكدة؟ || Sie geht nach Hause ;; *Sie fragt eine Fachkraft ;; Sie wartet || «frage ich eine Fachkraft».
+q: Wann bekommt man den Dienstplan? || متى يحصل المرء على الجدول؟ || Am selben Tag ;; *Vier Wochen im Voraus ;; Nie || «vier Wochen im Voraus».
+t: Was wäre ihr Ziel? (eine Ausbildung zur …) || ما هدفها؟ || pflegefachfrau ;; zur pflegefachfrau || Pflegefachfrau || ممرضة متخصصة.
+
+=== int03 | 3 | bewerbung | Elektriker mit ausländischem Abschluss | كهربائي بشهادة أجنبية
+@ السيد وائل كهربائي من سوريا. يتقدم لشركة كهرباء في فيزل. صاحب الشركة يسأل عن خبرته والاعتراف بشهادته.
+A = Herr Krämer | صاحب الشركة | m
+B = Herr Wael | كهربائي | m
+A: Herr Wael, Sie haben in Syrien als Elektriker gearbeitet. | Wie lange? || سيد وائل، عملت في سوريا ككهربائي. | كم من الوقت؟
+B: Acht Jahre, hauptsächlich in der Gebäudeinstallation. | Ich habe Leitungen verlegt, Sicherungskästen installiert und Fehler gesucht. || ثماني سنوات، بشكل أساسي في تمديدات المباني. | مددت الأسلاك، وركبت علب الفيوزات، وبحثت عن الأعطال.
+A: Ist Ihr Abschluss in Deutschland anerkannt? || هل شهادتك معترف بها في ألمانيا؟
+B: Ich habe eine teilweise Anerkennung bekommen. | Mir fehlen noch Kenntnisse in den deutschen Normen und Vorschriften. || حصلت على اعتراف جزئي. | ما زالت تنقصني معرفة بالمعايير واللوائح الألمانية.
+A: Das ist ehrlich, danke. | Wie wollen Sie das nachholen? || هذا صادق، شكراً. | كيف تريد تعويض ذلك؟
+B: Es gibt eine Anpassungsqualifizierung bei der Handwerkskammer. | Am besten würde ich sie berufsbegleitend machen, also während ich bei Ihnen arbeite. || يوجد تأهيل تكميلي في غرفة الحرف. | الأفضل أن أقوم به بالتوازي مع العمل، أي أثناء عملي عندكم.
+A: Das klingt vernünftig. | Am Anfang könnten Sie als Helfer unter Aufsicht eines Gesellen arbeiten. || هذا يبدو معقولاً. | في البداية يمكنك أن تعمل كمساعد تحت إشراف حِرَفي مؤهل.
+B: Damit bin ich einverstanden. | Mir ist wichtig, dass ich mich weiterentwickeln kann. || أنا موافق على ذلك. | المهم بالنسبة لي أن أستطيع أن أتطور.
+A: Wie sieht es mit Ihren Deutschkenntnissen bei Fachbegriffen aus? || كيف وضع لغتك الألمانية في المصطلحات التقنية؟
+B: Ich lerne jeden Tag Fachwortschatz. | Manche Wörter kenne ich noch nicht, aber ich frage nach und schreibe sie auf. || أتعلم كل يوم مفردات مهنية. | بعض الكلمات لا أعرفها بعد، لكنني أسأل وأكتبها.
+A: Gut. | Ich schlage vor, Sie kommen zwei Tage zum Probearbeiten auf eine Baustelle. || جيد. | أقترح أن تأتي يومين للعمل التجريبي في ورشة بناء.
+p: hauptsächlich in … = بشكل أساسي في …
+p: Ist Ihr Abschluss anerkannt? = هل شهادتك معترف بها؟
+p: Mir fehlen noch Kenntnisse in … = تنقصني معرفة بـ …
+p: Wie wollen Sie das nachholen? = كيف تريد تعويض ذلك؟
+p: berufsbegleitend = بالتوازي مع العمل
+p: Das klingt vernünftig = يبدو معقولاً
+p: Damit bin ich einverstanden = أنا موافق على ذلك
+p: Wie sieht es mit … aus? = كيف وضع …؟
+v: die Gebäudeinstallation = تمديدات المباني
+v: die Leitung, -en = السلك / الخط
+v: der Sicherungskasten = علبة الفيوزات
+v: die Anerkennung = الاعتراف (بالشهادة)
+v: die Vorschrift, -en = اللائحة / التعليمات
+v: die Anpassungsqualifizierung = التأهيل التكميلي
+v: der Geselle, -n = الحِرَفي المؤهل
+v: der Fachbegriff, -e = المصطلح التقني
+tip: إذا كان اعتراف شهادتك جزئياً، قل ذلك بصراحة واشرح خطتك. عبارة «Ich frage nach und schreibe es auf» تُظهر أنك تتعلم بجدية.
+q: Wie lange hat Herr Wael als Elektriker gearbeitet? || كم سنة عمل؟ || Drei Jahre ;; *Acht Jahre ;; Zwölf Jahre || «Acht Jahre».
+q: Was für eine Anerkennung hat er? || أي اعتراف حصل؟ || Volle ;; *Teilweise ;; Keine || «eine teilweise Anerkennung».
+q: Wie möchte er die Qualifizierung machen? || كيف يريد التأهيل؟ || Vollzeit ohne Arbeit ;; *Berufsbegleitend ;; Im Ausland || «berufsbegleitend».
+q: Was schlägt Herr Krämer vor? || ماذا يقترح؟ || Einen Sprachkurs ;; *Zwei Tage Probearbeiten ;; Eine Absage || «zwei Tage zum Probearbeiten».
+t: Wo gibt es die Anpassungsqualifizierung? (bei der …) || أين يوجد التأهيل؟ || handwerkskammer ;; bei der handwerkskammer || Bei der Handwerkskammer. || غرفة الحرف.
+
+=== int04 | 1 | bewerbung | Küchenhilfe im Restaurant | مساعد مطبخ في مطعم
+@ السيد يزن يتقدم كمساعد مطبخ في مطعم إيطالي. الطاهي يجري معه محادثة قصيرة.
+A = Herr Rossi | الطاهي | m
+B = Herr Yazan | متقدم | m
+A: Hallo, du bist Yazan, oder? | Wir duzen uns hier in der Küche, okay? || مرحباً، أنت يزن، صحيح؟ | نحن نتخاطب بـ«أنت» هنا في المطبخ، اتفقنا؟
+B: Ja, klar, gern. | Hallo! || نعم، طبعاً، بكل سرور. | مرحباً!
+A: Hast du schon mal in einer Küche gearbeitet? || هل عملت في مطبخ من قبل؟
+B: Ja, in einem Imbiss in Dinslaken. | Ich habe Gemüse geschnitten, gespült und die Küche sauber gemacht. || نعم، في مطعم وجبات سريعة في دينسلاكن. | قطّعت الخضار، وغسلت الصحون، ونظّفت المطبخ.
+A: Gut. | Bei uns ist es abends sehr stressig, besonders am Wochenende. | Kannst du schnell arbeiten? || جيد. | عندنا المساء مزدحم جداً، خاصة في عطلة الأسبوع. | هل تستطيع أن تعمل بسرعة؟
+B: Ja, und ich arbeite sauber. | Hygiene ist mir wichtig. || نعم، وأعمل بنظافة. | النظافة مهمة لي.
+A: Hast du eine Belehrung vom Gesundheitsamt? || هل عندك شهادة التوعية الصحية من مكتب الصحة؟
+B: Noch nicht. | Wo bekomme ich die? || ليس بعد. | أين أحصل عليها؟
+A: Beim Gesundheitsamt in Wesel, man kann sie oft auch online machen. | Die brauchst du, bevor du anfängst. || في مكتب الصحة في فيزل، وغالباً يمكن القيام بها عبر الإنترنت. | تحتاجها قبل أن تبدأ.
+B: Okay, ich kümmere mich diese Woche darum. || حسناً، سأهتم بذلك هذا الأسبوع.
+A: Super. | Komm am Samstag um 16 Uhr zum Probearbeiten, mit schwarzer Hose und festen Schuhen. || ممتاز. | تعال يوم السبت الساعة 16 للعمل التجريبي، ببنطال أسود وأحذية متينة.
+p: Wir duzen uns hier = نتخاطب بـ«أنت» هنا
+p: Hast du schon mal … gearbeitet? = هل عملت من قبل …؟
+p: Kannst du schnell arbeiten? = هل تستطيع العمل بسرعة؟
+p: Hygiene ist mir wichtig = النظافة مهمة لي
+p: Wo bekomme ich die? = أين أحصل عليها؟
+p: bevor du anfängst = قبل أن تبدأ
+p: Ich kümmere mich darum = سأهتم بذلك
+p: mit festen Schuhen = بأحذية متينة
+v: die Küchenhilfe = مساعد المطبخ
+v: duzen = يخاطب بـ«du»
+v: der Imbiss = مطعم الوجبات السريعة
+v: spülen = يغسل الصحون
+v: stressig = مرهق / مزدحم
+v: die Belehrung (Gesundheitsamt) = شهادة التوعية الصحية
+v: das Probearbeiten = العمل التجريبي
+tip: في المطاعم والمطابخ يستخدم الزملاء غالباً «du». إذا عرض عليك ذلك قل «Ja, gern». أما في الدوائر فدائماً «Sie». من يعمل مع الطعام يحتاج «Belehrung nach Infektionsschutzgesetz».
+q: Wo hat Yazan schon gearbeitet? || أين عمل؟ || In einem Hotel ;; *In einem Imbiss ;; In einer Bäckerei || «in einem Imbiss».
+q: Was ist ihm wichtig? || ما المهم له؟ || Geld ;; *Hygiene ;; Musik || «Hygiene ist mir wichtig».
+q: Was braucht er vom Gesundheitsamt? || ماذا يحتاج من مكتب الصحة؟ || Einen Impfpass ;; *Eine Belehrung ;; Einen Termin beim Arzt || «eine Belehrung».
+q: Was soll er zum Probearbeiten anziehen? || ماذا يلبس؟ || Anzug ;; *Schwarze Hose und feste Schuhe ;; Sportkleidung || هذا ما قاله الطاهي.
+t: Wann ist das Probearbeiten? (Tag) || متى العمل التجريبي؟ || samstag ;; am samstag || Am Samstag. || um 16 Uhr.
+
+=== int05 | 1 | bewerbung | Reinigungskraft im Büro | عاملة تنظيف في مكاتب
+@ السيدة نور تتقدم لعمل تنظيف مسائي في مبنى مكاتب. تتحدث مع مسؤول المنطقة في شركة التنظيف.
+A = Herr Brückner | مسؤول المنطقة | m
+B = Frau Nour | متقدمة | f
+A: Guten Abend, Frau Nour. | Sie interessieren sich für die Stelle als Reinigungskraft? || مساء الخير يا سيدة نور. | أنت مهتمة بوظيفة عاملة التنظيف؟
+B: Ja, genau. | Ich suche eine Arbeit am Abend, weil meine Kinder dann bei meinem Mann sind. || نعم، بالضبط. | أبحث عن عمل في المساء، لأن أطفالي يكونون عندها مع زوجي.
+A: Das passt gut. | Die Arbeitszeit ist von 18 bis 21 Uhr, montags bis freitags. || هذا مناسب. | أوقات العمل من الساعة 18 حتى 21، من الإثنين إلى الجمعة.
+B: Was gehört genau zu den Aufgaben? || ماذا يدخل بالضبط في المهام؟
+A: Büros saugen und wischen, Mülleimer leeren und die Toiletten und Küchen reinigen. || كنس المكاتب بالمكنسة الكهربائية ومسحها، وتفريغ سلال المهملات، وتنظيف الحمامات والمطابخ.
+B: Das habe ich schon gemacht, in einer Arztpraxis. || قمت بذلك من قبل، في عيادة طبيب.
+A: Prima. | Sie arbeiten allein im Gebäude und bekommen einen Schlüssel. | Wir müssen Ihnen also vertrauen können. || ممتاز. | ستعملين وحدك في المبنى وتحصلين على مفتاح. | لذلك يجب أن نستطيع أن نثق بك.
+B: Das verstehe ich. | Ich bin zuverlässig und pünktlich, das kann Ihnen meine frühere Chefin bestätigen. || أفهم ذلك. | أنا موثوقة ودقيقة في المواعيد، ويمكن لمديرتي السابقة أن تؤكد لك ذلك.
+A: Sehr gut. | Haben Sie noch Fragen an mich? || ممتاز. | هل عندك أسئلة لي؟
+B: Ist das eine Stelle mit Arbeitsvertrag und Sozialversicherung? || هل هذه وظيفة بعقد عمل وتأمين اجتماعي؟
+A: Ja, natürlich, mit schriftlichem Vertrag. | Reinigungsmittel und Arbeitskleidung bekommen Sie von uns. || نعم، طبعاً، بعقد مكتوب. | مواد التنظيف وملابس العمل تحصلين عليها منا.
+p: Sie interessieren sich für die Stelle? = أنت مهتمة بالوظيفة؟
+p: Das passt gut = هذا مناسب
+p: Was gehört genau zu den Aufgaben? = ماذا يدخل في المهام بالضبط؟
+p: Das habe ich schon gemacht = قمت بذلك من قبل
+p: Wir müssen Ihnen vertrauen können = يجب أن نثق بك
+p: Ich bin zuverlässig und pünktlich = أنا موثوق ودقيق في المواعيد
+p: Das kann … bestätigen = يمكن لـ … أن يؤكد ذلك
+p: mit schriftlichem Vertrag = بعقد مكتوب
+v: die Reinigungskraft, -kräfte = عامل(ة) التنظيف
+v: saugen = يكنس بالمكنسة الكهربائية
+v: wischen = يمسح
+v: der Mülleimer, - = سلة المهملات
+v: zuverlässig = موثوق
+v: das Reinigungsmittel, - = مادة التنظيف
+v: die Sozialversicherung = التأمين الاجتماعي
+tip: اسأل دائماً عن العقد المكتوب والتأمين: «Ist das eine Stelle mit Arbeitsvertrag?» العمل بدون عقد (Schwarzarbeit) غير قانوني ولا يحميك.
+q: Warum sucht Frau Nour Arbeit am Abend? || لماذا المساء؟ || Sie schläft lange ;; *Die Kinder sind dann bei ihrem Mann ;; Sie hat morgens Kurs || هذا ما قالته.
+q: Wie lange ist die Arbeitszeit? || كم وقت العمل؟ || 8 bis 12 ;; *18 bis 21 Uhr ;; 14 bis 22 Uhr || «von 18 bis 21 Uhr».
+q: Wo hat sie schon geputzt? || أين نظّفت من قبل؟ || In einer Schule ;; *In einer Arztpraxis ;; In einem Hotel || «in einer Arztpraxis».
+q: Was bedeutet „zuverlässig“? || ما معنى zuverlässig؟ || *موثوق ;; سريع ;; قوي || zuverlässig = موثوق.
+t: Was bekommt sie, weil sie allein arbeitet? || ماذا تحصل لأنها تعمل وحدها؟ || schlüssel ;; einen schlüssel || Einen Schlüssel. || der Schlüssel = المفتاح.

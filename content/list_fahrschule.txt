@@ -1,0 +1,463 @@
+# Fahrschule – Wörter und Sätze. Format: siehe tools/build_content.py
+# L: = Fahrlehrer sagt, S: = Fahrschüler sagt, P: = Prüfer sagt
+## auto | car-front | Das Auto: Bedienelemente | السيارة: أدوات التحكم | أهم أجزاء السيارة التي يذكرها المدرّب في الحصة الأولى.
+das Lenkrad || المقود
+das Gaspedal / das Gas || دواسة البنزين
+die Bremse / das Bremspedal || الفرامل / دواسة الفرامل
+die Kupplung || القابض (الكلتش) || فقط في السيارة اليدوية
+der Schalthebel / der Ganghebel || عصا تغيير السرعات
+die Handbremse / die Feststellbremse || فرامل اليد
+der Blinker || إشارة الانعطاف (الغمّاز)
+der Scheibenwischer || ماسحات الزجاج
+das Abblendlicht || الضوء المنخفض
+das Fernlicht || الضوء العالي
+das Standlicht || ضوء التوقف (الأضواء الجانبية)
+die Nebelschlussleuchte || ضوء الضباب الخلفي
+die Warnblinkanlage || أضواء التحذير (الفلاشر)
+die Hupe || الزمور
+der Innenspiegel / der Rückspiegel || المرآة الداخلية
+der Außenspiegel || المرآة الجانبية
+der tote Winkel || النقطة العمياء
+der Sicherheitsgurt / der Gurt || حزام الأمان
+die Kopfstütze || مسند الرأس
+der Sitz || المقعد
+die Zündung / der Zündschlüssel || الإشعال / مفتاح التشغيل
+der Start-Stopp-Knopf || زر التشغيل والإيقاف
+der Tacho / der Tachometer || عدّاد السرعة
+der Drehzahlmesser || عدّاد الدوران
+die Tankanzeige || مؤشر الوقود
+die Kontrollleuchte || لمبة التحذير في لوحة العدادات
+die Lüftung / das Gebläse || التهوية / المروحة
+die Heckscheibenheizung || تدفئة الزجاج الخلفي
+die Motorhaube || غطاء المحرك
+der Kofferraum || صندوق السيارة
+der Tank / der Tankdeckel || خزان الوقود / غطاء الخزان
+der Reifen || الإطار
+das Profil || نقشة الإطار
+das Kennzeichen / das Nummernschild || لوحة الأرقام
+der Automatikwählhebel (P, R, N, D) || ذراع ناقل الأوتوماتيك (P موقف، R خلفي، N حر، D قيادة)
+## start | gauge | Vor dem Losfahren | قبل الانطلاق | ما يجب فعله قبل التحرك: المقعد والمرايا والحزام.
+L: Stellen Sie zuerst den Sitz ein. || اضبط المقعد أولاً.
+L: Können Sie die Pedale gut erreichen? || هل تصل إلى الدواسات جيداً؟
+L: Der Rücken soll ganz an der Lehne sein. || يجب أن يكون ظهرك ملاصقاً لمسند الظهر.
+L: Stellen Sie die Spiegel ein. || اضبط المرايا.
+L: Im Außenspiegel sollen Sie gerade noch die Seite vom Auto sehen. || في المرآة الجانبية يجب أن ترى بالكاد جانب السيارة.
+L: Schnallen Sie sich bitte an. || اربط حزام الأمان من فضلك.
+L: Ist die Handbremse angezogen? || هل فرامل اليد مشدودة؟
+L: Treten Sie die Kupplung ganz durch. || اضغط القابض حتى النهاية.
+L: Prüfen Sie, ob der Leerlauf drin ist. || تأكد أن السيارة على الوضع الحر.
+L: Starten Sie den Motor. || شغّل المحرك.
+L: Lassen Sie den Motor an. || شغّل المحرك (ابقِه يعمل).
+S: Ich kann nicht richtig sehen, darf ich den Sitz höher stellen? || لا أرى جيداً، هل يمكنني رفع المقعد؟
+S: Wo ist der Hebel für die Lehne? || أين ذراع مسند الظهر؟
+S: Der Spiegel ist zu weit links. || المرآة إلى اليسار كثيراً.
+## anfahren | car | Anfahren und Anhalten | الانطلاق والتوقف | أوامر المدرّب للانطلاق والتوقف.
+L: Legen Sie den ersten Gang ein. || ضع السرعة الأولى.
+L: Blinker links setzen. || شغّل الإشارة اليسرى.
+L: Spiegel, Schulterblick, dann losfahren. || المرآة، ثم النظر فوق الكتف، ثم انطلق. || تسلسل مهم جداً
+L: Lassen Sie die Kupplung langsam kommen. || ارفع قدمك عن القابض ببطء.
+L: Etwas mehr Gas! || بنزين أكثر قليلاً!
+L: Nicht so viel Gas. || ليس كل هذا البنزين.
+L: Handbremse lösen. || حرّر فرامل اليد.
+L: Fahren Sie langsam an. || انطلق ببطء.
+L: Der Motor ist ausgegangen, kein Problem, noch mal. || المحرك انطفأ، لا مشكلة، مرة أخرى.
+L: Sie haben den Motor abgewürgt. || لقد أطفأت المحرك (بسبب القابض).
+L: Fahren Sie rechts ran. || توقف على اليمين.
+L: Halten Sie hier vorne an. || توقف هنا في الأمام.
+L: Bremsen Sie sanft. || اضغط الفرامل بلطف.
+L: Bremsen! || فرامل!
+L: Stopp! || قف!
+L: Kupplung treten und bremsen. || اضغط القابض والفرامل.
+L: Ganz anhalten, bis das Auto steht. || توقف تماماً حتى تقف السيارة.
+L: Rollen lassen. || دع السيارة تتدحرج (بدون بنزين).
+L: Am Berg anfahren: Handbremse benutzen. || الانطلاق على المنحدر: استخدم فرامل اليد.
+S: Das Auto rollt zurück! || السيارة ترجع للخلف!
+S: Entschuldigung, ich habe den Motor abgewürgt. || عذراً، أطفأت المحرك.
+S: Soll ich hier anhalten? || هل أتوقف هنا؟
+## schalten | settings | Schalten und Geschwindigkeit | تغيير السرعات والسرعة | الغيارات والسرعة المناسبة.
+L: Schalten Sie in den zweiten Gang. || انتقل إلى السرعة الثانية.
+L: Jetzt hochschalten. || الآن ارفع السرعة.
+L: Runterschalten, bitte. || خفّض السرعة من فضلك.
+L: Sie fahren zu hochtourig. || المحرك يدور بسرعة عالية جداً.
+L: Sie können schon in den Dritten. || يمكنك الانتقال إلى الثالثة.
+L: Im Kreisverkehr bleiben Sie im zweiten Gang. || في الدوّار ابقَ على السرعة الثانية.
+L: Achten Sie auf die Geschwindigkeit. || انتبه للسرعة.
+L: Hier sind nur 30 erlaubt. || هنا 30 فقط مسموح.
+L: Sie sind zu schnell. || أنت سريع جداً.
+L: Sie fahren zu langsam, Sie behindern den Verkehr. || تسير ببطء شديد، أنت تعيق حركة المرور.
+L: Passen Sie die Geschwindigkeit an. || عدّل السرعة حسب الوضع.
+L: Nehmen Sie den Fuß vom Gas. || ارفع قدمك عن البنزين.
+L: Vorausschauend fahren! || قُد بنظرة استباقية!
+L: Gleichmäßig fahren, nicht ständig bremsen. || قُد بانتظام، لا تفرمل باستمرار.
+L: Innerorts gilt 50, wenn nichts anderes steht. || داخل المدن 50 ما لم يُكتب غير ذلك.
+L: Außerorts sind für Pkw 100 erlaubt. || خارج المدن مسموح 100 للسيارات.
+L: Auf der Autobahn gibt es eine Richtgeschwindigkeit von 130. || على الطريق السريع توجد سرعة موصى بها 130. || موصى بها، وليست حداً إلزامياً إن لم توجد لافتة
+die Schrittgeschwindigkeit || سرعة المشي || مثلاً في المنطقة السكنية الهادئة
+die Höchstgeschwindigkeit || السرعة القصوى
+die Richtgeschwindigkeit || السرعة الموصى بها
+S: Welcher Gang ist das jetzt? || أي سرعة هذه الآن؟
+S: Wie schnell darf ich hier fahren? || بأي سرعة يُسمح لي هنا؟
+## lenken | route | Lenken, Abbiegen, Spur | التوجيه والانعطاف والمسارات | الانعطاف يميناً ويساراً والبقاء في المسار.
+L: Biegen Sie an der nächsten Kreuzung rechts ab. || انعطف يميناً عند التقاطع القادم.
+L: Die zweite Straße links. || الشارع الثاني على اليسار.
+L: Fahren Sie geradeaus. || تابع للأمام مباشرة.
+L: Folgen Sie dem Straßenverlauf. || اتبع مسار الطريق.
+L: Ordnen Sie sich links ein. || اصطفّ في المسار الأيسر.
+L: Rechtzeitig blinken! || شغّل الإشارة في الوقت المناسب!
+L: Schulterblick nicht vergessen! || لا تنسَ النظر فوق الكتف!
+L: Achten Sie auf Radfahrer beim Rechtsabbiegen. || انتبه للدراجين عند الانعطاف يميناً.
+L: Lassen Sie den Gegenverkehr durch. || دع السيارات المقابلة تمر.
+L: Beim Linksabbiegen hat der Gegenverkehr Vorrang. || عند الانعطاف يساراً الأولوية للسيارات المقابلة.
+L: Lenken Sie früher ein. || ابدأ بالتوجيه أبكر.
+L: Nicht so weit ausholen. || لا تبتعد كثيراً عند الانعطاف.
+L: Bleiben Sie in Ihrer Spur. || ابقَ في مسارك.
+L: Fahren Sie weiter rechts. || ابقَ أكثر إلى اليمين.
+L: Rechtsfahrgebot beachten! || التزم بالقيادة على اليمين!
+L: Am Ende der Straße wenden wir. || في نهاية الشارع سنستدير.
+L: Hände an das Lenkrad, auf neun und drei Uhr. || اليدان على المقود، على وضع الساعة التاسعة والثالثة.
+L: Nicht übergreifen beim Lenken. || لا تشبك يديك فوق بعض عند التوجيه.
+L: Im Kreisverkehr blinken Sie erst beim Rausfahren. || في الدوّار شغّل الإشارة فقط عند الخروج.
+L: Nehmen Sie die dritte Ausfahrt im Kreisverkehr. || خذ المخرج الثالث في الدوّار.
+die Kreuzung || التقاطع
+die Einmündung || ملتقى الطريق (شارع يصب في آخر)
+der Kreisverkehr || الدوّار
+der Fahrstreifen / die Spur || المسار
+die Abbiegespur || مسار الانعطاف
+der Gegenverkehr || السيارات المقابلة
+S: Muss ich hier blinken? || هل يجب أن أشغّل الإشارة هنا؟
+S: Rechts oder links? || يميناً أم يساراً؟
+S: Können Sie das bitte früher sagen? || هل يمكنك أن تقول ذلك أبكر من فضلك؟
+## vorfahrt | octagon-alert | Vorfahrt | أولوية المرور | من له الأولوية؟ أهم قواعد الامتحان.
+L: Hier gilt rechts vor links. || هنا تسري قاعدة اليمين قبل اليسار.
+L: Wer hat hier Vorfahrt? || من له الأولوية هنا؟
+L: Sie sind auf der Vorfahrtstraße. || أنت على طريق ذي أولوية.
+L: Sie müssen Vorfahrt gewähren. || يجب أن تعطي الأولوية.
+L: Achtung, Stoppschild: ganz anhalten! || انتبه، لافتة قف: توقف تماماً!
+L: An der Haltelinie anhalten. || توقف عند خط التوقف.
+L: Tasten Sie sich langsam vor. || تقدّم ببطء وحذر.
+L: Die Sicht ist schlecht, vorsichtig rantasten. || الرؤية سيئة، تقدّم بحذر شديد.
+L: Der Radfahrer hat Vorrang. || الدرّاج له الأولوية.
+L: Fußgänger am Zebrastreifen haben Vorrang. || المشاة عند ممر المشاة لهم الأولوية.
+L: Straßenbahnen haben oft Vorrang, passen Sie auf. || الترام غالباً له الأولوية، انتبه.
+L: Das war knapp, Sie hätten warten müssen. || كان ذلك وشيكاً، كان يجب أن تنتظر.
+die Vorfahrt || الأولوية (عند التقاطعات)
+der Vorrang || الأولوية (بشكل عام)
+die Vorfahrtstraße || الطريق ذو الأولوية
+Vorfahrt achten || أعطِ الأولوية (لافتة المثلث المقلوب)
+rechts vor links || اليمين قبل اليسار
+abgesenkter Bordstein || الرصيف المنخفض || من يخرج من فوقه ليس له أولوية
+S: Habe ich hier Vorfahrt? || هل لي الأولوية هنا؟
+S: Ich war unsicher, wer zuerst fahren darf. || لم أكن متأكداً من يحق له التحرك أولاً.
+## schilder | signpost | Verkehrszeichen | إشارات المرور | أسماء اللافتات التي يسأل عنها المدرّب والفاحص.
+das Verkehrszeichen / das Schild || إشارة المرور / اللافتة
+das Stoppschild || لافتة قف
+das Vorfahrtsschild || لافتة الأولوية
+das Einbahnstraßenschild || لافتة الاتجاه الواحد
+die Einbahnstraße || شارع باتجاه واحد
+Einfahrt verboten || ممنوع الدخول
+Durchfahrt verboten || ممنوع المرور
+Halteverbot / absolutes Halteverbot || ممنوع التوقف
+eingeschränktes Halteverbot || ممنوع التوقف (مسموح التوقف القصير جداً للتحميل والنزول)
+Parkverbot || ممنوع الوقوف
+Überholverbot || ممنوع التجاوز
+die Spielstraße / der verkehrsberuhigte Bereich || المنطقة السكنية الهادئة (سرعة المشي)
+die Tempo-30-Zone || منطقة سرعة 30
+das Ortsschild || لافتة اسم البلدة (بداية المنطقة السكنية)
+die Umleitung || تحويلة
+die Baustelle || أعمال طرق
+der Fußgängerüberweg / der Zebrastreifen || ممر المشاة
+der Radweg || مسار الدراجات
+die Busspur || مسار الحافلات
+die Sackgasse || طريق مسدود
+der Bahnübergang || تقاطع سكة حديد
+das Andreaskreuz || صليب القديس أندراوس (لافتة سكة الحديد)
+die Kraftfahrstraße || طريق للسيارات فقط
+die Autobahnauffahrt || مدخل الطريق السريع
+die Ausfahrt || المخرج
+die Umweltzone || المنطقة البيئية (تحتاج ملصقاً)
+das Zusatzzeichen || اللافتة الإضافية (تحت اللافتة الأساسية)
+L: Was bedeutet dieses Schild? || ماذا تعني هذه اللافتة؟
+L: Haben Sie das Schild gesehen? || هل رأيت اللافتة؟
+L: Achten Sie auf die Schilder. || انتبه للافتات.
+L: Das Zusatzzeichen gilt nur werktags. || اللافتة الإضافية تسري فقط في أيام العمل.
+S: Das Schild habe ich übersehen. || لم ألاحظ اللافتة.
+## ampel | traffic-cone | Ampel und Bahnübergang | الإشارة الضوئية وسكة الحديد | الضوء الأحمر والأصفر والأخضر والسهم.
+die Ampel || الإشارة الضوئية
+Rot / Gelb / Grün || أحمر / أصفر / أخضر
+L: Die Ampel wird gelb, bremsen Sie. || الإشارة تصبح صفراء، فرمل.
+L: Bei Gelb nur weiterfahren, wenn Bremsen zu gefährlich ist. || عند الأصفر تابع فقط إذا كان التوقف خطيراً.
+L: Bei Rot halten Sie an der Haltelinie. || عند الأحمر توقف عند خط التوقف.
+L: Rot-Gelb heißt: gleich wird es grün, Gang einlegen. || أحمر-أصفر يعني: بعد قليل يصبح أخضر، ضع السرعة.
+L: Der grüne Pfeil erlaubt Rechtsabbiegen nach Anhalten. || السهم الأخضر يسمح بالانعطاف يميناً بعد التوقف. || لافتة السهم الأخضر المعدنية
+L: Grünpfeil: erst ganz anhalten, dann vorsichtig fahren. || السهم الأخضر: توقف تماماً أولاً، ثم تابع بحذر.
+L: Die Ampel ist ausgefallen, jetzt gelten die Schilder. || الإشارة معطلة، الآن تسري اللافتات.
+L: Am Bahnübergang nie auf den Schienen anhalten. || عند سكة الحديد لا تتوقف أبداً على القضبان.
+L: Die Schranke schließt sich, warten Sie. || الحاجز ينغلق، انتظر.
+S: Die Ampel war schon gelb, sollte ich bremsen? || الإشارة كانت صفراء، هل كان يجب أن أفرمل؟
+## autobahn | milestone | Autobahn und Überholen | الطريق السريع والتجاوز | الدخول إلى الطريق السريع، التجاوز، الخروج.
+L: Auf dem Beschleunigungsstreifen Gas geben. || على مسار التسارع زد السرعة.
+L: Passen Sie sich der Geschwindigkeit an und ordnen Sie sich ein. || تكيّف مع السرعة واندمج في المسار.
+L: Ausreichend Abstand halten! || حافظ على مسافة كافية!
+L: Halber Tacho als Abstand außerorts. || نصف السرعة بالأمتار كمسافة خارج المدن. || مثلاً عند 100 كم/س: 50 متراً
+L: Zum Überholen links blinken, Spiegel, Schulterblick. || للتجاوز: إشارة يسار، مرآة، نظرة فوق الكتف.
+L: Rechts überholen ist verboten. || التجاوز من اليمين ممنوع.
+L: Nach dem Überholen wieder rechts einordnen. || بعد التجاوز عد إلى المسار الأيمن.
+L: Wir nehmen die nächste Ausfahrt. || سنأخذ المخرج القادم.
+L: Auf dem Verzögerungsstreifen bremsen, nicht vorher. || فرمل على مسار التباطؤ، لا قبل ذلك.
+L: Bei Stau sofort eine Rettungsgasse bilden. || عند الازدحام شكّل فوراً ممر الطوارئ.
+L: Die Rettungsgasse ist zwischen der linken Spur und den anderen Spuren. || ممر الطوارئ بين المسار الأيسر وباقي المسارات.
+L: Am Stauende Warnblinker einschalten. || عند نهاية الازدحام شغّل أضواء التحذير.
+L: Bei Fahrbahnverengung: Reißverschlussverfahren. || عند تضيّق الطريق: نظام السحّاب (التناوب).
+L: Wenden und Rückwärtsfahren sind auf der Autobahn verboten. || الاستدارة والرجوع للخلف ممنوعان على الطريق السريع.
+die Autobahn || الطريق السريع
+der Beschleunigungsstreifen || مسار التسارع
+der Verzögerungsstreifen || مسار التباطؤ
+der Standstreifen || حارة الطوارئ (الكتف)
+das Autobahnkreuz || تقاطع الطرق السريعة
+das Autobahndreieck || مثلث الطرق السريعة
+die Raststätte / der Rastplatz || الاستراحة
+der Stau || الازدحام
+die Rettungsgasse || ممر الطوارئ (لسيارات الإسعاف)
+das Reißverschlussverfahren || نظام السحّاب / التناوب
+überholen || يتجاوز
+der Abstand || المسافة
+S: Darf ich jetzt überholen? || هل يمكنني أن أتجاوز الآن؟
+S: Der Lkw ist sehr nah, ich habe Angst. || الشاحنة قريبة جداً، أنا خائف.
+## parken | circle-parking | Parken und Halten | الوقوف والتوقف | ركن السيارة بكل أنواعه.
+L: Parken Sie hier rückwärts ein. || اركن هنا للخلف.
+L: Wir üben jetzt Einparken in eine Parklücke. || سنتدرب الآن على الركن في فراغ بين سيارتين.
+L: Fahren Sie neben das vordere Auto, mit etwa einem halben Meter Abstand. || قف بجانب السيارة الأمامية، بمسافة نصف متر تقريباً.
+L: Rückwärtsgang einlegen. || ضع السرعة الخلفية.
+L: Ganz nach rechts einschlagen. || أدر المقود إلى اليمين تماماً.
+L: Jetzt gegenlenken. || الآن أدر المقود في الاتجاه المعاكس.
+L: Lenkrad gerade stellen. || عدّل المقود مستقيماً.
+L: Langsam, im Schritttempo. || ببطء، بسرعة المشي.
+L: Sie sind zu nah am Bordstein. || أنت قريب جداً من الرصيف.
+L: Sie haben den Bordstein berührt. || لمست الرصيف.
+L: Stehen Sie parallel zum Bordstein? || هل أنت موازٍ للرصيف؟
+L: Parken Sie vorwärts in die Parkbucht. || اركن للأمام في مكان الوقوف.
+L: Hier dürfen Sie nicht parken, das ist eine Feuerwehrzufahrt. || هنا لا يُسمح بالوقوف، هذا مدخل الإطفاء.
+L: Vor Einfahrten darf man nicht parken. || لا يُسمح بالوقوف أمام المداخل.
+L: Fünf Meter vor einer Kreuzung nicht parken. || لا تقف على بعد خمسة أمتار قبل التقاطع.
+L: Parkscheibe hinter die Windschutzscheibe legen. || ضع قرص الوقوف خلف الزجاج الأمامي.
+L: Beim Aussteigen: Holländischer Griff, mit der rechten Hand die Tür öffnen. || عند النزول: «القبضة الهولندية»، افتح الباب باليد اليمنى. || لترى الدراجين من الخلف
+die Parklücke || فراغ الوقوف
+der Parkplatz || موقف السيارات
+das Parkhaus || مبنى المواقف
+der Bordstein || حافة الرصيف
+die Parkscheibe || قرص الوقوف (لتحديد وقت الوصول)
+der Parkscheinautomat || آلة تذاكر الوقوف
+das Längsparken || الوقوف الموازي
+das Querparken || الوقوف العمودي
+der Behindertenparkplatz || موقف ذوي الإعاقة
+S: Bin ich weit genug drin? || هل دخلت بما يكفي؟
+S: Soll ich noch einmal korrigieren? || هل أصحّح مرة أخرى؟
+S: Ich sehe den Bordstein nicht. || لا أرى حافة الرصيف.
+## stadt | footprints | In der Stadt: Fußgänger, Rad, Bus | في المدينة: مشاة ودراجات وحافلات | المشاركون الضعفاء في الطريق.
+L: Achtung, Kinder am Straßenrand! || انتبه، أطفال على حافة الطريق!
+L: Bei Schulbussen mit Warnblinker nur Schrittgeschwindigkeit. || عند حافلات المدرسة مع أضواء التحذير: سرعة المشي فقط.
+L: Der Bus will abfahren, lassen Sie ihn raus. || الحافلة تريد الانطلاق، دعها تخرج.
+L: Halten Sie beim Überholen von Radfahrern innerorts mindestens 1,5 Meter Abstand. || عند تجاوز الدراجين داخل المدينة حافظ على 1.5 متر على الأقل.
+L: Außerorts sind es mindestens 2 Meter Abstand zu Radfahrern. || خارج المدينة 2 متر على الأقل من الدراجين.
+L: Der Fußgänger will über die Straße. || المشاة يريد عبور الشارع.
+L: Am Zebrastreifen anhalten, wenn jemand rüber will. || توقف عند ممر المشاة إذا أراد أحد العبور.
+L: Achten Sie auf ältere Menschen, sie gehen langsam. || انتبه لكبار السن، يمشون ببطء.
+L: Da kommt ein E-Scooter von rechts. || هناك سكوتر كهربائي قادم من اليمين.
+L: Ein Rettungswagen mit Blaulicht: sofort Platz machen! || سيارة إسعاف بضوء أزرق: افسح الطريق فوراً!
+L: Vorsicht, Tür geht auf! || احذر، باب يُفتح!
+L: In der Spielstraße fahren Sie Schrittgeschwindigkeit. || في المنطقة السكنية الهادئة سر بسرعة المشي.
+L: Hier ist eine Fahrradstraße, Radfahrer haben Vorrang. || هنا شارع دراجات، الدراجون لهم الأولوية.
+der Fußgänger || المشاة
+der Radfahrer || الدرّاج
+der Schulweg || طريق المدرسة
+das Blaulicht || الضوء الأزرق (الطوارئ)
+das Martinshorn / die Sirene || صفارة الإنذار
+der Rettungswagen || سيارة الإسعاف
+die Feuerwehr || الإطفاء
+die Haltestelle || موقف الحافلة
+## licht | moon | Licht, Wetter, Nacht | الأضواء والطقس والليل | القيادة في الظلام والمطر والثلج.
+L: Machen Sie das Licht an. || شغّل الأضواء.
+L: Es wird dunkel, Abblendlicht einschalten. || أصبح الظلام، شغّل الضوء المنخفض.
+L: Fernlicht nur, wenn niemand entgegenkommt. || الضوء العالي فقط إذا لم يأتِ أحد من الأمام.
+L: Blenden Sie ab, da kommt ein Auto! || خفّض الأضواء، هناك سيارة قادمة!
+L: Bei Nebel unter 50 Meter Sicht Nebelschlussleuchte an. || في الضباب برؤية أقل من 50 متراً شغّل ضوء الضباب الخلفي. || وعندها الحد الأقصى 50 كم/س
+L: Bei Regen ist der Bremsweg länger. || في المطر تكون مسافة الكبح أطول.
+L: Vergrößern Sie den Abstand bei Nässe. || زد المسافة عندما يكون الطريق مبتلاً.
+L: Achtung, Aquaplaning! Nicht bremsen, Kupplung treten. || انتبه، انزلاق مائي! لا تفرمل، اضغط القابض.
+L: Bei Glätte ganz vorsichtig lenken und bremsen. || عند الانزلاق وجّه وفرمل بحذر شديد.
+L: Brücken frieren zuerst. || الجسور تتجمد أولاً.
+L: Machen Sie die Scheibe frei, bevor wir losfahren. || نظّف الزجاج قبل أن ننطلق.
+L: Die Scheibe beschlägt, schalten Sie die Lüftung an. || الزجاج يتغبّش، شغّل التهوية.
+L: Gegen die tiefe Sonne die Sonnenblende runterklappen. || ضد الشمس المنخفضة أنزل حاجب الشمس.
+der Nebel || الضباب
+das Glatteis || الجليد الأسود (الطريق المتجمد)
+die Glätte || الانزلاق (بسبب الجليد)
+die Nässe || البلل
+das Aquaplaning || الانزلاق المائي
+die Winterreifen || إطارات الشتاء || مطلوبة عند الثلج والجليد
+die Sicht || الرؤية
+blenden || يبهر (بالضوء)
+S: Ich sehe fast nichts, es regnet zu stark. || لا أرى شيئاً تقريباً، المطر قوي جداً.
+S: Wo schalte ich das Fernlicht ein? || أين أشغّل الضوء العالي؟
+## aufgaben | rotate-ccw | Grundfahraufgaben | مهام القيادة الأساسية | المهام التي قد تُطلب في الامتحان العملي.
+L: Wir üben jetzt das Rückwärtsfahren um die Ecke. || سنتدرب الآن على الرجوع للخلف حول الزاوية.
+L: Wenden Sie in drei Zügen. || استدر في ثلاث حركات.
+L: Fahren Sie rückwärts in die Parklücke. || ادخل للخلف إلى فراغ الوقوف.
+L: Jetzt eine Gefahrbremsung: Wenn ich „Stopp“ sage, voll bremsen. || الآن كبح طارئ: عندما أقول «قف» اضغط الفرامل بكامل القوة.
+L: Bei der Gefahrbremsung Bremse und Kupplung gleichzeitig voll treten. || في الكبح الطارئ اضغط الفرامل والقابض معاً بقوة. || في السيارة اليدوية
+L: Schauen Sie beim Rückwärtsfahren nach hinten, nicht nur in die Kamera. || انظر للخلف عند الرجوع، لا في الكاميرا فقط.
+L: Langsam rückwärts, Kupplung schleifen lassen. || للخلف ببطء، أبقِ القابض نصف مضغوط.
+L: Achten Sie auf den Verkehr beim Wenden. || انتبه لحركة المرور عند الاستدارة.
+die Gefahrbremsung || الكبح الطارئ
+das Rückwärtseinparken || الركن للخلف
+das Wenden || الاستدارة
+## technik | wrench | Technik und Abfahrtkontrolle | الفحص الفني قبل الانطلاق | الأسئلة التقنية التي يسألها الفاحص في البداية.
+P: Zeigen Sie mir bitte, wo man den Ölstand prüft. || أرني من فضلك أين يُفحص مستوى الزيت.
+P: Wie prüfen Sie den Reifendruck? || كيف تفحص ضغط الإطارات؟
+P: Wo steht der richtige Reifendruck? || أين مكتوب ضغط الإطارات الصحيح؟
+P: Schalten Sie bitte das Fernlicht ein. || شغّل الضوء العالي من فضلك.
+P: Prüfen Sie bitte die Bremsleuchten. || افحص أضواء الفرامل من فضلك.
+P: Wie viel Profil müssen die Reifen mindestens haben? || كم يجب أن يكون عمق النقشة على الأقل؟
+S: Gesetzlich mindestens 1,6 Millimeter. || قانونياً 1.6 ملم على الأقل.
+P: Wo füllt man Scheibenwischwasser nach? || أين يُضاف ماء الماسحات؟
+P: Wo ist das Warndreieck? || أين مثلث التحذير؟
+P: Zeigen Sie mir den Verbandskasten. || أرني حقيبة الإسعافات.
+S: Der Ölmessstab ist hier, der Ölstand muss zwischen Minimum und Maximum sein. || عصا قياس الزيت هنا، ومستوى الزيت يجب أن يكون بين الحد الأدنى والأقصى.
+S: Den Reifendruck prüfe ich an der Tankstelle mit dem Druckprüfer. || أفحص ضغط الإطارات في محطة الوقود بجهاز قياس الضغط.
+S: Der Reifendruck steht im Tankdeckel oder in der Fahrertür. || ضغط الإطارات مكتوب في غطاء الخزان أو في باب السائق.
+der Ölstand || مستوى الزيت
+der Ölmessstab || عصا قياس الزيت
+der Reifendruck || ضغط الإطارات
+die Bremsflüssigkeit || سائل الفرامل
+das Kühlwasser / die Kühlflüssigkeit || ماء التبريد
+das Scheibenwischwasser || ماء الماسحات
+die Bremsleuchte || ضوء الفرامل
+die Warnweste || سترة التحذير
+die Tankstelle || محطة الوقود
+tanken || يعبّئ الوقود
+Benzin / Diesel || بنزين / ديزل
+## pruefung | graduation-cap | Die Prüfung | الامتحان | ما يقوله الفاحص في الامتحان العملي وما تستطيع قوله.
+P: Guten Tag, ich bin Ihr Prüfer. || نهارك سعيد، أنا الفاحص.
+P: Bitte zeigen Sie mir Ihren Ausweis. || أرني هويتك من فضلك.
+P: Fahren Sie bitte los, wenn Sie bereit sind. || انطلق من فضلك عندما تكون جاهزاً.
+P: Folgen Sie bitte der Beschilderung Richtung Innenstadt. || اتبع اللافتات باتجاه وسط المدينة من فضلك.
+P: Fahren Sie bitte selbstständig nach Hamminkeln. || قُد من فضلك بشكل مستقل إلى هامنكلن. || «القيادة المستقلة» جزء من الامتحان
+P: An der nächsten Möglichkeit rechts. || عند أول إمكانية يميناً.
+P: Halten Sie bitte am rechten Fahrbahnrand. || توقف من فضلك على الحافة اليمنى للطريق.
+P: Wir machen jetzt eine Grundfahraufgabe. || سنقوم الآن بمهمة قيادة أساسية.
+P: Bitte stellen Sie den Motor ab. || أطفئ المحرك من فضلك.
+P: Die Prüfung ist beendet. || انتهى الامتحان.
+P: Herzlichen Glückwunsch, Sie haben bestanden! || مبروك، لقد نجحت!
+P: Leider haben Sie nicht bestanden. || للأسف لم تنجح.
+P: Das war ein Vorfahrtsfehler, das führt zum Nichtbestehen. || كان ذلك خطأ في الأولوية، وهذا يؤدي إلى الرسوب.
+S: Entschuldigung, ich habe die Anweisung nicht verstanden. || عذراً، لم أفهم التعليمات.
+S: Könnten Sie das bitte wiederholen? || هل يمكنك أن تكرر ذلك من فضلك؟
+S: Meinten Sie die erste oder die zweite Straße? || هل قصدت الشارع الأول أم الثاني؟
+S: Ich bin etwas nervös. || أنا متوتر قليلاً.
+L: Atmen Sie tief durch, Sie können das. || خذ نفساً عميقاً، تستطيع ذلك.
+L: Wenn Sie etwas nicht verstehen, fragen Sie den Prüfer. || إذا لم تفهم شيئاً، اسأل الفاحص.
+die theoretische Prüfung / die Theorieprüfung || الامتحان النظري
+die praktische Prüfung || الامتحان العملي
+der Prüfer / die Prüferin || الفاحص / الفاحصة
+bestehen / bestanden || ينجح / نجح
+durchfallen || يرسب
+der Fehlerpunkt || نقطة الخطأ (في الامتحان النظري)
+die Sonderfahrten (Überland, Autobahn, Nacht) || الحصص الخاصة (طرق خارجية، طريق سريع، ليل) || 5 خارجية + 4 سريع + 3 ليل للفئة B
+die Probezeit || فترة التجربة (للرخصة الجديدة) || سنتان عادة
+## lob | message-circle-warning | Lob und Kritik vom Fahrlehrer | المدح والنقد من المدرّب | ردود الفعل التي ستسمعها كثيراً.
+L: Sehr gut gemacht! || أحسنت جداً!
+L: Das war schon viel besser. || كان ذلك أفضل بكثير.
+L: Sie fahren schon sehr sicher. || تقود بثقة كبيرة.
+L: Gut aufgepasst! || انتبهت جيداً!
+L: Weiter so! || استمر هكذا!
+L: Das müssen wir noch üben. || يجب أن نتدرب على ذلك أكثر.
+L: Sie waren zu spät mit dem Blinker. || شغّلت الإشارة متأخراً.
+L: Sie haben den Schulterblick vergessen. || نسيت النظر فوق الكتف.
+L: Sie haben die Vorfahrt missachtet. || لم تحترم الأولوية.
+L: Das war gefährlich. || كان ذلك خطيراً.
+L: Ich musste eingreifen. || اضطررت للتدخل. || المدرّب عنده فرامل خاصة
+L: Ich habe gebremst. || أنا من فرمل.
+L: Konzentrieren Sie sich! || ركّز!
+L: Ruhig bleiben, alles gut. || ابقَ هادئاً، كل شيء على ما يرام.
+L: Nächstes Mal früher reagieren. || المرة القادمة تفاعل أبكر.
+L: Sie sind noch nicht prüfungsreif. || لست جاهزاً للامتحان بعد.
+L: Ich denke, Sie sind bereit für die Prüfung. || أعتقد أنك جاهز للامتحان.
+L: Wir brauchen noch ein paar Stunden. || نحتاج بضع حصص أخرى.
+S: Was habe ich falsch gemacht? || ماذا فعلت خطأ؟
+S: Wie kann ich das besser machen? || كيف أستطيع أن أفعل ذلك أفضل؟
+S: Wie viele Stunden brauche ich noch ungefähr? || كم حصة أحتاج بعد تقريباً؟
+## panne | triangle-alert | Panne und Unfall | العطل والحادث | ماذا تقول وتفعل عند العطل أو الحادث.
+L: Bei einer Panne: Warnblinker an, Warnweste anziehen, Warndreieck aufstellen. || عند العطل: شغّل أضواء التحذير، البس السترة، ضع المثلث.
+L: Das Warndreieck in der Stadt etwa 50 Meter hinter das Auto stellen. || ضع المثلث في المدينة نحو 50 متراً خلف السيارة.
+L: Auf der Landstraße etwa 100 Meter, auf der Autobahn deutlich mehr. || على الطريق الخارجي نحو 100 متر، وعلى الطريق السريع أكثر بكثير. || على السريع 150 إلى 400 متر حسب الوضع
+L: Auf der Autobahn hinter die Leitplanke gehen. || على الطريق السريع اذهب خلف الحاجز الحديدي.
+L: Bei einem Unfall: Unfallstelle sichern, Erste Hilfe leisten, Notruf 112. || عند الحادث: أمّن مكان الحادث، قدّم الإسعافات الأولية، اتصل بـ 112.
+L: Ohne Verletzte: Fotos machen, Daten austauschen. || بدون مصابين: التقط صوراً، تبادل البيانات.
+L: Unfallflucht ist eine Straftat, immer warten! || الهروب من مكان الحادث جريمة، انتظر دائماً!
+S: Ich habe eine Panne. || عندي عطل.
+S: Mein Auto springt nicht an. || سيارتي لا تشتغل.
+S: Ich habe einen Platten. || عندي إطار مثقوب.
+S: Die Batterie ist leer. || البطارية فارغة.
+S: Können Sie mir Starthilfe geben? || هل يمكنك أن تساعدني بتشغيل السيارة بالكابلات؟
+S: Ist jemand verletzt? || هل أُصيب أحد؟
+S: Ich rufe den Abschleppdienst. || سأتصل بخدمة السحب.
+S: Wir müssen die Polizei rufen. || يجب أن نتصل بالشرطة.
+S: Geben Sie mir bitte Ihre Versicherungsdaten. || أعطني من فضلك بيانات تأمينك.
+die Panne || العطل
+der Platten / der platte Reifen || الإطار المثقوب
+der Reservereifen / das Reserverad || الإطار الاحتياطي
+das Pannenset || عدة إصلاح الإطار
+der Abschleppdienst || خدمة السحب
+die Starthilfe || مساعدة التشغيل (بالكابلات)
+die Leitplanke || الحاجز الحديدي
+die Unfallstelle || مكان الحادث
+die Unfallflucht || الهروب من مكان الحادث
+der Europäische Unfallbericht || تقرير الحادث الأوروبي (استمارة)
+## theorie | book-open | Theorie: wichtige Begriffe | النظرية: مصطلحات مهمة | مفاهيم تتكرر في أسئلة الامتحان النظري.
+der Reaktionsweg || مسافة رد الفعل
+der Bremsweg || مسافة الكبح
+der Anhalteweg || مسافة التوقف الكلية || = مسافة رد الفعل + مسافة الكبح
+Reaktionsweg = (Geschwindigkeit : 10) × 3 || مسافة رد الفعل = (السرعة ÷ 10) × 3 || قاعدة تقريبية من مدرسة القيادة
+Bremsweg = (Geschwindigkeit : 10) × (Geschwindigkeit : 10) || مسافة الكبح = (السرعة ÷ 10) × (السرعة ÷ 10) || كبح عادي، قاعدة تقريبية
+die Reaktionszeit || زمن رد الفعل
+der Sicherheitsabstand || مسافة الأمان
+die Promillegrenze || حد الكحول في الدم
+In der Probezeit und unter 21 Jahren gilt 0,0 Promille. || في فترة التجربة وتحت 21 سنة: صفر كحول.
+das Handyverbot am Steuer || منع الهاتف أثناء القيادة
+die Fahrtüchtigkeit || الأهلية للقيادة
+die Müdigkeit || التعب / النعاس
+Medikamente können die Fahrtüchtigkeit beeinträchtigen. || الأدوية قد تؤثر على الأهلية للقيادة.
+der Kindersitz || مقعد الطفل || حتى 12 سنة أو 150 سم عادة
+die Ladung sichern || تأمين الحمولة
+der Punkt in Flensburg || النقطة في سجل المخالفات (Flensburg)
+das Bußgeld || الغرامة
+das Fahrverbot || المنع من القيادة
+das Aufbauseminar || الدورة التأهيلية || تُطلب أحياناً عند مخالفات في فترة التجربة
+der Fahrschüler / die Fahrschülerin || المتعلم / المتعلمة
+der Fahrlehrer / die Fahrlehrerin || المدرّب / المدرّبة
+die Fahrstunde || حصة القيادة
+der Theorieunterricht || الدرس النظري
+## dialoge | messages-square | Mini-Dialoge im Fahrschulauto | حوارات قصيرة في سيارة التعليم | مقاطع حقيقية بين المدرّب والمتعلم.
+L: So, heute fahren wir zum ersten Mal auf die Autobahn. || إذن، اليوم نقود لأول مرة على الطريق السريع.
+S: Oh, ich bin ein bisschen aufgeregt. || أوه، أنا متحمس/متوتر قليلاً.
+L: Das ist normal. Auf der Auffahrt kräftig beschleunigen. || هذا طبيعي. على المدخل زد السرعة بقوة.
+S: Bis wie viel soll ich beschleunigen? || حتى أي سرعة أزيد؟
+L: Ungefähr wie die Lkw auf der rechten Spur, so 80 bis 90. || تقريباً مثل الشاحنات في المسار الأيمن، نحو 80 إلى 90.
+L: Was machen Sie, wenn die Ampel ausfällt? || ماذا تفعل إذا تعطلت الإشارة؟
+S: Dann achte ich auf die Verkehrsschilder. || عندها أنتبه لإشارات المرور.
+L: Und wenn es keine Schilder gibt? || وإذا لم توجد لافتات؟
+S: Dann gilt rechts vor links. || عندها تسري قاعدة اليمين قبل اليسار.
+L: Genau, sehr gut! || بالضبط، ممتاز!
+L: Warum haben Sie hier so stark gebremst? || لماذا فرملت بقوة هنا؟
+S: Ich dachte, das Kind läuft auf die Straße. || ظننت أن الطفل سيركض إلى الشارع.
+L: Das war richtig, lieber einmal zu viel bremsen. || هذا صحيح، الأفضل أن تفرمل مرة زيادة.
+S: Darf ich hier wenden? || هل يمكنني أن أستدير هنا؟
+L: Nein, hier ist eine durchgezogene Linie. Fahren Sie bis zum Kreisverkehr. || لا، هنا خط متصل. تابع حتى الدوّار.
+S: Ich habe den Radfahrer nicht gesehen. || لم أرَ الدراج.
+L: Deshalb immer Schulterblick, auch wenn der Spiegel frei ist. || لذلك دائماً انظر فوق الكتف، حتى لو كانت المرآة فارغة.
+L: Wir haben noch zehn Minuten. Fahren Sie bitte zurück zur Fahrschule. || بقيت عشر دقائق. عد من فضلك إلى مدرسة القيادة.
+S: Wann ist meine nächste Stunde? || متى حصتي القادمة؟
+L: Donnerstag um 16 Uhr, ich hole Sie zu Hause ab. || الخميس الساعة 16، سآخذك من البيت.
+die durchgezogene Linie || الخط المتصل || ممنوع تجاوزه
+die gestrichelte Linie / die Leitlinie || الخط المتقطع
+die Sperrfläche || المنطقة المخططة الممنوعة

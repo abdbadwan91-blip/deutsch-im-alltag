@@ -1,0 +1,186 @@
+=== med21 | 2 | arzt | Bei der Frauenärztin: schwanger? | عند طبيبة النساء: هل أنا حامل؟
+@ السيدة عبد الله تأتي إلى طبيبة النساء بعد اختبار حمل إيجابي في البيت. الحديث محترم وهادئ.
+A = Dr. Albers | طبيبة نساء | f
+B = Frau Abdullah | مريضة | f
+A: Frau Abdullah, Sie haben am Telefon gesagt, dass Ihr Schwangerschaftstest positiv war. || سيدة عبد الله، قلتِ على الهاتف إن اختبار الحمل كان إيجابياً.
+B: Ja, vor einer Woche. | Ich möchte sicher sein, dass alles in Ordnung ist. || نعم، قبل أسبوع. | أريد أن أتأكد أن كل شيء على ما يرام.
+A: Wann war der erste Tag Ihrer letzten Periode? || متى كان أول يوم من آخر دورة شهرية؟
+B: Ungefähr am 3. Oktober. | Ich habe es mir im Kalender notiert. || تقريباً في الثالث من أكتوبر. | سجّلته في التقويم.
+A: Sehr gut. | Ich mache jetzt einen Ultraschall, dann sehen wir mehr. || ممتاز. | سأعمل الآن تصويراً بالموجات فوق الصوتية، وعندها نرى أكثر.
+A: Hier sehen Sie das Herz schlagen. | Sie sind in der siebten Woche schwanger. || هنا ترين القلب ينبض. | أنتِ حامل في الأسبوع السابع.
+B: Oh, wie schön! | Mir ist aber morgens oft übel. | Ist das normal? || آه، ما أجمل ذلك! | لكنني أشعر بغثيان كثيراً في الصباح. | هل هذا طبيعي؟
+A: Ja, das ist in den ersten Wochen sehr häufig. | Essen Sie lieber mehrere kleine Mahlzeiten. || نعم، هذا شائع جداً في الأسابيع الأولى. | الأفضل أن تأكلي عدة وجبات صغيرة.
+B: Darf ich weiter arbeiten? | Ich arbeite in einer Bäckerei. || هل يمكنني متابعة العمل؟ | أعمل في مخبز.
+A: Grundsätzlich ja. | Sagen Sie Ihrem Arbeitgeber Bescheid, damit er den Mutterschutz beachten kann. | Sie bekommen heute auch Ihren Mutterpass. || من حيث المبدأ نعم. | أخبري صاحب العمل حتى يراعي قواعد حماية الأمومة. | وستحصلين اليوم أيضاً على دفتر الأمومة.
+B: Vielen Dank. | Ich bin so erleichtert. || شكراً جزيلاً. | أشعر براحة كبيرة.
+p: Der Test war positiv = الاختبار كان إيجابياً
+p: dass alles in Ordnung ist = أن كل شيء على ما يرام
+p: der erste Tag der letzten Periode = أول يوم من آخر دورة شهرية
+p: Ich mache einen Ultraschall = سأعمل تصويراً بالموجات فوق الصوتية
+p: das Herz schlagen sehen = رؤية القلب ينبض
+p: in der siebten Woche schwanger = حامل في الأسبوع السابع
+p: mehrere kleine Mahlzeiten = عدة وجبات صغيرة
+p: den Mutterschutz beachten = مراعاة حماية الأمومة
+p: Ich bin so erleichtert = أشعر براحة كبيرة
+v: die Frauenärztin, -nen = طبيبة النساء
+v: schwanger = حامل
+v: die Schwangerschaft, -en = الحمل
+v: die Periode, -n = الدورة الشهرية
+v: der Ultraschall = التصوير بالموجات فوق الصوتية
+v: der Mutterschutz = حماية الأمومة (قانونياً)
+v: der Mutterpass = دفتر الأمومة (دفتر متابعة الحمل)
+tip: يمكنك أن تطلبي طبيبة امرأة عند الحجز: «Ich hätte gern einen Termin bei einer Ärztin». ودفتر الأمومة (Mutterpass) احمليه إلى كل موعد.
+q: Was war positiv? || ما الذي كان إيجابياً؟ || Der Bluttest ;; *Der Schwangerschaftstest ;; Der Corona-Test || «Ihr Schwangerschaftstest positiv war».
+q: In welcher Woche ist sie schwanger? || في أي أسبوع هي حامل؟ || In der dritten ;; *In der siebten ;; In der zwanzigsten || «in der siebten Woche».
+q: Was hilft gegen Übelkeit am Morgen? || ما الذي يساعد ضد غثيان الصباح؟ || Viel Kaffee ;; *Mehrere kleine Mahlzeiten ;; Nichts essen || «Essen Sie lieber mehrere kleine Mahlzeiten».
+q: Was bekommt sie heute? || ماذا تأخذ اليوم؟ || Einen Impfpass ;; *Den Mutterpass ;; Eine Überweisung || «Sie bekommen heute auch Ihren Mutterpass».
+t: Wo arbeitet Frau Abdullah? (in einer …) || أين تعمل؟ || bäckerei ;; in einer bäckerei || In einer Bäckerei. || die Bäckerei = المخبز.
+
+=== med22 | 2 | arzt | In der Notaufnahme: Schnittwunde | في الطوارئ: جرح قطعي
+@ السيد ناصر جرح يده بسكين في المطبخ في العمل، وزميله أوصله إلى قسم الطوارئ.
+A = Pfleger Tim | ممرض في الطوارئ | m
+B = Herr Nasser | مصاب | m
+A: Hallo, was ist passiert? || مرحباً، ماذا حدث؟
+B: Ich habe mich bei der Arbeit mit einem Messer in die Hand geschnitten. | Es blutet stark. || جرحت يدي بسكين أثناء العمل. | إنه ينزف بقوة.
+A: Zeigen Sie mal. | Drücken Sie das Tuch weiter fest drauf. | Wann ist das passiert? || أرني. | استمر في الضغط على القماشة بقوة. | متى حدث ذلك؟
+B: Vor etwa zwanzig Minuten. || قبل عشرين دقيقة تقريباً.
+A: Können Sie alle Finger bewegen? | Spüren Sie die Fingerspitzen? || هل تستطيع تحريك كل أصابعك؟ | هل تشعر بأطراف أصابعك؟
+B: Ja, bewegen geht, aber es tut sehr weh. || نعم، التحريك ممكن، لكنه يؤلم كثيراً.
+A: Wann war Ihre letzte Tetanusimpfung? || متى كان آخر لقاح كزاز لك؟
+B: Das weiß ich leider nicht genau. || للأسف لا أعرف بالضبط.
+A: Dann impfen wir sicherheitshalber. | Die Wunde muss wahrscheinlich genäht werden. | Ist das ein Arbeitsunfall? || إذن نطعّمك احتياطاً. | الجرح يحتاج على الأرجح إلى خياطة. | هل هذا حادث عمل؟
+B: Ja, ich war in der Küche im Restaurant. || نعم، كنت في مطبخ المطعم.
+A: Dann sagen Sie das bitte gleich bei der Anmeldung. | Das ist wichtig für die Versicherung. | Setzen Sie sich, der Arzt kommt gleich. || إذن قل ذلك من فضلك فوراً عند التسجيل. | هذا مهم للتأمين. | اجلس، الطبيب سيأتي حالاً.
+p: Was ist passiert? = ماذا حدث؟
+p: mich in die Hand geschnitten = جرحت يدي
+p: Es blutet stark = ينزف بقوة
+p: Drücken Sie fest drauf = اضغط عليه بقوة
+p: Spüren Sie die Fingerspitzen? = هل تشعر بأطراف أصابعك؟
+p: sicherheitshalber impfen = التطعيم احتياطاً
+p: Die Wunde muss genäht werden = الجرح يحتاج إلى خياطة
+p: Ist das ein Arbeitsunfall? = هل هذا حادث عمل؟
+p: wichtig für die Versicherung = مهم للتأمين
+v: die Notaufnahme = قسم الطوارئ
+v: sich schneiden = يجرح نفسه
+v: das Messer, - = السكين
+v: die Wunde, -n = الجرح
+v: nähen = يخيط
+v: der Arbeitsunfall, -unfälle = حادث العمل
+v: sicherheitshalber = احتياطاً
+tip: إذا حدثت الإصابة في العمل أو في الطريق إلى العمل، قل ذلك دائماً: «Das ist ein Arbeitsunfall» أو «ein Wegeunfall». عندها يتكفل تأمين حوادث العمل (Berufsgenossenschaft).
+q: Wie hat sich Herr Nasser verletzt? || كيف أصيب؟ || Er ist gefallen ;; *Mit einem Messer ;; Mit heißem Wasser || «mit einem Messer in die Hand geschnitten».
+q: Warum bekommt er eine Impfung? || لماذا يأخذ لقاحاً؟ || Gegen Grippe ;; *Er weiß nicht, wann die letzte Tetanusimpfung war ;; Weil er Fieber hat || «sicherheitshalber».
+q: Was muss er bei der Anmeldung sagen? || ماذا يقول عند التسجيل؟ || Seine Adresse in Syrien ;; *Dass es ein Arbeitsunfall ist ;; Nichts || «Das ist wichtig für die Versicherung».
+q: Was bedeutet „Die Wunde muss genäht werden“? || ما معنى الجملة؟ || *الجرح يحتاج إلى خياطة ;; الجرح نظيف ;; الجرح صغير || nähen = يخيط.
+t: Vor wie vielen Minuten ist es passiert? || قبل كم دقيقة حدث ذلك؟ || zwanzig ;; 20 ;; zwanzig minuten ;; vor zwanzig minuten || Vor etwa zwanzig Minuten. || «Vor etwa zwanzig Minuten».
+
+=== med23 | 2 | arzt | Notruf 112 | اتصال بالطوارئ 112
+@ في الشارع في فيزل يسقط رجل كبير في السن فجأة. السيد خليل يتصل برقم الطوارئ 112.
+A = Leitstelle | موظفة مركز الطوارئ | f
+B = Herr Khalil | المتصل | m
+A: Notruf Feuerwehr und Rettungsdienst. | Wo genau ist der Notfallort? || طوارئ الإطفاء والإسعاف. | أين مكان الحالة الطارئة بالضبط؟
+B: In Wesel, Hohe Straße, vor der Apotheke, gegenüber vom Café. || في فيزل، شارع Hohe Straße، أمام الصيدلية، مقابل المقهى.
+A: Was ist passiert? || ماذا حدث؟
+B: Ein älterer Mann ist plötzlich umgefallen. | Er liegt auf dem Boden. || رجل كبير في السن سقط فجأة. | إنه ممدد على الأرض.
+A: Ist er wach? | Spricht er mit Ihnen? || هل هو واعٍ؟ | هل يتكلم معك؟
+B: Nein, er reagiert nicht, wenn ich ihn anspreche. || لا، لا يستجيب عندما أكلّمه.
+A: Atmet er normal? | Schauen Sie auf den Brustkorb. || هل يتنفس بشكل طبيعي؟ | انظر إلى صدره.
+B: Ich glaube nicht … | Nein, ich sehe keine Atmung. || لا أظن … | لا، لا أرى تنفساً.
+A: Der Rettungswagen ist schon unterwegs. | Ich helfe Ihnen jetzt bei der Herzdruckmassage. | Legen Sie das Handy auf laut. || سيارة الإسعاف في الطريق. | سأساعدك الآن في تدليك القلب. | ضع الهاتف على مكبر الصوت.
+B: Okay, das Handy ist auf laut. | Was soll ich machen? || حسناً، الهاتف على مكبر الصوت. | ماذا أفعل؟
+A: Knien Sie sich neben ihn, Hände in die Mitte der Brust und fest und schnell drücken. | Ich zähle mit Ihnen. | Legen Sie nicht auf! || اجثُ بجانبه، يداك في منتصف الصدر، واضغط بقوة وبسرعة. | سأعدّ معك. | لا تغلق الخط!
+p: Wo genau ist der Notfallort? = أين مكان الحالة بالضبط؟
+p: gegenüber vom Café = مقابل المقهى
+p: ist plötzlich umgefallen = سقط فجأة
+p: Er reagiert nicht = لا يستجيب
+p: Atmet er normal? = هل يتنفس بشكل طبيعي؟
+p: Der Rettungswagen ist unterwegs = سيارة الإسعاف في الطريق
+p: Legen Sie das Handy auf laut = ضع الهاتف على مكبر الصوت
+p: Legen Sie nicht auf! = لا تغلق الخط!
+v: der Notruf = اتصال الطوارئ
+v: der Rettungsdienst = خدمة الإسعاف
+v: umfallen = يسقط / يقع
+v: wach = واعٍ / مستيقظ
+v: die Atmung = التنفس
+v: der Brustkorb = القفص الصدري
+v: die Herzdruckmassage = تدليك القلب / الإنعاش القلبي
+v: der Rettungswagen, - = سيارة الإسعاف
+tip: رقم 112 مجاني في كل أوروبا. أهم شيء: قل أولاً «أين» بالضبط، ثم أجب عن الأسئلة، ولا تغلق الخط حتى يقول لك الموظف ذلك. الموظف يقود المحادثة.
+q: Was fragt die Leitstelle zuerst? || ماذا تسأل الطوارئ أولاً؟ || Den Namen ;; *Wo der Notfallort ist ;; Die Versicherung || «Wo genau ist der Notfallort?»
+q: Reagiert der Mann? || هل يستجيب الرجل؟ || Ja ;; *Nein ;; Nur mit den Augen || «er reagiert nicht».
+q: Was soll Herr Khalil mit dem Handy machen? || ماذا يفعل بالهاتف؟ || Auflegen ;; *Auf laut stellen ;; Eine SMS schreiben || «Legen Sie das Handy auf laut».
+q: Was bedeutet „Legen Sie nicht auf!“? || ما معنى الجملة؟ || *لا تغلق الخط ;; لا تستلقِ ;; لا تضع الهاتف || auflegen = إغلاق المكالمة.
+t: Wie ist die Notrufnummer für Rettungsdienst und Feuerwehr? || ما رقم الإسعاف والإطفاء؟ || 112 ;; eins eins zwei || 112 || في ألمانيا: 112 للإسعاف والإطفاء، 110 للشرطة.
+
+=== med24 | 2 | arzt | Ärztlicher Bereitschaftsdienst am Wochenende | الطبيب المناوب في عطلة نهاية الأسبوع
+@ يوم السبت مساءً، ابنة السيدة مراد عندها ألم شديد في الأذن. العيادات مغلقة، فتتصل بالرقم 116 117.
+A = Frau Murad | أم | f
+B = Herr Kaiser | موظف في خدمة 116 117 | m
+A: Guten Abend. | Meine Tochter hat starke Ohrenschmerzen, und unsere Kinderarztpraxis ist geschlossen. | Was kann ich tun? || مساء الخير. | ابنتي عندها ألم شديد في الأذن، وعيادة طبيب الأطفال مغلقة. | ماذا أستطيع أن أفعل؟
+B: Ich stelle Ihnen ein paar Fragen. | Wie alt ist Ihre Tochter und hat sie Fieber? || سأطرح عليك بعض الأسئلة. | كم عمر ابنتك وهل عندها حرارة؟
+A: Sie ist sechs und hat 38,5. | Sie weint seit einer Stunde. || عمرها ست سنوات وحرارتها 38.5. | تبكي منذ ساعة.
+B: Ist sie ansprechbar, trinkt sie etwas? || هل تستجيب للكلام، هل تشرب شيئاً؟
+A: Ja, sie spricht normal und trinkt auch. || نعم، تتكلم بشكل طبيعي وتشرب أيضاً.
+B: Gut, das klingt nicht lebensbedrohlich. | Sie können heute bis 22 Uhr in die Notdienstpraxis am Krankenhaus kommen. || جيد، هذا لا يبدو خطراً على الحياة. | يمكنك أن تأتي اليوم حتى الساعة 22 إلى عيادة الطوارئ عند المستشفى.
+A: Brauche ich einen Termin? || هل أحتاج إلى موعد؟
+B: Nein, kommen Sie einfach vorbei. | Bringen Sie die Versichertenkarte Ihrer Tochter mit. || لا، تعالي ببساطة. | أحضري بطاقة تأمين ابنتك.
+A: Und wenn es schlimmer wird? || وإذا ساءت الحالة؟
+B: Wenn sie zum Beispiel Atemnot bekommt oder nicht mehr ansprechbar ist, rufen Sie sofort die 112. || إذا أصابها مثلاً ضيق تنفس أو لم تعد تستجيب، اتصلي فوراً بـ112.
+A: Verstanden. | Vielen Dank für Ihre Hilfe. || فهمت. | شكراً جزيلاً على مساعدتك.
+p: Was kann ich tun? = ماذا أستطيع أن أفعل؟
+p: Ich stelle Ihnen ein paar Fragen = سأطرح عليك بعض الأسئلة
+p: Ist sie ansprechbar? = هل تستجيب للكلام؟
+p: das klingt nicht lebensbedrohlich = هذا لا يبدو خطراً على الحياة
+p: in die Notdienstpraxis kommen = المجيء إلى عيادة الطوارئ
+p: kommen Sie einfach vorbei = تعالي ببساطة (بدون موعد)
+p: Wenn es schlimmer wird = إذا ساءت الحالة
+v: der Bereitschaftsdienst = خدمة الطبيب المناوب
+v: geschlossen = مغلق
+v: ansprechbar = يستجيب للكلام / واعٍ
+v: lebensbedrohlich = يهدد الحياة
+v: die Notdienstpraxis = عيادة الطوارئ / المناوبة
+v: die Atemnot = ضيق التنفس
+tip: الرقم 116 117 للحالات غير الخطرة عندما تكون العيادات مغلقة. أما 112 فللحالات التي تهدد الحياة. أوقات وعناوين عيادات المناوبة تختلف، والموظف يخبرك بها.
+q: Warum ruft Frau Murad an? || لماذا تتصل؟ || Ihr Sohn hat Bauchschmerzen ;; *Ihre Tochter hat Ohrenschmerzen ;; Sie braucht ein Rezept || «Meine Tochter hat starke Ohrenschmerzen».
+q: Wohin soll sie gehen? || إلى أين تذهب؟ || Zum Zahnarzt ;; *In die Notdienstpraxis am Krankenhaus ;; Zur Apotheke || «in die Notdienstpraxis am Krankenhaus».
+q: Braucht sie einen Termin? || هل تحتاج موعداً؟ || Ja ;; *Nein ;; Nur online || «kommen Sie einfach vorbei».
+q: Wann soll sie die 112 rufen? || متى تتصل بـ112؟ || Bei leichtem Fieber ;; *Bei Atemnot ;; Wenn das Kind weint || «Wenn sie zum Beispiel Atemnot bekommt».
+t: Wie alt ist die Tochter? || كم عمر الابنة؟ || sechs ;; 6 ;; sechs jahre || Sechs Jahre. || «Sie ist sechs».
+
+=== med25 | 1 | apotheke | Rezept in der Apotheke einlösen | صرف الوصفة في الصيدلية
+@ السيد حمدان يذهب إلى الصيدلية بوصفة إلكترونية من الطبيب.
+A = Herr Hamdan | زبون | m
+B = Frau Vogel | صيدلانية | f
+A: Guten Tag. | Mein Arzt hat mir ein Rezept ausgestellt. | Es ist auf meiner Karte gespeichert. || نهارك سعيد. | طبيبي كتب لي وصفة. | وهي محفوظة على بطاقتي.
+B: Dann stecken Sie die Karte bitte hier ins Gerät. || إذن أدخل البطاقة هنا في الجهاز من فضلك.
+B: Ja, ich sehe es: ein Antibiotikum. | Das habe ich da. | Die Zuzahlung beträgt fünf Euro. || نعم، أراها: مضاد حيوي. | هذا متوفر عندي. | المساهمة خمسة يورو.
+A: Kann ich mit Karte bezahlen? || هل أستطيع الدفع بالبطاقة؟
+B: Ja, natürlich. | Wissen Sie, wie Sie das Medikament nehmen müssen? || نعم، طبعاً. | هل تعرف كيف يجب أن تأخذ الدواء؟
+A: Der Arzt hat gesagt, dreimal täglich. | Vor oder nach dem Essen? || الطبيب قال ثلاث مرات يومياً. | قبل الأكل أم بعده؟
+B: Am besten zu den Mahlzeiten, mit einem Glas Wasser. | Und bitte nehmen Sie die Packung bis zum Ende, auch wenn es Ihnen früher besser geht. || الأفضل مع الوجبات، مع كأس ماء. | ومن فضلك أكمل العلبة حتى النهاية، حتى لو تحسنت قبل ذلك.
+A: Darf ich dabei Milch trinken? || هل يمكنني أن أشرب الحليب معه؟
+B: Bei diesem Mittel trinken Sie Milch bitte nicht zur gleichen Zeit. | Halten Sie zwei Stunden Abstand. || مع هذا الدواء لا تشرب الحليب في نفس الوقت من فضلك. | اترك فاصلاً من ساعتين.
+A: Gut, dass Sie das sagen. | Das hätte ich nicht gewusst. || جيد أنك قلتِ ذلك. | لم أكن لأعرف ذلك.
+B: Dafür sind wir da. | Gute Besserung! || هذا عملنا. | أتمنى لك الشفاء!
+p: ein Rezept ausstellen = كتابة وصفة
+p: auf der Karte gespeichert = محفوظة على البطاقة
+p: Das habe ich da = هذا متوفر عندي
+p: Die Zuzahlung beträgt fünf Euro = المساهمة خمسة يورو
+p: dreimal täglich = ثلاث مرات يومياً
+p: vor oder nach dem Essen = قبل الأكل أم بعده
+p: die Packung bis zum Ende nehmen = إكمال العلبة حتى النهاية
+p: zwei Stunden Abstand halten = ترك فاصل ساعتين
+p: Dafür sind wir da = هذا عملنا / لهذا نحن هنا
+v: das E-Rezept, -e = الوصفة الإلكترونية
+v: einlösen = يصرف (وصفة)
+v: die Zuzahlung, -en = المساهمة (جزء يدفعه المريض)
+v: täglich = يومياً
+v: die Mahlzeit, -en = الوجبة
+v: die Packung, -en = العلبة
+v: der Abstand = الفاصل / المسافة
+tip: اليوم أغلب الوصفات إلكترونية (E-Rezept) وتُصرف بالبطاقة الصحية. اسأل الصيدلي دائماً: «Wie muss ich das nehmen?» و«Gibt es etwas, worauf ich achten muss?»
+q: Wo ist das Rezept? || أين الوصفة؟ || Auf Papier ;; *Auf der Karte gespeichert ;; Beim Arzt || «Es ist auf meiner Karte gespeichert».
+q: Wie oft soll er das Medikament nehmen? || كم مرة يأخذ الدواء؟ || Einmal täglich ;; *Dreimal täglich ;; Nur bei Schmerzen || «dreimal täglich».
+q: Was soll er nicht zur gleichen Zeit trinken? || ماذا لا يشرب في نفس الوقت؟ || Wasser ;; *Milch ;; Tee || «trinken Sie Milch bitte nicht zur gleichen Zeit».
+q: Wann soll er aufhören? || متى يتوقف؟ || Wenn es ihm besser geht ;; *Wenn die Packung leer ist ;; Nach einem Tag || «bis zum Ende, auch wenn es Ihnen früher besser geht».
+t: Wie hoch ist die Zuzahlung? || كم المساهمة؟ || fünf euro ;; 5 euro ;; 5 ;; fünf || Fünf Euro. || die Zuzahlung = الجزء الذي يدفعه المريض.

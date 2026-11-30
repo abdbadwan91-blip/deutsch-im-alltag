@@ -1,0 +1,3287 @@
+/* Wörterbuch Teil 2 – automatisch erzeugt aus content/lexicon2/*.txt mit tools/build_lex2.py
+   Format: Wort | Bedeutung | Typ | Info  */
+DA.addLexiconText(`
+123D456789|رقم مثال (رقم وثيقة)|abbr|
+34-B-12|رقم مثال|abbr|
+34a|المادة 34a (رخصة الحراسة)|abbr|§34a GewO
+50er-Zone|منطقة سرعة 50|f|
+6b|نموذج 6b (التدريب)|abbr|
+abbiegen|ينعطف|v|bog ab, ist abgebogen
+Abbiegespur|مسار الانعطاف|f|die Abbiegespuren
+Abblendlicht|الضوء المنخفض (الأضواء القصيرة)|n|
+Abdullah|عبد الله|name|
+Abendritual|طقوس المساء|n|
+Abgaben|الاقتطاعات (ضرائب وتأمينات)|pl|die Abgabe
+abgelaufen|منتهي الصلاحية|adj|ablaufen
+abgeschlossen|مُنجَز / مُكتمل / مقفول|adj|abschließen
+abgesenkter|منخفض (رصيف منخفض)|adj|abgesenkt
+abgewürgt|أطفأ المحرك فجأة (خنق المحرك)|v|abwürgen
+abhängen|يتسكّع / يعتمد على|v|
+abhängig|معتمد على / مدمن|adj|
+abhängt|يعتمد على|v|abhängen von
+abhauen|يهرب / يمشي (عامية)|v|
+Abitur|الشهادة الثانوية (البكالوريا)|n|
+Abiturzeugnis|شهادة البكالوريا|n|
+Ablagesystem|نظام الأرشفة|n|
+Ablauf|سير العمل / المجرى|m|
+abraten|ينصح بعدم|v|
+Abrechnung|الحساب / الفاتورة / كشف الحساب|f|
+Abschläge|الدفعات المقدّمة|pl|der Abschlag
+Abschleppdienst|خدمة سحب السيارات|m|
+abschließen|يُنهي / يقفل|v|
+Abschnitt|قسم / مقطع|m|
+absolutes|مطلق|adj|absolut
+Abstand|المسافة|m|
+Abzocke|نصب / استغلال (عامية)|f|
+Achtung|انتبه! / احترام|f|
+Acker|حقل|m|
+ackern|يشتغل بجهد (عامية)|v|
+Adam|آدم|name|
+Affenhitze|حرّ شديد جداً (عامية)|f|
+Agentur|وكالة|f|Agentur für Arbeit
+Ah|آه|int|
+Ahnung|فكرة / علم|f|keine Ahnung = لا أعرف
+Akte|ملف|f|die Akten
+aktuell|حالي|adj|
+aktuelle|الحالي/ة|adj|aktuell
+aktuellen|الحالي|adj|aktuell
+akuter|حادّ|adj|akut
+Al-Hassan|الحسن|name|
+Alaa|علاء|name|
+Alaaf|هتاف كرنفال كولونيا|int|
+Aleppo|حلب|name|
+Ali|علي|name|
+Alkohol|الكحول|m|
+alleinerziehend|أب/أم وحيد يربّي الأطفال|adj|
+allerdings|لكن / مع ذلك|adv|
+Allergie|حساسية|f|die Allergien
+Allergien|حساسيات|pl|die Allergie
+Allergietest|اختبار الحساسية|m|
+Alltag|الحياة اليومية|m|
+alt|قديم / كبير في السن|adj|
+alte|قديم/ة|adj|alt
+Alten|كبار السن / القديم|adj|alt
+Alter|العمر / الشيخوخة|n|
+ältere|أكبر سناً / أقدم|adj|alt
+älteren|الأكبر سناً|adj|alt
+älterer|أكبر سناً|adj|alt
+Alternative|بديل|f|
+Alternativen|بدائل|pl|die Alternative
+Ampel|إشارة المرور|f|die Ampeln
+Amr|عمرو|name|
+andere|آخر/أخرى|adj|
+anderen|الآخرين / الآخر|adj|andere
+Andreaskreuz|إشارة صليب سكة الحديد|n|
+anfängst|تبدأ|v|anfangen
+anfordern|يطلب (رسمياً)|v|
+Angaben|المعلومات / البيانات|pl|die Angabe
+Angebot|عرض|n|
+angeboten|معروض|v|anbieten
+angenehm|مريح / لطيف|adj|
+angepisst|متضايق جداً (سوقي)|adj|
+angerechnet|محسوب / مخصوم|v|anrechnen
+angeschlagen|متعب / مُرهَق (صحياً)|adj|
+angesehen|نظر إلى / محترم|v|ansehen
+Angestellter|موظف|m|
+anhalten|يتوقف|v|
+Anhalteweg|مسافة التوقف الكاملة|m|
+Anhänger|مقطورة|m|
+Anhörung|جلسة استماع|f|
+Anhörungsbogen|استمارة الاستماع (مخالفة)|m|
+ankam|وصل|v|ankommen
+Ankunft|الوصول|f|
+Anlage|مرفق|f|die Anlagen
+Anlass|مناسبة / سبب|m|
+Annahme|قبول / استلام|f|
+anne|في الـ (لهجة الرور = an der)|prep|
+annimmt|يقبل / يفترض|v|annehmen
+anonym|مجهول الهوية|adj|
+anpacken|يساعد بيده / يتولى|v|
+Anpassungsmaßnahme|إجراء تكييف (معادلة مهنة)|f|
+Anpassungsqualifizierung|تأهيل تكميلي للمعادلة|f|
+anprobieren|يجرّب (لباس)|v|
+ans|إلى الـ|prep|an das
+anschauen|ينظر إلى|v|
+ansehen|يشاهد / ينظر إلى|v|
+ansprechbar|واعٍ ويستجيب|adj|
+anspreche|أخاطب / أتطرق إلى|v|ansprechen
+Ansprechperson|الشخص المسؤول للتواصل|f|
+ansteckend|معدٍ|adj|
+Anteil|حصة|m|
+Antibiotika|مضادات حيوية|pl|das Antibiotikum
+Antibiotikum|مضاد حيوي|n|
+Anwalt|محامٍ|m|
+Anweisung|تعليمات|f|
+Anzahl|عدد|f|
+AOK|صندوق تأمين صحي AOK|abbr|
+Apotheke|صيدلية|f|
+Apotheker|صيدلي|m|
+App|تطبيق|f|
+Appetit|شهية|m|
+Apps|تطبيقات|pl|die App
+April|نيسان / أبريل|m|
+apropos|بالمناسبة|adv|
+Aquaplaning|انزلاق على الماء|n|
+Arabisch|العربية|n|
+arabische|عربي/ة|adj|
+Arbeitskleidung|ملابس العمل|f|
+arbeitslos|عاطل عن العمل|adj|
+arbeitsuchend|باحث عن عمل|adj|
+Arbeitsunfall|حادث عمل|m|
+Arbeitsunfällen|حوادث العمل|pl|der Arbeitsunfall
+Arbeitsverhältnis|علاقة عمل|n|
+Arbeitsvermittlerin|موظفة التوظيف|f|
+Arbeitszeitkonto|حساب ساعات العمل|n|
+Arbeitszeugnisse|شهادات العمل|pl|das Arbeitszeugnis
+ärgerlich|مزعج|adj|
+Arm|ذراع|m|
+arme|مسكين/ة|adj|arm
+Arnold|أرنولد|name|
+Arsch|مؤخرة (سوقي)|m|
+Arschkalt|برد شديد جداً (سوقي)|adj|
+Arschloch|حقير (شتيمة قوية)|n|
+Asmaa|أسماء|name|
+Äste|أغصان|pl|der Ast
+Asthma|ربو|n|
+Asthmaanfall|نوبة ربو|m|
+Atemnot|ضيق تنفس|f|
+Atmen|التنفس|n|atmen
+Atmet|تنفّس|v|atmen
+Atmosphäre|جو / أجواء|f|
+Atmung|التنفس|f|
+Attest|شهادة طبية|n|
+ätzend|سيء جداً / مزعج (عامية)|adj|
+Au|آي! (ألم)|int|
+Aufbauseminar|دورة تأهيل للسائقين الجدد|n|
+aufbinden|يربط / (jemandem einen Bären aufbinden = يكذب عليه)|v|
+Aufenthaltserlaubnis|تصريح الإقامة|f|
+Aufenthaltsperspektive|آفاق الإقامة|f|
+auffe|على الـ (لهجة الرور = auf die)|prep|
+Aufgaben|مهام|pl|die Aufgabe
+aufgeregt|متوتر / متحمس|adj|
+Aufklärungsbogen|استمارة التوعية قبل العملية|m|
+Auflagen|شروط|pl|die Auflage
+aufteilen|يقسّم|v|
+aufwendiger|أكثر جهداً|adj|aufwendig
+Auge|عين|n|die Augen
+Augen|عيون|pl|das Auge
+August|آب / أغسطس|m|
+ausatmen|يزفر|v|
+ausdrucken|يطبع|v|
+ausdrücklich|صراحةً|adv|
+ausfüllen|يملأ (استمارة)|v|
+ausfüllt|يملأ|v|ausfüllen
+Ausgabe|توزيع / نسخة|f|
+ausgegangen|خرج / انتهى|v|ausgehen
+ausgerutscht|انزلق|v|ausrutschen
+ausgeschlossen|مستبعد / مستحيل|adj|
+ausgestellt|صادر|v|ausstellen
+Ausländern|أجانب|pl|der Ausländer
+Auslöser|المسبّب|m|
+Ausnahmegrund|سبب استثناء|m|
+Ausnahmen|استثناءات|pl|die Ausnahme
+Ausreichend|كافٍ (علامة 4)|adj|
+ausruhen|يرتاح|v|
+Ausschlag|طفح جلدي|m|
+ausschließen|يستبعد|v|
+aussehen|يبدو|v|
+Außenspiegel|المرآة الجانبية|m|
+außerorts|خارج المدينة|adv|
+ausspülen|يشطف|v|
+aussteigen|ينزل (من مركبة)|v|
+ausstellt|يُصدر|v|ausstellen
+Ausweiskontrolle|التحقق من الهوية|f|
+auswendig|عن ظهر قلب|adv|
+auszahlen|يصرف (مالاً)|v|
+Auszug|كشف (حساب) / انتقال من السكن|m|
+auszuprobieren|أن يجرّب|v|ausprobieren
+Autobahn|طريق سريع|f|
+Autobahndreieck|مثلث طرق سريعة|n|
+Autobahnkreuz|تقاطع طرق سريعة|n|
+Automaten|آلة البيع|m|der Automat
+Automatik|ناقل حركة أوتوماتيكي|f|
+Automatikwählhebel|ذراع ناقل الأوتوماتيك|m|
+automatisch|تلقائياً|adj|
+Azubi|متدرّب مهني|m|
+B|ب (حرف) / فئة B|abbr|
+B1|مستوى B1|abbr|
+B1-Niveau|مستوى B1|n|
+B1-Prüfung|امتحان B1|f|
+B2|مستوى B2|abbr|
+B2-Prüfung|امتحان B2|f|
+Babo|الزعيم (عامية شبابية)|m|
+Baby|رضيع|n|
+Babykleidung|ملابس أطفال|f|
+Bäckerei|مخبز|f|
+Baden|الاستحمام / السباحة|n|
+Badeotitis|التهاب الأذن من السباحة|f|
+baff|مذهول|adj|
+Bahn|قطار / مسار|f|
+Bahnübergang|معبر سكة حديد|m|
+Bakr|بكر|name|
+bald|قريباً|adv|
+Ball|كرة|m|
+BAMF|المكتب الاتحادي للهجرة واللاجئين|abbr|
+Banane|موزة|f|
+Bänder|أربطة (المفصل)|pl|das Band
+Bandscheibe|القرص الفقري|f|
+bar|نقداً|adj|
+Bär|دب|m|
+Bären|دب|m|der Bär
+Bärenhunger|جوع شديد|m|
+Bart|لحية|m|
+Bartrasur|حلاقة اللحية|f|
+Basiskonto|حساب بنكي أساسي|n|
+Batterie|بطارية|f|
+Bauchkrämpfe|تشنجات البطن|pl|
+Bäume|أشجار|pl|der Baum
+Baumwollhandschuhen|قفازات قطنية|pl|
+bb|باي باي|abbr|
+beantragt|طلب رسمياً|v|beantragen
+Becher|كوب|m|
+bedienen|يخدم / يشغّل|v|
+bedienst|تخدم / تشغّل|v|bedienen
+bedingt|مشروط / بسبب|adj|
+Bedrohungen|تهديدات|pl|die Bedrohung
+beeinträchtigen|يؤثر سلباً|v|
+beenden|ينهي|v|
+beendet|منتهٍ|v|beenden
+befreit|معفى|adj|befreien
+Befreiung|إعفاء|f|
+befristet|محدد المدة|adj|
+befürchtet|خشي|v|befürchten
+Beginn|البداية|m|
+beginnt|يبدأ|v|beginnen
+beglaubigt|مصدّق|adj|
+Begleiter|مرافق|m|
+Begleiterin|مرافقة|f|
+begraben|مدفون|v|
+Begründung|تبرير / تعليل|f|
+behalten|يحتفظ|v|
+behandelt|عالج / يعامل|v|behandeln
+Behandlung|علاج / معاملة|f|
+behindern|يعيق|v|
+behindert|معاق / (إهانة إن قيلت لشخص)|adj|
+Behörde|دائرة رسمية|f|
+beide|كلاهما|pron|
+beiden|الاثنين|pron|beide
+beides|كلا الأمرين|pron|
+Beinbruch|كسر الساق|m|Hals- und Beinbruch = بالتوفيق
+beiseite|جانباً|adv|
+Beitrag|اشتراك / مساهمة|m|
+Beitragsservice|خدمة رسوم البث|m|
+bekannte|معروف / معارف|adj|bekannt
+bekannten|المعروف|adj|bekannt
+bekloppt|مجنون (عامية)|adj|
+beladen|محمّل|adj|
+belasten|يُثقل / يحمّل|v|
+Beleg|إيصال / إثبات|m|
+Belehrung|إرشاد بالحقوق|f|
+Beleidigung|إهانة|f|
+Beleidigungen|إهانات|pl|die Beleidigung
+beliebt|محبوب|adj|
+Benachrichtigung|إشعار|f|
+benkleister|(جزء من Scheibenkleister = تلطيف لكلمة Scheiße)|int|
+benutze|أستعمل|v|benutzen
+benutzen|يستعمل|v|
+benutzt|مستعمل|v|benutzen
+Benzin|بنزين|n|
+beobachte|أراقب|v|beobachten
+beraten|يستشير / ينصح|v|
+berechnet|يحسب|v|berechnen
+berechtigte|مستحق / مخوّل|adj|berechtigt
+berechtigter|مستحق|adj|berechtigt
+Berechtigung|حق / إذن|f|
+Berechtigungsschein|شهادة الاستحقاق|m|
+bereit|جاهز|adj|
+Bereitschaft|استعداد|f|
+Bereitschaftsdienst|خدمة الطوارئ الطبية (116117)|m|
+berücksichtigen|يأخذ بعين الاعتبار|v|
+berücksichtigt|مأخوذ بعين الاعتبار|v|berücksichtigen
+berufsbegleitend|بجانب العمل|adj|
+Berufserfahrung|خبرة مهنية|f|
+Berufsgenossenschaft|جمعية التأمين ضد حوادث العمل|f|
+Berufskolleg|كلية مهنية|n|
+Berufskraftfahrer-Qualifikation|مؤهل سائق محترف|f|
+Berufsschule|مدرسة مهنية|f|
+berührt|لمس|v|berühren
+Beschilderung|اللافتات|f|
+beschlägt|يتبخّر (الزجاج)|v|beschlagen
+beschleunigen|يسرّع|v|
+Beschleunigungsstreifen|مسار التسارع|m|
+besonderen|خاص|adj|besonders
+Besonderes|شيء مميز|n|
+besorgt|قلق|adj|
+Besprechung|اجتماع|f|
+Besserung|تحسّن|f|Gute Besserung = سلامتك
+bestanden|نجح|v|bestehen
+bestandenen|الناجح|adj|bestanden
+Betäubung|تخدير|f|
+beteiligten|المعنيين / المشاركين|adj|beteiligt
+Betrag|مبلغ|m|
+Betreuung|رعاية|f|
+Betrieb|مؤسسة / شركة|m|
+Betriebswirtschaft|إدارة الأعمال|f|
+betrifft|يخص|v|betreffen
+Bett|سرير|n|
+Betten|أسرّة|pl|das Bett
+beurlauben|يمنح إجازة|v|
+bevor|قبل أن|konj|
+Bewegung|حركة|f|
+Beweis|دليل|m|
+bewerben|يتقدّم لوظيفة|v|sich bewerben
+Bewerbungen|طلبات عمل|pl|die Bewerbung
+Bewerbungsmappe|ملف التقديم|f|
+Bewerbungstraining|تدريب على التقديم|n|
+bewilligt|موافق عليه|v|bewilligen
+Bewilligungszeitraum|فترة الموافقة|m|
+Bewohner|ساكن|m|
+Bewohnern|السكان|pl|der Bewohner
+bewusstlos|فاقد للوعي|adj|
+Bezirksregierung|حكومة المقاطعة|f|
+BG-Nummer|رقم مجتمع الاحتياج|f|
+Biegen|ينعطف|v|biegen
+Bier|بيرة|n|
+Bilal|بلال|name|
+Bilanzbuchhalterin|محاسبة ميزانيات|f|
+Bild|صورة|n|
+bilden|يشكّل|v|
+Bildern|صور|pl|das Bild
+Bildung|تعليم|f|
+Bildungs|تعليم (جزء من كلمة)|f|
+Bildungsdokumentation|توثيق التعلّم|f|
+Bildungsgutschein|قسيمة تعليم|m|
+Bindestrich|شَرطة|m|
+biometrischen|بيومتري|adj|biometrisch
+bisherige|السابق|adj|
+bisschen|قليلاً|pron|
+bisse|أنت (لهجة الرور = bist du)|v|
+blank|مفلس (عامية)|adj|
+Blase|مثانة / فقاعة|f|
+blass|شاحب|adj|
+Blatt|ورقة|n|
+blaue|أزرق|adj|blau
+blauen|الأزرق|adj|blau
+Blaulicht|ضوء أزرق (طوارئ)|n|
+Bleib|ابقَ|v|bleiben
+blenden|يبهر بالضوء|v|
+blinken|يشغّل الغماز|v|
+Blinker|الغمّاز (إشارة الانعطاف)|m|
+blöd|غبي|adj|
+Blödmann|غبي (شتيمة خفيفة)|m|
+bloß|فقط / مجرد|adv|
+blühen|يزهر|v|
+Blut|دم|n|
+Blutabnahme|سحب الدم|f|
+Blutbild|تحليل الدم|n|
+Blutdruck|ضغط الدم|m|
+Blutdruckmittel|دواء الضغط|n|
+blutet|ينزف|v|bluten
+Blutungen|نزيف|pl|die Blutung
+Blutwerte|نتائج تحليل الدم|pl|
+Boah|ياه! / واو|int|
+Bock|رغبة (عامية)|m|Bock haben = عندي مزاج
+Boden|أرض|m|
+Bogen|استمارة / قوس|m|
+Bögen|استمارات|pl|der Bogen
+Bordstein|حافة الرصيف|m|
+böse|غاضب / شرير|adj|
+Boss|مدير|m|
+braune|بني|adj|braun
+braunen|البني|adj|braun
+Bremse|فرامل|f|
+bremsen|يفرمل|v|
+Bremsflüssigkeit|سائل الفرامل|f|
+Bremsleuchte|ضوء الفرامل|f|
+Bremsleuchten|أضواء الفرامل|pl|
+Bremspedal|دواسة الفرامل|n|
+Bremsweg|مسافة الفرملة|m|
+Brille|نظارة|f|
+Bro|أخي (عامية)|m|
+Bronchien|الشُعب الهوائية|pl|
+Bruch|كسر|m|
+Brücken|جسور|pl|die Brücke
+Brückentag|يوم بين عطلة وعطلة نهاية الأسبوع|m|
+Brudi|أخي (عامية)|m|
+brüllt|يصرخ|v|brüllen
+Brust|صدر|f|
+Brustkorb|القفص الصدري|m|
+Bruttojahresgehalt|الراتب السنوي الإجمالي|n|
+btw|بالمناسبة|abbr|
+buchen|يحجز|v|
+Buchhaltung|المحاسبة|f|
+Buchstaben|حروف|pl|der Buchstabe
+Büdchen|كشك (لهجة الرور)|n|
+Bude|غرفة / بيت (عامية)|f|
+Bundeszentralamt|المكتب المركزي الاتحادي|n|
+Bürger|مواطن|m|
+Bußgeldkatalog|قائمة الغرامات|m|
+Busspur|مسار الباص|f|
+Butter|زبدة|f|
+Bütterken|ساندويش (لهجة الرور)|n|
+C1|مستوى C1|abbr|
+Café|مقهى|n|
+Callcenter|مركز اتصال|n|
+Caritas|منظمة كاريتاس|name|
+CE|فئة CE (شاحنة مع مقطورة)|abbr|
+Cent|سنت|m|
+Chancen|فرص|pl|die Chance
+Check-up|فحص دوري|m|
+checken|يفهم / يتحقق (عامية)|v|
+Chef|مدير|m|
+Chefin|مديرة|f|
+Chill|استرخِ (عامية)|v|chillen
+chillen|يسترخي (عامية)|v|
+Cholesterinwerte|قيم الكولسترول|pl|
+Ciao|باي|int|
+Clique|شلة|f|
+Code|رمز|m|
+Cool|رائع|adj|
+Corona|كورونا|f|
+Creme|كريم|f|
+cringe|محرج (عامية)|adj|
+Currywurst|نقانق بالكاري|f|
+D|د (حرف)|abbr|
+dä|الـ (لهجة = der)|art|
+dachte|ظننت|v|denken
+dadurch|بذلك|adv|
+dahin|إلى هناك|adv|
+damals|آنذاك|adv|
+Damenrad|دراجة نسائية|n|
+Dana|دانة|name|
+daran|بذلك / عليه|adv|
+daraufsitzt|يجلس عليه|v|
+daraus|منه|adv|
+Darlehen|قرض|n|
+Darm|أمعاء|m|
+darum|لذلك|adv|
+Darwish|درويش|name|
+dat|ذلك/الـ (لهجة الرور = das)|art|
+DATEV|برنامج محاسبة DATEV|name|
+Dauer|مدة|f|
+Dauerauftrag|أمر دفع دائم|m|
+dauernd|باستمرار|adv|
+Daumen|إبهام|m|
+davon|منه / عنه|adv|
+dazu|إلى ذلك / لذلك|adv|
+Deckel|غطاء|m|
+Deeskalation|تهدئة|f|
+Dennis|دينيس|name|
+Depp|أحمق (شتيمة خفيفة)|m|
+Depression|اكتئاب|f|
+des|الـ (إضافة)|art|der/das
+desto|كلما (je … desto)|konj|
+Detail|تفصيل|n|
+Details|تفاصيل|pl|
+deutlich|بوضوح|adj|
+Deutsch-Test|امتحان الألمانية|m|
+Dezember|كانون الأول / ديسمبر|m|
+Diabetes|سكري|m|
+Diabetiker|مريض سكري|m|
+Dialekt|لهجة|m|
+dick|سميك / سمين|adj|
+Dienst|خدمة / مناوبة|m|
+Dienstplan|جدول المناوبات|m|
+Diesel|ديزل|m|
+dieselbe|نفسها|pron|
+Digga|يا صاحبي (عامية)|m|
+Diggi|يا صاحبي (عامية)|m|
+digital|رقمي|adj|
+Ding|شيء|n|
+Diplom|دبلوم|n|
+Doktor|دكتور|m|
+Dokument|وثيقة|n|
+Dokumente|وثائق|pl|
+Dolmetscher|مترجم فوري|m|
+Dolmetscherin|مترجمة فورية|f|
+Döner|دونر (شاورما)|m|
+doppelte|مضاعف|adj|doppelt
+Döppen|عيون (لهجة الرور)|pl|
+Dorf|قرية|n|
+dorthin|إلى هناك|adv|
+dran|دورك / عليه|adv|
+drauf|عليه|adv|
+draußen|في الخارج|adv|
+dreckig|وسخ|adj|
+Dreht|يدير|v|drehen
+Drehzahlmesser|عداد الدوران|m|
+dreimonatiges|لمدة ثلاثة أشهر|adj|
+dreiviertel|ثلاثة أرباع|num|
+drin|في الداخل|adv|
+dringend|عاجل|adj|
+dringendsten|الأكثر إلحاحاً|adj|dringend
+drinnen|في الداخل|adv|
+dritte|الثالث|num|
+dritten|الثالث|num|dritte
+droht|يهدد|v|drohen
+Druck|ضغط|m|
+drucke|أطبع|v|drucken
+drücken|يضغط|v|
+Drucker|طابعة|m|
+Druckprüfer|جهاز فحص الضغط|m|
+drückt|يضغط|v|drücken
+duale|مزدوج (تدريب مزدوج)|adj|dual
+Duisburg-Mitte|وسط دويسبورغ|name|
+dunkel|مظلم|adj|
+dunklen|المظلم|adj|dunkel
+durch|عبر / من خلال|prep|+ Akk
+durcheinanderkommt|يتلخبط|v|durcheinanderkommen
+Durchfall|إسهال|m|
+dürfen|يُسمح له|v|
+duschen|يستحم|v|
+duzen|يخاطب بـ du|v|
+E|إ (حرف)|abbr|
+E-Scooter|سكوتر كهربائي|m|
+eben|للتو / مستوٍ|adv|
+echt|حقيقي / فعلاً|adj|
+echter|حقيقي|adj|echt
+Ecke|زاوية|f|
+Efeu|لبلاب|m|
+egal|لا يهم|adj|
+eh|على أي حال (عامية)|adv|
+Ehefähigkeitszeugnis|شهادة الأهلية للزواج|n|
+eher|بالأحرى|adv|
+Eheschließung|عقد الزواج|f|
+Ehre|شرف|f|
+ehrenamtlich|تطوعي|adj|
+ehrenamtliche|متطوع/ة|adj|
+Ehrenmann|رجل محترم (عامية شبابية)|m|
+Ehrlichkeit|صدق|f|
+Ei|بيضة|n|
+Eigenbemühungen|جهود ذاتية|pl|
+eigene|خاص|adj|eigen
+eigenen|خاص|adj|eigen
+eigenes|خاص|adj|eigen
+eigentlich|في الأصل / في الحقيقة|adv|
+Eimern|دلاء|pl|der Eimer
+Einarbeitung|تأهيل أولي في العمل|f|
+einatmen|يستنشق|v|
+Einbahnstraße|شارع باتجاه واحد|f|
+Einbahnstraßenschild|إشارة اتجاه واحد|n|
+Einbürgerung|التجنيس|f|
+Einbürgerungstest|اختبار التجنيس|m|
+einfachsten|الأسهل|adj|einfach
+Einfluss|تأثير|m|
+Eingang|مدخل|m|
+Eingangsstempel|ختم الاستلام|m|
+eingeplant|مُخطَّط|v|einplanen
+eingeschränktes|مقيّد|adj|eingeschränkt
+eingestuft|مصنّف|v|einstufen
+eingetragen|مسجّل|v|eintragen
+Eingewöhnung|فترة التأقلم|f|
+eingreifen|يتدخل|v|
+einhalten|يلتزم|v|
+Einkauf|تسوّق|m|
+einladen|يدعو / يحمّل|v|
+Einmündung|ملتقى طريق|f|
+Einnahme|تناول / إيراد|f|
+Einnahmehinweise|تعليمات التناول|pl|
+einordnen|يأخذ المسار الصحيح|v|sich einordnen
+einräumen|يرتّب / يعترف|v|
+Einsatz|استخدام / مهمة|m|
+einschalten|يشغّل|v|
+einschlagen|يلفّ المقود / يكسر|v|
+einstempeln|يسجّل الحضور|v|
+Einstiegsgehälter|رواتب البداية|pl|
+Einstufung|تصنيف|f|
+Einstufungstest|اختبار تحديد المستوى|m|
+eintragen|يسجّل|v|
+Einzelfall|حالة فردية|m|
+EKG|تخطيط القلب|abbr|
+eklig|مقرف|adj|
+Elektroniker|فني إلكترونيات|m|
+Eltern|والدان|pl|
+Elternbeitrag|رسوم الأهل|m|
+Elterngeldrechner|حاسبة إعانة الوالدين|m|
+Elternsprechtag|يوم لقاء الأهل|m|
+Elternteil|أحد الوالدين|m|
+Empfang|الاستقبال|m|
+empfehle|أنصح|v|empfehlen
+Empfehlung|توصية|f|
+Ende|نهاية|n|
+endet|ينتهي|v|enden
+endlich|أخيراً|adv|
+engagieren|ينخرط / يلتزم|v|sich engagieren
+engen|ضيق|adj|eng
+Englisch|الإنجليزية|n|
+entferne|أزيل|v|entfernen
+entgegenkommt|يأتي من الاتجاه المقابل|v|entgegenkommen
+entscheide|أقرر|v|entscheiden
+entscheiden|يقرر|v|
+entscheidet|يقرر|v|entscheiden
+Entscheidung|قرار|f|
+entschieden|قرّر|v|entscheiden
+entweder|إما|konj|entweder … oder
+Entwicklung|تطور|f|
+Entzugserscheinungen|أعراض الانسحاب|pl|
+entzündet|ملتهب|adj|
+Entzündung|التهاب|f|
+erbrechen|يتقيأ|v|
+Erdgeschoss|الطابق الأرضي|n|
+Erfahrung|خبرة|f|
+Erfahrungen|خبرات|pl|
+erforderlich|مطلوب|adj|
+Ergebnisse|نتائج|pl|das Ergebnis
+erhöhen|يرفع|v|
+erhöht|مرتفع|adj|
+erinnere|أتذكر / أذكّر|v|erinnern
+Erinnerung|تذكير / ذكرى|f|
+erkältet|مزكوم|adj|
+Erkältung|زكام|f|
+erkläre|أشرح|v|erklären
+erklären|يشرح|v|
+Erklärung|شرح / تصريح|f|
+Erlaubnis|إذن|f|
+erlaubt|مسموح|adj|
+erleichtert|مرتاح|adj|
+ermäßigt|مخفّض|adj|
+Ernährung|تغذية|f|
+ernst|جاد|adj|
+Ernsthaft|بجدية؟|adv|
+eröffnen|يفتح|v|
+Eröffnung|افتتاح|f|
+errechneten|المحسوب|adj|
+erreichbar|يمكن الوصول إليه|adj|
+erreichen|يصل إلى|v|
+erschöpft|منهك|adj|
+ersetzt|يستبدل|v|ersetzen
+erstatten|يسترد / يقدّم (بلاغ)|v|
+Erstausstattung|التجهيز الأولي|f|
+erwähnen|يذكر|v|
+erweiterte|موسَّع|adj|erweitert
+erweiterten|الموسَّع|adj|erweitert
+Erwerbstätigkeit|العمل المأجور|f|
+et|ذلك (لهجة = es)|pron|
+Europäische|أوروبي|adj|
+eVB-Nummer|رقم تأكيد التأمين الإلكتروني|f|
+eventuell|ربما|adv|
+ewig|أبدي / طويلاً جداً|adj|
+Ewigkeit|دهر|f|
+Excel|برنامج إكسل|name|
+Expresslieferung|توصيل سريع|f|
+extra|إضافي / عمداً|adv|
+ey|هي! (عامية)|int|
+F|ف (حرف)|abbr|
+Fach|مادة / اختصاص|n|
+Facharbeiter|عامل متخصص|m|
+Facharbeiterlohn|أجر عامل متخصص|m|
+Fachbegriffen|مصطلحات تخصصية|pl|
+Fächer|مواد|pl|das Fach
+Fachkraft|كادر متخصص|f|
+fachlichen|المهني|adj|fachlich
+Fachsprachprüfung|امتحان لغة الاختصاص|f|
+Fachwortschatz|مفردات الاختصاص|m|
+Fade|حلاقة تدرّج (فيد)|m|
+Faden|خيط|m|
+Fäden|غُرز / خيوط|pl|der Faden
+Fahrbahnrand|حافة الطريق|m|
+Fahrbahnverengung|تضيّق الطريق|f|
+Fahrerin|سائقة|f|
+Fahrerlaubnis|رخصة القيادة|f|
+Fahrertür|باب السائق|f|
+Fahrgast|راكب|m|
+Fahrgemeinschaften|مشاركة الركوب|pl|
+Fahrlehrer|مدرّب قيادة|m|
+Fahrlehrerin|مدرّبة قيادة|f|
+Fahrrad|دراجة|n|
+Fahrraddiebstahl|سرقة دراجة|m|
+Fahrradstraße|شارع الدراجات|f|
+Fahrradwerkstatt|ورشة دراجات|f|
+Fahrschule|مدرسة تعليم القيادة|f|
+Fahrschulen|مدارس القيادة|pl|
+Fahrschüler|متعلّم قيادة|m|
+Fahrschülerin|متعلّمة قيادة|f|
+Fahrstreifen|مسار الطريق|m|
+Fahrtenschreiber|جهاز تسجيل القيادة|m|
+Fahrtüchtigkeit|القدرة على القيادة|f|
+Fahrverbot|منع من القيادة|n|
+Fahrzeugpapiere|أوراق المركبة|pl|
+Fahrzeugschein|رخصة السيارة (استمارة)|m|
+fair|عادل|adj|
+Fall|حالة|m|
+Schei|(بداية كلمة Scheibenkleister/Scheiße)|int|
+Cybermobbing|تنمّر إلكتروني|n|
+falsch|خطأ|adj|
+familia|العائلة (عامية شبابية)|f|
+Familienkasse|صندوق العائلة (إعانة الأطفال)|f|
+Familiennachzug|لمّ الشمل العائلي|m|
+Familienstand|الحالة الاجتماعية|m|
+familienversichert|مؤمّن ضمن تأمين العائلة|adj|
+Familienversicherung|تأمين العائلة الصحي|f|
+fängt|يبدأ / يمسك|v|anfangen/fangen
+fasse|ألخّص / ألمس|v|fassen
+Fassen|يمسك / يلخّص|v|fassen
+Faust|قبضة اليد|f|
+Februar|شباط / فبراير|m|
+Feedback|ملاحظات / تقييم|n|
+fehlenden|الناقص|adj|fehlend
+Fehlermeldung|رسالة خطأ|f|
+Fehlerpunkt|نقطة خطأ|m|
+Feldstraße|شارع فيلد (اسم شارع)|name|
+Ferien|العطلة المدرسية|pl|
+Ferientag|يوم عطلة|m|
+Ferne|البعيد|f|
+Fernlicht|الضوء العالي|n|
+Fernsehen|التلفاز|n|
+Fernwartung|صيانة عن بُعد|f|
+fest|ثابت / بإحكام|adj|
+festen|ثابت|adj|fest
+festes|ثابت|adj|fest
+fettes|كبير / رائع (عامية)|adj|fett
+Fettnäpfchen|زلّة محرجة|n|ins Fettnäpfchen treten
+Feuer|نار|n|
+Feuerwehr|الإطفاء|f|
+Fick|(شتيمة جنسية قوية جداً)|v|ficken
+Fieber|حمّى|n|
+Fiebersaft|شراب خافض للحرارة|m|
+Filialleitung|إدارة الفرع|f|
+Finger|إصبع|m|
+Fingerabdrücke|بصمات الأصابع|pl|
+Fingerspitzen|أطراف الأصابع|pl|
+Firas|فراس|name|
+Fische|أسماك|pl|der Fisch
+fit|بصحة جيدة|adj|
+Flachwitz|نكتة سخيفة|m|
+Fleisch|لحم|n|
+fleißig|مجتهد|adj|
+Flensburg|فلنسبورغ (سجل نقاط المرور)|name|
+flexen|يتباهى (عامية شبابية)|v|
+flexibel|مرن|adj|
+fliegen|يطير|v|
+Flüchtling|لاجئ|m|
+Flüchtlinge|لاجئون|pl|
+Flug|رحلة طيران|m|
+Flunder|سمكة مفلطحة (platt wie eine Flunder = منهك)|f|
+Folgen|عواقب|pl|die Folge
+fördern|يدعم|v|
+Forderungen|مطالبات / ديون|pl|die Forderung
+Fortschritte|تقدّم|pl|der Fortschritt
+fotografiert|صوّر|v|fotografieren
+fott|ذهب / بعيد (لهجة كولونيا = fort)|adv|
+Frag|اسأل|v|fragen
+Frauenärztin|طبيبة نسائية|f|
+freigestellt|معفى من العمل|adj|
+freiwillig|طوعي|adj|
+Fremdsprachen|لغات أجنبية|pl|
+freu|أفرح|v|sich freuen
+freundlich|ودود|adj|
+freundlichen|الودية|adj|freundlich
+frieren|يشعر بالبرد|v|
+Frikadelle|كفتة مقلية|f|
+Friseur|حلاق|m|
+Frist|مهلة|f|
+Fritten|بطاطا مقلية (عامية)|pl|
+Frittiertes|المقليات|n|
+front|أمامي|adj|
+früh|مبكراً|adj|
+Fuffi|خمسون يورو (عامية)|m|
+fühl|أشعر|v|fühlen
+Führerschein|رخصة القيادة|m|
+Führerscheins|رخصة القيادة|m|der Führerschein
+Führungszeugnis|شهادة حسن السيرة|n|
+fülle|أملأ|v|füllen
+füllen|يملأ|v|
+füllt|يملأ|v|füllen
+fummelig|دقيق ومزعج|adj|
+Funk|اللاسلكي|m|
+Fuß|قدم|m|
+Fußballtraining|تدريب كرة القدم|n|
+Füße|أقدام|pl|der Fuß
+Fußgänger|مشاة|m|
+Fußgängerüberweg|ممر المشاة|m|
+Fußgängerzone|منطقة المشاة|f|
+futtern|ياكل (عامية)|v|
+Gab|كان هناك|v|geben
+Gang|غيار (سرعة) / ممر|m|
+Ganghebel|ذراع الغيار|m|
+Ganztag|دوام كامل|m|
+Gas|بنزين (دواسة) / غاز|n|Gas geben = يضغط البنزين
+Gaspedal|دواسة البنزين|n|
+Gazelle|غزال|f|
+geantwortet|أجاب|v|antworten
+Gebäude|مبنى|n|
+Gebäudeinstallation|تمديدات المباني|f|
+Gebläse|المروحة (التهوية)|n|
+geblitzt|التقطه الرادار|v|blitzen
+geboren|مولود|adj|
+Gebühr|رسم|f|
+Geburt|ولادة|f|
+Geburtsurkunde|شهادة الميلاد|f|
+gedacht|فكّر|v|denken
+Geduld|صبر|f|
+geduldig|صبور|adj|
+geeignet|مناسب|adj|
+Gefahrbremsung|فرملة الطوارئ|f|
+gefährden|يعرّض للخطر|v|
+gefährlich|خطير|adj|
+Gefährliches|شيء خطير|n|
+gefälligst|بالله عليك (بنبرة غاضبة)|adv|
+Gefäße|أوعية دموية|pl|
+gefasst|مُمسَك / هادئ|v|fassen
+gefeuert|مطرود (من العمل)|v|feuern
+gefördert|مدعوم|v|fördern
+geförderte|مدعوم|adj|gefördert
+Gefühl|شعور|n|
+gegenlenken|يلفّ المقود عكسياً|v|
+Gegenverkehr|السير المعاكس|m|
+geh|اذهب|v|gehen
+Gehalt|راتب|n|
+Gehaltsvorstellungen|توقعات الراتب|pl|
+Gehörgang|قناة الأذن|m|
+Gehörschutz|واقي السمع|m|
+gehste|تروح (عامية = gehst du)|v|
+Gehstützen|عكازات|pl|
+geht's|كيف الحال / يسير|v|geht es
+Gehweg|رصيف المشاة|m|
+Geil|رائع (عامية)|adj|
+geklagt|اشتكى|v|klagen
+geknackt|كُسر (قفل)|v|knacken
+geknallt|اصطدم / ضرب|v|knallen
+Gelände|ساحة / أرض|n|
+gelb|أصفر|adj|
+Geldbeutel|محفظة|m|
+gelesen|قرأ|v|lesen
+gell|صح؟ (جنوب ألمانيا)|part|
+gelten|يسري / يُعتبر|v|
+gemeinsam|معاً|adj|
+Gemüse|خضار|n|
+genäht|مخيط|v|nähen
+genervt|متضايق|adj|
+genommen|أخذ|v|nehmen
+genug|كافٍ|adv|
+geöffnet|مفتوح|adj|
+gepfändet|محجوز عليه|v|pfänden
+gepflegt|مرتّب / معتنى به|adj|
+geradeaus|إلى الأمام مباشرة|adv|
+gerammelt|مكتظ (gerammelt voll)|adj|
+Gerät|جهاز|n|
+gerechnet|حسب / توقع|v|rechnen
+gereizt|متهيّج|adj|
+gerötet|محمرّ|adj|
+gesammelt|مجمّع|v|sammeln
+Gesamtschule|مدرسة شاملة|f|
+Geschäftsräumen|مقرات العمل|pl|
+gescheitert|فشل|v|scheitern
+Geschenk|هدية|n|
+Geschenke|هدايا|pl|
+geschenkt|أهدى / مجاني|v|schenken
+Geschichte|قصة / تاريخ|f|
+geschlossen|مغلق|adj|
+geschnitten|مقطوع|v|schneiden
+geschraubt|مثبّت بالبراغي|v|schrauben
+geschützt|محمي|adj|
+Geschwindigkeit|سرعة|f|
+gesehen|رأى|v|sehen
+Gesellen|حِرَفي مؤهَّل|m|der Geselle
+Gesellschaft|مجتمع / شركة|f|
+Gesetzlich|قانوني / حكومي|adj|
+gespart|وفّر|v|sparen
+gespeichert|محفوظ|v|speichern
+gespült|غُسل|v|spülen
+gestellt|وضع / قدّم|v|stellen
+gestiegen|ارتفع|v|steigen
+gestochen|لُدغ / طُعن|v|stechen
+gestohlen|مسروق|v|stehlen
+gestresst|متوتر|adj|
+gestrichelte|متقطّع (خط)|adj|
+gesucht|بحث|v|suchen
+gesund|صحي / سليم|adj|
+Gesundheit|صحة / يرحمكم الله|f|
+Gesundheitsamt|دائرة الصحة|n|
+Gesundheitsuntersuchung|فحص صحي|f|
+getrennt|منفصل|adj|
+getrennte|منفصل|adj|getrennt
+getrunken|شرب|v|trinken
+getz|الآن (لهجة الرور = jetzt)|adv|
+gewachsen|نما|v|wachsen
+gewähren|يمنح|v|
+Gewalt|عنف|f|
+gewechselt|غيّر|v|wechseln
+geweint|بكى|v|weinen
+Gewinn|ربح|m|
+Gewohnheit|عادة|f|
+Gewürze|بهارات|pl|
+gewusst|عرف|v|wissen
+gezahlt|دفع|v|zahlen
+gezeigt|أظهر|v|zeigen
+gezielt|هادف|adj|
+gezz|الآن (لهجة الرور)|adv|
+Gib|أعطِ|v|geben
+gibt's|يوجد|v|gibt es
+Gips|جبس|m|
+Girokonto|حساب جارٍ|n|
+Glas|كوب / زجاج|n|
+Glätte|انزلاق|f|
+Glatteis|جليد زلق|n|
+glaub|أظن|v|glauben
+glaub's|أصدّق ذلك|v|
+Gläubiger|دائن|m|
+Gleichmäßig|بانتظام|adj|
+gleichwertig|معادل|adj|
+gleichzeitig|في نفس الوقت|adv|
+Glotze|تلفاز (عامية)|f|
+glotzt|يحدّق (عامية)|v|glotzen
+Glückwunsch|تهنئة|m|
+gn8|تصبح على خير|abbr|
+goldenen|الذهبي|adj|golden
+gönn|استمتع / أتمنى لك (عامية)|v|gönnen
+Gott|الله|m|
+grad|الآن / بالضبط|adv|gerade
+Grenze|حد|f|
+Grenzen|حدود|pl|
+Griff|مقبض|m|
+Grippeimpfung|لقاح الإنفلونزا|f|
+Grippetest|اختبار الإنفلونزا|m|
+Größen|مقاسات|pl|die Größe
+Großmutter|جدة|f|
+größte|الأكبر|adj|groß
+größtenteils|في الغالب|adv|
+grün|أخضر|adj|
+Grund|سبب|m|
+Grundfahraufgabe|مهمة القيادة الأساسية|f|
+grundsätzlich|مبدئياً|adv|
+Grundsicherung|الضمان الأساسي|f|
+grüne|أخضر|adj|grün
+grünen|الأخضر|adj|grün
+Grünpfeil|سهم أخضر (انعطاف يمين)|m|
+Grüß|سلّم على|v|grüßen
+guckst|تنظر|v|gucken
+guckste|تشوف (عامية)|v|
+günstig|رخيص|adj|
+günstiger|أرخص|adj|günstig
+Gurt|حزام الأمان|m|
+Gutschrift|رصيد مضاف|f|
+Hä|هاه؟|int|
+Haare|شعر|pl|das Haar
+hab|عندي|v|habe
+Habibi|حبيبي (عامية شبابية)|m|
+Haha|هههه|int|
+Hala|يلا (عامية شبابية)|int|
+halal|حلال|adj|
+Halbjahr|نصف سنة / فصل|n|
+halblang|على مهلك (mach mal halblang)|adj|
+Hallöchen|أهلاً|int|
+Hals|رقبة / حلق|m|
+Halsbonbons|حبوب حلق|pl|
+halt|ببساطة / قف|part|
+hält|يمسك / يتوقف|v|halten
+Halt's|اسكت (Halt's Maul = سوقي)|v|
+Haltelinie|خط التوقف|f|
+halten|يتوقف / يمسك|v|
+Halteverbot|ممنوع التوقف|n|
+Haltung|موقف|f|
+ham|لدينا (عامية = haben)|v|
+Hamid|حامد|name|
+Hammer|مطرقة / رائع (عامية)|m|
+Hamminkeln|هامينكلن (مدينة)|name|
+Hand|يد|f|
+Hände|أيدٍ|pl|
+Händen|أيدٍ|pl|
+Handgelenk|معصم|n|
+Handschuhe|قفازات|pl|
+Handtuch|منشفة|n|
+handwerklich|يدوي / حِرَفي|adj|
+Handy|موبايل|n|
+Handyverbot|منع الموبايل|n|
+Handyverträge|عقود الموبايل|pl|
+hängt|معلّق / يعتمد|v|hängen
+happy|سعيد|adj|
+harmlos|غير ضار|adj|
+Härtefällen|حالات صعبة|pl|der Härtefall
+Hartmann|هارتمان|name|
+Hassan|حسن|name|
+hasse|أكره / عندك (عامية = hast du)|v|
+hast|عندك|v|haben
+haste|عندك؟ (عامية = hast du)|v|
+hätt|لكان|v|hätte
+Hau|اضرب / امشِ (Hau ab = انقلع)|v|hauen
+hauen|يضرب|v|
+häufig|كثيراً|adj|
+häufiger|أكثر تكراراً|adj|
+hauptsächlich|أساساً|adv|
+Hauptuntersuchung|الفحص الفني (TÜV)|f|
+Häuschen|بيت صغير|n|
+Haushalt|منزل / أسرة|m|
+Haushalts|الأسرة|m|
+Hausratversicherung|تأمين أثاث المنزل|f|
+Hausschuhe|خفّ منزلي|pl|
+Haustür|باب البيت|f|
+Haut|جلد|f|
+hdgdl|أحبك كثيراً (اختصار)|abbr|
+hdl|أحبك (اختصار)|abbr|
+Hebel|ذراع|m|
+Hecke|سياج نباتي|f|
+Heckenschere|مقص السياج|f|
+Heckscheibenheizung|تدفئة الزجاج الخلفي|f|
+Heft|دفتر|n|
+heilen|يشفى|v|
+heimlich|سراً|adj|
+heiraten|يتزوج|v|
+heiratet|يتزوج|v|
+Heiratsurkunde|عقد الزواج|f|
+Heizung|تدفئة|f|
+Helau|هتاف الكرنفال|int|
+her|إلى هنا / منذ|adv|
+Herbst|خريف|m|
+Herd|موقد|m|
+Herz|قلب|n|
+Herzinfarkt|نوبة قلبية|m|
+Heuschnupfen|حساسية الربيع|m|
+heut|اليوم|adv|
+Hexenschuss|ألم مفاجئ أسفل الظهر|m|
+hierher|إلى هنا|adv|
+hierhergelaufen|جاء إلى هنا|v|
+Hiermit|بهذا|adv|
+hieß|كان اسمه|v|heißen
+Hilfsmittel|وسائل مساعدة|n|
+Hinweis|ملاحظة|m|
+Hinweise|ملاحظات|pl|
+hinzu|بالإضافة|adv|
+Hm|همم|int|
+Hmm|همم|int|
+hoch|عالٍ|adj|
+hochladen|يرفع (ملف)|v|
+höchstens|على الأكثر|adv|
+Höchstgeschwindigkeit|السرعة القصوى|f|
+hochtourig|بدوران عالٍ|adj|
+hoffe|آمل|v|hoffen
+Hoffmann|هوفمان|name|
+hohe|عالٍ|adj|hoch
+Höhe|ارتفاع / مقدار|f|
+hohen|العالي|adj|hoch
+Hoher|عالٍ|adj|hoch
+höher|أعلى|adj|hoch
+hohes|عالٍ|adj|hoch
+Holländischer|هولندي|adj|
+höllisch|جهنمي / شديد|adj|
+Homeoffice|العمل من البيت|n|
+Hömma|اسمع! (لهجة الرور)|int|
+hör|اسمع|v|hören
+Hose|بنطال|f|
+hospitieren|يحضر للمشاهدة|v|
+Hotel|فندق|n|
+Hubwagen|رافعة يدوية|m|
+Hülsenfrüchte|بقوليات|pl|
+Hund|كلب|m|
+hundert|مئة|num|
+hundertachtzig|مئة وثمانون|num|
+Hunger|جوع|m|
+Hunni|مئة يورو (عامية)|m|
+Hupe|زمّور|f|
+Hurensohn|(شتيمة قوية جداً — لا تقلها)|m|
+Hussam|حسام|name|
+huste|أسعل|v|husten
+husten|يسعل|v|
+Hygiene|نظافة|f|
+IBAN|رقم الحساب الدولي|abbr|
+Ibuprofen|إيبوبروفين|n|
+Idiot|أحمق|m|
+idk|لا أعرف (اختصار)|abbr|
+Igitt|يع!|int|
+IHK|غرفة التجارة والصناعة|abbr|
+Imbiss|مطعم وجبات سريعة|m|
+impfen|يلقّح|v|
+Impfstoffe|لقاحات|pl|
+Impfung|تلقيح|f|
+Impfungen|تلقيحات|pl|
+Infekt|عدوى|m|
+Infektionen|عدوى|pl|
+informiere|أُعلِم|v|informieren
+informieren|يُعلِم / يستعلم|v|
+informiert|مطّلع|v|informieren
+Initialen|الأحرف الأولى|pl|
+Inkassogebühren|رسوم التحصيل|pl|
+inne|في الـ (لهجة = in der)|prep|
+Innenspiegel|المرآة الداخلية|m|
+Innenstadt|وسط المدينة|f|
+innerorts|داخل المدينة|adv|
+ins|إلى الـ|prep|in das
+insgesamt|إجمالاً|adv|
+instabil|غير مستقر|adj|
+Insulin|إنسولين|n|
+interessanter|أكثر إثارة|adj|
+interessiere|أهتم|v|interessieren
+interessieren|يهتم|v|
+intern|داخلي|adj|
+internationale|دولي|adj|
+Internet|الإنترنت|n|
+Irak|العراق|name|
+irgendwie|بطريقة ما|adv|
+irgendwo|في مكان ما|adv|
+is|هو (عامية = ist)|v|
+Ischwör|أحلف (عامية شبابية)|v|
+Israa|إسراء|name|
+isset|هو كذلك (لهجة الرور = ist es)|v|
+isst|يأكل|v|essen
+IT-Support|الدعم التقني|m|
+iwie|بطريقة ما (اختصار)|abbr|
+Jacken|جاكيتات|pl|
+Jahr|سنة|n|
+jahrelang|لسنوات|adv|
+Jamal|جمال|name|
+Jan|يان|name|
+Januar|كانون الثاني / يناير|m|
+jau|نعم (شمال/رور)|int|
+je|كل / كلما|adv|
+Jeck|محبّ الكرنفال / مجنون (كولونيا)|m|
+jejange|ذهب (لهجة كولونيا = gegangen)|v|
+jepp|نعم|int|
+jet|شيء (لهجة كولونيا = etwas)|pron|
+jetzige|الحالي|adj|
+Jeweils|كل واحد|adv|
+jo|نعم|int|
+joa|حسناً، نعم|int|
+Job|عمل|m|
+Jordanien|الأردن|name|
+jot|جيد (لهجة كولونيا = gut)|adj|
+Joud|جود|name|
+jucken|يحكّ|v|
+juckt|يحكّ / يهمّ (عامية)|v|jucken
+Jugendamt|مكتب رعاية الشباب|n|
+Jugendherberge|نزل الشباب|f|
+Jugendlicher|شاب|m|
+Jugendwort|كلمة شبابية|n|
+Juli|تموز / يوليو|m|
+Jungen|ولد|m|der Junge
+Juni|حزيران / يونيو|m|
+jut|جيد (لهجة برلين/كولونيا)|adj|
+k|أوكي (اختصار)|abbr|
+ka|ما عندي فكرة (اختصار)|abbr|
+Kacke|براز / سيء جداً (سوقي)|f|
+Kaffeemaschine|ماكينة قهوة|f|
+Kaffeepause|استراحة قهوة|f|
+kam|جاء|v|kommen
+Kamera|كاميرا|f|
+kannze|تقدر (لهجة الرور = kannst du)|v|
+Kantine|مقصف|f|
+kapieren|يفهم (عامية)|v|
+Kappe|قبعة|f|
+kaputt|معطّل / منهك|adj|
+Karim|كريم|name|
+Karre|سيارة قديمة (عامية)|f|
+Kartenzahlung|الدفع بالبطاقة|f|
+Käse|جبنة / كلام فارغ|m|
+Kasse|صندوق الدفع / تأمين صحي|f|
+Kassenzettel|إيصال الشراء|m|
+Kater|صداع ما بعد السكر / قط ذكر|m|
+Katze|قطة|f|
+Katzensprung|مسافة قريبة جداً|m|
+kaufe|أشتري|v|kaufen
+kaufen|يشتري|v|
+Kaugummis|علكة|pl|
+Kaution|تأمين (مبلغ)|f|
+Keks|بسكويت|m|auf den Keks gehen = يزعج
+Kenntnisprüfung|امتحان المعرفة (معادلة)|f|
+Kenntnisse|معارف|pl|
+Kennzeichen|لوحة السيارة|n|
+Kfz-Mechatroniker|ميكانيكي سيارات|m|
+Khaled|خالد|name|
+Khatib|الخطيب|name|
+Kichererbsen|حمص|pl|
+Kids|أولاد|pl|
+Kiefer|فك|m|
+Kilo|كيلو|n|
+Kilometer|كيلومتر|m|
+Kilometern|كيلومترات|pl|
+Kind|طفل|n|
+Kinderbücher|كتب أطفال|pl|
+Kindergarten|روضة|m|
+Kinderpflegerin|مربية أطفال|f|
+Kindersitz|مقعد أطفال|m|
+Kindertagespflege|رعاية أطفال نهارية (عند مربية)|f|
+Kinderwagen|عربة أطفال|m|
+Kinderzuschlag|علاوة الأطفال|m|
+Kindes|الطفل|n|das Kind
+Kino|سينما|n|
+Kippe|سيجارة (عامية)|f|
+Kirche|كنيسة|f|
+Kiste|صندوق|f|
+Kisten|صناديق|pl|
+Kita|حضانة|f|
+Kita-Gebühren|رسوم الحضانة|pl|
+Kita-Portal|بوابة الحضانات|n|
+Kitas|حضانات|pl|
+KiZ-Lotsen|مرشدو علاوة الأطفال|pl|
+Klacks|شيء سهل جداً|m|
+Klamotten|ملابس (عامية)|pl|
+Klappe|فم (عامية)|f|Halt die Klappe = اسكت
+Klaro|طبعاً|int|
+Klasse|صف / فئة / رائع|f|
+Klassengruppe|مجموعة الصف|f|
+Klassenlehrerin|مربية الصف|f|
+klauen|يسرق (عامية)|v|
+klaut|سرق|v|klauen
+Kleiderkammer|مخزن ملابس مجانية|f|
+Kleidung|ملابس|f|
+Kleinwagen|سيارة صغيرة|m|
+Kleinwagens|سيارة صغيرة|m|
+Klinik|مستشفى|f|
+Klüngel|محسوبية (كولونيا)|m|
+knapp|بالكاد / قليل|adj|
+Kneipe|حانة|f|
+Knete|مصاري (عامية)|f|
+Knie|ركبة|n|
+Knien|ركبتين|pl|
+kocht|يطبخ|v|kochen
+Kofferraum|صندوق السيارة|m|
+Kohldampf|جوع شديد (عامية)|m|
+Kohle|مصاري (عامية) / فحم|f|
+Kölle|كولونيا (لهجة)|name|
+Kollegin|زميلة|f|
+Köln|كولونيا|name|
+Kölsch|لهجة/بيرة كولونيا|n|
+Komisch|غريب|adj|
+kommissioniert|جهّز الطلبيات|v|kommissionieren
+kommse|تجي (لهجة = kommst du)|v|
+Kompromiss|حل وسط|m|
+konkret|بشكل محدد|adj|
+konnte|استطاع|v|können
+konnten|استطاعوا|v|können
+Kontakt|تواصل|m|
+Kontaktekzem|أكزيما تلامسية|n|
+Konto|حساب بنكي|n|
+Kontostand|رصيد الحساب|m|
+Kontrolle|مراقبة / فحص|f|
+kontrollieren|يفحص|v|
+Kontrollleuchte|ضوء التحذير|f|
+Konturen|حدود الشعر|pl|
+Konzentrieren|يركّز|v|
+konzentriert|مركّز|adj|
+Kooperationsplan|خطة التعاون|m|
+Kooperationsplans|خطة التعاون|m|
+Kopf|رأس|m|
+Kopfschmerztagebuch|مفكرة الصداع|n|
+Kopfstütze|مسند الرأس|f|
+Kopie|نسخة|f|
+Korb|سلة / رفض (einen Korb geben)|m|
+Körper|جسم|m|
+körperlich|جسدي|adj|
+Körperpflege|العناية بالجسم|f|
+korrigieren|يصحح|v|
+Kortison|كورتيزون|n|
+Kortisonspray|بخاخ كورتيزون|n|
+Kostenvoranschlag|عرض أسعار|m|
+Kowalski|كوفالسكي|name|
+kp|ما عندي فكرة (اختصار)|abbr|
+Kraftfahrstraße|طريق السيارات|f|
+kräftig|قوي|adj|
+Krämpfe|تشنجات|pl|
+Krankengymnastik|علاج طبيعي|f|
+Krankenpfleger|ممرض|m|
+krankenversichern|يؤمّن صحياً|v|
+Krankheit|مرض|f|
+Krankheiten|أمراض|pl|
+krankschreibt|يعطي إجازة مرضية|v|krankschreiben
+Krankschreibung|إجازة مرضية|f|
+Krass|شديد / واو (عامية)|adj|
+Kreisverkehr|دوّار|m|
+Kreuzband|الرباط الصليبي|n|
+Kreuzung|تقاطع|f|
+Kribbeln|تنميل|n|
+krieg|أحصل|v|kriegen
+kriegen|يحصل على (عامية)|v|
+Krieges|الحرب|m|der Krieg
+Krise|أزمة|f|
+Kröten|مصاري (عامية) / ضفادع|pl|
+Küche|مطبخ|f|
+Küchen|مطابخ|pl|
+Küchengeräte|أدوات المطبخ|pl|
+kühlen|يبرّد|v|
+Kühlflüssigkeit|سائل التبريد|f|
+Kühlschrank|براد|m|
+Kumma|انظر (لهجة الرور = kuck mal)|int|
+kümmere|أهتم|v|sich kümmern
+Kumpel|صاحب|m|
+Kumpeline|صاحبة|f|
+Kundennummer|رقم العميل|f|
+Kundenservice|خدمة العملاء|m|
+kündigen|يستقيل / يلغي|v|
+Kündigung|فسخ / استقالة|f|
+Kupplung|الكلتش|f|
+Kurdisch|الكردية|n|
+kurieren|يعالج حتى الشفاء|v|
+Kursträger|الجهة المنظمة للدورة|m|
+Kurve|منعطف|f|
+kurzsichtig|قصير النظر|adj|
+Kuscheltier|دمية محشوة|n|
+kütt|يجي (لهجة كولونيا = kommt)|v|
+Laber|احكِ (عامية)|v|labern
+labern|يثرثر (عامية)|v|
+lach|أضحك|v|lachen
+lachen|يضحك|v|
+lad|أحمّل / أدعو|v|laden
+lade|أحمّل|v|laden
+Laden|محل|m|
+Ladung|حمولة|f|
+lag|كان مستلقياً|v|liegen
+Lager|مستودع|n|
+Lagerhelfer|عامل مستودع|m|
+Lama|بطيء (عامية)|n|
+Lan|يا رجل (عامية تركية)|int|
+Landstraße|طريق ريفي|f|
+lang|طويل|adj|
+langfristig|طويل الأمد|adj|
+langsam|ببطء|adj|
+langsamer|أبطأ|adj|
+langweilig|ممل|adj|
+Langzeitzucker|السكر التراكمي|m|
+Lärm|ضجيج|m|
+Lärmprotokoll|سجل الضجيج|n|
+lass|دع / اترك|v|lassen
+Lastschrift|خصم مباشر|f|
+Lauch|ضعيف البنية (عامية) / كرّاث|m|
+läuft's|كيف ماشي الحال|v|läuft es
+LDL-Cholesterin|الكولسترول الضار|n|
+lebensbedrohlich|مهدد للحياة|adj|
+Lebenslauf|سيرة ذاتية|m|
+Lebensunterhalt|معيشة|m|
+Leberwerte|وظائف الكبد|pl|
+Leck|الحس (سوقي)|v|lecken
+lecker|لذيذ|adj|
+Lederhandtasche|حقيبة جلدية|f|
+leer|فارغ|adj|
+leeren|يفرّغ|v|
+Leerlauf|وضع الحياد (نيوترال)|m|
+Lehne|مسند الظهر|f|
+Lehrkräfte|مدرّسون|pl|
+Leila|ليلى|name|
+Leine|حبل / رسن|f|
+leisten|يؤدي / يتحمل (تكلفة)|v|
+Leistenbruch-OP|عملية فتق إربي|f|
+leite|أقود / أدير|v|leiten
+Leiter|مدير / سلم|m|
+Leitlinie|خط إرشادي متقطع (وسط الطريق)|f|
+Leitplanke|حاجز الطريق المعدني|f|
+Leitungen|أنابيب / كابلات|pl|die Leitung
+Lendenwirbel|الفقرات القطنية|pl|
+Lenk|وجّه (المقود)|v|lenken
+lenken|يوجّه / يقود المقود|v|
+Lenkrad|المقود|n|
+lesen|يقرأ|v|
+lg|تحياتي (اختصار)|abbr|liebe Grüße
+Libanon|لبنان|name|
+Licht|ضوء|n|
+liebe|أحب / عزيزي|v|lieben
+liefern|يوصّل|v|
+Lieferung|توصيل|f|
+Lieferwagen|سيارة توصيل|m|
+liege|أستلقي|v|liegen
+liegen|يستلقي / يقع|v|
+liegt|يقع / يستلقي|v|liegen
+Lina|لينا|name|
+lindern|يخفف|v|
+Linie|خط|f|
+linke|الأيسر|adj|link
+linken|الأيسر|adj|link
+links|يسار|adv|
+Linkshänderin|عسراء|f|
+Linsen|عدس / عدسات|pl|
+Lippeufer|ضفة نهر ليبه|n|
+lit|رائع (عامية شبابية)|adj|
+Liter|لتر|m|
+Lkw|شاحنة|m|
+locker|مرتاح / رايق|adj|
+Logo|طبعاً (عامية)|int|
+Lohn|أجر|m|
+lohnt|يستحق|v|sich lohnen
+lol|هههه (اختصار)|abbr|
+los|انطلق / ماذا يحدث|adv|
+löse|أحلّ|v|lösen
+lösen|يحلّ / يفكّ|v|
+lost|ضائع / تائه (عامية)|adj|
+Lösung|حل|f|
+Lösungen|حلول|pl|
+Lücke|فجوة|f|
+Luft|هواء|f|
+lüften|يهوّي|v|
+Lüftung|تهوية|f|
+Lunge|رئة|f|
+Lust|رغبة|f|
+ma|مرة (عامية = mal)|part|
+mach|افعل|v|machen
+Mach's|اعملها / مع السلامة (Mach's gut)|v|
+machbar|ممكن|adj|
+machse|تعمل (لهجة = machst du)|v|
+Mädchen|بنت|n|
+mag|يحب|v|mögen
+Mahdi|مهدي|name|
+mähen|يقصّ العشب|v|
+Maher|ماهر|name|
+Mahnung|إنذار دفع|f|
+Mai|أيار / مايو|m|
+Maloche|شغل شاق (لهجة الرور)|f|
+malochen|يشتغل بجهد (لهجة الرور)|v|
+Malocher|عامل كادح (لهجة الرور)|m|
+Mama|ماما|f|
+Mampf|أكل (عامية)|m|
+Mansour|منصور|name|
+Mappe|ملف|f|
+Marke|ماركة / طابع|f|
+Martinshorn|صفارة الطوارئ|n|
+März|آذار / مارس|m|
+Mashallah|ما شاء الله|int|
+Maske|كمامة|f|
+Maßnahme|إجراء / دورة|f|
+Maßnahmen|إجراءات|pl|
+Mathe|رياضيات|f|
+Matte|شعر (عامية) / حصيرة|f|
+Maul|فم (سوقي)|n|
+Mäuse|مصاري (عامية) / فئران|pl|
+Mäusemelken|جنون (zum Mäusemelken = مزعج جداً)|n|
+Maximum|حد أقصى|n|
+Mayar|ميار|name|
+medikamentös|بالأدوية|adj|
+Medikationsplan|خطة الأدوية|m|
+medizinische|طبي|adj|
+medizinischer|طبي|adj|
+mega|جداً (عامية)|adv|
+meisten|معظم|pron|
+Meister|معلّم حِرفة / بطل|m|
+meld|بلّغ / تواصل|v|melden
+Menge|كمية|f|
+Meniskus|الغضروف الهلالي|m|
+Mensch|إنسان / يا رجل!|m|
+Menschen|ناس|pl|
+messe|أقيس|v|messen
+messen|يقيس|v|
+Messer|سكين|n|
+Meter|متر|m|
+mfg|مع أطيب التحيات (اختصار)|abbr|
+Miete|إيجار|f|
+Mietschulden|ديون الإيجار|pl|
+Migräne|شقيقة|f|
+Migränemittel|دواء الشقيقة|n|
+Milch|حليب|f|
+Milchprodukte|منتجات الألبان|pl|
+Millimeter|ميليمتر|m|
+mindestens|على الأقل|adv|
+Minijobberin|عاملة بعمل صغير|f|
+minimalinvasiv|بأقل تدخل جراحي|adj|
+Minimum|حد أدنى|n|
+missachtet|تجاهل / خالف|v|missachten
+Mist|زبالة / تباً|m|
+Mitarbeiter|موظف|m|
+Mitgliedschaft|عضوية|f|
+Mittag|ظهر|m|
+mittags|ظهراً|adv|
+Mittel|وسيلة / دواء|n|
+Mobbing|تنمّر|n|
+Möbel|أثاث|pl|
+Möglichkeit|إمكانية|f|
+moin|مرحباً (شمال ألمانيا)|int|
+monatlichen|الشهري|adj|monatlich
+Monatsmieten|إيجارات شهرية|pl|
+Moruk|يا عجوز / يا صاحبي (عامية تركية)|m|
+Motivation|دافع|f|
+Motor|محرك|m|
+Motorhaube|غطاء المحرك|f|
+MRT|رنين مغناطيسي|abbr|
+MRT-Bilder|صور الرنين|pl|
+Müdigkeit|تعب|f|
+Muhannad|مهند|name|
+Mülleimer|سلة مهملات|m|
+Mund|فم|m|
+Murad|مراد|name|
+Muskeln|عضلات|pl|
+müsste|يجب أن (احتمال)|v|müssen
+Mustafa|مصطفى|name|
+mutiger|أكثر جرأة|adj|mutig
+Mutter|أم|f|
+Mutterschutz|حماية الأمومة|m|
+Muttersprache|اللغة الأم|f|
+n|واحد (عامية = ein)|art|
+nä|لا (لهجة)|int|
+Nachbar|جار|m|
+Nachbarn|جيران|pl|
+nachdem|بعد أن|konj|
+nachgewiesen|مثبت|v|nachweisen
+nachher|لاحقاً|adv|
+nächtlicher|ليلي|adj|
+nachts|ليلاً|adv|
+Nachtschicht|وردية ليلية|f|
+nachvollziehbar|مفهوم|adj|
+Nachwuchs|مولود جديد|m|
+nachzahlen|يدفع لاحقاً|v|
+Nachzahlung|دفعة متأخرة|f|
+Nachzahlungen|دفعات متأخرة|pl|
+Nacken|رقبة (الخلف)|m|
+Nadia|نادية|name|
+Nagel|مسمار / ظفر|m|
+nah|قريب|adj|
+Nahverkehr|المواصلات المحلية|m|
+Narkoseärztin|طبيبة تخدير|f|
+Nase|أنف|f|
+Nasenspray|بخاخ أنف|n|
+Nasentropfen|قطرة أنف|pl|
+nasse|مبلل|adj|nass
+Nässe|بلل|f|
+Navi|جهاز ملاحة|n|
+ne|واحدة / أليس كذلك (عامية)|part|
+Nebel|ضباب|m|
+Nebelschlussleuchte|ضوء الضباب الخلفي|f|
+nebenan|بجانب|adv|
+Nebenbei|بالمناسبة / بجانب ذلك|adv|
+Nebenwirkung|أثر جانبي|f|
+nee|لا (عامية)|int|
+negativ|سلبي|adj|
+nen|واحد (عامية = einen)|art|
+nennen|يسمّي|v|
+nennt|يسمّي|v|
+Nerv|عصب|m|
+nervös|متوتر|adj|
+nervst|تزعج|v|nerven
+nervt|يزعج|v|nerven
+neu|جديد|adj|
+Neurologen|طبيب أعصاب|m|der Neurologe
+nice|رائع (عامية)|adj|
+nich|لا (عامية = nicht)|part|
+Nicht-EU-Ländern|دول خارج الاتحاد الأوروبي|pl|
+nie|أبداً|adv|
+Niederschrift|محضر|f|
+niedrig|منخفض|adj|
+niesen|يعطس|v|
+Nikotin|نيكوتين|n|
+Nikotinpflaster|لصقة نيكوتين|n|
+Nimm's|خذها (Nimm's leicht = لا تكبرها)|v|
+nimmst|تأخذ|v|nehmen
+nimmt|يأخذ|v|nehmen
+nix|لا شيء (عامية)|pron|
+No|لا (عامية)|int|
+nö|لا (عامية)|int|
+Nordsee|بحر الشمال|f|
+normal|عادي|adj|
+normale|عادي|adj|
+normalen|العادي|adj|
+normaler|عادي|adj|
+Normen|معايير|pl|
+Notaufnahme|الطوارئ|f|
+Noten|علامات|pl|die Note
+Notfallort|مكان الحادث|m|
+Notfallspray|بخاخ إسعافي|n|
+Notiz|ملاحظة|f|
+Notruf|اتصال طوارئ|m|
+Notrufs|اتصال الطوارئ|m|
+Notsituation|حالة طوارئ|f|
+Nour|نور|name|
+Nouri|نوري|name|
+November|تشرين الثاني / نوفمبر|m|
+Nowak|نوفاك|name|
+np|لا مشكلة (اختصار)|abbr|
+NPC|شخص بلا شخصية (عامية شبابية)|m|
+NRW|ولاية شمال الراين-وستفاليا|abbr|
+nüchtern|على الريق / صاحٍ|adj|
+null|صفر|num|
+Nummer|رقم|f|
+Nummernschild|لوحة الأرقام|n|
+nutzen|يستخدم|v|
+Nutzer|مستخدم|m|
+o|أو (اختصار)|konj|
+ob|هل / إن كان|konj|
+oben|فوق|adv|
+Oberarm|العضد|m|
+Oberlandesgericht|المحكمة العليا الإقليمية|n|
+Ocken|مصاري (عامية)|pl|
+offen|مفتوح / صريح|adj|
+offene|مفتوح|adj|
+offenen|المفتوح|adj|
+Offenheit|صراحة|f|
+öffnen|يفتح|v|
+Oha|أوه!|int|
+Ohr|أذن|n|
+Ohrentropfen|قطرة أذن|pl|
+Oje|يا إلهي|int|
+ok|حسناً|int|
+okay|حسناً|int|
+oki|حسناً (عامية)|int|
+Oktober|تشرين الأول / أكتوبر|m|
+Öl|زيت|n|
+Olivenöl|زيت زيتون|n|
+Ölmessstab|عصا قياس الزيت|m|
+Ölstand|مستوى الزيت|m|
+Ölwechsel|تغيير الزيت|m|
+Oma|جدة|f|
+Omar|عمر|name|
+OMG|يا إلهي (اختصار)|abbr|
+Omma|جدة (لهجة الرور)|f|
+Onkel|عم / خال|m|
+Online-Portale|بوابات إلكترونية|pl|
+Online-Shop|متجر إلكتروني|m|
+Online-Terminbuchung|حجز موعد إلكتروني|f|
+OP|عملية جراحية|f|
+Opa|جد|m|
+Operation|عملية جراحية|f|
+operieren|يجري عملية|v|
+operiert|أجرى عملية|v|
+Opfer|ضحية / (إهانة شبابية)|n|
+Oppa|جد (لهجة الرور)|m|
+Optiker|محل نظارات|m|
+orange|برتقالي|adj|
+ordnen|يرتّب|v|
+Ordnungsamt|دائرة النظام العام|n|
+Ordnungsmaßnahmen|إجراءات تأديبية|pl|
+organisieren|ينظّم|v|
+Orthopäden|طبيب عظام|m|der Orthopäde
+Ortsabwesenheit|الغياب عن مكان الإقامة|f|
+Ortsschild|لافتة اسم البلدة|n|
+P|ب (حرف) / موقف|abbr|
+Packung|علبة|f|
+pädagogischen|تربوي|adj|
+Paket|طرد|n|
+Pakete|طرود|pl|
+Panne|عطل|f|
+Pannenset|عدة الأعطال|n|
+Pänz|أولاد (لهجة كولونيا)|pl|
+Papa|بابا|m|
+Papier|ورق|n|
+Papiere|أوراق|pl|
+pappsatt|شبعان جداً|adj|
+Paragraf|مادة قانونية|m|
+parallel|بالتوازي|adj|
+Parkbucht|خليج اصطفاف|f|
+Parklücke|مكان اصطفاف|f|
+Parkscheibe|قرص الاصطفاف|f|
+Parkscheinautomat|آلة تذاكر الاصطفاف|m|
+Parkverbot|ممنوع الاصطفاف|n|
+passend|مناسب|adj|
+Pauschale|مبلغ مقطوع|f|
+Pause|استراحة|f|
+Pausenraum|غرفة الاستراحة|m|
+Pech|حظ سيء|n|
+Pedale|دواسات|pl|
+peilen|يفهم (عامية) / يحدد الاتجاه|v|
+peinlich|محرج|adj|
+Penicillin|بنسلين|n|
+Penne|مدرسة (عامية)|f|
+pennen|ينام (عامية)|v|
+Penner|متشرد / كسول (إهانة)|m|
+Periode|دورة شهرية|f|
+Person|شخص|f|
+Personalien|البيانات الشخصية|pl|
+Peters|بيترز|name|
+pfeift|يصفّر|v|pfeifen
+Pfeil|سهم|m|
+pflanzen|يزرع|v|
+pflanzlichen|نباتي|adj|
+Pflaster|لصقة|n|
+Pflege|تمريض / رعاية|f|
+Pflegefachmann|ممرض متخصص|m|
+Pflegeheim|دار رعاية|n|
+Pflegehelfer|مساعد تمريض|m|
+Pflicht|واجب|f|
+Pflichten|واجبات|pl|
+Pfusch|شغل رديء|m|
+pfuschen|يغش / يعمل بإهمال|v|
+Philosophie|فلسفة|f|
+Physik|فيزياء|f|
+Pi|بالتقريب (Pi mal Daumen)|n|
+piekst|يوخز|v|piksen
+Pils|بيرة بيلز|n|
+PIN|رقم سري|f|
+pisst|يتبول (سوقي)|v|
+Pkw|سيارة ركاب|m|
+Plaketten|ملصقات|pl|
+Plan|خطة|m|
+planen|يخطط|v|
+platt|منهك / مسطح|adj|
+platte|مثقوب / مسطح|adj|
+Platten|إطار مثقوب|m|
+pleite|مفلس|adj|
+Plörre|مشروب رديء (عامية)|f|
+plötzlich|فجأة|adv|
+Plümmo|لحاف (لهجة)|n|
+Plümo|لحاف (لهجة)|n|
+pocht|ينبض|v|pochen
+Politik|سياسة|f|
+Polizeinotruf|طوارئ الشرطة|m|
+Pommes|بطاطا مقلية|pl|
+Portal|بوابة|n|
+Portemonnaie|محفظة|n|
+positiv|إيجابي|adj|
+Post|بريد|f|
+Pott|منطقة الرور (عامية)|m|
+Pottkieker|فضولي (لهجة)|m|
+prägen|يطبع / يشكّل|v|
+praktische|عملي|adj|
+präsentiert|قدّم|v|
+Preisverzeichnis|قائمة الأسعار|n|
+Prima|ممتاز|adj|
+privat|خاص|adj|
+private|خاص|adj|
+pro|لكل|prep|
+Probetag|يوم تجربة|m|
+probiere|أجرّب|v|probieren
+Produktion|إنتاج|f|
+professionelle|محترف|adj|
+Profil|نقشة الإطار / ملف شخصي|n|
+Programme|برامج|pl|
+Promille|نسبة الكحول بالألف|n|
+Prost|في صحتك|int|
+Protokoll|محضر|n|
+Prozent|بالمئة|n|
+prüfe|أفحص|v|prüfen
+prüfen|يفحص|v|
+Prüfer|ممتحِن|m|
+Prüferin|ممتحِنة|f|
+prüft|يفحص|v|
+Prüfung|امتحان|f|
+prüfungsreif|جاهز للامتحان|adj|
+Psychologin|أخصائية نفسية|f|
+Psychotherapie|علاج نفسي|f|
+Pulle|زجاجة (عامية)|f|
+Punkt|نقطة|m|
+Punkte|نقاط|pl|
+pünktlich|في الموعد|adj|
+Pütt|منجم (لهجة الرور)|m|
+Putzmittel|مواد تنظيف|n|
+Quadratmeter|متر مربع|m|
+Qualifikationen|مؤهلات|pl|
+Quartal|ربع سنة|n|
+quasi|تقريباً|adv|
+quatschen|يدردش|v|
+Quittung|إيصال|f|
+Quittungen|إيصالات|pl|
+R|ر (حرف)|abbr|
+R-I-M-A|ريما (تهجئة)|name|
+Rad|دراجة / عجلة|n|
+Räder|عجلات|pl|
+Radfahrer|راكب دراجة|m|
+Radfahrern|راكبي الدراجات|pl|
+Radweg|مسار الدراجات|m|
+Raghad|رغد|name|
+Rahaf|رهف|name|
+Rahman|رحمن|name|
+Rahmen|إطار|m|
+Rahmennummer|رقم هيكل الدراجة|f|
+ran|اقترب / هيا|adv|
+rantasten|يقترب ببطء|v|
+Rasen|عشب|m|
+Rasenmäher|جزازة عشب|m|
+raste|انطلق مسرعاً|v|rasen
+Raststätte|استراحة الطريق السريع|f|
+rate|أخمّن / أنصح|v|raten
+Raten|أقساط|pl|die Rate
+Ratenkäufe|مشتريات بالتقسيط|pl|
+Ratenzahlung|الدفع بالتقسيط|f|
+rauche|أدخن|v|rauchen
+rauchen|يدخّن|v|
+Raucherpause|استراحة تدخين|f|
+Raum|غرفة|m|
+räume|أرتّب|v|räumen
+raus|إلى الخارج|adv|
+Rayan|ريان|name|
+reagieren|يتفاعل|v|
+reagiert|يتفاعل|v|
+Reaktionsweg|مسافة رد الفعل|m|
+realistisch|واقعي|adj|
+realistisches|واقعي|adj|
+Realschule|مدرسة متوسطة|f|
+Rechnung|فاتورة|f|
+Rechnungen|فواتير|pl|
+rechtmäßig|قانوني|adj|
+Rechtschreibfehler|أخطاء إملائية|m|
+Rechtsfahrgebot|وجوب القيادة يميناً|n|
+Reg|انفعل (Reg dich ab = اهدأ)|v|regen
+Regal|رف|n|
+Regale|رفوف|pl|
+Regel|قاعدة|f|
+regeln|ينظّم|v|
+Regen|مطر|m|
+Region|منطقة|f|
+regional|إقليمي|adj|
+reglementierter|منظَّم قانونياً|adj|
+regnet|تمطر|v|regnen
+reichen|يكفي / يناول|v|
+reicht|يكفي|v|
+Reifen|إطار|m|
+Reihe|صف / دور|f|
+reinigen|ينظّف|v|
+Reinigungskraft|عامل/ة تنظيف|f|
+Reinigungsmittel|مادة تنظيف|n|
+Reise|رحلة|f|
+reisen|يسافر|v|
+Reißverschluss|سحّاب / الدمج بالتناوب|m|
+Reizung|تهيّج|f|
+Religionsunterricht|درس الدين|m|
+rennt|يركض|v|rennen
+Rente|تقاعد|f|
+Rentenversicherung|تأمين التقاعد|f|
+reparieren|يصلح|v|
+repariert|مُصلَح|v|
+Reserverad|إطار احتياطي|n|
+Reservereifen|إطار احتياطي|m|
+Respekt|احترام|m|
+Restaurant|مطعم|n|
+Rettungsgasse|ممر الإنقاذ|f|
+Rettungswagen|سيارة إسعاف|m|
+Rezeptionistin|موظفة استقبال|f|
+Rhein|نهر الراين|m|
+Richtung|اتجاه|f|
+riesig|ضخم|adj|
+Rima|ريما|name|
+Rippen|أضلاع|pl|
+Risiken|مخاطر|pl|
+Rollen|يدحرج|v|rollen
+rollt|يتدحرج|v|rollen
+Röntgen|أشعة سينية|n|
+rot|أحمر|adj|
+rot-weiß|أحمر وأبيض|adj|
+rote|أحمر|adj|
+roten|الأحمر|adj|
+Rötung|احمرار|f|
+rüber|إلى هناك|adv|
+Rück|ارجع (Rück mal = تزحزح)|v|rücken
+Rücklicht|الضوء الخلفي|n|
+Rückspiegel|المرآة الخلفية|m|
+Rücksprache|تشاور|f|
+rückwärts|إلى الخلف|adv|
+rückwirkend|بأثر رجعي|adj|
+ruckzuck|بسرعة|adv|
+Ruf|اتصل|v|rufen
+rum|حول / انتهى (عامية)|adv|
+Runde|جولة|f|
+Sach|قل (لهجة = sag)|v|
+Sachbearbeiterin|موظفة الملف|f|
+sachlich|موضوعي|adj|
+Sackgasse|طريق مسدود|f|
+Safe|أكيد (عامية)|adj|
+Saft|عصير|m|
+Sag|قل|v|sagen
+Salam|سلام|int|
+Salbei|مريمية|m|
+Saleh|صالح|name|
+Salon|صالون|m|
+Salz|ملح|n|
+Salzstangen|أصابع مملحة|pl|
+Samer|سامر|name|
+Samira|سميرة|name|
+sammeln|يجمع|v|
+sanft|بلطف|adj|
+Sara|سارة|name|
+Satz|جملة|m|
+Sätzen|جمل|pl|
+Sau|خنزيرة / (إهانة)|f|
+sauber|نظيف|adj|
+sauer|غاضب / حامض|adj|
+saufen|يشرب بإفراط (عامية)|v|
+saugen|يكنس بالمكنسة / يمص|v|
+Saukalt|برد شديد (عامية)|adj|
+Scanner|ماسح ضوئي|m|
+Schacht|بئر / منجم|m|
+Schade|خسارة|adj|
+schädigen|يؤذي|v|
+schaffe|أنجز|v|schaffen
+schaffen|ينجز / يقدر|v|
+Schaltwagen|سيارة عادي (يدوي)|m|
+Schande|عار|f|
+scharf|حاد / حار|adj|
+Schatz|كنز / حبيبي|m|
+schätze|أقدّر / أظن|v|schätzen
+Schatzi|حبيبي (دلع)|n|
+schaue|أنظر|v|schauen
+schaust|تنظر|v|schauen
+Scheibe|زجاج / شريحة|f|
+Scheibenwischer|ماسحات الزجاج|m|
+Scheißtag|يوم سيء جداً (سوقي)|m|
+Schicht|وردية / طبقة|f|
+Schick|أرسل|v|schicken
+Schiene|جبيرة / سكة|f|
+Schienen|سكك|pl|
+Schietwetter|طقس سيء (شمال)|n|
+Schild|لافتة|n|
+Schilder|لافتات|pl|
+Schillstraße|شارع شيل (اسم)|name|
+Schiss|خوف (عامية)|m|
+schläft|ينام|v|schlafen
+schlage|أقترح / أضرب|v|schlagen
+schlagen|يضرب|v|
+schleifen|يجرّ الكلتش / يصقل|v|
+Schleim|بلغم|m|
+Schleimlöser|طارد البلغم|m|
+schließt|يغلق|v|schließen
+Schlucken|البلع|n|
+Schluss|نهاية|m|
+Schlüssel|مفتاح|m|
+schmecken|يكون طعمه|v|
+schmeiß|ارمِ|v|schmeißen
+Schmerz|ألم|m|
+schmerzhaft|مؤلم|adj|
+Schmitz|شميتس|name|
+Schmutz|وسخ|m|
+Schnallen|يربط / يفهم (عامية)|v|schnallen
+Schnäppchen|صفقة رخيصة|n|
+Schnauze|فم (سوقي)|f|Schnauze voll = طفح الكيل
+Schnee|ثلج|m|
+schneiden|يقص|v|
+Schnelltest|اختبار سريع|m|
+Schnitte|ساندويش / شريحة|f|
+Schnitten|شرائح|pl|
+Schnupfen|رشح|m|
+Scholz|شولتس|name|
+Schrank|خزانة|m|
+Schranke|حاجز|f|
+Schreib|اكتب|v|schreiben
+Schreibtisch|مكتب|m|
+schreit|يصرخ|v|schreien
+schriftlich|كتابياً|adj|
+schriftliche|خطي|adj|
+schriftlichem|خطي|adj|
+Schritt|خطوة|m|
+Schritte|خطوات|pl|
+Schritten|خطوات|pl|
+Schritttempo|سرعة المشي|n|
+schüchtern|خجول|adj|
+schuften|يشتغل بجهد|v|
+Schuhe|أحذية|pl|
+Schuhen|أحذية|pl|
+Schuhgröße|مقاس الحذاء|f|
+Schul|مدرسة (جزء من كلمة)|f|
+Schulbedarfspaket|حزمة اللوازم المدرسية|n|
+Schulden|ديون|pl|
+Schule|مدرسة|f|
+Schuleingangsuntersuchung|فحص دخول المدرسة|f|
+Schülern|تلاميذ|pl|
+Schulter|كتف|f|
+Schulterblick|النظر من فوق الكتف|m|
+Schulweg|الطريق إلى المدرسة|m|
+schütteln|يهز|v|
+schüttet|تصب (مطر غزير)|v|schütten
+schützen|يحمي|v|
+Schutzstatus|وضع الحماية|m|
+schützt|يحمي|v|
+Schwamm|إسفنجة (Schwamm drüber = انسَ الأمر)|m|
+schwanger|حامل|adj|
+Schwangerschaft|حمل|f|
+Schwangerschaftstest|اختبار حمل|m|
+schwarz|أسود|adj|
+schwarzer|أسود|adj|
+schwarzes|أسود|adj|
+Schweigepflichtentbindung|إذن رفع السرية الطبية|f|
+Schwein|خنزير / (إهانة)|n|Schwein gehabt = كنت محظوظاً
+Schweinekalt|برد شديد (عامية)|adj|
+Schwellung|تورّم|f|
+Schwester|أخت / ممرضة|f|
+Schwiegermutter|حماة|f|
+schwierig|صعب|adj|
+schwierigen|الصعب|adj|
+Schwimmbad|مسبح|n|
+schwimmen|يسبح|v|
+Schwindel|دوخة|m|
+schwindelig|دائخ|adj|
+Second-Level-Support|الدعم من المستوى الثاني|m|
+Sehnen|أوتار|pl|
+Sehtest|فحص النظر|m|
+seitdem|منذ ذلك الحين|adv|
+seitlich|جانبياً|adj|
+selbstständig|مستقل|adj|
+selig|سعيد جداً|adj|
+selten|نادراً|adj|
+SEPA-Lastschriftmandat|تفويض الخصم المباشر|n|
+September|أيلول / سبتمبر|m|
+Servus|مرحباً / مع السلامة (جنوب)|int|
+Sheesh|واو (عامية شبابية)|int|
+sichere|آمن|adj|
+Sicherheit|أمان|f|
+sicherheitshalber|للاحتياط|adv|
+Sicherheitsschuhe|أحذية سلامة|pl|
+sichern|يؤمّن / يحفظ|v|
+Sicherungskästen|صناديق الفيوزات|pl|
+siehst|ترى|v|sehen
+siehste|شفت؟ (عامية = siehst du)|v|
+simma|نحن (لهجة = sind wir)|v|
+sinnlos|بلا معنى|adj|
+sinnvoll|منطقي|adj|
+Sirene|صفارة إنذار|f|
+Situation|موقف|f|
+Situationen|مواقف|pl|
+Sitz|مقعد|m|
+Skala|مقياس|f|
+SMS|رسالة نصية|f|
+Socke|جورب|f|
+sogar|حتى|adv|
+Sohn|ابن|m|
+Sohnes|الابن|m|
+Sommerpause|عطلة صيفية|f|
+Sonne|شمس|f|
+sonntags|أيام الأحد|adv|
+Sorge|قلق|f|
+Sorgen|هموم|pl|
+sorry|آسف|int|
+sortiert|يفرز|v|
+soweit|حتى الآن / بقدر|adv|
+Sozialamt|دائرة الشؤون الاجتماعية|n|
+Sozialversicherung|الضمان الاجتماعي|f|
+Sozialversicherungsnummer|رقم الضمان الاجتماعي|f|
+spät|متأخر|adj|
+Spätschicht|وردية مسائية|f|
+spazieren|يتمشى|v|
+Spedition|شركة شحن|f|
+speichern|يحفظ|v|
+spenden|يتبرع|v|
+sperre|أحظر / أقفل|v|sperren
+Sperrfläche|منطقة محظورة|f|
+Spiegel|مرآة|m|
+spielen|يلعب|v|
+Spielstraße|شارع لعب الأطفال|f|
+Spießer|متزمّت|m|
+Spind|خزانة شخصية|m|
+Spinner|مجنون (خفيف)|m|
+spinnst|أنت مجنون|v|spinnen
+Spitze|ممتاز / رأس|f|
+Sport|رياضة|m|
+sportlich|رياضي|adj|
+Sprache|لغة|f|
+Sprachen|لغات|pl|
+Sprachi|دورة لغة (عامية)|m|
+Sprachniveau|مستوى اللغة|n|
+Sprachzertifikat|شهادة لغة|n|
+Spray|بخاخ|n|
+Sprich|تكلم|v|sprechen
+springt|يقفز / يعمل (المحرك)|v|springen
+spritzen|يرش / يحقن|v|
+spült|يشطف|v|
+Spur|مسار|f|
+spüre|أشعر|v|spüren
+Spuren|آثار / مسارات|pl|
+spüren|يشعر|v|
+sry|آسف (اختصار)|abbr|
+Staat|دولة|m|
+Staatsangehörigkeit|الجنسية|f|
+Stadt|مدينة|f|
+Stadtbibliothek|مكتبة المدينة|f|
+Stadtwerken|مؤسسة خدمات المدينة|pl|
+stand|كان واقفاً|v|stehen
+Standesamt|دائرة الأحوال المدنية|n|
+ständig|باستمرار|adj|
+Standlicht|ضوء الوقوف|n|
+Standstreifen|كتف الطريق|m|
+Stange|عمود (eine Stange Geld = مبلغ كبير)|f|
+stark|قوي|adj|
+Start-Stopp-Knopf|زر التشغيل|m|
+Starten|يشغّل|v|starten
+statt|بدلاً من|prep|
+Stau|ازدحام|m|
+stecken|يضع / عالق|v|
+steh|قف|v|stehen
+steigen|يصعد|v|
+Stellschrauben|براغي الضبط|pl|
+steppt|يرقص (da steppt der Bär = في حفلة)|v|steppen
+Steuer-ID|رقم التعريف الضريبي|f|
+Steuern|ضرائب|pl|
+Stich|لدغة / غرزة|m|
+stichprobenartig|بعينات عشوائية|adj|
+sticht|يوخز / يلدغ|v|stechen
+still|هادئ|adj|
+stille|الهادئ|adj|
+stimmt|صحيح|v|stimmen
+stinksauer|غاضب جداً|adj|
+Stopp|قف|m|
+Stoppschild|إشارة قف|n|
+Straftat|جريمة|f|
+Straße|شارع|f|
+Straßenrand|جانب الطريق|m|
+Straßenverkehrsamt|دائرة المرور|n|
+Straßenverlauf|مسار الطريق|m|
+Strategie|استراتيجية|f|
+Strecken|مسافات|pl|
+Streifenwagen|سيارة دورية|m|
+Streit|شجار|m|
+Stress|ضغط نفسي|m|
+stressig|مرهق|adj|
+Strom|كهرباء|m|
+strukturiert|منظّم|adj|
+Stück|قطعة|n|
+studiert|درس (جامعة)|v|studieren
+Studium|دراسة جامعية|n|
+Stuhl|كرسي / براز|m|
+Stühle|كراسي|pl|
+Stulle|ساندويش (شمال/برلين)|f|
+Stundenlohn|أجر الساعة|m|
+Supermarkt|سوبرماركت|m|
+Supermärkte|سوبرماركتات|pl|
+sus|مشبوه (عامية شبابية)|adj|
+Süße|حلوة / يا حلوة|f|
+Süßer|حلو / يا حلو|m|
+Süßigkeiten|حلويات|pl|
+Suzan|سوزان|name|
+symbolischen|رمزي|adj|
+Symptomen|أعراض|pl|
+syrische|سوري|adj|
+syrischen|السوري|adj|
+Tabelle|جدول|f|
+Tach|مرحباً (لهجة = Tag)|int|
+Tacho|عداد السرعة|m|
+Tachometer|عداد السرعة|m|
+Tacken|مصاري (عامية)|pl|
+Tagesmütter|مربيات نهاريات|pl|
+Tanja|تانيا|name|
+Tank|خزان|m|
+tanken|يعبّئ وقود|v|
+Tarek|طارق|name|
+Tasche|حقيبة / جيب|f|
+Taschen|حقائب|pl|
+Tasse|فنجان|f|
+Tassen|فناجين|pl|nicht alle Tassen im Schrank = مجنون
+Tasten|أزرار|pl|
+Tat|فعل|f|
+tatsächlich|فعلاً|adv|
+taub|مخدّر / أصم|adj|
+Taxi|تاكسي|n|
+Technik|تقنية|f|
+Tee|شاي|m|
+Teil|جزء|m|
+Teilhabepaket|حزمة التعليم والمشاركة|n|
+Teilnahme|مشاركة|f|
+teilweise|جزئياً|adv|
+Telefon|هاتف|n|
+telefonisch|هاتفياً|adj|
+Telefons|الهاتف|n|
+telen|يتكلم بالهاتف (عامية)|v|
+Tempo-30-Zone|منطقة سرعة 30|f|
+Test|اختبار|m|
+teste|أختبر|v|testen
+Tetanus|كزاز|m|
+teuer|غالٍ|adj|
+Theke|كاونتر|f|
+theoretische|نظري|adj|
+Theorie|نظري|f|
+Theorieprüfung|الامتحان النظري|f|
+Theorieunterricht|الدروس النظرية|m|
+thx|شكراً (اختصار)|abbr|
+Ticketsystem|نظام التذاكر|n|
+tief|عميق|adj|
+tiefe|عميق|adj|
+tiefer|أعمق|adj|
+Tisch|طاولة|m|
+Tochter|ابنة|f|
+toi|بالتوفيق (toi, toi, toi)|int|
+Toilette|حمّام|f|
+Toiletten|حمامات|pl|
+Tomaten|بندورة|pl|
+Töne|أصوات|pl|
+tot|ميت|adj|
+total|تماماً|adv|
+tote|ميت|adj|
+Tour|جولة / مشوار|f|
+trage|أحمل / ألبس|v|tragen
+tragen|يحمل / يلبس|v|
+Träger|الجهة / حامل|m|
+Transporter|سيارة نقل|m|
+Trennung|انفصال|f|
+Treppen|درج|pl|
+Treppensteigen|صعود الدرج|n|
+treten|يدوس / يركل|v|
+trimmen|يقص / يشذّب|v|
+trinke|أشرب|v|trinken
+trinken|يشرب|v|
+trinkt|يشرب|v|
+trocken|جاف|adj|
+trockenen|الجاف|adj|
+trockener|جاف|adj|
+Trommelfell|طبلة الأذن|n|
+Tropfen|قطرات|m|
+Tschö|باي (لهجة)|int|
+Tschökes|باي (لهجة الرور)|int|
+Tschüss|مع السلامة|int|
+Tschüssikowski|باي (مزحة)|int|
+Tschüsskes|باي (لهجة)|int|
+Tu|افعل|v|tun
+Tuch|منديل / قماش|n|
+Tür|باب|f|
+Türkei|تركيا|name|
+Tussi|فتاة (مهين)|f|
+TÜV|الفحص الفني للسيارة|abbr|
+Typ|شخص / نوع|m|
+typisch|نموذجي|adj|
+typische|نموذجي|adj|
+typischen|النموذجي|adj|
+U7|فحص الطفل U7|abbr|
+U7a|فحص الطفل U7a|abbr|
+übel|سيء / غثيان|adj|
+überall|في كل مكان|adv|
+übergreifen|يمتد إلى|v|
+Überholverbot|ممنوع التجاوز|n|
+Überlastung|إرهاق|f|
+überlege|أفكّر|v|überlegen
+übernimmt|يتحمل / يتولى|v|übernehmen
+übernommen|تولّى|v|übernehmen
+übersehen|أغفل|v|
+übersetze|أترجم|v|übersetzen
+Übersetzer|مترجم|m|
+Übersetzung|ترجمة|f|
+überweise|أحوّل|v|überweisen
+überweisen|يحوّل|v|
+Überweisung|تحويل / إحالة طبية|f|
+üblich|معتاد|adj|
+übliche|المعتاد|adj|
+übrig|متبقٍ|adj|
+Übungen|تمارين|pl|
+Übungstest|اختبار تجريبي|m|
+Ultraschall|موجات فوق صوتية (إيكو)|m|
+Umkleideraum|غرفة تبديل الملابس|m|
+Umleitung|تحويلة|f|
+Umschlag|ظرف|m|
+umwandeln|يحوّل|v|
+Umweltzone|منطقة بيئية|f|
+unentschuldigt|بدون عذر|adj|
+Unentschuldigte|بدون عذر|adj|
+Unfallbericht|تقرير الحادث|m|
+Unfallflucht|الفرار من موقع الحادث|f|
+unsicher|غير متأكد|adj|
+unsicheres|غير آمن|adj|
+Unsicherheit|عدم يقين|f|
+unten|تحت|adv|
+unterhaltspflichtig|ملزم بالنفقة|adj|
+Unterhaltsvorschuss|سلفة النفقة|m|
+Unterkunft|سكن|f|
+Unterricht|درس|m|
+Unterrichtung|إبلاغ|f|
+unterschiedlich|مختلف|adj|
+Unterschrift|توقيع|f|
+Untersuchung|فحص|f|
+unterwegs|في الطريق|adv|
+unübersichtlich|غير واضح الرؤية|adj|
+Urin|بول|m|
+Urinuntersuchung|تحليل البول|f|
+Urlaubstage|أيام الإجازة|pl|
+Vallah|والله (عامية شبابية)|int|
+Vater|أب|m|
+vegetarische|نباتي|adj|
+Verabschieden|التوديع|n|
+Veränderungsmitteilung|إبلاغ عن تغيير|f|
+veräppeln|يمزح / يستهزئ|v|
+verarscht|خُدع (سوقي)|v|verarschen
+Verbandskasten|حقيبة إسعافات|m|
+verbindlich|ملزم|adj|
+Verbindung|اتصال|f|
+Verdammt|تباً|adj|
+verdiene|أكسب|v|verdienen
+verdienen|يكسب|v|
+verdient|يكسب / يستحق|v|
+vereidigte|محلّف|adj|
+vereidigten|المحلّف|adj|
+verfügbar|متاح|adj|
+Vergiss|انسَ|v|vergessen
+Vergrößern|تكبير|n|
+verkauft|باع|v|verkaufen
+Verkehr|مرور|m|
+Verkehrsschilder|إشارات المرور|pl|
+Verkehrszeichen|إشارة مرور|n|
+verknallt|مغرم (عامية)|adj|
+Verlängerung|تمديد|f|
+verlangt|يطلب|v|verlangen
+verlegt|نُقل / أُجّل|v|verlegen
+Verletzung|إصابة|f|
+verlieren|يخسر / يفقد|v|
+Verlobte|خطيب/ة|m|
+verloren|فقد|v|verlieren
+vermeide|أتجنب|v|vermeiden
+vermeiden|يتجنب|v|
+vermitteln|يتوسط / يوظّف|v|
+Vermittlerin|موظفة التوظيف|f|
+Vermögen|ثروة / أصول|n|
+vermute|أظن|v|vermuten
+vernünftig|عاقل / منطقي|adj|
+veröffentlicht|منشور|v|
+verpackt|مغلّف|v|
+verpflichten|يُلزم|v|
+verpflichtend|إلزامي|adj|
+verpflichtet|ملزم|adj|
+Verpiss|انقلع (سوقي جداً)|v|sich verpissen
+Versand|شحن|m|
+verschärfen|يشدّد|v|
+verschickt|أرسل|v|verschicken
+verschieden|مختلف|adj|
+verschiedenen|مختلف|adj|
+verschoben|مؤجّل|v|verschieben
+verschwommen|مشوّش|adj|
+versichert|مؤمَّن|adj|
+Versichertennummer|رقم المؤمَّن|f|
+Versicherung|تأمين|f|
+Version|نسخة|f|
+verspannt|متشنج|adj|
+Verspätung|تأخير|f|
+verständlich|مفهوم|adj|
+versucht|حاول|v|versuchen
+verteilt|موزّع|v|verteilen
+vertrauen|يثق|v|
+Vertretungen|بدلاء|pl|
+Verzögerungsstreifen|مسار التباطؤ|m|
+vg|تحياتي (اختصار)|abbr|viele Grüße
+viertel|ربع|num|
+vllt|ربما (اختصار)|abbr|
+Voerde|فوردي (مدينة)|name|
+Vogel|طائر (einen Vogel haben = مجنون)|m|
+Volkshochschule|الجامعة الشعبية|f|
+voll|ممتلئ / تماماً|adj|
+volle|كامل|adj|
+völlig|تماماً|adv|
+Vollkornbrot|خبز أسمر|n|
+Vollnarkose|تخدير كامل|f|
+vollständig|كامل|adj|
+vollständige|كامل|adj|
+vonne|من الـ (لهجة = von der)|prep|
+Voraus|مقدماً|adv|
+Vorausschauend|بنظرة استباقية|adj|
+voraussichtlich|على الأرجح|adv|
+vorbei|انتهى / مرّ|adv|
+vordere|الأمامي|adj|
+Vorerkrankungen|أمراض سابقة|pl|
+Vorfahrtsfehler|خطأ أولوية|m|
+Vorfahrtsschild|إشارة الأولوية|n|
+Vorfahrtstraße|طريق ذو أولوية|f|
+Vorgangsnummer|رقم المعاملة|f|
+vorhin|قبل قليل|adv|
+vorlag|كان موجوداً|v|vorliegen
+vorläufige|مؤقت|adj|
+vorlesen|يقرأ بصوت|v|
+vorne|في الأمام|adv|
+Vorrang|أولوية|m|
+Vorschrift|قاعدة|f|
+Vorschriften|قواعد|pl|
+Vorschuss|سلفة|m|
+vors|أمام الـ|prep|vor das
+vorsichtig|حذر|adj|
+vorsichtiger|أكثر حذراً|adj|
+Vorteile|مزايا|pl|der Vorteil
+vorwärts|إلى الأمام|adv|
+Vorwölbung|انتفاخ (القرص)|f|
+Vorwurf|لوم / اتهام|m|
+wa|صح؟ (لهجة برلين/رور)|part|
+wach|مستيقظ|adj|
+wachen|يستيقظ / يحرس|v|
+Wael|وائل|name|
+Wagen|سيارة / عربة|m|
+Wagner|فاغنر|name|
+wählen|يختار / يتصل|v|
+Wahnsinn|جنون / رائع|m|
+wahr|صحيح|adj|
+während|أثناء|prep|
+Wald|غابة|m|
+Wallah|والله (عامية شبابية)|int|
+Wand|حائط|f|
+Wanderine|مشية / (Wanderine: كلمة مزاح)|f|
+Wange|خد|f|
+war's|كان ذلك|v|war es
+Wärme|دفء|f|
+Warndreieck|مثلث التحذير|n|
+Warnweste|سترة عاكسة|f|
+waschen|يغسل|v|
+Waschmaschine|غسالة|f|
+wasserdicht|مقاوم للماء|adj|
+wat|ماذا / ما (لهجة = was)|pron|
+Watte|قطن|f|
+Wattestäbchen|عيدان قطن|n|
+WBS|شهادة الأحقية بالسكن الاجتماعي|abbr|
+Website|موقع إلكتروني|f|
+wech|ذهب / بعيد (لهجة = weg)|adv|
+Wecker|منبه|m|
+weg|بعيد / ذهب|adv|
+weggerutscht|انزلق|v|wegrutschen
+wegknickt|ينثني|v|wegknicken
+wehtun|يؤلم|v|
+wehtut|يؤلم|v|wehtun
+weil|لأن|konj|
+weint|يبكي|v|weinen
+weiß|أعرف / أبيض|v|wissen
+Weißbrot|خبز أبيض|n|
+weisse|أبيض|adj|weiß
+weiße|أبيض|adj|weiß
+weit|بعيد|adj|
+weiterentwickeln|يطوّر|v|
+weiterführenden|الثانوي (المدرسة)|adj|
+wenig|قليل|adj|
+weniger|أقل|adj|
+Wer's|من (Wer's glaubt… = من يصدّق)|pron|
+Werbung|إعلان|f|
+Werksbus|باص الشركة|m|
+werktags|أيام العمل|adv|
+WES-AA|رقم مرجع (مكتب الأجانب فيزل)|abbr|
+Wetter|طقس|n|
+wg|بسبب (اختصار wegen)|abbr|
+Widerruf|إلغاء / سحب|m|
+widerrufe|أسحب|v|widerrufen
+Widerspruch|اعتراض|m|
+wiederkommt|يعود|v|wiederkommen
+wild|عنيف / متوحش|adj|
+will|أريد|v|wollen
+willst|تريد|v|wollen
+willste|تريد؟ (عامية = willst du)|v|
+willze|تريد (لهجة = willst du)|v|
+Windeln|حفاضات|pl|
+Winkel|زاوية|m|
+Winter|شتاء|m|
+Wirkstoff|المادة الفعالة|m|
+wirkt|يؤثر / يبدو|v|wirken
+wischen|يمسح|v|
+Witzbold|مهرّج / ظريف|m|
+witzig|مضحك|adj|
+wmd|ماذا تفعل (اختصار)|abbr|was machst du
+wo|أين|adv|
+Wohin|إلى أين|adv|
+Wohnort|مكان السكن|m|
+Wohnungslosigkeit|التشرد (فقدان السكن)|f|
+Wolke|غيمة|f|
+Woll|أريد (لهجة) / صوف|v|
+Woran|بماذا|adv|
+Worauf|على ماذا|adv|
+Word|برنامج وورد|name|
+Wow|واو|int|
+Wumpe|لا يهم (عامية)|adj|
+Wunde|جرح|f|
+Wunden|جروح|pl|
+wunderbar|رائع|adj|
+Wunsch|أمنية|m|
+wurde|أصبح / تمّ|v|werden
+wurscht|لا يهم (عامية)|adj|
+Wurst|نقانق / (das ist mir Wurst = لا يهمني)|f|
+wütend|غاضب|adj|
+Xanten|كسانتن (مدينة)|name|
+Yalla|يلا (عامية)|int|
+Yazan|يزن|name|
+YouTube|يوتيوب|name|
+Yusuf|يوسف|name|
+zack|بسرعة / فوراً|int|
+zahlbar|مستحق الدفع|adj|
+zähle|أعدّ|v|zählen
+zahlen|يدفع|v|
+zählen|يعدّ|v|
+zahlt|يدفع|v|
+Zählt|يُحسب / يهم|v|zählen
+Zahlung|دفعة|f|
+Zahn|سن|m|
+Zähne|أسنان|pl|
+Zähneputzen|تفريش الأسنان|n|
+Zahnreinigung|تنظيف الأسنان|f|
+Zahnseide|خيط أسنان|f|
+Zahnstein|جير الأسنان|m|
+Zahnsteinentfernung|إزالة الجير|f|
+Zeichen|إشارة|n|
+zeig|أرِني|v|zeigen
+zeige|أُري|v|zeigen
+zeigen|يُري|v|
+zeigt|يُري|v|
+zeitweise|أحياناً|adv|
+Zertifikat|شهادة|n|
+Zettel|ورقة|m|
+Zeugen|شهود / شاهد|m|der Zeuge
+Zeugnisse|شهادات|pl|
+Zieh|اسحب|v|ziehen
+Ziel|هدف|n|
+Zigarette|سيجارة|f|
+Zigaretten|سجائر|pl|
+Zimmer|غرفة|n|
+Zirkus|سيرك / فوضى|m|
+zocken|يلعب ألعاب إلكترونية|v|
+Zoll|الجمارك|m|
+Zucker|سكر|m|
+zügiges|سريع|adj|zügig
+zuhört|يستمع|v|zuhören
+zukünftige|المستقبلي|adj|
+zulässig|مسموح|adj|
+zunächst|أولاً|adv|
+Zündung|الإشعال|f|
+zusätzlich|إضافي|adj|
+zusätzliche|إضافي|adj|
+Zusatzzeichen|لوحة إضافية|n|
+Zuschlägen|علاوات|pl|der Zuschlag
+Zuschuss|منحة / دعم|m|
+Zusicherung|تعهّد / موافقة مسبقة|f|
+Zuwanderer|مهاجرون|pl|
+Zuweisung|تخصيص|f|
+Zwanni|عشرون يورو (عامية)|m|
+Zweifel|شك|m|
+zweimal|مرتين|adv|
+Zwerg|قزم|m|
+Zwieback|خبز محمص (بقسماط)|m|
+zwischen|بين|prep|
+zwölf|اثنا عشر|num|
+abends|مساءً|adv|
+Abendtablette|حبة المساء|f|
+abfahren|ينطلق (بمركبة)|v|
+abgeben|يسلّم|v|
+abgefangen|اعترض / أمسك|v|abfangen
+abgegeben|سلّم|v|abgeben
+abläuft|ينتهي / يجري|v|ablaufen
+Absage|رفض / إلغاء|f|
+absetzen|يوقف (دواء) / ينزّل|v|
+acht|ثمانية|num|
+achte|أنتبه / الثامن|v|achten
+Adressen|عناوين|pl|die Adresse
+allen|الجميع / كل|pron|alle
+Allgemeine|عام|adj|allgemein
+anbaggern|يغازل (عامية)|v|
+anbieten|يعرض|v|
+anderthalb|واحد ونصف|num|
+Anerkennungsstelle|جهة الاعتراف بالشهادات|f|
+anfahren|ينطلق بالسيارة / يصدم|v|
+anfangen|يبدأ|v|
+Anfängern|مبتدئين|pl|der Anfänger
+anfragen|يستفسر|v|
+angeben|يذكر / يتباهى|v|
+angegeben|ذُكر|v|angeben
+angekommen|وصل|v|ankommen
+angelernt|مدرَّب بسرعة (غير متخصص)|adj|
+angemeldet|مسجَّل|v|anmelden
+angemessen|مناسب|adj|
+angezogen|لبس / شدّ|v|anziehen
+anlegen|يربط (حزام) / يضع|v|
+Anmeldeformular|استمارة التسجيل|n|
+Anpassungszeit|فترة التأقلم|f|
+anrufen|يتصل|v|
+anstellen|يوظّف / يقف بالدور|v|
+anstrengender|أكثر إرهاقاً|adj|anstrengend
+Anträge|طلبات|pl|der Antrag
+Anträgen|طلبات|pl|der Antrag
+antworten|يجيب|v|
+anziehen|يلبس / يشدّ|v|
+anzufangen|أن يبدأ|v|anfangen
+Arbeitsbescheinigung|شهادة العمل (للوكالة)|f|
+Arbeitslosengeld|إعانة البطالة|n|
+Arbeitsplatz|مكان العمل|m|
+Arbeitsstelle|مكان العمل / وظيفة|f|
+Arbeitsunfähigkeitsbescheinigung|شهادة عدم القدرة على العمل|f|
+Arbeitszeit|ساعات العمل|f|
+Arbeitszeiten|أوقات العمل|pl|
+Arbeitszimmer|غرفة العمل|n|
+Arztpraxis|عيادة طبيب|f|
+Arzttermin|موعد طبيب|m|
+Aufenthaltstitels|تصريح الإقامة|m|der Aufenthaltstitel
+Auffahrt|مدخل الطريق السريع|f|
+auffrischen|يجدّد / ينعش|v|
+aufgepasst|انتبه|v|aufpassen
+aufgerufen|نودي عليه|v|aufrufen
+aufhört|يتوقف|v|aufhören
+Aufsicht|إشراف|f|
+aufstehe|أنهض|v|aufstehen
+aufstellen|ينصب / يضع|v|
+Augenarzt|طبيب عيون|m|
+Ausfahrt|مخرج|f|
+ausgefallen|أُلغي / تعطّل|v|ausfallen
+ausgleichen|يعوّض / يوازن|v|
+ausholen|يأخذ مسافة (قبل الانعطاف)|v|
+Aussage|إفادة|f|
+außerhalb|خارج|prep|
+aussuchen|يختار|v|
+ausweisen|يثبت هويته|v|sich ausweisen
+ausziehen|يخلع / ينتقل من السكن|v|
+Autobahnauffahrt|مدخل الطريق السريع|f|
+Autofahren|قيادة السيارة|n|
+Autos|سيارات|pl|
+B2-Kurs|دورة B2|m|
+Babysachen|أغراض الرضيع|pl|
+Bandscheibenvorfall|انزلاق غضروفي|m|
+Bauchschmerzen|ألم بطن|pl|
+beachten|يراعي|v|
+beantrage|أقدّم طلباً|v|beantragen
+beantragen|يقدّم طلباً|v|
+bearbeitet|عالج (ملف)|v|bearbeiten
+Bedarf|حاجة|m|
+befreien|يعفي|v|
+behandeln|يعالج / يعامل|v|
+Behindertenparkplatz|موقف ذوي الإعاقة|m|
+Bein|ساق|n|
+beitragsfrei|معفى من الاشتراك|adj|
+bekommt|يحصل على|v|bekommen
+belegen|يثبت / يحجز|v|
+Benachrichtigungskarte|بطاقة إشعار|f|
+Berufsausbildung|تدريب مهني|f|
+Berufssprachkurse|دورات لغة مهنية|pl|
+Beruhigen|يهدّئ|v|beruhigen
+Bescheids|القرار الرسمي|m|der Bescheid
+beschweren|يشتكي|v|sich beschweren
+bespreche|أناقش|v|besprechen
+bespricht|يناقش|v|besprechen
+besseren|أفضل|adj|besser
+besseres|أفضل|adj|besser
+bestätigt|مؤكَّد|v|bestätigen
+Bestätigungs-E-Mail|إيميل التأكيد|f|
+beste|الأفضل|adj|
+bestehen|ينجح / يصرّ|v|
+bester|الأفضل|adj|
+bestimmtes|معيّن|adj|
+besuchen|يزور / يحضر|v|
+bewegen|يحرّك|v|
+bezahlt|مدفوع|v|bezahlen
+bietet|يعرض|v|bieten
+biste|أنت (عامية = bist du)|v|
+bitten|يطلب|v|
+blaumachen|يتغيّب بلا عذر (عامية)|v|
+bleibe|أبقى|v|bleiben
+brauchst|تحتاج|v|brauchen
+braucht|يحتاج|v|brauchen
+Brausetablette|قرص فوار|f|
+Briefe|رسائل|pl|
+bringe|أجلب|v|bringen
+Bruders|الأخ|m|der Bruder
+Brustschmerzen|ألم صدر|pl|
+Bundespolizei|الشرطة الاتحادية|f|
+Bürgergeld|إعانة المواطن (سابقاً)|n|
+Büros|مكاتب|pl|
+Bußgeld|غرامة|n|
+Bußgeldbescheid|إشعار غرامة|m|
+danken|يشكر|v|
+darfst|يُسمح لك|v|dürfen
+darunter|تحته / من بينهم|adv|
+Debitkarte|بطاقة خصم|f|
+deiner|لك / خاصتك|pron|
+denke|أظن|v|denken
+denne|إذن (لهجة = denn)|part|
+deren|التي / الذين|pron|
+Deutsche|ألماني/الألمانية|adj|
+deutschen|الألماني|adj|
+Deutschkenntnissen|معرفة الألمانية|pl|
+dieser|هذا|pron|
+Dingen|أشياء|pl|
+dokumentiere|أوثّق|v|dokumentieren
+dreieinhalb|ثلاثة ونصف|num|
+drüber|فوقه / عنه|adv|
+Durchfahrt|مرور|f|
+durchfallen|يرسب|v|
+durchgezogene|متصل (خط)|adj|
+Ehrenfrau|امرأة محترمة (عامية شبابية)|f|
+Eindruck|انطباع|m|
+eines|أحد / لـ|art|ein
+einfache|بسيط|adj|
+einfachen|البسيط|adj|
+Einfahrt|مدخل|f|
+Einfahrten|مداخل|pl|
+eingeführt|أدخل|v|einführen
+einige|بعض|pron|
+Einkommen|دخل|n|
+Einkommens|الدخل|n|
+Einkommensnachweise|إثباتات الدخل|pl|
+einlegen|يُدخل (غيار)|v|
+Einparken|الاصطفاف|n|
+eins|واحد|num|
+Einschlafen|النوم (البدء)|n|
+Einschreiben|رسالة مسجلة|n|
+Elterngeld|إعانة الوالدين|n|
+Elternzeit|إجازة الوالدين|f|
+empfehlen|ينصح|v|
+Entlassbrief|رسالة الخروج من المستشفى|m|
+Entlassungsbrief|رسالة الخروج من المستشفى|m|
+entschuldigt|معذور|v|entschuldigen
+entsteht|ينشأ|v|entstehen
+erfahren|يعرف / خبير|v|
+Ersatzbescheinigung|شهادة بديلة|f|
+erste|الأول|num|
+Erste-Hilfe-Kurs|دورة إسعافات أولية|m|
+erstes|الأول|num|
+esse|آكل|v|essen
+Fächerliste|قائمة المواد|f|
+Fachwörter|مصطلحات|pl|
+fahre|أقود / أسافر|v|fahren
+Fahrer|سائق|m|
+Fahrkarten|تذاكر|pl|
+Fahrradpass|بطاقة بيانات الدراجة|m|
+Fahrstunde|درس قيادة|f|
+Fahrstunden|دروس قيادة|pl|
+Fahrtkosten|تكاليف المواصلات|pl|
+Fällen|حالات|pl|der Fall
+Familien|عائلات|pl|
+Familienfeier|حفلة عائلية|f|
+Familiennamen|اسم العائلة|m|
+fange|أبدأ|v|anfangen
+fehle|أغيب|v|fehlen
+Fehlende|الناقص|adj|
+Fehler|خطأ|m|
+fehlt|ينقص / غائب|v|fehlen
+fehlten|غابوا / نقصت|v|fehlen
+Fehlzeiten|أيام الغياب|pl|
+Feierabend|نهاية الدوام|m|
+feiert|يحتفل|v|feiern
+Fernseher|تلفاز|m|
+festhalten|يمسك جيداً|v|
+Feststellbremse|فرامل اليد|f|
+Feuerwehrzufahrt|مدخل الإطفاء|f|
+fieberfrei|بدون حرارة|adj|
+finden|يجد|v|
+Finder|الواجد|m|
+Flimmern|وميض|n|
+Folgebescheinigung|شهادة متابعة|f|
+Fortbildung|دورة تطوير|f|
+Fortbildungen|دورات تطوير|pl|
+Fotos|صور|pl|
+frage|أسأل|v|fragen
+Fragebogen|استبيان|m|
+fragt|يسأل|v|fragen
+Freibetrag|مبلغ معفى|m|
+freien|الحر / الفارغ|adj|frei
+Freitagabend|مساء الجمعة|m|
+Freitagnachmittag|بعد ظهر الجمعة|m|
+freitags|أيام الجمعة|adv|
+Freizeit|وقت فراغ|f|
+Freunden|أصدقاء|pl|
+frischen|طازج|adj|frisch
+Frühdienst|مناوبة صباحية|m|
+frühere|السابق|adj|
+fühle|أشعر|v|fühlen
+fühlt|يشعر|v|fühlen
+Fünf-Tage-Woche|أسبوع خمسة أيام|f|
+fünften|الخامس|num|
+Fußball|كرة قدم|m|
+ganze|كامل|adj|
+Gästezimmer|غرفة الضيوف|n|
+geändert|غيّر|v|ändern
+geblieben|بقي|v|bleiben
+gebrauchte|مستعمل|adj|
+gebrauchtes|مستعمل|adj|
+gebremst|فرمل|v|bremsen
+Geburtsdatum|تاريخ الميلاد|n|
+Geburtstermin|موعد الولادة|m|
+Geburtsurkunden|شهادات ميلاد|pl|
+Gedanken|أفكار|pl|
+gedreht|دار / أدار|v|drehen
+gefahren|قاد / سافر|v|fahren
+gefallen|سقط / أعجب|v|fallen/gefallen
+gefragt|سأل|v|fragen
+gefühlt|شعر|v|fühlen
+gegeben|أعطى|v|geben
+gegenüber|مقابل|prep|
+gegessen|أكل|v|essen
+gehabt|كان عنده|v|haben
+Gehaltsabrechnung|كشف الراتب|f|
+Gehaltsnachweise|إثباتات الراتب|pl|
+gehandelt|تصرّف|v|handeln
+gehn|يذهب (عامية = gehen)|v|
+gelassen|ترك / هادئ|v|lassen
+gemeine|لئيم|adj|gemein
+gemeint|قصد|v|meinen
+gemeldet|أبلغ / سجّل|v|melden
+genaue|دقيق|adj|
+genauen|الدقيق|adj|
+genauer|أدق|adj|
+Genaues|شيء دقيق|n|
+geradem|مستقيم|adj|gerade
+Gerne|بكل سرور|adv|
+geschlafen|نام|v|schlafen
+geschwollen|متورّم|adj|
+gespendet|تبرّع|v|spenden
+Gesprächen|محادثات|pl|
+Gesprächs|المحادثة|n|
+Gesundheitskarte|بطاقة التأمين الصحي|f|
+gewollt|أراد|v|wollen
+Gläubigern|الدائنين|pl|
+Größe|مقاس / حجم|f|
+großer|كبير|adj|
+großes|كبير|adj|
+Grundbetrag|المبلغ الأساسي|m|
+Grundsicherungsgeld|مال الضمان الأساسي|n|
+gültige|ساري المفعول|adj|
+Güte|يا للهول (Ach du meine Güte)|f|
+gutes|جيد|adj|
+Guthaben|رصيد|n|
+habt|عندكم|v|haben
+halbe|نصف|adj|
+halben|النصف|adj|
+Halber|نصف|adj|
+Halsschmerzen|ألم الحلق|pl|
+Haltestelle|موقف باص|f|
+Handbremse|فرامل اليد|f|
+Handschuhfach|درج السيارة|n|
+Handyvertrag|عقد موبايل|m|
+hätten|لكانوا / لكان لدينا|v|haben
+Hauptantrag|الطلب الرئيسي|m|
+Hauptschulabschluss|شهادة المدرسة الأساسية|m|
+Hausbesuch|زيارة منزلية|m|
+Hausordnung|نظام العمارة|f|
+Hautarzt|طبيب جلدية|m|
+hebe|أرفع|v|heben
+Heimatland|الوطن|n|
+heißt|اسمه / يعني|v|heißen
+helfe|أساعد|v|helfen
+Helfer|مساعد|m|
+herausnehmen|يُخرج|v|
+herkommst|أتيت منه|v|herkommen
+Herkunftsland|بلد المنشأ|n|
+hervorgeht|يتّضح|v|hervorgehen
+Herzdruckmassage|تدليك القلب|f|
+herzlichen|القلبي|adj|herzlich
+hilfsbereit|مستعد للمساعدة|adj|
+hilft|يساعد|v|helfen
+hingehen|يذهب إلى هناك|v|
+hinlegen|يستلقي / يضع|v|
+hinten|في الخلف|adv|
+HNO-Arzt|طبيب أنف وأذن وحنجرة|m|
+hochheben|يرفع|v|
+hochlegen|يرفع (الساقين)|v|
+hochschalten|يرفع الغيار|v|
+Hochzeit|عرس|f|
+Hochzeitstermin|موعد العرس|m|
+hole|أجلب|v|holen
+höre|أسمع|v|hören
+Ideen|أفكار|pl|
+Impfpass|دفتر التطعيم|m|
+Informationen|معلومات|pl|
+Inkassobüro|مكتب تحصيل الديون|n|
+Integrationskurs|دورة الاندماج|m|
+islamischen|الإسلامي|adj|islamisch
+Jahres|السنة|n|das Jahr
+jedem|كل|pron|jeder
+jeder|كل|pron|
+jedes|كل|pron|
+Jemandem|لشخص ما|pron|
+jemanden|شخصاً ما|pron|
+Jobcenter-Postfach|صندوق بريد الجوب سنتر|n|
+Jobcenters|الجوب سنتر|n|
+kannste|تقدر (عامية = kannst du)|v|
+Kaufvertrag|عقد شراء|m|
+keinen|لا … أي|pron|kein
+kenne|أعرف|v|kennen
+Kfz-Steuer|ضريبة السيارة|f|
+Kinderarztpraxis|عيادة أطفال|f|
+Kinderbetreuung|رعاية الأطفال|f|
+Kindergeld|إعانة الأطفال|n|
+Kindern|أطفال|pl|
+Kita-Jahre|سنوات الحضانة|pl|
+Kita-Platz|مكان في الحضانة|m|
+Klassenarbeiten|امتحانات مدرسية|pl|
+Klassenfahrt|رحلة مدرسية|f|
+kleine|صغير|adj|
+kleinem|صغير|adj|
+kleinen|الصغير|adj|
+kleiner|أصغر / صغير|adj|
+kleines|صغير|adj|
+kommt|يأتي|v|kommen
+könnte|يمكن أن|v|können
+könnten|يمكنكم / يمكن أن|v|können
+Kontoauszug|كشف حساب|m|
+Kontoauszüge|كشوفات حساب|pl|
+Kopfschmerzen|صداع|pl|
+kostenlose|مجاني|adj|
+Krankenkassen|صناديق التأمين الصحي|pl|
+krankfeiern|يتمارض (عامية)|v|
+krankgeschrieben|في إجازة مرضية|adj|
+krankmelden|يبلّغ عن مرضه|v|
+krankschreiben|يعطي إجازة مرضية|v|
+Küchenhilfe|مساعد مطبخ|f|
+Kühlwasser|ماء التبريد|n|
+Kunde|زبون|m|
+Kundenausweis|بطاقة العميل|m|
+Kurse|دورات|pl|
+Kurses|الدورة|m|
+kurze|قصير|adj|
+kürzen|يخفّض / يقصّر|v|
+kürzer|أقصر|adj|
+kurzes|قصير|adj|
+längeren|أطول|adj|
+längerer|أطول|adj|
+Längsparken|الاصطفاف الموازي|n|
+laufende|الجاري|adj|
+leben|يعيش|v|
+Leber|كبد|f|
+lebt|يعيش|v|
+leichter|أسهل / أخف|adj|
+Leistenbruch|فتق إربي|m|
+Leistungen|خدمات / إعانات|pl|
+letzter|الأخير|adj|
+Linksabbiegen|الانعطاف يساراً|n|
+Lohnabrechnung|كشف الراتب|f|
+Lohnabrechnungen|كشوفات الراتب|pl|
+Lohnsteuerbescheinigung|شهادة ضريبة الأجور|f|
+losfahren|ينطلق|v|
+machste|تعمل (عامية = machst du)|v|
+Magen-Darm-Infekt|التهاب معدة وأمعاء|m|
+Mahlzeit|وجبة / صحتين|f|
+Mahlzeiten|وجبات|pl|
+manchen|بعض|pron|
+Mann|رجل / زوج|m|
+Mathearbeit|امتحان رياضيات|f|
+Medikamente|أدوية|pl|
+Medikamenten|أدوية|pl|
+Mehrbedarf|احتياج إضافي|m|
+mehreren|عدة|pron|
+Meier|ماير|name|
+meines|لي|pron|
+Meinten|قصدتم|v|meinen
+melde|أبلّغ|v|melden
+meldet|يبلّغ|v|melden
+Messgerät|جهاز قياس|n|
+Missbrauch|إساءة استخدام|m|
+Mitbewohner|شريك السكن|m|
+mitgeteilt|أبلغ|v|mitteilen
+mitnehmen|يأخذ معه|v|
+Mittagessen|غداء|n|
+Mitte|منتصف|f|
+Mittelohrentzündung|التهاب الأذن الوسطى|f|
+mitten|في وسط|adv|
+mittwochs|أيام الأربعاء|adv|
+möchtest|تريد|v|möchten
+Mögliche|الممكن|adj|
+möglichen|الممكن|adj|
+möglichst|قدر الإمكان|adv|
+Monats|الشهر|m|
+montags|أيام الاثنين|adv|
+morgens|صباحاً|adv|
+müssen|يجب|v|
+musst|يجب عليك|v|müssen
+musste|اضطر|v|müssen
+Mutterpass|دفتر الحمل|m|
+nachfliegen|يلحق بالطائرة|v|
+Nachhilfe|دروس تقوية|f|
+nachholen|يعوّض|v|
+nachmittags|بعد الظهر|adv|
+Nachmittagsbetreuung|رعاية بعد الظهر|f|
+Nachrichten|رسائل / أخبار|pl|
+nachschreiben|يعيد كتابة الامتحان|v|
+nächstes|القادم|adj|
+Nacht|ليل|f|
+Nachtarbeit|عمل ليلي|f|
+Nachweise|إثباتات|pl|
+nachweisen|يثبت|v|
+Name|اسم|m|
+Nebenbestimmung|شرط إضافي (في الإقامة)|f|
+Nebenkosten|التكاليف الجانبية|pl|
+Nebenkostenabrechnung|فاتورة التكاليف الجانبية|f|
+Nervenschmerzen|ألم عصبي|pl|
+Nettoeinkommen|الدخل الصافي|n|
+neues|جديد|adj|
+neun|تسعة|num|
+Nicht-EU-Land|دولة خارج الاتحاد الأوروبي|n|
+Nichtbestehen|الرسوب|n|
+Niederlanden|هولندا|pl|
+Notdienstpraxis|عيادة الطوارئ|f|
+Notfall|حالة طارئة|m|
+notieren|يدوّن|v|
+notiert|دوّن|v|
+öfter|أكثر مرات|adv|
+Ohrenschmerzen|ألم الأذن|pl|
+Online-Bewerbungen|طلبات عمل إلكترونية|pl|
+Online-Formular|استمارة إلكترونية|n|
+Online-Postfach|صندوق بريد إلكتروني|n|
+Orientierungskurs|دورة التوجيه|m|
+P-Konto|حساب محمي من الحجز|n|
+parken|يركن السيارة|v|
+Parkhaus|موقف سيارات متعدد الطوابق|n|
+Parkplatz|موقف سيارات|m|
+Partnermonate|أشهر الشريك|pl|
+Pässe|جوازات|pl|
+passende|مناسب|adj|
+Passfoto|صورة جواز|n|
+persönlichen|الشخصي|adj|
+Pflegefachfrau|ممرضة متخصصة|f|
+Pflichtstunden|ساعات إلزامية|pl|
+Plätze|أماكن|pl|
+Pollenallergie|حساسية الطلع|f|
+Preisliste|قائمة أسعار|f|
+Probearbeiten|العمل التجريبي|n|
+probieren|يجرّب|v|
+Promillegrenze|حد الكحول|f|
+Querparken|الاصطفاف العرضي|n|
+Radfahren|ركوب الدراجة|n|
+Rastplatz|استراحة|m|
+Rausfahren|الخروج بالسيارة|n|
+rausfliegen|يُطرد (عامية)|v|
+Reaktionszeit|زمن رد الفعل|f|
+rechte|الأيمن|adj|
+rechten|الأيمن|adj|
+rechtes|الأيمن|adj|
+rechts|يمين|adv|
+Rechtsabbiegen|الانعطاف يميناً|n|
+Rechtsanspruch|حق قانوني|m|
+Rechtsbehelfsbelehrung|إرشاد طرق الاعتراض|f|
+Regelbedarf|الاحتياج الأساسي|m|
+regelmäßiger|منتظم|adj|
+Reifendruck|ضغط الإطارات|m|
+Reis|رز|m|
+Reiseausweis|وثيقة سفر|m|
+Reisende|مسافرون|pl|
+Reißverschlussverfahren|الدمج بالتناوب|n|
+Reizhusten|سعال تهيّجي|m|
+Rentenbescheid|قرار التقاعد|m|
+Rettungsdienst|خدمة الإسعاف|m|
+Richtgeschwindigkeit|السرعة الموصى بها (130)|f|
+richtige|صحيح|adj|
+richtigen|الصحيح|adj|
+Röntgenbild|صورة أشعة|n|
+Rot-Gelb|أحمر-أصفر|n|
+Rückwärtseinparken|الاصطفاف للخلف|n|
+Rückwärtsfahren|القيادة للخلف|n|
+Rückwärtsgang|غيار الرجوع|m|
+rufe|أتصل|v|rufen
+ruft|يتصل|v|rufen
+Ruhestörung|إزعاج الهدوء|f|
+Ruhezeiten|أوقات الهدوء|pl|
+ruhigen|الهادئ|adj|
+ruhiger|أهدأ|adj|
+Rundfunkbeitrag|رسوم البث|m|
+runterklappen|يُنزل (الغطاء)|v|
+Runterschalten|تنزيل الغيار|n|
+Sachen|أغراض|pl|
+sagt|يقول|v|sagen
+samstags|أيام السبت|adv|
+schalte|أبدّل الغيار / أشغّل|v|schalten
+schalten|يبدّل الغيار|v|
+Schalthebel|ذراع الغيار|m|
+schauen|ينظر|v|
+Scheibenwischwasser|ماء المساحات|n|
+Schein|ورقة / شهادة|m|
+scheiße|سيء جداً (سوقي)|adj|
+Scheißegal|لا يهمني أبداً (سوقي)|adj|
+Scherz|مزحة|m|
+Schichtarbeit|عمل بالورديات|f|
+Schichtdienst|نظام ورديات|m|
+schickt|يرسل|v|schicken
+schieben|يدفع|v|
+Schilderdienst|محل صنع اللوحات|m|
+schlafe|أنام|v|schlafen
+schlafen|ينام|v|
+Schlaftablette|حبة منوم|f|
+Schlaftabletten|حبوب منوّمة|pl|
+Schlafzimmer|غرفة نوم|n|
+Schlauch|خرطوم|m|
+schlecht|سيء|adj|
+schlimmer|أسوأ|adj|
+Schlimmes|شيء سيء|n|
+Schmerzsprechstunde|عيادة الألم|f|
+Schmerztabletten|مسكنات|pl|
+schnelle|سريع|adj|
+schnellem|سريع|adj|
+schneller|أسرع|adj|
+schnelles|سريع|adj|
+schöner|أجمل|adj|
+Schönes|شيء جميل|n|
+schreibt|يكتب|v|schreiben
+Schrittgeschwindigkeit|سرعة المشي|f|
+Schuheanziehen|لبس الأحذية|n|
+Schulanfang|بداية المدرسة|m|
+Schulbedarf|لوازم مدرسية|m|
+Schulbussen|باصات المدرسة|pl|
+schulfrei|عطلة مدرسية|adj|
+Schulterhöhe|مستوى الكتف|f|
+Schulterschmerzen|ألم الكتف|pl|
+Schutzhandschuhe|قفازات حماية|pl|
+Schwäche|ضعف|f|
+Schwangerschaftsberatung|استشارة الحمل|f|
+Schwangerschaftswoche|أسبوع الحمل|f|
+Schwarzfahren|الركوب بلا تذكرة|n|
+Schweinefleisch|لحم خنزير|n|
+schweineteuer|غالٍ جداً (عامية)|adj|
+schwere|ثقيل / صعب|adj|
+schwerer|أثقل|adj|
+Schwiegereltern|أهل الزوج/الزوجة|pl|
+schwitze|أتعرّق|v|schwitzen
+Screenshots|لقطات شاشة|pl|
+sehen|يرى|v|
+seine|له|pron|
+seinem|له|pron|
+Seite|صفحة / جهة|f|
+Seiten|صفحات|pl|
+Sekunde|ثانية|f|
+selbst|نفسه / بنفسه|pron|
+setzen|يجلس / يضع|v|
+sicher|متأكد / آمن|adj|
+Sicherheitsabstand|مسافة الأمان|m|
+Sicherheitsgurt|حزام الأمان|m|
+siebten|السابع|num|
+sitze|أجلس|v|sitzen
+sobald|بمجرد أن|konj|
+solchen|مثل هذا|pron|
+sollen|ينبغي|v|
+Sommerferien|عطلة الصيف|pl|
+Sonderfahrten|دروس قيادة خاصة|pl|
+Sonnenblende|حاجب الشمس|f|
+Sonnenbrille|نظارة شمسية|f|
+Sonnenschein|شمس مشرقة / حبيبي|m|
+Sozialkaufhaus|متجر اجتماعي رخيص|n|
+Sozialwohnung|سكن اجتماعي|f|
+Sozialwohnungen|مساكن اجتماعية|pl|
+sozusagen|إن صح التعبير|adv|
+Spazierengehen|التمشي|n|
+Sperrzeit|فترة إيقاف الإعانة|f|
+spinne|أنا مجنون؟|v|spinnen
+Sportverein|نادٍ رياضي|m|
+Sprachnachricht|رسالة صوتية|f|
+spreche|أتكلم|v|sprechen
+Sprechzeiten|أوقات الدوام|pl|
+Staplerschein|رخصة الرافعة|m|
+Stärke|قوة|f|
+starken|قوي|adj|stark
+Starthilfe|تشغيل بالكابلات|f|
+Stauende|نهاية الازدحام|n|
+stehe|أقف|v|stehen
+stellen|يضع / يقدّم|v|
+Stellenangebote|عروض عمل|pl|
+Steuer|مقود / ضريبة|n|das Steuer / die Steuer
+Steuererklärung|الإقرار الضريبي|f|
+Strahlt|يشعّ|v|strahlen
+Straßenbahnen|ترامات|pl|
+Stunden|ساعات|pl|
+suchen|يبحث|v|
+Tage|أيام|pl|
+tagsüber|نهاراً|adv|
+Tankanzeige|مؤشر الوقود|f|
+Tankdeckel|غطاء الخزان|m|
+Tankstelle|محطة وقود|f|
+Taubheitsgefühle|تنميل / خدر|pl|
+Teamarbeit|عمل جماعي|f|
+Teamleiter|قائد الفريق|m|
+Teilhabe|المشاركة|f|
+Teilnahmebestätigung|شهادة حضور|f|
+teilnehmen|يشارك|v|
+Teilzeit|دوام جزئي|f|
+Teilzeitstelle|وظيفة دوام جزئي|f|
+Teilzeitstellen|وظائف دوام جزئي|pl|
+teilzunehmen|أن يشارك|v|teilnehmen
+Telefongespräche|مكالمات|pl|
+Termine|مواعيد|pl|
+Terminservicestelle|مركز خدمة المواعيد (116117)|f|
+Tetanusimpfung|لقاح الكزاز|f|
+Tipps|نصائح|pl|
+tolle|رائع|adj|
+Trinkhalle|كشك (لهجة الرور)|f|
+Tüte|كيس|f|
+U3-Bereich|قسم ما دون 3 سنوات|m|
+üben|يتمرّن|v|
+übergeben|يسلّم|v|
+überholen|يتجاوز|v|
+Überland|طرق بين المدن|n|
+übermorgen|بعد غد|adv|
+übernehme|أتولى|v|übernehmen
+übersetzen|يترجم|v|
+übersetzt|ترجم|v|
+Übersicht|نظرة عامة|f|
+Überstunden|ساعات إضافية|pl|
+Übungsstunden|ساعات تدريب|pl|
+umfallen|يسقط|v|
+Umgang|التعامل|m|
+umgefallen|سقط|v|umfallen
+umzuschreiben|أن يحوّل (رخصة)|v|umschreiben
+unbefristet|غير محدد المدة|adj|
+Unfall|حادث|m|
+Unfallstelle|مكان الحادث|f|
+unfreundlich|غير ودود|adj|
+unhöflich|غير مهذب|adj|
+unklar|غير واضح|adj|
+unregelmäßig|غير منتظم|adj|
+Unterhalt|نفقة|m|
+Unterschiede|فروقات|pl|
+Unterschieden|فروقات|pl|
+unterschreibe|أوقّع|v|unterschreiben
+unterschreiben|يوقّع|v|
+unterschrieben|وقّع|v|
+verändert|غيّر|v|verändern
+Veränderung|تغيير|f|
+Verarsch|تضحك علي؟ (سوقي)|v|verarschen
+verbessere|أحسّن / أصحح|v|verbessern
+verbessert|حسّن|v|verbessern
+Verein|جمعية / نادٍ|m|
+Verfahren|إجراء|n|
+vergesse|أنسى|v|vergessen
+vergleichen|يقارن|v|
+verheiratet|متزوج|adj|
+verkehrsberuhigte|منطقة مرور هادئة|adj|
+Verkehrskontrolle|تفتيش مروري|f|
+verlangen|يطلب|v|
+verlassen|يغادر|v|
+verletzt|مصاب|adj|
+Verletzte|مصابون|pl|
+Vermittlungscode|رمز التحويل|m|
+Vermittlungsvorschlag|عرض وظيفة مقترح|m|
+verpasst|فوّت|v|verpassen
+verschreiben|يصف (دواء)|v|
+Versicherungsdaten|بيانات التأمين|pl|
+versprechen|يعد|v|
+verstehen|يفهم|v|
+versuche|أحاول|v|versuchen
+versuchen|يحاول|v|
+Verträge|عقود|pl|
+Verträgen|عقود|pl|
+Viertelstunde|ربع ساعة|f|
+vierten|الرابع|num|
+vierzehn|أربعة عشر|num|
+Vollidiot|أحمق تماماً (شتيمة)|m|
+Vollzeit|دوام كامل|f|
+vorbeibringen|يحضر شيئاً|v|
+Vordruck|نموذج|m|
+Vorfahrt|حق الأولوية|f|
+Vorgeschichte|التاريخ المرضي / خلفية|f|
+Vorkenntnisse|معارف سابقة|pl|
+vormittags|قبل الظهر|adv|
+Vormittagskurs|دورة صباحية|m|
+Vornamen|الاسم الأول|m|
+Vorsicht|انتبه / حذر|f|
+Vorsorge|وقاية|f|
+Vorteil|ميزة|m|
+wahrnehmen|يحضر (موعد) / يدرك|v|
+Ware|بضاعة|f|
+Warnblinkanlage|أضواء التحذير|f|
+Warnblinker|أضواء التحذير|m|
+warst|كنت|v|sein
+warte|أنتظر / انتظر|v|warten
+Warteliste|قائمة انتظار|f|
+warten|ينتظر|v|
+Wartezimmer|غرفة الانتظار|n|
+Waschmittel|مسحوق غسيل|n|
+Wasserlassen|التبوّل|n|
+Wechselkleidung|ملابس احتياطية|f|
+weglassen|يحذف|v|
+wegwerfen|يرمي|v|
+wegzulegen|أن يضع جانباً|v|weglegen
+weißte|تعرف؟ (عامية = weißt du)|v|
+weiterarbeite|أواصل العمل|v|weiterarbeiten
+Weiterbewilligungsantrag|طلب التمديد (الإعانة)|m|
+weiterfahren|يواصل القيادة|v|
+weitergeben|يمرّر|v|
+weiterspielen|يواصل اللعب|v|
+welchen|أي|pron|
+welcher|أي|pron|
+werfe|أرمي|v|werfen
+Werkstatt|ورشة|f|
+Wert|قيمة|m|
+Werte|قيم|pl|
+wichtige|مهم|adj|
+wichtiger|أهم|adj|
+Wichtiges|شيء مهم|n|
+wichtigsten|الأهم|adj|
+Widerrufsrecht|حق الإلغاء|n|
+wiederholen|يكرّر|v|
+Wiederholungen|تكرارات|pl|
+wiederkommen|يعود|v|
+Windschutzscheibe|الزجاج الأمامي|f|
+Winterjacken|جاكيتات شتوية|pl|
+Winterreifen|إطارات شتوية|pl|
+Wochenende|عطلة نهاية الأسبوع|n|
+Wohnberechtigungsschein|شهادة الأحقية بالسكن الاجتماعي|m|
+wohnen|يسكن|v|
+Wohngeld|بدل السكن|n|
+Wohngeldbescheid|قرار بدل السكن|m|
+Wohnsituation|وضع السكن|f|
+Wohnsitzes|مكان الإقامة|m|
+wohnt|يسكن|v|
+Wohnungsangebot|عرض شقة|n|
+Wohnungsanzeigen|إعلانات شقق|pl|
+wollte|أراد|v|wollen
+Wundkontrolle|فحص الجرح|f|
+Wunsch-Kitas|الحضانات المرغوبة|pl|
+wünschen|يتمنى|v|
+Wunschkennzeichen|لوحة مختارة|n|
+Zahnarzt|طبيب أسنان|m|
+Zahnfleisch|اللثة|n|
+Zahnschmerzen|ألم الأسنان|pl|
+Zebrastreifen|ممر المشاة المخطط|m|
+Zehner|عشرة يورو (عامية)|m|
+Zeigefinger|السبابة|m|
+Zeitarbeitsfirma|شركة عمل مؤقت|f|
+Zeiten|أوقات|pl|
+Zeitpunkt|توقيت|m|
+Zeitraum|فترة|m|
+ziehe|أسحب / أنتقل|v|ziehen
+zieht|يسحب / يشدّ|v|ziehen
+zugehört|استمع|v|zuhören
+Zügen|قطارات|pl|
+zugeschickt|أرسل|v|zuschicken
+Zuhause|البيت|n|
+zuhören|يستمع|v|
+zulassen|يسجّل (سيارة) / يسمح|v|
+Zulassungsbescheinigung|شهادة تسجيل المركبة|f|
+Zündschlüssel|مفتاح التشغيل|m|
+zurückgeben|يُرجع|v|
+zurückzuholen|أن يسترجع|v|zurückholen
+zusammenhaben|يجمع كل شيء|v|
+zusammenzustellen|أن يجمع / يرتّب|v|zusammenstellen
+Zustimmung|موافقة|f|
+zweit|ثانٍ (zu zweit = اثنان معاً)|num|
+zweite|الثاني|num|
+zweiter|الثاني|num|
+`);

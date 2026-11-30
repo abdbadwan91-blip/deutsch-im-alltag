@@ -1,0 +1,188 @@
+=== med06 | 2 | arzt | Krankschreibung wegen Hexenschuss | إجازة مرضية بسبب «ضربة الساحرة» في الظهر
+@ صباح الإثنين. السيد كريمي لم يستطع الذهاب إلى العمل بسبب ألم مفاجئ في الظهر، ويحتاج شهادة مرضية.
+A = Herr Karimi | مريض | m
+B = Dr. Yilmaz | طبيب العائلة | m
+A: Guten Morgen, Herr Doktor. | Heute früh beim Schuheanziehen hat es plötzlich im Rücken geknackt. || صباح الخير يا دكتور. | اليوم صباحاً عند لبس الحذاء طقطق ظهري فجأة.
+B: Und seitdem können Sie sich kaum bewegen? || ومنذ ذلك الوقت بالكاد تستطيع الحركة؟
+A: Genau. | Ich kann nicht gerade stehen, und jeder Schritt tut weh. || بالضبط. | لا أستطيع الوقوف مستقيماً، وكل خطوة تؤلمني.
+B: Das klingt nach einem Hexenschuss. | Das ist sehr schmerzhaft, aber meistens harmlos. || هذا يبدو كـ«ضربة الساحرة» (شدّ مفاجئ في الظهر). | هذا مؤلم جداً، لكنه غير خطير غالباً.
+A: Ich muss meinem Chef Bescheid sagen. | Brauche ich eine Krankmeldung? || يجب أن أخبر مديري. | هل أحتاج شهادة مرضية؟
+B: Ja, ich stelle Ihnen eine Arbeitsunfähigkeitsbescheinigung aus, zunächst für drei Tage. || نعم، سأكتب لك شهادة عدم القدرة على العمل، مبدئياً لثلاثة أيام.
+A: Bekomme ich dafür ein Papier, das ich zur Firma schicken muss? || هل أحصل على ورقة يجب أن أرسلها إلى الشركة؟
+B: Nein, das läuft heute elektronisch. | Ihr Arbeitgeber ruft die Krankmeldung bei der Krankenkasse ab. || لا، هذا يتم اليوم إلكترونياً. | صاحب العمل يطلب الشهادة المرضية من شركة التأمين الصحي.
+A: Dann muss ich nur anrufen? || إذن عليّ فقط أن أتصل؟
+B: Richtig. | Sagen Sie Ihrem Arbeitgeber heute noch, dass Sie krank sind und wie lange voraussichtlich. || صحيح. | أخبر صاحب العمل اليوم أنك مريض وكم من المدة على الأرجح.
+A: Das mache ich gleich. | Danke für die schnelle Hilfe. || سأفعل ذلك فوراً. | شكراً على المساعدة السريعة.
+p: es hat im Rücken geknackt = طقطق ظهري
+p: Ich kann nicht gerade stehen = لا أستطيع الوقوف مستقيماً
+p: jeder Schritt tut weh = كل خطوة تؤلم
+p: Das klingt nach einem Hexenschuss = هذا يبدو كشدّ مفاجئ في الظهر
+p: meinem Chef Bescheid sagen = أن أخبر مديري
+p: Brauche ich eine Krankmeldung? = هل أحتاج شهادة مرضية؟
+p: Das läuft elektronisch = هذا يتم إلكترونياً
+p: wie lange voraussichtlich = كم من المدة على الأرجح
+v: der Hexenschuss = ألم مفاجئ حاد أسفل الظهر (لمباغو)
+v: harmlos = غير خطير / غير مؤذٍ
+v: die Krankmeldung, -en = الإبلاغ عن المرض / الشهادة المرضية
+v: die Arbeitsunfähigkeitsbescheinigung (AU) = شهادة عدم القدرة على العمل
+v: der Arbeitgeber, - = صاحب العمل
+v: abrufen = يطلب / يستدعي (بيانات)
+v: voraussichtlich = على الأرجح / من المتوقع
+tip: الشهادة المرضية تسمى اختصاراً «AU» أو «Krankschreibung». اليوم يطلبها صاحب العمل إلكترونياً (eAU)، لكن عليك أنت أن تبلغه بنفسك أنك مريض في أول يوم.
+q: Wann ist der Schmerz gekommen? || متى جاء الألم؟ || Beim Fußball ;; *Beim Schuheanziehen ;; Beim Autofahren || «beim Schuheanziehen hat es plötzlich … geknackt».
+q: Was ist ein Hexenschuss laut Arzt? || ماذا يقول الطبيب عن الـHexenschuss؟ || Gefährlich ;; *Schmerzhaft, aber meistens harmlos ;; Ansteckend || «sehr schmerzhaft, aber meistens harmlos».
+q: Wie bekommt der Arbeitgeber die Krankmeldung? || كيف يحصل صاحب العمل على الشهادة؟ || Per Post vom Patienten ;; *Elektronisch über die Krankenkasse ;; Per WhatsApp || «Ihr Arbeitgeber ruft die Krankmeldung bei der Krankenkasse ab».
+q: Was muss Herr Karimi selbst tun? || ماذا يجب أن يفعل السيد كريمي بنفسه؟ || Nichts ;; *Den Arbeitgeber informieren ;; Zur Krankenkasse gehen || «Sagen Sie Ihrem Arbeitgeber heute noch, dass Sie krank sind».
+t: Für wie viele Tage schreibt der Arzt ihn zuerst krank? || لكم يوم يكتب له الطبيب الإجازة مبدئياً؟ || drei ;; 3 ;; drei tage ;; für drei tage || Für drei Tage. || «zunächst für drei Tage».
+
+=== med07 | 1 | arzt | Erkältung beim Hausarzt | زكام عند طبيب العائلة
+@ السيدة نوري مصابة بالزكام منذ أيام وتذهب إلى طبيب العائلة.
+A = Dr. Hoffmann | طبيب العائلة | m
+B = Frau Nouri | مريضة | f
+A: Guten Tag, Frau Nouri. | Was kann ich für Sie tun? || نهارك سعيد يا سيدة نوري. | ماذا يمكنني أن أفعل لك؟
+B: Ich bin seit drei Tagen erkältet. | Ich habe Schnupfen, Halsschmerzen und Husten. || أنا مصابة بالزكام منذ ثلاثة أيام. | عندي سيلان أنف، وألم في الحلق، وسعال.
+A: Haben Sie auch Fieber? || هل عندك حرارة أيضاً؟
+B: Gestern Abend hatte ich 38,2. | Heute Morgen war es ein bisschen weniger. || مساء أمس كانت حرارتي 38.2. | صباح اليوم كانت أقل قليلاً.
+A: Ist der Husten trocken oder mit Schleim? || هل السعال جاف أم مع بلغم؟
+B: Eher trocken. | Nachts muss ich oft husten und kann schlecht schlafen. || جاف أكثر. | في الليل أسعل كثيراً ولا أنام جيداً.
+A: Ich höre mal Ihre Lunge ab. | Bitte tief einatmen … und ausatmen. || سأستمع إلى رئتيك. | من فضلك خذي نفساً عميقاً … وأخرجيه.
+B: Ist es etwas Schlimmes? || هل هو شيء خطير؟
+A: Nein, die Lunge ist frei. | Das ist ein normaler Infekt, Antibiotika helfen da nicht. || لا، الرئتان سليمتان. | هذه عدوى عادية، والمضادات الحيوية لا تفيد فيها.
+B: Was kann ich denn machen? || ماذا يمكنني أن أفعل إذن؟
+A: Viel trinken, zum Beispiel Tee, sich ausruhen und Nasenspray für ein paar Tage. | Wenn das Fieber über drei Tage bleibt, kommen Sie bitte wieder. || اشربي كثيراً، مثلاً الشاي، واستريحي، واستعملي بخاخ الأنف لبضعة أيام. | إذا بقيت الحرارة أكثر من ثلاثة أيام، عودي من فضلك.
+p: Was kann ich für Sie tun? = ماذا يمكنني أن أفعل لك؟
+p: Ich bin erkältet = أنا مصابة بالزكام
+p: Haben Sie auch Fieber? = هل عندك حرارة أيضاً؟
+p: trocken oder mit Schleim = جاف أم مع بلغم
+p: Ich höre Ihre Lunge ab = أستمع إلى رئتيك
+p: tief einatmen und ausatmen = شهيق عميق وزفير
+p: Die Lunge ist frei = الرئتان سليمتان
+p: Antibiotika helfen da nicht = المضادات الحيوية لا تفيد هنا
+p: viel trinken und sich ausruhen = الإكثار من الشرب والراحة
+v: die Erkältung, -en = الزكام / نزلة البرد
+v: der Schnupfen = سيلان الأنف
+v: die Halsschmerzen (Pl.) = ألم الحلق
+v: der Husten = السعال
+v: das Fieber = الحرارة / الحمّى
+v: der Schleim = البلغم
+v: die Lunge, -n = الرئة
+v: das Nasenspray, -s = بخاخ الأنف
+tip: عند قراءة الحرارة يقول الألمان «achtunddreißig Komma zwei» (38,2) — بفاصلة لا بنقطة. «Ich bin erkältet» = عندي زكام، أما «Ich habe Grippe» فتعني إنفلونزا حقيقية أشد.
+q: Was hat Frau Nouri NICHT? || ما الذي ليس عند السيدة نوري؟ || Schnupfen ;; Husten ;; *Bauchschmerzen || قالت: Schnupfen, Halsschmerzen und Husten.
+q: Wie ist ihr Husten? || كيف هو سعالها؟ || *Eher trocken ;; Mit viel Schleim ;; Nur morgens || «Eher trocken».
+q: Warum bekommt sie kein Antibiotikum? || لماذا لا تحصل على مضاد حيوي؟ || Es ist zu teuer ;; *Es ist ein normaler Infekt ;; Sie ist allergisch || «Das ist ein normaler Infekt, Antibiotika helfen da nicht».
+q: Was bedeutet „Ich bin erkältet“? || ما معنى «Ich bin erkältet»؟ || أنا بردانة ;; *عندي زكام ;; أنا متعبة من العمل || erkältet sein = مصاب بالزكام.
+t: Was soll sie viel trinken? (ein Beispiel) || ماذا تشرب كثيراً؟ (مثال من الحوار) || tee ;; tee trinken || Tee. || «Viel trinken, zum Beispiel Tee».
+
+=== med08 | 1 | termin | Anruf in der Praxis: Fieber | اتصال بالعيادة: حرارة مرتفعة
+@ السيد علي يتصل صباحاً بعيادة طبيب العائلة لأنه مريض ويريد موعداً اليوم.
+A = Frau Lange | موظفة الاستقبال | f
+B = Herr Ali | مريض | m
+A: Praxis Dr. Hoffmann, Lange am Apparat, guten Morgen. || عيادة الدكتور هوفمان، معك لانغه، صباح الخير.
+B: Guten Morgen, mein Name ist Ali. | Ich bin Patient bei Ihnen und habe seit gestern hohes Fieber. || صباح الخير، اسمي علي. | أنا مريض عندكم وعندي حرارة مرتفعة منذ أمس.
+A: Wie hoch ist das Fieber? || كم درجة الحرارة؟
+B: Heute Morgen 39 Grad. | Mir tut auch alles weh, Kopf, Arme, Beine. || صباح اليوم 39 درجة. | وكل جسمي يؤلمني، الرأس والذراعان والساقان.
+A: Haben Sie schon einen Corona- oder Grippetest gemacht? || هل عملت فحص كورونا أو إنفلونزا؟
+B: Einen Schnelltest, der war negativ. || فحصاً سريعاً، وكان سلبياً.
+A: Gut. | Können Sie heute um 11:30 Uhr kommen? | Bitte tragen Sie eine Maske im Wartezimmer. || جيد. | هل تستطيع المجيء اليوم الساعة 11:30؟ | من فضلك ارتدِ كمامة في غرفة الانتظار.
+B: Ja, das schaffe ich. | Muss ich etwas mitbringen? || نعم، أستطيع. | هل يجب أن أحضر شيئاً؟
+A: Nur Ihre Versichertenkarte. | Wenn es Ihnen vorher deutlich schlechter geht, rufen Sie den Notruf 112 an. || فقط بطاقة التأمين. | إذا ساءت حالتك بشكل واضح قبل ذلك، اتصل برقم الطوارئ 112.
+B: Alles klar. | Vielen Dank, bis später. || تمام. | شكراً جزيلاً، إلى اللقاء لاحقاً.
+A: Gute Besserung, Herr Ali. || أتمنى لك الشفاء يا سيد علي.
+p: Lange am Apparat = معك لانغه (على الهاتف)
+p: Ich bin Patient bei Ihnen = أنا مريض عندكم
+p: seit gestern hohes Fieber = حرارة مرتفعة منذ أمس
+p: Mir tut alles weh = كل جسمي يؤلمني
+p: Der Test war negativ = الفحص كان سلبياً
+p: Das schaffe ich = أستطيع ذلك / سأتمكن
+p: Muss ich etwas mitbringen? = هل يجب أن أحضر شيئاً؟
+p: Gute Besserung = أتمنى لك الشفاء
+v: die Praxis, Praxen = العيادة
+v: der Schnelltest, -s = الفحص السريع
+v: negativ / positiv = سلبي / إيجابي
+v: das Wartezimmer, - = غرفة الانتظار
+v: die Versichertenkarte, -n = بطاقة التأمين الصحي
+v: der Notruf = رقم / اتصال الطوارئ
+tip: عند الاتصال بالعيادة قل اسمك، وأنك مريض عندهم («Ich bin Patient bei Ihnen»)، ثم المشكلة باختصار. «Gute Besserung!» هي الجملة التي يقولها الجميع للمريض.
+q: Was hat Herr Ali? || ماذا عند السيد علي؟ || Zahnschmerzen ;; *Hohes Fieber und Gliederschmerzen ;; Eine Allergie || 39 Grad و«Mir tut alles weh».
+q: Wie war sein Schnelltest? || كيف كانت نتيجة الفحص السريع؟ || Positiv ;; *Negativ ;; Er hat keinen gemacht || «der war negativ».
+q: Was soll er im Wartezimmer tragen? || ماذا يرتدي في غرفة الانتظار؟ || Handschuhe ;; *Eine Maske ;; Eine Jacke || «Bitte tragen Sie eine Maske im Wartezimmer».
+q: Was sagt man zu einem kranken Menschen? || ماذا نقول لشخص مريض؟ || Guten Appetit ;; *Gute Besserung ;; Viel Spaß || Gute Besserung = أتمنى لك الشفاء.
+t: Um wie viel Uhr ist der Termin? || في أي ساعة الموعد؟ || 11:30 ;; 11.30 ;; um 11:30 ;; halb zwölf ;; um halb zwölf ;; 11:30 uhr ;; um 11:30 uhr || Um 11:30 Uhr (halb zwölf). || 11:30 = elf Uhr dreißig = halb zwölf.
+
+=== med09 | 1 | arzt | Magen-Darm-Infekt | التهاب المعدة والأمعاء
+@ السيد بكر يشعر بغثيان وإسهال منذ ليلة أمس ويذهب إلى العيادة.
+A = Dr. Weber | طبيبة العائلة | f
+B = Herr Bakr | مريض | m
+A: Was ist los, Herr Bakr? | Sie sehen blass aus. || ما الأمر يا سيد بكر؟ | تبدو شاحباً.
+B: Seit gestern Abend ist mir schlecht. | Ich musste dreimal erbrechen und habe Durchfall. || منذ مساء أمس أشعر بغثيان. | تقيأت ثلاث مرات وعندي إسهال.
+A: Haben Sie etwas Besonderes gegessen? || هل أكلت شيئاً غير عادي؟
+B: Ich weiß nicht. | Mittags war ich mit Kollegen in einem Imbiss. | Meinen Kollegen geht es aber gut. || لا أعرف. | في الظهر كنت مع زملائي في مطعم وجبات سريعة. | لكن زملائي بخير.
+A: Haben Sie Bauchkrämpfe? | Und können Sie Wasser trinken und bei sich behalten? || هل عندك تقلصات في البطن؟ | وهل تستطيع أن تشرب الماء دون أن تتقيأه؟
+B: Ja, ich habe Krämpfe. | Wasser geht, aber nur in kleinen Schlucken. || نعم، عندي تقلصات. | الماء يمشي، لكن فقط برشفات صغيرة.
+A: Das ist wahrscheinlich ein Magen-Darm-Infekt. | Das Wichtigste ist jetzt, genug zu trinken. || هذا على الأرجح التهاب في المعدة والأمعاء. | أهم شيء الآن أن تشرب بما يكفي.
+B: Was darf ich essen? || ماذا يُسمح لي أن آكل؟
+A: Erst einmal leichte Sachen: Zwieback, Reis, Banane, Salzstangen. | Kein Kaffee, kein fettes Essen. || في البداية أشياء خفيفة: خبز محمّص، رز، موز، أعواد مملّحة. | لا قهوة ولا طعام دسم.
+B: Ist das ansteckend? | Ich habe zwei kleine Kinder. || هل هو معدٍ؟ | عندي طفلان صغيران.
+A: Ja, das kann ansteckend sein. | Waschen Sie sich oft die Hände und benutzen Sie ein eigenes Handtuch. || نعم، قد يكون معدياً. | اغسل يديك كثيراً واستعمل منشفة خاصة بك.
+p: Sie sehen blass aus = تبدو شاحباً
+p: Mir ist schlecht = أشعر بغثيان
+p: Ich musste erbrechen = تقيأت
+p: etwas Besonderes gegessen = أكل شيئاً غير عادي
+p: bei sich behalten = يحتفظ به (لا يتقيأه)
+p: in kleinen Schlucken = برشفات صغيرة
+p: genug trinken = الشرب بما يكفي
+p: Ist das ansteckend? = هل هذا معدٍ؟
+p: ein eigenes Handtuch = منشفة خاصة
+v: der Durchfall = الإسهال
+v: erbrechen = يتقيأ
+v: der Krampf, Krämpfe = التقلّص / التشنّج
+v: der Imbiss, -e = مطعم وجبات سريعة
+v: ansteckend = معدٍ
+v: der Zwieback = الخبز المحمّص (البقسماط)
+v: blass = شاحب
+tip: «Mir ist schlecht» تعني «عندي غثيان» وليس «أنا سيئ». ولقول «تقيأت» في الحياة اليومية يُقال أيضاً: «Ich musste mich übergeben».
+q: Was hat Herr Bakr? || ماذا عند السيد بكر؟ || Husten ;; *Übelkeit, Erbrechen und Durchfall ;; Rückenschmerzen || «Mir ist schlecht … erbrechen … Durchfall».
+q: Was ist jetzt am wichtigsten? || ما الأهم الآن؟ || Viel Sport ;; *Genug trinken ;; Kaffee trinken || «Das Wichtigste ist jetzt, genug zu trinken».
+q: Was soll er NICHT essen? || ماذا لا يأكل؟ || Reis ;; Banane ;; *Fettes Essen || «Kein Kaffee, kein fettes Essen».
+q: Was bedeutet „Mir ist schlecht“? || ما معنى «Mir ist schlecht»؟ || *عندي غثيان ;; أنا شخص سيئ ;; أنا حزين || تعبير شائع جداً عند الطبيب.
+t: Wie viele Kinder hat Herr Bakr? || كم طفلاً عنده؟ (بالألمانية) || zwei ;; 2 ;; zwei kinder || Zwei kleine Kinder. || «Ich habe zwei kleine Kinder».
+
+=== med10 | 2 | arzt | Migräne | الشقيقة (الصداع النصفي)
+@ السيدة حسن تعاني منذ أشهر من صداع قوي متكرر وتتحدث مع الطبيبة.
+A = Frau Hassan | مريضة | f
+B = Dr. Weber | طبيبة العائلة | f
+A: Ich habe immer wieder sehr starke Kopfschmerzen. | Manchmal muss ich mich im dunklen Zimmer hinlegen. || عندي صداع شديد جداً يتكرر. | أحياناً يجب أن أستلقي في غرفة مظلمة.
+B: Wo genau tut es weh? | Auf einer Seite oder im ganzen Kopf? || أين يؤلم بالضبط؟ | في جهة واحدة أم في كل الرأس؟
+A: Meistens nur links, hinter dem Auge. | Es pocht richtig. || غالباً في اليسار فقط، خلف العين. | ينبض بقوة.
+B: Wie oft kommt das vor und wie lange dauert es? || كم مرة يحدث ذلك وكم يدوم؟
+A: Zwei- bis dreimal im Monat, oft einen ganzen Tag. | Licht und Lärm sind dann ganz schlimm für mich. || مرتين إلى ثلاث مرات في الشهر، غالباً يوماً كاملاً. | عندها يكون الضوء والضجيج مزعجين جداً لي.
+B: Ist Ihnen dabei übel? || هل تشعرين بغثيان معه؟
+A: Ja, oft. | Einmal habe ich vorher auch so ein Flimmern vor den Augen gesehen. || نعم، كثيراً. | ومرة رأيت قبله وميضاً أمام عينيّ.
+B: Das klingt typisch nach Migräne. | Ich möchte, dass Sie ein Kopfschmerztagebuch führen. || هذا يبدو نموذجياً للشقيقة. | أريدك أن تكتبي مفكرة للصداع.
+A: Was soll ich da aufschreiben? || ماذا أكتب فيها؟
+B: Wann die Kopfschmerzen kommen, wie stark sie sind, was Sie gegessen haben und wie Sie geschlafen haben. | So finden wir vielleicht Auslöser. || متى يأتي الصداع، وما شدته، وماذا أكلتِ وكيف نمتِ. | هكذا ربما نجد المسببات.
+A: Und welche Tabletten darf ich nehmen? || وأي حبوب يُسمح لي أن آخذ؟
+B: Ich verschreibe Ihnen ein Migränemittel. | Aber nehmen Sie Schmerzmittel bitte nicht an mehr als zehn Tagen im Monat. || سأصف لك دواء للشقيقة. | لكن من فضلك لا تأخذي المسكنات في أكثر من عشرة أيام في الشهر.
+p: immer wieder = مراراً / بشكل متكرر
+p: auf einer Seite = في جهة واحدة
+p: Es pocht = ينبض (الألم)
+p: Wie oft kommt das vor? = كم مرة يحدث ذلك؟
+p: Ist Ihnen dabei übel? = هل تشعرين بغثيان معه؟
+p: Flimmern vor den Augen = وميض أمام العينين
+p: Das klingt typisch nach Migräne = هذا يبدو نموذجياً للشقيقة
+p: ein Kopfschmerztagebuch führen = كتابة مفكرة للصداع
+p: Auslöser finden = إيجاد المسببات
+v: die Migräne = الشقيقة / الصداع النصفي
+v: pochen = ينبض
+v: der Lärm = الضجيج
+v: übel = غثيان (mir ist übel)
+v: das Flimmern = الوميض / الرجفان (في النظر)
+v: der Auslöser, - = المسبّب / المُحفّز
+v: das Tagebuch, -bücher = المفكرة / اليوميات
+tip: لوصف نوع الألم: «Es pocht» (ينبض)، «Es drückt» (يضغط)، «Es sticht» (يخز). الطبيب سيسأل غالباً: «Wie oft?» و«Wie lange?» و«Was hilft?».
+q: Wo hat Frau Hassan meistens Schmerzen? || أين تتألم غالباً؟ || Im Nacken ;; *Links, hinter dem Auge ;; Im ganzen Körper || «Meistens nur links, hinter dem Auge».
+q: Wie oft hat sie Migräne? || كم مرة تأتيها الشقيقة؟ || Jeden Tag ;; *Zwei- bis dreimal im Monat ;; Einmal im Jahr || «Zwei- bis dreimal im Monat».
+q: Wozu ist das Kopfschmerztagebuch gut? || ما فائدة مفكرة الصداع؟ || *Auslöser finden ;; Deutsch lernen ;; Termine planen || «So finden wir vielleicht Auslöser».
+q: Was bedeutet „Es pocht“? || ما معنى «Es pocht»؟ || يحرق ;; *ينبض ;; يحك || pochen = ينبض.
+t: Was stört sie bei Migräne? Nenne eines: Licht oder … || ما الذي يزعجها أيضاً غير الضوء؟ || lärm ;; der lärm || Lärm || «Licht und Lärm sind dann ganz schlimm».

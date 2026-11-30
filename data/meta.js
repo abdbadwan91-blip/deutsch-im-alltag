@@ -18,6 +18,25 @@ DA.setMeta({
     termin: { ar: "المواعيد", icon: "calendar-clock", color: "#0891b2" },
     arbeit: { ar: "العمل والمقابلات", icon: "briefcase-business", color: "#7c3aed" },
     rassismus: { ar: "مواجهة العنصرية", icon: "shield-alert", color: "#dc2626" },
-    wohnung: { ar: "السكن والجيران", icon: "house", color: "#a16207" }
-  }
+    wohnung: { ar: "السكن والجيران", icon: "house", color: "#a16207" },
+    jobcenter: { ar: "الجوب سنتر ووكالة العمل", icon: "building-2", color: "#1d4ed8" },
+    sozial: { ar: "المساعدات الاجتماعية", icon: "hand-heart", color: "#be185d" },
+    familie: { ar: "العائلة والأطفال", icon: "users-round", color: "#ea580c" },
+    beratung: { ar: "الاستشارات", icon: "life-buoy", color: "#0f766e" },
+    bewerbung: { ar: "مقابلات العمل", icon: "award", color: "#6d28d9" },
+    polizei: { ar: "الشرطة", icon: "siren", color: "#1e3a8a" },
+    schule: { ar: "المدرسة والروضة", icon: "graduation-cap", color: "#0369a1" },
+    fuehrerschein: { ar: "السيارة والرخصة", icon: "car", color: "#475569" }
+  },
+  /* Die drei großen Dialoglisten (Feld col in den Dialogen) */
+  collections: [
+    { id: "med", ar: "عند الطبيب", de: "Beim Arzt", icon: "stethoscope", color: "#059669", sub: "50 حواراً: ألم الظهر، طبيب الأسنان، الأطفال، الطوارئ، الصيدلية…" },
+    { id: "amt", ar: "الجوب سنتر والمساعدات والدوائر", de: "Jobcenter, Sozialamt & Beratung", icon: "building-2", color: "#1d4ed8", sub: "50 حواراً: Grundsicherungsgeld، الاعتراض، بدل السكن، مكتب الأجانب، الاستشارات…" },
+    { id: "int", ar: "المقابلات والمراجعات الرسمية", de: "Vorstellungsgespräche & Behörden", icon: "briefcase-business", color: "#7c3aed", sub: "50 حواراً: مقابلات عمل، عقد العمل، الشرطة، المدرسة، الأحوال المدنية…" }
+  ],
+  /* Wort- und Satzlisten (data/list_*.js) */
+  lists: [
+    { id: "fahrschule", ar: "تعليم السياقة", de: "Fahrschule", icon: "car-front", color: "#b45309", sub: "ما يقوله المدرّب والفاحص، الإشارات، الأولوية، الركن، الامتحان، الأعطال…" },
+    { id: "umgang", ar: "لغة الشارع", de: "Umgangssprache", icon: "messages-square", color: "#db2777", sub: "العامية الألمانية: كلمات مختصرة، ردود فعل، لغة الشباب، لهجة الرور والنيدرراين، مزاح…" }
+  ]
 });
