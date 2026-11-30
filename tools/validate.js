@@ -53,6 +53,14 @@ for (const [id, cats] of Object.entries(DA.lists)) {
   if ((DA.audio[id] || 0) !== n) errs.push(`list ${id}: audio ${DA.audio[id]} != items ${n}`);
   for (let i = 0; i < n; i++) if (!fs.existsSync(`${ROOT}/assets/audio/${id}/${i}.mp3`)) { errs.push(`list ${id}: missing mp3 ${i}`); break; }
 }
+// Wortaufnahmen + App-Stimmen
+const wa = DA.wordAudio || {}; let wMiss = 0; for (const h of Object.values(wa)) if (!fs.existsSync(`${ROOT}/assets/audio/w/${h}.mp3`)) wMiss++;
+if (wMiss) errs.push(`word audio: ${wMiss} files missing`);
+const wkey = (t) => t.trim().toLowerCase().replace(/[.,!?;:„“"()…]/g, ''); const noW = new Set();
+for (const d of DA.dialogues) for (const l of d.lines) for (const m of l[1].matchAll(/[^\P{L}]+(?:[-'’]\p{L}+)*/gu)) if (!wa[wkey(m[0])]) noW.add(m[0]);
+if (noW.size) warn.push(`word audio missing for ${noW.size} word forms, e.g. ${[...noW].slice(0, 8).join(', ')}`);
+for (const v of DA.appVoices || []) if (!fs.existsSync(ROOT + '/' + v.preview)) errs.push('voice preview missing ' + v.preview);
+if (!(DA.appVoices || []).length) errs.push('no app voices (DA.appVoices)');
 for (const id of Object.keys(DA.audio)) if (!ids.has(id) && !DA.lists[id]) warn.push('audio entry without content: ' + id);
 // Original-Dialoge d01–d18 vorhanden
 for (let i = 1; i <= 18; i++) { const id = 'd' + String(i).padStart(2, '0'); if (!ids.has(id)) errs.push('base dialogue missing ' + id); }
@@ -63,7 +71,7 @@ const texts = []; for (const d of DA.dialogues) if (d.col) d.lines.forEach((l) =
 for (const cats of Object.values(DA.lists)) for (const c of cats) for (const it of c.items) texts.push(it.de);
 for (const t of texts) for (const m of t.matchAll(RE)) if (!/^\d+$/.test(m[0]) && !ex(m[0])) miss.add(m[0]);
 if (miss.size) errs.push(`lexicon: ${miss.size} word forms without entry, e.g. ${[...miss].slice(0, 10).join(', ')}`);
-console.log(JSON.stringify({ dialogues: cnt, lists: listCnt, lexicon: DA.lex.size, audioGroups: Object.keys(DA.audio).length, audioFiles: Object.values(DA.audio).reduce((a, b) => a + b, 0) }));
+console.log(JSON.stringify({ dialogues: cnt, lists: listCnt, lexicon: DA.lex.size, audioGroups: Object.keys(DA.audio).length, audioFiles: Object.values(DA.audio).reduce((a, b) => a + b, 0), wordAudio: Object.keys(DA.wordAudio || {}).length, appVoices: (DA.appVoices || []).map((v) => v.id).join(',') }));
 warn.forEach((w) => console.log('WARN', w));
 errs.forEach((e) => console.log('ERROR', e));
 console.log(errs.length ? `FAILED (${errs.length})` : 'ALL OK');

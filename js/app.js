@@ -11,7 +11,9 @@
   // ---------- Speicher ----------
   const KEY = "deutschApp.v1";
   const store = Object.assign({ done: {}, scores: {}, words: [], settings: { rate: 1, showAr: false, engine: "audio", voice: "" }, last: null }, JSON.parse(localStorage.getItem(KEY) || "{}"));
-  store.settings = Object.assign({ rate: 1, showAr: false, engine: "audio", voice: "" }, store.settings);
+  store.settings = Object.assign({ rate: 1, showAr: false, engine: "audio", voice: "", deviceVoice: "" }, store.settings);
+  if (store.settings.engine === "browser" && store.settings.voice && !store.settings.deviceVoice) store.settings.deviceVoice = store.settings.voice;
+  if (store.settings.engine !== "device") store.settings.engine = store.settings.engine === "browser" && store.settings.deviceVoice ? "device" : "audio";
   const save = () => { localStorage.setItem(KEY, JSON.stringify(store)); updateWordCount(); };
   const updateWordCount = () => { $("#words-cnt").textContent = store.words.length; };
 
@@ -25,17 +27,21 @@
   // ---------- Sprachausgabe ----------
   const Speech = {
     voices: [], ok: "speechSynthesis" in window,
+    // nur echte deutsche Stimmen (de, de-DE, de-AT, de-CH) – niemals englische Engines
+    isDe: (v) => /^de([-_](DE|AT|CH|LU|LI))?$/i.test(v.lang || ""),
     load() {
       if (!this.ok) return;
-      const set = () => { this.voices = speechSynthesis.getVoices().filter((v) => /^de(-|_|$)/i.test(v.lang)); };
+      const set = () => { this.voices = speechSynthesis.getVoices().filter((v) => this.isDe(v) && !/english|\ben[-_]/i.test(v.name)); };
       set(); speechSynthesis.onvoiceschanged = set;
     },
-    voice() { return this.voices.find((v) => v.name === store.settings.voice) || this.voices.find((v) => /de-DE/i.test(v.lang)) || this.voices[0] || null; },
-    speak(text, onend) {
-      if (!this.ok) { onend && onend(false); return false; }
+    // Gerätestimme nur, wenn der Nutzer sie ausdrücklich gewählt hat
+    voice() { return store.settings.deviceVoice ? this.voices.find((v) => v.name === store.settings.deviceVoice) || null : null; },
+    speak(text, onend, v) {
+      v = v || this.voice();
+      if (!this.ok || !v) { onend && onend(false); return false; }
       speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
-      u.lang = "de-DE"; u.rate = store.settings.rate; const v = this.voice(); if (v) u.voice = v;
+      u.lang = v.lang || "de-DE"; u.voice = v; u.rate = store.settings.rate;
       u.onend = () => onend && onend(true); u.onerror = () => onend && onend(false);
       speechSynthesis.speak(u); return true;
     },
@@ -52,16 +58,19 @@
       $$(".ln.playing").forEach((e) => e.classList.remove("playing"));
       const el = $(`.ln[data-i="${i}"]`); if (el) { el.classList.add("playing"); if (this.playing) el.scrollIntoView({ block: "center", behavior: "smooth" }); }
       const done = () => { el && el.classList.remove("playing"); onend && onend(); };
-      if (store.settings.engine === "audio" && this.hasAudio(d, i)) {
+      if ((store.settings.engine !== "device" || !Speech.voice()) && this.hasAudio(d, i)) {
         this.audio.src = `assets/audio/${d.id}/${i}.mp3`; this.audio.playbackRate = store.settings.rate;
         this.audio.onended = done; this.audio.onerror = () => { this.speakFallback(d, i, done); };
         this.audio.play().catch(() => this.speakFallback(d, i, done));
       } else this.speakFallback(d, i, done);
     },
     speakFallback(d, i, done) {
-      if (!Speech.voices.length && !this.hasAudio(d, i)) noVoice();
-      if (!Speech.speak(this.lineText(d, i), done)) done();
+      if (Speech.speak(this.lineText(d, i), done)) return;
+      // keine gewählte Gerätestimme: irgendeine echte deutsche Gerätestimme, sonst Hinweis
+      if (Speech.voices.length && Speech.speak(this.lineText(d, i), done, Speech.voices.find((v) => /de-DE/i.test(v.lang)) || Speech.voices[0])) return;
+      noVoice(); done();
     },
+    playFile(src, onend) { this.stopSound(); this.audio.src = src; this.audio.playbackRate = store.settings.rate; this.audio.onended = () => onend && onend(true); this.audio.onerror = () => onend && onend(false); this.audio.play().catch(() => onend && onend(false)); },
     playAll(d, from = 0) {
       this.playing = true; this.d = d; updatePlayBtn();
       const next = (i) => { if (!this.playing || i >= d.lines.length) { this.playing = false; updatePlayBtn(); return; } this.playLine(d, i, () => setTimeout(() => next(i + 1), 350)); };
@@ -73,22 +82,30 @@
   function updatePlayBtn() { const b = $("#btn-playall"); if (b) b.innerHTML = Player.playing ? `${ic("square")}<span class="lbl">إيقاف</span>` : `${ic("play")}<span class="lbl">استمع للحوار كاملاً</span>`; }
   let warnedVoice = false;
   function noVoice() { if (warnedVoice) return; warnedVoice = true; toast("لا يوجد صوت ألماني مثبّت في هذا المتصفح. التسجيلات المدمجة للجمل تعمل دائماً، ولنطق الكلمات المفردة ثبّت صوتاً ألمانياً من إعدادات الجهاز.", 6500); }
-  // Wort/Auswahl vorlesen (Browser-Stimme, sonst Satz-Aufnahme)
-  function speakText(text, d, lineIdx) {
-    if (Speech.ok && Speech.voices.length) { Player.stopSound(); Speech.speak(text); return; }
+  // Wort/Auswahl vorlesen: 1) Wortaufnahme der App (Muttersprachler-Stimme) 2) gewählte deutsche Gerätestimme 3) Satzaufnahme
+  const wordKey = (t) => t.trim().toLowerCase().replace(/[.,!?;:„“"()…]/g, "");
+  function speakText(text, d, lineIdx, opts = {}) {
+    Player.stopSound();
+    const wk = wordKey(text), wa = DA.wordAudio && DA.wordAudio[wk];
+    if (!/\s/.test(wk) && wa) return Player.playFile(`assets/audio/w/${wa}.mp3`, (ok) => { if (!ok) speakText2(text, d, lineIdx); });
+    speakText2(text, d, lineIdx);
+  }
+  function speakText2(text, d, lineIdx) {
+    if (Speech.voice() && Speech.speak(text)) return;
+    if (d && lineIdx != null && Player.hasAudio(d, lineIdx)) { Player.playLine(d, lineIdx); toast("تُشغَّل الجملة كاملة بتسجيل التطبيق (صوت ألماني أصلي). لنطق العبارة وحدها اختر صوتاً ألمانياً من إعدادات الصوت.", 3500); return; }
+    if (Speech.voices.length) { Speech.speak(text, null, Speech.voices.find((v) => /de-DE/i.test(v.lang)) || Speech.voices[0]); return; }
     noVoice();
-    if (d && lineIdx != null && Player.hasAudio(d, lineIdx)) Player.playLine(d, lineIdx);
-    else if (Speech.ok) Speech.speak(text);
   }
 
   // ---------- Router ----------
   function route() {
-    Player.stop(); closePop();
+    Player.stop(); closePop(); closeSheet();
     const h = location.hash.replace(/^#\/?/, "").split("?")[0];
     const [p, id, sub] = h.split("/");
     if (p === "d" && DA.byId[id]) renderDialogue(DA.byId[id]);
     else if (p === "list" && colMeta(id)) renderCollection(colMeta(id));
     else if (p === "list" && DA.lists[id]) renderList(id, sub);
+    else if (p === "topic" && DA.topics[id]) renderTopic(id);
     else if (p === "words") renderWords();
     else if (p === "help") renderHelp();
     else renderHome();
@@ -129,14 +146,14 @@
     <div class="filters">
       <label class="search">${ic("search")}<input id="q" placeholder="ابحث في كل الحوارات والقوائم… (مثلاً: Rücken، Kohle، Vorfahrt، طبيب)" value="${esc(filter.q)}"></label>
     </div>
-    <div class="chips" id="chips">
-      <button class="chip ${filter.topic ? "" : "on"}" data-t="">${ic("layers")} كل المواضيع</button>
-      ${topicsUsed.map((t) => `<button class="chip ${filter.topic === t ? "on" : ""}" data-t="${t}">${ic(DA.topics[t].icon)} ${DA.topics[t].ar}</button>`).join("")}
+    <div class="pickrow">
+      <button class="picker" id="pk-topics" aria-haspopup="dialog">${ic("layout-grid")}<span class="pv"><b>المواضيع والأقسام</b><small>${topicsUsed.length} موضوعاً · 3 أقسام · قائمتان</small></span>${ic("chevron-down", "chev")}</button>
     </div>
     <div id="levels"></div>`;
     $("#q").oninput = (e) => { filter.q = e.target.value; drawLevels(); };
-    if (filter.q || filter.topic) setTimeout(() => { const q = $("#q"); if (q && filter.q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }, 0);
-    $$("#chips .chip").forEach((c) => (c.onclick = () => { filter.topic = c.dataset.t; $$("#chips .chip").forEach((x) => x.classList.toggle("on", x === c)); drawLevels(); }));
+    filter.topic = "";
+    if (filter.q) setTimeout(() => { const q = $("#q"); if (q && filter.q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }, 0);
+    $("#pk-topics").onclick = openTopicMenu;
     drawLevels();
   }
   function matches(d) {
@@ -168,6 +185,74 @@
     box.innerHTML = html;
     $$(".card[data-id]").forEach((c) => (c.onclick = () => (location.hash = "#/d/" + c.dataset.id)));
     $$(".card[data-go]").forEach((c) => (c.onclick = () => (location.hash = c.dataset.go)));
+  }
+
+  // ---------- Auswahlliste (Bottom-Sheet, senkrecht) ----------
+  // groups: [{title, items:[{value, icon, color, ar, de, count, href}]}]
+  function openSheet({ title, icon, groups, current, onPick, search }) {
+    closeSheet();
+    const total = groups.reduce((n, g) => n + g.items.length, 0);
+    const m = document.createElement("div"); m.className = "sheet-wrap"; m.id = "sheet";
+    m.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(title)}">
+      <div class="sh-grab"></div>
+      <div class="sh-head"><h3>${ic(icon || "layout-grid")} ${esc(title)}</h3><button class="ib sh-x" title="إغلاق">${ic("x")}</button></div>
+      ${search || total > 8 ? `<label class="search sh-q">${ic("search")}<input placeholder="ابحث في القائمة…" autocomplete="off"></label>` : ""}
+      <div class="sh-body">${groups.map((g) => `<div class="sh-grp">${g.title ? `<div class="sh-gt">${esc(g.title)}</div>` : ""}
+        ${g.items.map((it) => `<button class="sh-opt ${it.value === current ? "on" : ""}" data-v="${esc(it.value)}" ${it.href ? `data-href="${esc(it.href)}"` : ""} data-s="${esc((it.ar + " " + (it.de || "")).toLowerCase())}">
+          <span class="sh-ic" style="${it.color ? `background:${it.color};color:#fff` : ""}">${it.html || ic(it.icon || "circle")}</span>
+          <span class="sh-t"><b>${esc(it.ar)}</b>${it.de ? `<small lang="de" dir="ltr">${esc(it.de)}</small>` : ""}</span>
+          ${it.count != null ? `<span class="sh-n">${it.count}</span>` : ""}${it.value === current ? ic("check", "sh-ok") : ic("chevron-left", "sh-go")}
+        </button>`).join("")}</div>`).join("")}</div></div>`;
+    document.body.appendChild(m); document.body.classList.add("noscroll");
+    requestAnimationFrame(() => m.classList.add("open"));
+    m.onclick = (e) => { if (e.target === m) closeSheet(); };
+    $(".sh-x", m).onclick = closeSheet;
+    const q = $(".sh-q input", m);
+    if (q) q.oninput = () => { const v = q.value.trim().toLowerCase(); $$(".sh-opt", m).forEach((o) => (o.hidden = v && !o.dataset.s.includes(v))); $$(".sh-grp", m).forEach((g) => (g.hidden = !$$(".sh-opt", g).some((o) => !o.hidden))); };
+    $$(".sh-opt", m).forEach((o) => (o.onclick = () => { const href = o.dataset.href, v = o.dataset.v; closeSheet(); if (href) location.hash = href; else onPick && onPick(v); }));
+    const onKey = (e) => { if (e.key === "Escape") closeSheet(); }; document.addEventListener("keydown", onKey); m._k = onKey;
+  }
+  function closeSheet() { const m = $("#sheet"); if (!m) return; document.removeEventListener("keydown", m._k); m.remove(); document.body.classList.remove("noscroll"); }
+  const topicCount = (t) => DA.dialogues.filter((d) => d.topic === t).length;
+  function topicsUsedSorted() { return [...new Set(DA.dialogues.map((d) => d.topic))].filter((t) => DA.topics[t]).sort((a, b) => topicCount(b) - topicCount(a)); }
+  function openTopicMenu() {
+    openSheet({ title: "المواضيع والأقسام", icon: "layout-grid", groups: [
+      { title: "الأقسام (50 حواراً لكل قسم)", items: (DA.collections || []).map((c) => ({ value: "c:" + c.id, icon: c.icon, color: c.color, ar: c.ar, de: c.de, count: DA.dialogues.filter((d) => d.col === c.id).length, href: "#/list/" + c.id })) },
+      { title: "القوائم الخاصة", items: (DA.listMeta || []).filter((l) => DA.lists[l.id]).map((l) => ({ value: "l:" + l.id, icon: l.icon, color: l.color, ar: l.ar, de: l.de, count: listCount(l.id), href: "#/list/" + l.id })) },
+      { title: `كل المواضيع (${topicsUsedSorted().length})`, items: topicsUsedSorted().map((t) => ({ value: "t:" + t, icon: DA.topics[t].icon, color: DA.topics[t].color, ar: DA.topics[t].ar, de: DA.topics[t].de || "", count: topicCount(t), href: "#/topic/" + t })) },
+    ] });
+  }
+  function renderTopic(t) {
+    const T = DA.topics[t]; document.title = (T.de || T.ar) + " – Deutsch im Alltag";
+    const all = DA.dialogues.filter((d) => d.topic === t), dn = all.filter((d) => store.done[d.id]).length;
+    const st = { q: "", lv: 0 };
+    const groups = [{ id: "", ar: "الحوارات الأساسية", icon: "layers", color: "#0f172a" }, ...(DA.collections || [])];
+    view.innerHTML = `<section class="dhead">
+      <button class="back" onclick="history.length > 1 ? history.back() : (location.hash='#/')">${ic("arrow-right")} رجوع</button>
+      <div class="row"><div class="tico" style="background:${T.color || "var(--blue)"};width:52px;height:52px">${ic(T.icon)}</div>
+      <div style="flex:1"><h1>${esc(T.ar)}</h1>${T.de ? `<div class="de-t" lang="de">${esc(T.de)}</div>` : ""}<p class="tsub">${all.length} حواراً في هذا الموضوع</p></div></div>
+      <div class="lp">${dn}/${all.length} مكتمل<div class="bar"><i style="width:${all.length ? (dn / all.length) * 100 : 0}%"></i></div></div>
+    </section>
+    <div class="filters"><label class="search">${ic("search")}<input id="tq" placeholder="ابحث في هذا الموضوع…"></label></div>
+    <div class="pickrow"><button class="picker" id="pk-topic2">${ic(T.icon)}<span class="pv"><b>${esc(T.ar)}</b><small>غيّر الموضوع</small></span>${ic("chevron-down", "chev")}</button>
+      <button class="picker sm" id="pk-lv">${ic("layers")}<span class="pv"><b id="lv-lbl">كل المستويات</b></span>${ic("chevron-down", "chev")}</button></div>
+    <div id="tbody"></div>`;
+    const draw = () => {
+      const q = st.q.trim().toLowerCase();
+      const ok = (d) => (!st.lv || d.level === st.lv) && (!q || [d.title, d.title_ar, d.setting_ar, ...d.lines.map((l) => l[1] + " " + l[2])].join(" ").toLowerCase().includes(q));
+      const html = groups.map((g) => { const ds = all.filter((d) => (d.col || "") === g.id && ok(d)); if (!ds.length) return "";
+        return `<section class="level"><div class="level-h"><div class="tico" style="background:${g.color}">${ic(g.icon)}</div><div><h2>${esc(g.ar)}</h2><p>${ds.length} حواراً</p></div></div><div class="grid">${ds.map(cardHTML).join("")}</div></section>`; }).join("");
+      $("#tbody").innerHTML = html || `<div class="empty">لا توجد نتائج.</div>`;
+      $$("#tbody .card[data-id]").forEach((x) => (x.onclick = () => (location.hash = "#/d/" + x.dataset.id)));
+    };
+    $("#tq").oninput = (e) => { st.q = e.target.value; draw(); };
+    $("#pk-topic2").onclick = openTopicMenu;
+    $("#pk-lv").onclick = () => levelMenu(st.lv, (v) => { st.lv = +v; $("#lv-lbl").textContent = st.lv ? DA.levels.find((L) => L.id === st.lv).badge : "كل المستويات"; draw(); });
+    draw();
+  }
+  function levelMenu(cur, pick) {
+    openSheet({ title: "المستوى", icon: "layers", current: String(cur || 0), onPick: pick, groups: [{ items: [{ value: "0", icon: "layers", ar: "كل المستويات" },
+      ...DA.levels.filter((L) => !L.locked).map((L) => ({ value: String(L.id), html: `<b style="font-size:11px">${esc(L.badge)}</b>`, color: L.color, ar: L.title, de: L.badge }))] }] });
   }
 
   // ---------- Sammlungen & Listen ----------
@@ -282,8 +367,10 @@
       <button class="btn sm" id="btn-voice" title="إعدادات الصوت">${ic("settings")}</button>
     </div>
     <div class="filters"><label class="search">${ic("search")}<input id="lq" placeholder="ابحث بالألمانية أو العربية…" value="${esc(st.q)}"></label></div>
-    <div class="chips" id="catchips"><button class="chip on" data-c="">${ic("layers")} كل الأقسام</button>${cats.map((c) => `<button class="chip" data-c="${c.id}">${ic(c.icon)} ${esc(c.title_ar)} <small>${c.items.length}</small></button>`).join("")}</div>
-    ${isU ? `<div class="chips" id="flagchips"><button class="chip on" data-f="">${ic("list-filter")} الكل</button>${Object.entries(FLAGS).map(([f, v]) => `<button class="chip" data-f="${f}"><span class="flag ${v[1]}">${v[0]}</span></button>`).join("")}<button class="chip" data-f="-">بدون علامة (عادي)</button></div>` : ""}
+    <div class="pickrow">
+      <button class="picker" id="pk-cat" aria-haspopup="dialog">${ic("layers")}<span class="pv"><b id="cat-lbl">كل الأقسام</b><small id="cat-sub">${cats.length} قسماً · اضغط لاختيار قسم</small></span>${ic("chevron-down", "chev")}</button>
+      ${isU ? `<button class="picker sm" id="pk-flag" aria-haspopup="dialog">${ic("list-filter")}<span class="pv"><b id="flag-lbl">كل العبارات</b><small>نوع العبارة</small></span>${ic("chevron-down", "chev")}</button>` : ""}
+    </div>
     <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ظلّل عبارة لترجمتها • ${ic("volume-2")} للاستماع</div>
     <div id="lbody" class="selzone"></div>`;
     const draw = () => {
@@ -309,8 +396,18 @@
     $("#btn-voice").onclick = openVoiceDialog;
     $("#btn-print").onclick = () => openListPrint(id, st);
     $("#lq").oninput = (e) => { st.q = e.target.value; draw(); };
-    $$("#catchips .chip").forEach((b) => (b.onclick = () => { st.cat = b.dataset.c; $$("#catchips .chip").forEach((x) => x.classList.toggle("on", x === b)); draw(); }));
-    $$("#flagchips .chip").forEach((b) => (b.onclick = () => { st.flag = b.dataset.f; $$("#flagchips .chip").forEach((x) => x.classList.toggle("on", x === b)); draw(); }));
+    const okF = (it) => !st.flag || (st.flag === "-" ? !Object.keys(FLAGS).some((f) => it[f]) : it[st.flag]);
+    $("#pk-cat").onclick = () => openSheet({ title: "أقسام القائمة", icon: "layers", current: st.cat, search: true, onPick: (v) => {
+        st.cat = v; const c = cats.find((x) => x.id === v);
+        $("#cat-lbl").textContent = c ? c.title_ar : "كل الأقسام"; $("#cat-sub").textContent = c ? c.title + " · " + c.items.length : cats.length + " قسماً · اضغط لاختيار قسم";
+        draw(); const top = $("#lbody").getBoundingClientRect().top + window.scrollY - 140; window.scrollTo({ top: Math.max(0, top), behavior: "smooth" }); },
+      groups: [{ items: [{ value: "", icon: "layers", ar: "كل الأقسام", de: m.de, count: d.items.filter(okF).length }, ...cats.map((c) => ({ value: c.id, icon: c.icon, ar: c.title_ar, de: c.title, count: c.items.filter(okF).length }))] }] });
+    const fp = $("#pk-flag");
+    if (fp) fp.onclick = () => openSheet({ title: "نوع العبارة", icon: "list-filter", current: st.flag, onPick: (v) => {
+        st.flag = v; $("#flag-lbl").textContent = v === "" ? "كل العبارات" : v === "-" ? "عادية (بدون علامة)" : FLAGS[v][0]; draw(); },
+      groups: [{ items: [{ value: "", icon: "list-filter", ar: "كل العبارات", count: d.items.length },
+        ...Object.entries(FLAGS).map(([f, v]) => ({ value: f, html: `<span class="flag ${v[1]}" style="font-size:10px;padding:0 5px">${f.toUpperCase()}</span>`, ar: v[0], count: d.items.filter((it) => it[f]).length })),
+        { value: "-", icon: "circle", ar: "عادية (بدون علامة)", count: d.items.filter((it) => !Object.keys(FLAGS).some((f) => it[f])).length }] }] });
     draw();
     if (sub != null && sub !== "" && d.items[+sub]) {
       const el = $("#it-" + (+sub));
@@ -496,7 +593,7 @@
   // Native Textauswahl → Phrasenübersetzung
   let selT;
   function handleSelection() {
-    const zone = $(".selzone"); if (!cur || !zone) return;
+    const zone = $(".selzone"); if (!cur || !zone || Drag.on || Date.now() - Drag.swallow < 600) return;
     const s = window.getSelection(); if (!s || s.isCollapsed || !s.rangeCount) return;
     const range = s.getRangeAt(0);
     const ws = $$(".selzone .w").filter((w) => range.intersectsNode(w) && w.textContent.trim());
@@ -512,8 +609,78 @@
   }
   document.addEventListener("mouseup", (e) => { if (popEl && popEl.contains(e.target)) return; clearTimeout(selT); selT = setTimeout(handleSelection, 30); });
   document.addEventListener("touchend", (e) => { if (popEl && popEl.contains(e.target)) return; clearTimeout(selT); selT = setTimeout(handleSelection, 450); });
+  // ---------- Gedrückt halten & ziehen: Wörter markieren (Touch + Maus) ----------
+  const Drag = { t: null, on: false, li: null, a: null, b: null, x: 0, y: 0, w: null, swallow: 0, type: "" };
+  const HOLD_MS = 260;
+  function dragPaint() {
+    $$(".w.dsel").forEach((e) => e.classList.remove("dsel"));
+    if (!Drag.on) return;
+    const lo = Math.min(Drag.a, Drag.b), hi = Math.max(Drag.a, Drag.b);
+    $$(`.selzone .w[data-l="${Drag.li}"]`).forEach((e) => { const k = +e.dataset.w; if (k >= lo && k <= hi) e.classList.add("dsel"); });
+  }
+  function dragStart(w, x, y, type) {
+    dragCancel();
+    Drag.w = w; Drag.x = x; Drag.y = y; Drag.type = type;
+    Drag.t = setTimeout(() => {
+      Drag.t = null; Drag.on = true; Drag.li = +w.dataset.l; Drag.a = Drag.b = +w.dataset.w;
+      closePop(); const s = window.getSelection(); if (s) s.removeAllRanges();
+      document.body.classList.add("dragging"); dragPaint();
+      if (navigator.vibrate) try { navigator.vibrate(12); } catch (e) {}
+    }, HOLD_MS);
+  }
+  function dragMove(x, y) {
+    if (Drag.t && Math.hypot(x - Drag.x, y - Drag.y) > 10) { clearTimeout(Drag.t); Drag.t = null; Drag.w = null; return false; } // normales Scrollen
+    if (!Drag.on) return false;
+    let el = document.elementFromPoint(x, y);
+    let w = el && el.closest && el.closest(".selzone .w");
+    if (!w) { // zwischen Wörtern: nächstes Wort derselben Zeile über Position suchen
+      const ws = $$(`.selzone .w[data-l="${Drag.li}"]`); let best = null, bd = 1e9;
+      ws.forEach((e) => { const r = e.getBoundingClientRect(); const dy = y < r.top ? r.top - y : y > r.bottom ? y - r.bottom : 0; const dx = x < r.left ? r.left - x : x > r.right ? x - r.right : 0; const dd = dy * 4 + dx; if (dd < bd) { bd = dd; best = e; } });
+      if (best && bd < 120) w = best;
+    }
+    if (w && +w.dataset.l === Drag.li && +w.dataset.w !== Drag.b) { Drag.b = +w.dataset.w; dragPaint(); }
+    return true;
+  }
+  function dragEnd() {
+    if (Drag.t) { clearTimeout(Drag.t); Drag.t = null; Drag.w = null; return false; }
+    if (!Drag.on) return false;
+    const li = Drag.li, a = Math.min(Drag.a, Drag.b), b = Math.max(Drag.a, Drag.b);
+    Drag.on = false; document.body.classList.remove("dragging"); Drag.swallow = Date.now();
+    const s = window.getSelection(); if (s) s.removeAllRanges();
+    clearTimeout(selT);
+    const wEl = $(`.selzone .w[data-l="${li}"][data-w="${a}"]`);
+    $$(".w.dsel").forEach((e) => e.classList.remove("dsel"));
+    if (a === b) { if (wEl) wordPop(wEl, li, a); }
+    else spanPop(li, a, b);
+    return true;
+  }
+  function dragCancel() { if (Drag.t) clearTimeout(Drag.t); Drag.t = null; if (Drag.on) { Drag.on = false; document.body.classList.remove("dragging"); dragPaint(); } }
+  // Touch
+  document.addEventListener("touchstart", (e) => {
+    if (e.touches.length !== 1) return dragCancel();
+    const w = e.target.closest && e.target.closest(".selzone .w"); if (!w) return;
+    const t = e.touches[0]; dragStart(w, t.clientX, t.clientY, "touch");
+  }, { passive: true });
+  document.addEventListener("touchmove", (e) => {
+    if (!Drag.t && !Drag.on) return; const t = e.touches[0];
+    if (dragMove(t.clientX, t.clientY) && e.cancelable) e.preventDefault(); // kein Scrollen während des Markierens
+  }, { passive: false });
+  document.addEventListener("touchend", (e) => { if (dragEnd() && e.cancelable) e.preventDefault(); }, { passive: false });
+  document.addEventListener("touchcancel", dragCancel);
+  // Maus (gedrückt halten, dann ziehen)
+  document.addEventListener("mousedown", (e) => {
+    if (e.button !== 0 || Date.now() - (Drag.lastTouch || 0) < 800) return;
+    const w = e.target.closest && e.target.closest(".selzone .w"); if (w) dragStart(w, e.clientX, e.clientY, "mouse");
+  });
+  document.addEventListener("mousemove", (e) => { if (Drag.type === "mouse" && (Drag.t || Drag.on)) { if (dragMove(e.clientX, e.clientY)) { e.preventDefault(); const s = window.getSelection(); if (s) s.removeAllRanges(); } } });
+  document.addEventListener("mouseup", (e) => { if (Drag.type === "mouse") dragEnd(); }, true);
+  document.addEventListener("touchstart", () => (Drag.lastTouch = Date.now()), { passive: true, capture: true });
+  // Nach dem Ziehen keinen zusätzlichen Klick/Kontextmenü auslösen
+  document.addEventListener("click", (e) => { if (Date.now() - Drag.swallow < 450) { e.stopPropagation(); e.preventDefault(); } }, true);
+  document.addEventListener("contextmenu", (e) => { if (Drag.on || Drag.t || (e.target.closest && e.target.closest(".selzone .w") && Drag.type === "touch")) e.preventDefault(); });
+  document.addEventListener("selectstart", (e) => { if (Drag.on) e.preventDefault(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePop(); });
-  document.addEventListener("mousedown", (e) => { if (popEl && !popEl.contains(e.target) && !e.target.classList.contains("w")) closePop(); });
+  document.addEventListener("mousedown", (e) => { if (popEl && !popEl.contains(e.target) && !e.target.classList.contains("w") && !(bdEl && e.target === bdEl)) closePop(); });
 
   // ---------- Gespeicherte Wörter ----------
   const isSaved = (k) => store.words.some((w) => (w.key || w.de) === k || w.de === k);
@@ -645,20 +812,35 @@
 
   // ---------- Stimmen-Einstellungen ----------
   function openVoiceDialog() {
-    const m = document.createElement("div"); m.className = "modal";
-    const vs = Speech.voices;
-    m.innerHTML = `<div class="box"><h3>${ic("settings")} إعدادات الصوت</h3>
-      <label><input type="radio" name="eng" value="audio" ${store.settings.engine === "audio" ? "checked" : ""}> التسجيلات المدمجة للجمل (موصى به – تعمل دون إنترنت)</label>
-      <label><input type="radio" name="eng" value="browser" ${store.settings.engine === "browser" ? "checked" : ""}> صوت المتصفح / الجهاز</label>
-      <div style="margin-top:8px;font-size:14px">صوت المتصفح الألماني:</div>
-      ${vs.length ? `<select id="vsel" style="width:100%;padding:8px;border-radius:10px;border:1px solid #e2e8f0;font:inherit">${vs.map((v) => `<option ${v.name === (Speech.voice() || {}).name ? "selected" : ""}>${esc(v.name)}</option>`).join("")}</select>`
-        : `<div class="mt">${ic("triangle-alert")} لا يوجد صوت ألماني في هذا المتصفح. على أندرويد: الإعدادات ← تحويل النص إلى كلام ← ثبّت اللغة الألمانية. على آيفون: الإعدادات ← تسهيلات الاستخدام ← المحتوى المنطوق ← الأصوات ← Deutsch.</div>`}
-      <div class="acts"><button class="btn" id="v-test">${ic("volume-2")} تجربة</button><button class="btn primary" id="v-ok">تم</button></div></div>`;
+    const m = document.createElement("div"); m.className = "modal voice-modal";
+    const SAMPLE = "Guten Tag! Ich habe seit drei Tagen starke Rückenschmerzen. Können Sie mir bitte helfen?";
+    const appV = DA.appVoices || [];
+    const dv = Speech.voices;
+    const engDev = store.settings.engine === "device" && Speech.voice();
+    m.innerHTML = `<div class="box vbox"><h3>${ic("settings")} إعدادات الصوت</h3>
+      <div class="vsec"><div class="vsec-h">${ic("badge-check")} تسجيلات التطبيق – لغة أم <span class="tag ok">موصى به</span></div>
+        <p class="vnote">كل الجمل مسجّلة مسبقاً بأصوات ألمانية طبيعية (ألمانيا)، تعمل دون إنترنت. الرجال والنساء في الحوار لهم أصوات مختلفة.</p>
+        <label class="vopt"><input type="radio" name="vsrc" value="app" ${engDev ? "" : "checked"}><span class="vt"><b>تسجيلات التطبيق</b><small>للجمل الكاملة، وللكلمات المفردة تسجيل لكل كلمة</small></span></label>
+        <div class="vlist">${appV.map((v) => `<div class="vrow"><span class="sh-ic" style="background:${v.g === "f" ? "#db2777" : "#2563eb"};color:#fff">${ic("user-round")}</span><span class="vt"><b lang="de" dir="ltr">${esc(v.name)}</b><small>${esc(v.ar)}</small></span><button class="btn sm v-try" data-src="${esc(v.preview)}">${ic("play")} تجربة</button></div>`).join("")}</div>
+      </div>
+      <div class="vsec"><div class="vsec-h">${ic("smartphone")} أصوات الجهاز الألمانية</div>
+        <p class="vnote">تُعرض فقط الأصوات الألمانية (de-DE / de-AT / de-CH). جودتها تختلف حسب الجهاز — إذا بدا الصوت بلكنة أجنبية فاختر تسجيلات التطبيق.</p>
+        ${dv.length ? `<div class="vlist">${dv.map((v, k) => `<label class="vrow vopt"><input type="radio" name="vsrc" value="dev:${k}" ${engDev && v.name === store.settings.deviceVoice ? "checked" : ""}><span class="vt"><b dir="ltr">${esc(v.name)}</b><small dir="ltr">${esc(v.lang)}${v.localService ? " · offline" : " · online"}</small></span><button class="btn sm v-dev" data-k="${k}" type="button">${ic("play")} تجربة</button></label>`).join("")}</div>`
+          : `<div class="mt">${ic("info")} لا يوجد صوت ألماني على هذا الجهاز/المتصفح — لا مشكلة، تسجيلات التطبيق تعمل دائماً. (أندرويد: الإعدادات ← تحويل النص إلى كلام ← اللغة الألمانية. آيفون: تسهيلات الاستخدام ← المحتوى المنطوق ← الأصوات ← Deutsch.)</div>`}
+      </div>
+      <div class="acts"><button class="btn primary" id="v-ok">${ic("check")} تم</button></div></div>`;
     document.body.appendChild(m);
-    m.onclick = (e) => { if (e.target === m) m.remove(); };
-    const apply = () => { store.settings.engine = $("input[name=eng]:checked", m).value; const s = $("#vsel", m); if (s) store.settings.voice = s.value; save(); };
-    $("#v-test", m).onclick = () => { apply(); if (store.settings.engine === "audio" && cur) Player.playLine(cur, 0); else speakText("Guten Tag! Ich lerne Deutsch."); };
-    $("#v-ok", m).onclick = () => { apply(); m.remove(); };
+    m.onclick = (e) => { if (e.target === m) close(); };
+    const close = () => { apply(); Player.stopSound(); m.remove(); };
+    const apply = () => {
+      const r = $("input[name=vsrc]:checked", m); const v = r ? r.value : "app";
+      if (v.startsWith("dev:")) { store.settings.engine = "device"; store.settings.deviceVoice = dv[+v.slice(4)].name; }
+      else { store.settings.engine = "audio"; store.settings.deviceVoice = ""; }
+      save();
+    };
+    $$(".v-try", m).forEach((b) => (b.onclick = () => { Speech.stop(); Player.playFile(b.dataset.src); }));
+    $$(".v-dev", m).forEach((b) => (b.onclick = (e) => { e.preventDefault(); Player.stopSound(); Speech.speak(SAMPLE, null, dv[+b.dataset.k]); }));
+    $("#v-ok", m).onclick = close;
   }
 
   updateWordCount();

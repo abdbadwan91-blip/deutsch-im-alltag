@@ -57,7 +57,7 @@ main{max-width:1080px;margin:0 auto;padding:18px 16px 120px}
 .filters{display:flex;gap:10px;align-items:center;margin:22px 0 6px;flex-wrap:wrap}
 .search{flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px}
 .search input{border:0;outline:0;flex:1;min-width:0;width:100%;font:inherit;background:transparent}
-.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:thin}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:4px 0 8px}
 .chip{white-space:nowrap;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;font-size:13.5px;color:#334155}
 .chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
 
@@ -286,3 +286,63 @@ footer.foot{max-width:1080px;margin:0 auto;padding:0 16px 40px;color:var(--muted
   .litem .lrow .de{font-size:16px}
   .grp-h{font-size:18px}
 }
+
+/* ---------- Gedrückt halten & ziehen ---------- */
+.w.dsel{background:#2563eb;color:#fff;box-shadow:0 0 0 2px #2563eb;border-radius:4px}
+.ln .w.dsel{color:#fff}
+body.dragging,body.dragging *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}
+body.dragging .selzone{touch-action:none}
+@media (pointer:coarse){
+  .selzone .w{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+}
+
+/* ---------- Auswahl-Knopf + senkrechte Liste (Bottom-Sheet) ---------- */
+.pickrow{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 12px}
+.picker{flex:1 1 260px;min-width:0;display:flex;align-items:center;gap:10px;text-align:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 14px;font:inherit;color:var(--navy);cursor:pointer;box-shadow:var(--sh);min-height:54px}
+.picker.sm{flex:0 1 200px}
+.picker:hover{border-color:#c7d2fe}
+.picker>.ico:first-child,.picker>svg:first-child{color:var(--blue);flex:none;width:22px;height:22px}
+.picker .pv{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
+.picker .pv b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.picker .pv small{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.picker .chev{flex:none;color:var(--muted)}
+body.noscroll{overflow:hidden}
+.sheet-wrap{position:fixed;inset:0;z-index:80;background:rgba(15,23,42,0);display:flex;align-items:flex-end;justify-content:center;transition:background .2s}
+.sheet-wrap.open{background:rgba(15,23,42,.45)}
+.sheet{background:#fff;width:min(560px,100%);max-height:86vh;display:flex;flex-direction:column;border-radius:22px 22px 0 0;box-shadow:var(--sh2);transform:translateY(100%);transition:transform .22s ease-out;padding-bottom:env(safe-area-inset-bottom)}
+.sheet-wrap.open .sheet{transform:none}
+@media (min-width:700px){.sheet-wrap{align-items:center}.sheet{border-radius:22px;max-height:80vh}}
+.sh-grab{width:42px;height:5px;border-radius:9px;background:#cbd5e1;margin:8px auto 2px}
+.sh-head{display:flex;align-items:center;justify-content:space-between;padding:6px 16px 8px}
+.sh-head h3{margin:0;font-family:var(--head);color:var(--navy);font-size:18px;display:flex;gap:8px;align-items:center}
+.sh-q{margin:0 16px 8px}
+.sh-body{overflow-y:auto;overscroll-behavior:contain;padding:0 10px 14px;-webkit-overflow-scrolling:touch}
+.sh-gt{font-size:12.5px;font-weight:700;color:var(--muted);padding:12px 8px 6px}
+.sh-opt{width:100%;display:flex;align-items:center;gap:12px;background:none;border:0;border-radius:14px;padding:10px 8px;font:inherit;color:inherit;text-align:start;cursor:pointer;min-height:52px}
+.sh-opt+.sh-opt{border-top:1px solid #f1f5f9}
+.sh-opt:hover,.sh-opt:focus-visible{background:#f8fafc}
+.sh-opt.on{background:var(--blue-50)}
+.sh-ic{width:38px;height:38px;border-radius:11px;background:#f1f5f9;color:var(--navy);display:grid;place-items:center;flex:none}
+.sh-ic svg{width:19px;height:19px}
+.sh-t{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}
+.sh-t b{font-size:15px;font-weight:600}
+.sh-t small{font-size:12.5px;color:var(--muted);text-align:start;font-family:var(--de)}
+.sh-n{background:#f1f5f9;color:#334155;border-radius:99px;padding:1px 9px;font-size:12.5px;font-family:var(--de);flex:none}
+.sh-ok{color:var(--blue);flex:none}.sh-go{color:#cbd5e1;flex:none}
+
+/* ---------- Stimmen-Einstellungen ---------- */
+.modal .box.vbox{width:min(520px,100%);max-height:88vh;overflow-y:auto}
+.vsec{border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:10px}
+.vsec-h{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--navy)}
+.vnote{font-size:13px;color:var(--muted);margin:6px 0 8px;line-height:1.6}
+.vlist{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.vrow{display:flex;align-items:center;gap:10px;padding:6px 4px;border-radius:12px}
+.modal label.vopt,.modal .vrow{padding:6px 4px}
+.vrow+.vrow{border-top:1px solid #f1f5f9}
+.vt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}
+.vt b{font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vt small{font-size:12px;color:var(--muted)}
+.sh-ok,.sh-go,.picker .chev{width:18px;height:18px;flex:none}
+.picker>svg.ico:first-child{width:22px;height:22px}
+.secnav{flex-wrap:wrap;overflow:visible!important}
+@media (max-width:640px){.secnav{display:grid!important;grid-template-columns:1fr 1fr;gap:6px}.secnav .chip{justify-content:center}}
