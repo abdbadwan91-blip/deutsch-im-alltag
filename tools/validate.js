@@ -9,7 +9,7 @@ for (const f of [...files.map((f) => 'data/' + f), ...fs.readdirSync(ROOT + '/js
 }
 const ctx = { window: {}, console }; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(ROOT + '/js/core.js', 'utf8'), ctx); const DA = ctx.window.DA; ctx.DA = DA;
-const order = [...fs.readFileSync(ROOT + '/index.html', 'utf8').matchAll(/src="(data\/[^"]+)"/g)].map((m) => m[1]);
+const order = [...fs.readFileSync(ROOT + "/index.html", "utf8").matchAll(/src="(data\/[^"?]+)/g)].map((m) => m[1]);
 for (const f of order) vm.runInContext(fs.readFileSync(ROOT + '/' + f, 'utf8'), ctx);
 const ids = new Set(); const cnt = {};
 for (const d of DA.dialogues) {

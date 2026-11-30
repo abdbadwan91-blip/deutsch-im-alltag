@@ -25,6 +25,7 @@
   }
 
   // ---------- Sprachausgabe ----------
+  const AUDIO_V = "v3"; // Cache-Bust nach Neuaufnahme aller Stimmen
   const Speech = {
     voices: [], ok: "speechSynthesis" in window,
     // nur echte deutsche Stimmen (de, de-DE, de-AT, de-CH) – niemals englische Engines
@@ -59,7 +60,7 @@
       const el = $(`.ln[data-i="${i}"]`); if (el) { el.classList.add("playing"); if (this.playing) el.scrollIntoView({ block: "center", behavior: "smooth" }); }
       const done = () => { el && el.classList.remove("playing"); onend && onend(); };
       if ((store.settings.engine !== "device" || !Speech.voice()) && this.hasAudio(d, i)) {
-        this.audio.src = `assets/audio/${d.id}/${i}.mp3`; this.audio.playbackRate = store.settings.rate;
+        this.audio.src = `assets/audio/${d.id}/${i}.mp3?${AUDIO_V}`; this.audio.playbackRate = store.settings.rate;
         this.audio.onended = done; this.audio.onerror = () => { this.speakFallback(d, i, done); };
         this.audio.play().catch(() => this.speakFallback(d, i, done));
       } else this.speakFallback(d, i, done);
@@ -87,7 +88,7 @@
   function speakText(text, d, lineIdx, opts = {}) {
     Player.stopSound();
     const wk = wordKey(text), wa = DA.wordAudio && DA.wordAudio[wk];
-    if (!/\s/.test(wk) && wa) return Player.playFile(`assets/audio/w/${wa}.mp3`, (ok) => { if (!ok) speakText2(text, d, lineIdx); });
+    if (!/\s/.test(wk) && wa) return Player.playFile(`assets/audio/w/${wa}.mp3?${AUDIO_V}`, (ok) => { if (!ok) speakText2(text, d, lineIdx); });
     speakText2(text, d, lineIdx);
   }
   function speakText2(text, d, lineIdx) {
@@ -371,7 +372,7 @@
       <button class="picker" id="pk-cat" aria-haspopup="dialog">${ic("layers")}<span class="pv"><b id="cat-lbl">كل الأقسام</b><small id="cat-sub">${cats.length} قسماً · اضغط لاختيار قسم</small></span>${ic("chevron-down", "chev")}</button>
       ${isU ? `<button class="picker sm" id="pk-flag" aria-haspopup="dialog">${ic("list-filter")}<span class="pv"><b id="flag-lbl">كل العبارات</b><small>نوع العبارة</small></span>${ic("chevron-down", "chev")}</button>` : ""}
     </div>
-    <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ظلّل عبارة لترجمتها • ${ic("volume-2")} للاستماع</div>
+    <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ${ic("hand")} اضغط مطوّلاً على كلمة ثم اسحب إصبعك على الكلمات التالية لترجمة العبارة • ${ic("volume-2")} للاستماع</div>
     <div id="lbody" class="selzone"></div>`;
     const draw = () => {
       const q = st.q.trim().toLowerCase();
@@ -469,7 +470,7 @@
       <button class="btn sm" id="btn-print">${ic("printer")}<span class="lbl">طباعة</span></button>
       <button class="btn sm" id="btn-voice" title="إعدادات الصوت">${ic("settings")}</button>
     </div>
-    <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ظلّل كلمتين أو أكثر (أو استخدم «تحديد عبارة») لترجمة العبارة • ${ic("volume-2")} لسماع الجملة</div>
+    <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ${ic("hand")} اضغط مطوّلاً على كلمة ثم اسحب على الكلمات التالية، وارفع إصبعك لترى ترجمة العبارة • ${ic("volume-2")} لسماع الجملة</div>
     <div class="secnav"><a class="chip" href="javascript:void 0" data-go="sec-dlg">${ic("message-circle")} الحوار</a><a class="chip" data-go="sec-ph" href="javascript:void 0">${ic("star")} عبارات مفيدة</a><a class="chip" data-go="sec-vo" href="javascript:void 0">${ic("book-open")} المفردات</a><a class="chip" data-go="sec-q" href="javascript:void 0">${ic("list-checks")} الأسئلة</a></div>
     <section class="dlg selzone" id="sec-dlg">${d.lines.map((l, i) => lineHTML(d, l, i)).join("")}</section>
     <section class="sec" id="sec-tip"><h2>${ic("lightbulb")} نصيحة</h2><div class="tip">${ic("info")}<div>${esc(d.tip)}</div></div></section>
