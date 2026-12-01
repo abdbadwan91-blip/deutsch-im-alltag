@@ -41,7 +41,9 @@ public final class Picker {
         return row;
     }
 
-    static String sourceName(String id) {
+    static String sourceName(Context c, String id) {
+        if (id.equals("rev")) { int n = UserLists.reviewOpen(c); return "قائمة المراجعة" + (n > 0 ? " (" + n + ")" : " (فارغة)"); }
+        if (id.equals("fav")) { int n = UserLists.favs(c).length(); return "★ الجمل المفضلة" + (n > 0 ? " (" + n + ")" : " (فارغة)"); }
         if (id.equals("d")) return "الحوارات الأساسية";
         String[] s = Cards.SOURCES.get(id); return s == null ? id : s[0];
     }
@@ -50,7 +52,7 @@ public final class Picker {
         Cards.load(c);
         FlowLayout f = new FlowLayout(c);
         for (String id : Prefs.ALL_SOURCES) {
-            String label = sourceName(id);
+            String label = sourceName(c, id);
             if (counts) label += "  " + Cards.count(c, false, java.util.Collections.singleton(id), java.util.Collections.emptySet()) + " جملة";
             TextView t = chip(c, label, Prefs.sources(c).contains(id));
             t.setOnClickListener(v -> { Set<String> s = Prefs.sources(c); boolean on = !s.contains(id); if (on) s.add(id); else s.remove(id); Prefs.setSources(c, s); style(c, t, on); changed.run(); });

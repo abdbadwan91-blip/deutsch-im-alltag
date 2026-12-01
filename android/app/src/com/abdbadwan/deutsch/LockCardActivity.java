@@ -20,6 +20,8 @@ import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextClock;
 import android.widget.TextView;
+import android.widget.ImageView;
+import android.widget.Toast;
 import java.io.File;
 import java.util.Locale;
 import java.util.Set;
@@ -117,6 +119,21 @@ public class LockCardActivity extends Activity {
         TextView chip = Ui.text(this, (card.question ? "سؤال · " : "") + Cards.label(card), 12, Ui.BLUE, true);
         chip.setBackground(Ui.round(this, 0xFFEFF6FF, 20)); chip.setPadding(dp(10), dp(4), dp(10), dp(4)); chip.setSingleLine(true); chip.setEllipsize(android.text.TextUtils.TruncateAt.END);
         head.addView(chip, new LinearLayout.LayoutParams(0, -2, 1) {{ setMarginEnd(dp(8)); }});
+        if (!card.question && !"rev".equals(card.kind) && card.audio != null && card.audio.contains("/")) {
+            final ImageView star = new ImageView(this); star.setPadding(dp(9), dp(9), dp(9), dp(9));
+            final boolean[] on = {UserLists.isFav(this, card.audio)};
+            star.setImageResource(on[0] ? R.drawable.ic_star_fill : R.drawable.ic_star);
+            Ui.ripple(star, Ui.round(this, 0xFFFFFBEB, 20), 0x33D97706);
+            star.setContentDescription(on[0] ? "أزل من الجمل المفضلة" : "أضف إلى الجمل المفضلة");
+            star.setOnClickListener(v -> {
+                on[0] = UserLists.toggleFav(this, card.audio, card.de, card.ar, card.title == null ? "" : card.title);
+                star.setImageResource(on[0] ? R.drawable.ic_star_fill : R.drawable.ic_star);
+                star.setContentDescription(on[0] ? "أزل من الجمل المفضلة" : "أضف إلى الجمل المفضلة");
+                Toast.makeText(this, on[0] ? "★ أُضيفت إلى الجمل المفضلة" : "أُزيلت من المفضلة", Toast.LENGTH_SHORT).show();
+            });
+            LinearLayout.LayoutParams stl = new LinearLayout.LayoutParams(dp(40), dp(40)); stl.setMarginEnd(dp(6));
+            head.addView(star, stl);
+        }
         if (!card.question && card.audio != null && !card.audio.isEmpty()) {
             LinearLayout spk = new LinearLayout(this); spk.setGravity(Gravity.CENTER);
             Ui.ripple(spk, Ui.round(this, 0xFFEFF6FF, 20), 0x332563EB);
@@ -125,12 +142,32 @@ public class LockCardActivity extends Activity {
             head.addView(spk, new LinearLayout.LayoutParams(dp(40), dp(40)));
         }
         cardBox.addView(head);
+        if (card.hint != null) {
+            TextView h = Ui.text(this, card.hint, 13, 0xFF92400E, false); h.setBackground(Ui.round(this, 0xFFFFFBEB, 12));
+            h.setPadding(dp(10), dp(8), dp(10), dp(8)); LinearLayout.LayoutParams hl = new LinearLayout.LayoutParams(-1, -2); hl.topMargin = dp(10);
+            cardBox.addView(h, hl);
+        }
 
         TextView de = Ui.de(this, card.de, card.de.length() > 90 ? 21 : 25, Ui.INK);
         de.setPadding(0, dp(14), 0, dp(4));
         cardBox.addView(de);
 
-        if (!card.question) {
+        if ("rev".equals(card.kind)) {
+            if (card.sentence != null && !card.sentence.isEmpty() && !card.sentence.equals(card.de)) {
+                TextView sv = Ui.de(this, "", 17, 0xFF334155); sv.setTypeface(null); sv.setText(highlight(card.sentence, card.de)); sv.setPadding(0, dp(4), 0, 0);
+                cardBox.addView(sv);
+            }
+            String ar = (card.ar == null || card.ar.isEmpty() ? "" : card.ar) + (card.sentenceAr == null || card.sentenceAr.isEmpty() ? "" : (card.ar == null || card.ar.isEmpty() ? "" : "\n\n") + "الجملة: " + card.sentenceAr);
+            cardBox.addView(arabicReveal(ar));
+            LinearLayout acts = new LinearLayout(this); acts.setPadding(0, dp(12), 0, 0);
+            LinearLayout ok = Ui.button(this, R.drawable.ic_check, "حفظتها", 0xFFDCFCE7, 0xFF166534, 14);
+            ok.setOnClickListener(v -> { UserLists.reviewAction(this, card.key, "ok"); Toast.makeText(this, "رائع! نُقلت إلى «حفظتها» ✓", Toast.LENGTH_SHORT).show(); showNext(); });
+            LinearLayout del = Ui.button(this, R.drawable.ic_trash_2, "حذف", 0xFFF1F5F9, Ui.MUTED, 14);
+            del.setOnClickListener(v -> { UserLists.reviewAction(this, card.key, "del"); showNext(); });
+            LinearLayout.LayoutParams ol = Ui.lpW(1.3f); ol.setMarginEnd(dp(8));
+            acts.addView(ok, ol); acts.addView(del, Ui.lpW(1));
+            cardBox.addView(acts);
+        } else if (!card.question) {
             cardBox.addView(arabicReveal(card.ar));
         } else {
             if (card.ar != null && !card.ar.isEmpty()) cardBox.addView(arabicReveal(card.ar));
@@ -156,6 +193,23 @@ public class LockCardActivity extends Activity {
             }
         }
         if (sheet != null) sheet.bringToFront();
+    }
+
+    /** Markiert die gespeicherte Wortgruppe im Satz (Satzzeichen dazwischen erlaubt, Artikel optional). */
+    private CharSequence highlight(String sent, String part) {
+        android.text.SpannableString sp = new android.text.SpannableString(sent);
+        String[] ws = part.trim().split("\\s+");
+        for (int start = 0; start < Math.min(2, ws.length); start++) {
+            StringBuilder re = new StringBuilder();
+            for (int i = start; i < ws.length; i++) { if (re.length() > 0) re.append("[^\\p{L}\\p{N}]+"); re.append(java.util.regex.Pattern.quote(ws[i])); }
+            java.util.regex.Matcher m = java.util.regex.Pattern.compile(re.toString(), java.util.regex.Pattern.CASE_INSENSITIVE | java.util.regex.Pattern.UNICODE_CASE).matcher(sent);
+            if (m.find()) {
+                sp.setSpan(new android.text.style.BackgroundColorSpan(0xFFFDE68A), m.start(), m.end(), 0);
+                sp.setSpan(new android.text.style.StyleSpan(android.graphics.Typeface.BOLD), m.start(), m.end(), 0);
+                break;
+            }
+        }
+        return sp;
     }
 
     private View arabicReveal(String ar) {
@@ -191,7 +245,10 @@ public class LockCardActivity extends Activity {
 
     // ---------- Ton: gespeicherte/entfernte Aufnahme, sonst Android-TTS (Deutsch) ----------
     private void speak() {
-        final String rel = "assets/audio/" + card.audio + ".mp3"; final String text = card.de;
+        final boolean rev = "rev".equals(card.kind);
+        final String rel = rev ? (card.wordAudio != null && !card.wordAudio.isEmpty() ? "assets/audio/w/" + card.wordAudio + ".mp3" : null) : "assets/audio/" + card.audio + ".mp3";
+        final String text = rev ? card.de.replaceFirst("^(der|die|das) ", "") : card.de;
+        if (rel == null) { tts(text); return; }
         new Thread(() -> {
             File f = AudioCache.get(this, rel);
             runOnUiThread(() -> {

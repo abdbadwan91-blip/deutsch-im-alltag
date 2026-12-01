@@ -18,6 +18,8 @@ public final class Cards {
     public static final class Card {
         public boolean question; public String src, topic, de, ar, audio, title;
         public String[] options; public int answer = -1; public String sample, explain;
+        /** "rev" / "fav" für persönliche Listen; key = Eintragsschlüssel; sentence/sentenceAr = Kontext; wordAudio = Wortaufnahme */
+        public String kind, key, sentence, sentenceAr, wordAudio, hint; public int count;
     }
     private static JSONObject root;
     public static final Map<String, String[]> SOURCES = new LinkedHashMap<>();
@@ -50,22 +52,54 @@ public final class Cards {
         return n;
     }
 
-    /** Zufällige Karte, die zuletzt gezeigten 30 werden vermieden. */
+    /** Zufällige Karte, die zuletzt gezeigten 30 werden vermieden. Persönliche Listen (Review/Favoriten) bekommen
+     *  die Hälfte der Karten, wenn zusätzlich andere Quellen gewählt sind – sonst gingen sie in 5000 Sätzen unter. */
     public static synchronized Card next(Context c) {
         load(c);
+        Set<String> src = Prefs.sources(c);
+        boolean wantRev = src.contains("rev"), wantFav = src.contains("fav");
+        List<String> personal = new ArrayList<>();
+        if (wantRev && UserLists.reviewOpen(c) > 0) personal.add("rev");
+        if (wantFav && UserLists.favs(c).length() > 0) personal.add("fav");
+        boolean regular = false; for (String x : src) if (!x.equals("rev") && !x.equals("fav")) regular = true;
+        if (!personal.isEmpty() && (!regular || rnd.nextInt(2) == 0)) {
+            Card k = personal(c, personal.get(rnd.nextInt(personal.size())));
+            if (k != null) return k;
+        }
         String mode = Prefs.mode(c);
         boolean q = mode.equals("q") || (mode.equals("m") && rnd.nextInt(3) == 0);
-        Card card = pick(c, q);
-        if (card == null) card = pick(c, !q);
-        if (card == null) { // nichts ausgewählt → aus allem
-            Card fb = new Card(); fb.de = "Wähle in den Einstellungen eine Liste aus."; fb.ar = "اختر قائمة من الإعدادات (زر الترس الصغير)."; fb.src = ""; fb.topic = ""; fb.title = ""; return fb;
+        Card card = regular ? pick(c, q, src) : null;
+        if (card == null && regular) card = pick(c, !q, src);
+        if (card == null) { // nur leere persönliche Listen gewählt (oder gar nichts) → Hinweis + Karte aus allen Listen
+            java.util.HashSet<String> all = new java.util.HashSet<>(java.util.Arrays.asList(Prefs.ALL_SOURCES));
+            card = pick(c, q, all); if (card == null) card = pick(c, false, all);
+            if (wantRev || wantFav) card.hint = (wantRev ? "قائمة المراجعة" : "الجمل المفضلة") + (wantRev && wantFav ? " والجمل المفضلة فارغتان" : " فارغة") + " بعد — "
+                    + (wantRev ? "انقر كلمات في التطبيق لتُحفظ تلقائياً" : "اضغط ☆ بجانب جملة في التطبيق") + ". هذه بطاقة من القوائم الأخرى.";
+            else card.hint = "لم تختر أي قائمة — هذه بطاقة من كل القوائم.";
         }
         return card;
     }
 
-    private static Card pick(Context c, boolean q) {
+    private static Card personal(Context c, String kind) {
+        JSONArray a = kind.equals("rev") ? UserLists.review(c) : UserLists.favs(c);
+        List<JSONObject> items = new ArrayList<>();
+        for (int i = 0; i < a.length(); i++) { JSONObject o = a.optJSONObject(i); if (o != null && !(kind.equals("rev") && o.optBoolean("ok"))) items.add(o); }
+        if (items.isEmpty()) return null;
+        JSONObject o = items.get(rnd.nextInt(items.size()));
+        for (int t = 0; t < 6 && items.size() > 3 && recent.contains(kind + o.optString("k")); t++) o = items.get(rnd.nextInt(items.size()));
+        recent.addLast(kind + o.optString("k")); while (recent.size() > 30) recent.removeFirst();
+        Card k = new Card(); k.kind = kind; k.key = o.optString("k"); k.src = o.optString("src"); k.topic = o.optString("tp"); k.title = o.optString("title");
+        k.audio = o.optString("src") + "/" + o.optInt("li");
+        if (kind.equals("rev")) {
+            k.de = o.optString("de"); k.ar = o.optString("ar"); k.sentence = o.optString("sde"); k.sentenceAr = o.optString("sar");
+            k.wordAudio = o.optString("wa"); k.count = o.optInt("n", 1);
+        } else { k.de = o.optString("de"); k.ar = o.optString("ar"); }
+        return k;
+    }
+
+    private static Card pick(Context c, boolean q, Set<String> src) {
         JSONArray arr = root.optJSONArray(q ? "q" : "s");
-        Set<String> src = Prefs.sources(c), topics = Prefs.topics(c);
+        Set<String> topics = Prefs.topics(c);
         List<Integer> idx = new ArrayList<>();
         for (int i = 0; i < arr.length(); i++) if (ok(arr.optJSONArray(i), src, topics)) idx.add(i);
         if (idx.isEmpty()) return null;
@@ -85,6 +119,8 @@ public final class Cards {
     }
 
     public static String label(Card k) {
+        if ("rev".equals(k.kind)) return "قائمة المراجعة" + (k.count > 1 ? " · ×" + k.count : "") + (k.title.isEmpty() ? "" : " · " + k.title);
+        if ("fav".equals(k.kind)) return "★ الجمل المفضلة" + (k.title.isEmpty() ? "" : " · " + k.title);
         String[] s = SOURCES.get(k.src); String[] t = TOPICS.get(k.topic);
         if ("d".equals(k.src)) return "حوار أساسي" + (t != null ? " · " + t[0] : "");
         return s == null ? "" : s[0];

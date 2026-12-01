@@ -10,11 +10,19 @@
 
   // ---------- Speicher ----------
   const KEY = "deutschApp.v1";
-  const store = Object.assign({ done: {}, scores: {}, words: [], settings: { rate: 1, showAr: false, engine: "audio", voice: "" }, last: null }, JSON.parse(localStorage.getItem(KEY) || "{}"));
+  const store = Object.assign({ done: {}, scores: {}, words: [], review: [], favs: [], settings: { rate: 1, showAr: false, engine: "audio", voice: "" }, last: null }, JSON.parse(localStorage.getItem(KEY) || "{}"));
   store.settings = Object.assign({ rate: 1, showAr: false, engine: "audio", voice: "", deviceVoice: "" }, store.settings);
   if (store.settings.engine === "browser" && store.settings.voice && !store.settings.deviceVoice) store.settings.deviceVoice = store.settings.voice;
   if (store.settings.engine !== "device") store.settings.engine = store.settings.engine === "browser" && store.settings.deviceVoice ? "device" : "audio";
-  const save = () => { localStorage.setItem(KEY, JSON.stringify(store)); updateWordCount(); };
+  const save = () => { localStorage.setItem(KEY, JSON.stringify(store)); updateWordCount(); syncReview(); };
+  // Android-Hülle: Review-Liste für die Sperrbildschirm-Karte an die native Seite spiegeln
+  let lastRevSync = null, lastFavSync = null;
+  function syncReview() {
+    if (!window.AndroidApp || !window.AndroidApp.saveReview) return;
+    const j = JSON.stringify(store.review || []), f = JSON.stringify(store.favs || []);
+    if (j !== lastRevSync) try { window.AndroidApp.saveReview(j); lastRevSync = j; } catch (e) {}
+    if (f !== lastFavSync && window.AndroidApp.saveFavs) try { window.AndroidApp.saveFavs(f); lastFavSync = f; } catch (e) {}
+  }
   const updateWordCount = () => { $("#words-cnt").textContent = store.words.length; };
 
   // ---------- Toast ----------
@@ -108,6 +116,8 @@
     else if (p === "list" && DA.lists[id]) renderList(id, sub);
     else if (p === "topic" && DA.topics[id]) renderTopic(id);
     else if (p === "words") renderWords();
+    else if (p === "review") renderReview();
+    else if (p === "favs") renderFavs();
     else if (p === "help") renderHelp();
     else renderHome();
     if (!(p === "list" && sub)) window.scrollTo(0, 0);
@@ -155,6 +165,8 @@
     </div>
     <div class="pickrow">
       <button class="picker" id="pk-topics" aria-haspopup="dialog">${ic("layout-grid")}<span class="pv"><b>المواضيع والأقسام</b><small>${topicsUsed.length} موضوعاً · ${(DA.collections || []).length} أقسام · قائمتان</small></span>${ic("chevron-down", "chev")}</button>
+      <a class="picker rev-entry" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>قائمة المراجعة</b><small>${reviewSub()}</small></span>${ic("chevron-left", "chev")}</a>
+      <a class="picker fav-entry" id="pk-favs" href="#/favs"><span class="fav on">${STAR}</span><span class="pv"><b>الجمل المفضلة</b><small>${(store.favs || []).length ? (store.favs || []).length + " جملة بنجمة" : "اضغط النجمة ☆ بجانب أي جملة"}</small></span>${ic("chevron-left", "chev")}</a>
     </div>
     <div id="levels"></div>`;
     $("#q").oninput = (e) => { filter.q = e.target.value; drawLevels(); };
@@ -347,7 +359,7 @@
     return `<div class="ln litem ${it.o ? "off" : ""}" data-i="${it.i}" id="it-${it.i}">
       <div class="bub">
         <div class="lrow"><p class="de" lang="de" dir="ltr">${who}${de}</p>
-          <span class="tools"><button class="ib play" title="استمع">${ic("volume-2")}</button><button class="ib sv" title="احفظ في كلماتي">${ic(isSaved(it.de) ? "bookmark-check" : "bookmark")}</button></span></div>
+          <span class="tools"><button class="ib play" title="استمع">${ic("volume-2")}</button><button class="ib sv" title="احفظ في كلماتي">${ic(isSaved(it.de) ? "bookmark-check" : "bookmark")}</button>${starBtn(id, it.i)}</span></div>
         ${it.std && it.std !== it.de ? `<div class="std" lang="de" dir="ltr"><small>Standard:</small> ${esc(it.std)}</div>` : ""}
         <div class="ar-m">${esc(it.ar)}</div>
         ${it.note || flags ? `<div class="note">${flags}${it.note ? `<span>${esc(it.note)}</span>` : ""}</div>` : ""}
@@ -393,6 +405,7 @@
       $$("#lbody .litem").forEach((el) => {
         const i = +el.dataset.i; const it = d.items[i];
         $(".play", el).onclick = (e) => { e.stopPropagation(); Player.playing = false; Player.playLine(d, i); };
+        bindStar(el, d, i);
         $(".sv", el).onclick = (e) => { e.stopPropagation(); toggleSave({ de: it.de, key: it.de, ar: it.ar, info: it.std && it.std !== it.de ? "= " + it.std : "" }); $(".sv", el).innerHTML = ic(isSaved(it.de) ? "bookmark-check" : "bookmark"); };
       });
       $$("#lbody .w").forEach((w) => w.addEventListener("click", onWordClick));
@@ -500,6 +513,7 @@
       const i = +el.dataset.i;
       $(".play", el).onclick = (e) => { e.stopPropagation(); Player.playing = false; Player.playLine(d, i); };
       $(".tr", el).onclick = (e) => { e.stopPropagation(); $(".ar", el).classList.toggle("hidden"); };
+      bindStar(el, d, i);
     });
     $$("#sec-dlg .w").forEach((w) => w.addEventListener("click", onWordClick));
     renderQuiz(d);
@@ -517,7 +531,7 @@
       <div class="bub">
         <div class="who"><b>${esc(s.name)}</b><span>${esc(s.role)}</span><span class="tools">
           <button class="ib play" title="استمع لهذه الجملة">${ic("volume-2")}</button>
-          <button class="ib tr" title="أظهر/أخفِ الترجمة">${ic("languages")}</button></span></div>
+          <button class="ib tr" title="أظهر/أخفِ الترجمة">${ic("languages")}</button>${starBtn(d.id, i)}</span></div>
         ${off ? `<div class="offnote">${ic("triangle-alert")} عبارة عدائية يقولها المعتدي — للفهم فقط، لا تُستخدم</div>` : ""}
         <p class="de" lang="de">${de}</p>
         <div class="ar ${store.settings.showAr ? "" : "hidden"}">${esc(l[2].replace(/ \| /g, " "))}</div>
@@ -567,6 +581,7 @@
     w.classList.add("act");
     $("#p-say", p).onclick = () => speakText(word, d, li);
     $("#p-line", p).onclick = () => Player.playLine(d, li);
+    addReview(d, li, wi, wi, (g && DA.ARTICLE[g.type] && g.type !== "pl" ? DA.ARTICLE[g.type] + " " : "") + word, g ? g.ar : "", word);
     const sv = $("#p-save", p); if (sv) sv.onclick = () => { toggleSave({ de: (DA.ARTICLE[g.type] && g.type !== "pl" ? DA.ARTICLE[g.type] + " " : "") + word, key: word, ar: g.ar, info: g.info }); sv.innerHTML = `${ic(isSaved(word) ? "bookmark-check" : "bookmark")} ${isSaved(word) ? "محفوظة" : "احفظ"}`; };
   }
   function spanPop(li, a, b, extra) {
@@ -584,6 +599,7 @@
       <div class="acts"><button class="btn sm" id="p-say">${ic("volume-2")} استمع</button>${!r.exact ? `<button class="btn sm" id="p-mt" title="اختياري – يحتاج اتصالاً بالإنترنت">${ic("globe")} ترجمة آلية (إنترنت)</button>` : ""}<button class="btn sm" id="p-save">${ic("bookmark")} احفظ العبارة</button></div>
       <div id="mt-out"></div>`, rect);
     spans.forEach((x) => x.classList.add("sel"));
+    addReview(d, li, a, b, r.de, r.exact ? r.ar : r.pieces.map((x) => x.ar).filter((x) => x && x !== "—").join(" · "), r.de, !r.exact);
     $("#p-say", p).onclick = () => speakText(r.deFull || r.de, d, li);
     $("#p-save", p).onclick = () => { toggleSave({ de: r.de, key: r.de, ar: r.exact ? r.ar : r.context }); $("#p-save", p).innerHTML = `${ic("bookmark-check")} محفوظة`; };
     const mt = $("#p-mt", p); if (mt) mt.onclick = () => machineTranslate(r.de, $("#mt-out", p), mt);
@@ -697,6 +713,173 @@
     if (i >= 0) { store.words.splice(i, 1); toast("أُزيلت من «كلماتي»."); } else { store.words.unshift({ ...item, from: cur && cur.id, t: Date.now() }); toast("حُفظت في «كلماتي» ✓"); }
     save();
   }
+  // ---------- Review-Liste (automatisch: jedes angetippte Wort / jede übersetzte Auswahl) ----------
+  function reviewSub() {
+    const r = store.review || []; const open = r.filter((x) => !x.ok).length;
+    return r.length ? `${r.length} كلمة وعبارة · ${open} للمراجعة` : "تُحفظ هنا كل كلمة تترجمها تلقائياً";
+  }
+  function addReview(d, li, a, b, de, ar, plain, approx) {
+    if (!d || !de || !de.trim()) return;
+    const tk = DA.tokenizeLine(d.lines[li]); const ws = tk.parts.filter((p) => p.t === "w");
+    const sIdx = [...new Set(ws.slice(a, b + 1).map((w) => w.s))];
+    const sde = sIdx.map((k) => tk.deSents[k]).join(" "), sar = sIdx.map((k) => tk.arSents[k]).join(" ");
+    const k = wordKey(plain || de); const now = Date.now();
+    const wa = !/\s/.test(k) && DA.wordAudio && DA.wordAudio[k] ? DA.wordAudio[k] : "";
+    const src = d.id, title = d.title_ar || d.title || "", tp = d.topic || "";
+    if (!store.review) store.review = [];
+    const i = store.review.findIndex((x) => x.k === k);
+    if (i >= 0) {
+      const x = store.review[i]; x.n = (x.n || 1) + 1; x.lt = now;
+      Object.assign(x, { de, ar: ar || x.ar, sde, sar, src, li, title, tp, wa: wa || x.wa || "", ap: !!approx });
+      store.review.splice(i, 1); store.review.unshift(x);
+    } else store.review.unshift({ k, de, ar: ar || "", sde, sar, src, li, title, tp, wa, ap: !!approx, n: 1, t: now, lt: now, ok: false });
+    if (store.review.length > 2000) store.review.length = 2000;
+    save();
+  }
+  function revDoc(x) { return DA.byId[x.src] || (DA.lists[x.src] ? listPseudo(x.src) : null); }
+  function revHref(x) { return DA.byId[x.src] ? `#/d/${x.src}` : DA.lists[x.src] ? `#/list/${x.src}?q=${encodeURIComponent(x.sde.slice(0, 40))}` : "#/"; }
+  function markIn(sent, part) {
+    const words = part.split(/\s+/).filter(Boolean); const esr = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    let m = null;
+    for (const ws of [words, words.slice(1)]) { // mit Artikel, sonst ohne (der/die/das aus dem Wörterbuch)
+      if (!ws.length) continue;
+      try { m = new RegExp(ws.map(esr).join("[^\\p{L}\\p{N}]+"), "iu").exec(sent); } catch (e) { m = null; }
+      if (m) break;
+    }
+    return !m ? esc(sent) : esc(sent.slice(0, m.index)) + "<mark>" + esc(m[0]) + "</mark>" + esc(sent.slice(m.index + m[0].length));
+  }
+  const fmtDate = (t) => { const d = new Date(t); return `${d.getDate()}.${d.getMonth() + 1}.${d.getFullYear()}`; };
+  function applyNativeReviewOps() { // Aktionen von der Sperrbildschirm-Karte (gelernt/gelöscht)
+    if (!window.AndroidApp || !window.AndroidApp.takeReviewOps) return false;
+    let ops = []; try { ops = JSON.parse(window.AndroidApp.takeReviewOps() || "[]"); } catch (e) {}
+    if (!ops.length) return false;
+    ops.forEach((o) => {
+      if (o.op === "fav" || o.op === "unfav") { // Stern auf der Sperrkarte, k = "<quelle>/<zeile>"
+        if (!store.favs) store.favs = [];
+        const j = store.favs.findIndex((f) => f.k === o.k); if (j >= 0) store.favs.splice(j, 1);
+        if (o.op === "fav") { const [src, li] = [o.k.slice(0, o.k.lastIndexOf("/")), +o.k.slice(o.k.lastIndexOf("/") + 1)]; const d = DA.byId[src] || (DA.lists[src] ? listPseudo(src) : null);
+          if (d && d.lines[li]) store.favs.unshift(favEntry(d, li)); }
+        return;
+      }
+      const i = (store.review || []).findIndex((x) => x.k === o.k); if (i < 0) return; if (o.op === "del") store.review.splice(i, 1); else if (o.op === "ok") store.review[i].ok = true;
+    });
+    save(); return true;
+  }
+  applyNativeReviewOps(); syncReview();
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && applyNativeReviewOps()) { if (/^#\/review/.test(location.hash)) renderReview(); else if (/^#\/favs/.test(location.hash)) renderFavs(); } });
+  let revFilter = "open";
+  function renderReview() {
+    document.title = "قائمة المراجعة – Deutsch im Alltag";
+    const all = (store.review || []).slice().sort((a, b) => b.lt - a.lt);
+    const open = all.filter((x) => !x.ok), done = all.filter((x) => x.ok);
+    const list = revFilter === "open" ? open : revFilter === "ok" ? done : all;
+    view.innerHTML = `<section class="page rev"><button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button>
+      <h1>${ic("list-checks")} قائمة المراجعة</h1>
+      <p class="tsub">كل كلمة تنقر عليها وكل عبارة تترجمها تُحفظ هنا تلقائياً مع جملتها. راجعها حتى لا تنساها${window.AndroidApp ? "، ويمكن عرضها على شاشة القفل (إعدادات الهاتف ← القوائم ← قائمة المراجعة)" : ""}.</p>
+      <div class="rev-bar">
+        <div class="seg" role="tablist">
+          <button class="${revFilter === "open" ? "on" : ""}" data-f="open">لم أحفظها بعد <b>${open.length}</b></button>
+          <button class="${revFilter === "all" ? "on" : ""}" data-f="all">الكل <b>${all.length}</b></button>
+          <button class="${revFilter === "ok" ? "on" : ""}" data-f="ok">حفظتها <b>${done.length}</b></button>
+        </div>
+        ${list.length ? `<button class="btn primary sm" id="rev-start">${ic("play")} مراجعة سريعة</button>` : ""}
+      </div>
+      <div id="rev-card"></div>
+      ${list.length ? `<div class="rlist">${list.map((x) => `<div class="ritem ${x.ok ? "ok" : ""}" data-k="${esc(x.k)}">
+        <button class="ib r-say" title="استمع">${ic("volume-2")}</button>
+        <div class="txt">
+          <div class="g" lang="de">${artColor(x.de)}${x.n > 1 ? `<span class="rn">×${x.n}</span>` : ""}</div>
+          <div class="a">${x.ar ? esc(x.ar) : "<i>—</i>"}${x.ap ? ` <small class="apx">تقريبية</small>` : ""}</div>
+          <div class="s" lang="de">${markIn(x.sde, x.de)}</div>
+          <div class="sa">${esc(x.sar)}</div>
+          <div class="m"><a href="${revHref(x)}">${ic("arrow-right")} ${esc(x.title)}</a> · ${fmtDate(x.lt)}</div>
+        </div>
+        <div class="racts"><button class="ib r-ok ${x.ok ? "on" : ""}" title="${x.ok ? "أعدها للمراجعة" : "حفظتها"}">${ic("check")}</button><button class="ib r-del" title="حذف">${ic("x")}</button></div>
+      </div>`).join("")}</div>`
+      : `<div class="empty">${ic("list-checks")}<br>${all.length ? "لا شيء هنا." : "القائمة فارغة. افتح أي حوار وانقر على كلمة أو اسحب على عبارة لترجمتها — ستُحفظ هنا تلقائياً."}</div>`}
+    </section>`;
+    $$(".rev-bar .seg button").forEach((b) => (b.onclick = () => { revFilter = b.dataset.f; renderReview(); }));
+    const find = (el) => store.review.find((x) => x.k === el.closest(".ritem").dataset.k);
+    $$(".ritem .r-say").forEach((b) => (b.onclick = () => revSay(find(b))));
+    $$(".ritem .r-ok").forEach((b) => (b.onclick = () => { const x = find(b); x.ok = !x.ok; save(); toast(x.ok ? "رائع! نُقلت إلى «حفظتها» ✓" : "أُعيدت إلى المراجعة."); renderReview(); }));
+    $$(".ritem .r-del").forEach((b) => (b.onclick = () => { const x = find(b); store.review.splice(store.review.indexOf(x), 1); save(); renderReview(); }));
+    const st = $("#rev-start"); if (st) st.onclick = () => reviewMode(list);
+  }
+  function revSay(x) { const d = revDoc(x); speakText(x.de.replace(/^(der|die|das)\s+/i, ""), d, d ? x.li : null); }
+  function reviewMode(list) {
+    let i = 0; const box = $("#rev-card");
+    const draw = () => {
+      const x = list[i % list.length];
+      box.innerHTML = `<div class="rcard"><div class="rc-top"><span>${i % list.length + 1} / ${list.length}</span><button class="ib" id="rc-x" title="إغلاق">${ic("x")}</button></div>
+        <div class="g" lang="de">${artColor(x.de)}</div><div class="s" lang="de">${markIn(x.sde, x.de)}</div>
+        <button class="btn" id="rc-show">${ic("eye")} أظهر المعنى</button>
+        <div class="rc-ans hidden"><div class="a">${esc(x.ar || "—")}</div><div class="sa">${esc(x.sar)}</div></div>
+        <div class="rc-acts"><button class="ib" id="rc-say" title="استمع">${ic("volume-2")}</button><button class="btn sm" id="rc-ok">${ic("check")} حفظتها</button><button class="btn primary sm" id="rc-next">التالي ${ic("chevron-left")}</button></div></div>`;
+      $("#rc-show").onclick = () => { $(".rc-ans", box).classList.remove("hidden"); $("#rc-show").remove(); };
+      $("#rc-say").onclick = () => revSay(x);
+      $("#rc-next").onclick = () => { i++; draw(); };
+      $("#rc-ok").onclick = () => { x.ok = true; save(); toast("حفظتها ✓"); i++; if (list.every((y) => y.ok)) { renderReview(); return; } draw(); };
+      $("#rc-x").onclick = () => renderReview();
+      box.scrollIntoView({ block: "start", behavior: "smooth" });
+    };
+    draw();
+  }
+  // ---------- Favoriten (Stern an jeder Zeile) ----------
+  const favKey = (src, i) => src + "/" + i;
+  const STAR = `<svg class="ico star" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" stroke-width="2" stroke-linejoin="round"/></svg>`; // Lucide "star" (ISC), inline, damit fill per CSS greift
+  const isFav = (src, i) => (store.favs || []).some((f) => f.k === favKey(src, i));
+  function starBtn(src, i) { const on = isFav(src, i); return `<button class="ib fav ${on ? "on" : ""}" title="${on ? "أزل من المفضلة" : "أضف إلى الجمل المفضلة"}" aria-pressed="${on}">${STAR}</button>`; }
+  function favEntry(d, i) {
+    const l = d.lines[i];
+    return { k: favKey(d.id, i), src: d.id, li: i, de: l[1].replace(/ \| /g, " "), ar: l[2].replace(/ \| /g, " "), title: d.title_ar || d.title || "", tp: d.topic || "", t: Date.now() };
+  }
+  function toggleFav(d, i) {
+    if (!store.favs) store.favs = [];
+    const k = favKey(d.id, i), j = store.favs.findIndex((f) => f.k === k);
+    if (j >= 0) store.favs.splice(j, 1); else store.favs.unshift(favEntry(d, i));
+    save(); return j < 0;
+  }
+  function bindStar(el, d, i) {
+    const b = $(".fav", el); if (!b) return;
+    b.onclick = (e) => { e.stopPropagation(); const on = toggleFav(d, i); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); b.title = on ? "أزل من المفضلة" : "أضف إلى الجمل المفضلة"; toast(on ? "★ أُضيفت إلى «الجمل المفضلة»" : "أُزيلت من المفضلة."); };
+  }
+  function renderFavs() {
+    document.title = "الجمل المفضلة – Deutsch im Alltag";
+    const all = (store.favs || []).slice().sort((a, b) => b.t - a.t);
+    view.innerHTML = `<section class="page rev"><button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button>
+      <h1>${ic("star")} الجمل المفضلة</h1>
+      <p class="tsub">اضغط النجمة ☆ بجانب أي جملة في الحوارات أو القوائم لتظهر هنا${window.AndroidApp ? "، ويمكن عرضها على شاشة القفل (إعدادات الهاتف ← القوائم ← الجمل المفضلة)" : ""}.</p>
+      ${all.length ? `<div class="rev-bar"><button class="btn primary sm" id="fav-start">${ic("play")} مراجعة سريعة</button><span class="tag">${all.length} جملة</span></div>` : ""}
+      <div id="rev-card"></div>
+      ${all.length ? `<div class="rlist">${all.map((x) => `<div class="ritem" data-k="${esc(x.k)}">
+        <button class="ib r-say" title="استمع">${ic("volume-2")}</button>
+        <div class="txt"><div class="s fs" lang="de">${esc(x.de)}</div><div class="a">${esc(x.ar)}</div>
+          <div class="m"><a href="${revHref({ src: x.src, sde: x.de })}">${ic("arrow-right")} ${esc(x.title)}</a> · ${fmtDate(x.t)}</div></div>
+        <div class="racts"><button class="ib fav on" title="أزل من المفضلة">${STAR}</button></div></div>`).join("")}</div>`
+      : `<div class="empty">${ic("star")}<br>لا توجد جمل مفضلة بعد. افتح أي حوار أو قائمة واضغط النجمة ☆ في زاوية الجملة.</div>`}</section>`;
+    const find = (el) => store.favs.find((x) => x.k === el.closest(".ritem").dataset.k);
+    $$(".ritem .r-say").forEach((b) => (b.onclick = () => favSay(find(b))));
+    $$(".ritem .fav").forEach((b) => (b.onclick = () => { const x = find(b); store.favs.splice(store.favs.indexOf(x), 1); save(); toast("أُزيلت من المفضلة."); renderFavs(); }));
+    const st = $("#fav-start"); if (st) st.onclick = () => favMode(all);
+  }
+  function favSay(x) { const d = revDoc(x); if (d && d.lines[x.li]) Player.playLine(d, x.li); else speakText(x.de); }
+  function favMode(list) {
+    let i = 0; const box = $("#rev-card");
+    const draw = () => {
+      const x = list[i % list.length];
+      box.innerHTML = `<div class="rcard"><div class="rc-top"><span>${ic("star")} ${i % list.length + 1} / ${list.length}</span><button class="ib" id="rc-x" title="إغلاق">${ic("x")}</button></div>
+        <div class="g" lang="de">${esc(x.de)}</div>
+        <button class="btn" id="rc-show">${ic("eye")} أظهر المعنى</button>
+        <div class="rc-ans hidden"><div class="a">${esc(x.ar)}</div><div class="sa">${esc(x.title)}</div></div>
+        <div class="rc-acts"><button class="ib" id="rc-say" title="استمع">${ic("volume-2")}</button><button class="btn primary sm" id="rc-next">التالي ${ic("chevron-left")}</button></div></div>`;
+      $("#rc-show").onclick = () => { $(".rc-ans", box).classList.remove("hidden"); $("#rc-show").remove(); };
+      $("#rc-say").onclick = () => favSay(x);
+      $("#rc-next").onclick = () => { i++; draw(); };
+      $("#rc-x").onclick = () => renderFavs();
+      box.scrollIntoView({ block: "start", behavior: "smooth" });
+    };
+    draw();
+  }
   function renderWords() {
     document.title = "كلماتي – Deutsch im Alltag";
     view.innerHTML = `<section class="page"><button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button><h1>${ic("bookmark")} كلماتي المحفوظة</h1>
@@ -714,6 +897,8 @@
       <h1>${ic("info")} طريقة الاستخدام</h1>
       <div class="plist">
         <div class="pitem">${ic("mouse-pointer-click")}<div class="txt"><b>انقر على أي كلمة ألمانية</b><div class="a">تظهر ترجمتها، وأداة التعريف (der/die/das) ونوع الكلمة وملاحظة قصيرة، ومعنى الجملة كاملة.</div></div></div>
+        <div class="pitem">${ic("list-checks")}<div class="txt"><b>قائمة المراجعة</b><div class="a">كل كلمة تنقر عليها وكل عبارة تترجمها تُحفظ تلقائياً في «قائمة المراجعة» (من الصفحة الرئيسية) مع جملتها وتاريخها. علّم ما حفظته بـ«حفظتها»، أو احذفه، وجرّب «مراجعة سريعة». في تطبيق الهاتف يمكن عرضها على شاشة القفل.</div></div></div>
+        <div class="pitem">${ic("star")}<div class="txt"><b>الجمل المفضلة</b><div class="a">اضغط النجمة ☆ في زاوية أي جملة لتصبح ★ صفراء وتُحفظ في «الجمل المفضلة» (من الصفحة الرئيسية)، واضغطها مرة أخرى لإزالتها.${window.AndroidApp ? " يمكن عرضها أيضاً على شاشة القفل، وإضافة جملة البطاقة بنجمة البطاقة." : ""}</div></div></div>
         <div class="pitem">${ic("text-select")}<div class="txt"><b>ترجمة عبارة</b><div class="a">ظلّل كلمتين أو أكثر بالفأرة أو بالضغط المطوّل. على الهاتف يمكنك أيضاً استخدام زر «تحديد عبارة»: انقر أول كلمة ثم آخر كلمة.</div></div></div>
         <div class="pitem">${ic("volume-2")}<div class="txt"><b>الاستماع</b><div class="a">كل جملة مسجّلة بصوت ألماني مدمج (يعمل دون إنترنت). يمكنك تغيير السرعة. نطق الكلمات المفردة يستخدم صوت المتصفح الألماني إن وُجد.</div></div></div>
         <div class="pitem">${ic("eye")}<div class="txt"><b>الترجمة الكاملة</b><div class="a">زر «الترجمة الكاملة» يُظهر الترجمة العربية لكل الجمل. حاول أولاً أن تفهم دون ترجمة!</div></div></div>
@@ -735,7 +920,7 @@
       <h1 style="margin-top:24px">${ic("rotate-ccw")} التقدّم</h1>
       <button class="btn" id="reset">${ic("rotate-ccw")} مسح كل التقدّم والكلمات</button>
     </section>`;
-    $("#reset").onclick = () => { if (confirm("هل تريد فعلاً مسح كل التقدّم؟")) { store.done = {}; store.scores = {}; store.words = []; save(); toast("تم المسح."); } };
+    $("#reset").onclick = () => { if (confirm("هل تريد فعلاً مسح كل التقدّم؟")) { store.done = {}; store.scores = {}; store.words = []; store.review = []; store.favs = []; save(); toast("تم المسح."); } };
   }
 
   // ---------- Quiz ----------

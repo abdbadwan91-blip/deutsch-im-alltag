@@ -80,7 +80,7 @@ public class SettingsActivity extends Activity {
         LinearLayout content = section(R.drawable.ic_languages, "ماذا تعرض البطاقة؟");
         content.addView(sub("النوع"));
         content.addView(Picker.modeRow(this, this::updateCount));
-        content.addView(sub("القوائم"));
+        content.addView(sub("القوائم (قائمة المراجعة = الكلمات التي ترجمتها، المفضلة = الجمل بنجمة)"));
         content.addView(Picker.sourceChips(this, false, this::updateCount));
         content.addView(sub("المواضيع (بلا اختيار = كل المواضيع)"));
         content.addView(Picker.topicChips(this, this::updateCount));
@@ -118,7 +118,10 @@ public class SettingsActivity extends Activity {
         if (countView == null) return;
         int s = Cards.count(this, false, Prefs.sources(this), Prefs.topics(this)), q = Cards.count(this, true, Prefs.sources(this), Prefs.topics(this));
         String m = Prefs.mode(this);
-        countView.setText(m.equals("s") ? "متاح الآن: " + s + " جملة" : m.equals("q") ? "متاح الآن: " + q + " سؤالاً" : "متاح الآن: " + s + " جملة + " + q + " سؤالاً");
+        String extra = "";
+        if (Prefs.sources(this).contains("rev")) extra += " + " + UserLists.reviewOpen(this) + " للمراجعة";
+        if (Prefs.sources(this).contains("fav")) extra += " + " + UserLists.favs(this).length() + " مفضلة";
+        countView.setText((m.equals("s") ? "متاح الآن: " + s + " جملة" : m.equals("q") ? "متاح الآن: " + q + " سؤالاً" : "متاح الآن: " + s + " جملة + " + q + " سؤالاً") + extra);
     }
 
     private void setLock(boolean on) {

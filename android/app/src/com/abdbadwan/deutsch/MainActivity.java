@@ -87,5 +87,9 @@ public class MainActivity extends Activity {
     class Bridge {
         @JavascriptInterface public void openSettings() { runOnUiThread(() -> startActivity(new Intent(MainActivity.this, SettingsActivity.class))); }
         @JavascriptInterface public String version() { return BuildConfig.VERSION; }
+        /** Review-Liste / Favoriten aus localStorage spiegeln, damit die Sperrkarte sie lesen kann */
+        @JavascriptInterface public void saveReview(String json) { if (json != null && json.length() < 4_000_000) UserLists.write(MainActivity.this, "review.json", json); }
+        @JavascriptInterface public void saveFavs(String json) { if (json != null && json.length() < 4_000_000) UserLists.write(MainActivity.this, "favs.json", json); }
+        @JavascriptInterface public String takeReviewOps() { return UserLists.takeOps(MainActivity.this); }
     }
 }
