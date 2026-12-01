@@ -8,7 +8,7 @@ import java.util.Set;
 
 /** Einstellungen der Handy-App (alles lokal, keine Konten). */
 public final class Prefs {
-    public static final String[] ALL_SOURCES = {"rev", "fav", "d", "med", "amt", "int", "top", "fahrschule", "umgang"};
+    public static final String[] ALL_SOURCES = {"rev", "fav", "d", "med", "amt", "int", "top", "isl", "fahrschule", "umgang", "islam"};
     private Prefs() {}
     public static SharedPreferences p(Context c) { return c.getSharedPreferences("da", Context.MODE_PRIVATE); }
 

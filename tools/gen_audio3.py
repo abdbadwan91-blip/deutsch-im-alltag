@@ -32,6 +32,7 @@ FIX=[
  (r'\bBAMF\b','Bamf'),(r'\bABH\b','A B H'),(r'\bWG\b','W G'),(r'\bOK\b|\bokay\b','okay'),(r'\bKfz\b','K F Z'),(r'\bIBAN\b','Iban'),(r'\bIT\b','I T'),(r'\bSMS\b','S M S'),(r'\bPDF\b','P D F'),
  (r'\bB1\b','B eins'),(r'\bB2\b','B zwei'),(r'\bA2\b','A zwei'),(r'\bC1\b','C eins'),(r'\bB1-',r'B-eins-'),(r'\bB2-','B-zwei-'),(r'\bU(\d)\b',r'U \1'),
  (r'\bSGB\b','S G B'),(r'\bDB\b','D B'),(r'\bWLAN\b','W-Lan'),(r'\bE-Mail','Imehl'),(r'\bApp\b','Äpp'),(r'\bJobcenter','Dschobcenter'),
+ (r'\bEid\b','Id'),(r'\bal-',r'al '),(r'\bQadr\b','Kadr'),(r'\bYarhamukallah\b','Jarhamukallah'),(r'\bDschazakallahu khairan\b','Dschasakallahu chairan'),(r'\bDhuhr\b','Duhr'),(r'\bZakat\b','Sakat'),(r'\bSadaqa\b','Sadaka'),(r'\bquwwata\b','kuwwata'),(r'\b3\. Oktober','dritten Oktober'),(r'^(\d)\. ',r'\1: '),(r'\bSinngemäß:','Sinngemäß.'),
  (r'Mmh,','Mmmh,'),(r'Öztürk','Östürk'),(r'\bDigga\b','Digga'),(r'\bNee\b','Nee'),(r'\bne\?','ne?'),
 ]
 def fix(t):

@@ -1,0 +1,138 @@
+# Sammlung „isl“ – Fragen zum Islam im Alltag. Nur Sprachübung, keine Fatwa und keine Rechtsberatung.
+=== isl01 | 1 | religion | Ramadan bei der Arbeit | رمضان في العمل
+@ أول يوم من رمضان. في استراحة الغداء تسأل الزميلة يوليا زميلها سامر لماذا لا يأكل.
+A = Julia | زميلة في العمل | f
+B = Samer | موظف مسلم | m
+A: Samer, kommst du mit in die Kantine? || سامر، هل تأتي معي إلى المقصف؟
+B: Heute nicht, danke. | Es ist Ramadan, ich faste. || ليس اليوم، شكراً. | إنه رمضان، أنا صائم.
+A: Ach so! | Den ganzen Tag? || آه هكذا! | طوال اليوم؟
+B: Ja, von der Morgendämmerung bis zum Sonnenuntergang. | Ich esse und trinke in dieser Zeit nichts. || نعم، من الفجر حتى غروب الشمس. | لا آكل ولا أشرب شيئاً في هذا الوقت.
+A: Nicht mal Wasser? | Das ist ja hart. || ولا حتى الماء؟ | هذا صعب فعلاً.
+B: Die ersten Tage sind anstrengend, dann gewöhnt man sich daran. || الأيام الأولى متعبة، ثم يعتاد الإنسان على ذلك.
+A: Stört es dich, wenn ich vor dir esse? || هل يزعجك أن آكل أمامك؟
+B: Nein, überhaupt nicht. | Iss ruhig, guten Appetit! || لا، أبداً. | كُلي براحتك، بالهناء والشفاء!
+A: Und wie lange dauert der Ramadan? || وكم يستمر رمضان؟
+B: Einen Monat, also neunundzwanzig oder dreißig Tage. | Am Ende feiern wir das Fest des Fastenbrechens. || شهراً واحداً، أي تسعة وعشرين أو ثلاثين يوماً. | وفي النهاية نحتفل بعيد الفطر.
+A: Sag Bescheid, wenn ich dir bei der Arbeit etwas abnehmen kann. || أخبرني إذا كان بإمكاني أن أخفف عنك شيئاً في العمل.
+B: Danke, das ist sehr lieb. | Aber ich schaffe das. || شكراً، هذا لطيف جداً. | لكني أستطيع ذلك.
+p: Ich faste. = أنا صائم/صائمة.
+p: Stört es dich, wenn …? = هل يزعجك إذا …؟
+p: Iss ruhig! = كُل براحتك!
+p: Man gewöhnt sich daran. = يعتاد الإنسان على ذلك.
+p: Sag Bescheid, wenn … = أخبرني إذا …
+v: die Kantine, -n = المقصف (مطعم العمل)
+v: fasten = يصوم
+v: die Morgendämmerung = الفجر
+v: der Sonnenuntergang = غروب الشمس
+v: anstrengend = متعب
+v: das Fest des Fastenbrechens = عيد الفطر
+tip: الصيام من الفجر حتى الليل ثابت في القرآن (البقرة 2:187: «ثم أتموا الصيام إلى الليل»). معظم الزملاء يسألون بدافع الفضول، فأجب بهدوء وقل لهم إنه لا مشكلة إذا أكلوا أمامك.
+q: Warum geht Samer nicht in die Kantine? || لماذا لا يذهب سامر إلى المقصف؟ || Er hat keinen Hunger ;; *Er fastet ;; Er hat keine Zeit || «Es ist Ramadan, ich faste.»
+q: Wie lange fastet man am Tag? || كم يصوم الإنسان في اليوم؟ || Bis zum Mittag ;; *Bis zum Sonnenuntergang ;; Bis Mitternacht || «von der Morgendämmerung bis zum Sonnenuntergang».
+q: Stört es Samer, wenn Julia isst? || هل يزعج سامر أن تأكل يوليا؟ || *Nein ;; Ja ;; Ein bisschen || «Nein, überhaupt nicht.»
+q: Wie lange dauert der Ramadan? || كم يستمر رمضان؟ || Eine Woche ;; *29 oder 30 Tage ;; 40 Tage || «neunundzwanzig oder dreißig Tage».
+t: Ergänzen Sie: „Es ist Ramadan, ich …“ || أكمل الجملة || faste || Es ist Ramadan, ich faste. || fasten = يصوم.
+
+=== isl02 | 1 | religion | Ramadan in der Schule | رمضان في المدرسة
+@ الأم أمل تتحدث مع معلمة ابنها يوسف (12 سنة) عن الصيام والرياضة.
+A = Frau Becker | معلمة الصف | f
+B = Frau Amal | أم يوسف | f
+A: Guten Tag, Frau Amal. | Yusuf hat erzählt, dass er im Ramadan fasten möchte. || مرحباً سيدة أمل. | حكى يوسف أنه يريد أن يصوم في رمضان.
+B: Ja, er möchte es dieses Jahr an ein paar Tagen probieren. || نعم، يريد أن يجرّب ذلك هذا العام في بعض الأيام.
+A: Wir haben am Donnerstag Sport. | Ist das ein Problem? || عندنا رياضة يوم الخميس. | هل هذه مشكلة؟
+B: Wenn es ihm nicht gut geht, soll er bitte etwas trinken. | Die Gesundheit ist wichtiger. || إذا لم يكن بخير فليشرب شيئاً من فضلك. | الصحة أهم.
+A: Gut zu wissen. | Muss er als Kind schon fasten? || جيد أن أعرف ذلك. | هل يجب عليه أن يصوم وهو طفل؟
+B: Nein, Pflicht ist es erst ab der Pubertät. | Kinder üben nur. || لا، يصبح واجباً فقط بعد البلوغ. | الأطفال يتدرّبون فقط.
+A: Das wusste ich nicht. | Und wer krank ist? || لم أكن أعرف ذلك. | ومن كان مريضاً؟
+B: Wer krank ist, darf essen und holt die Tage später nach. | Das steht so im Koran. || المريض يجوز له أن يأكل ويقضي الأيام لاحقاً. | هكذا ورد في القرآن.
+A: Dann passe ich auf ihn auf. | Wann ist das Fest? || إذن سأنتبه له. | متى العيد؟
+B: Ende nächsten Monats. | Kann Yusuf an dem Tag frei bekommen? || في نهاية الشهر القادم. | هل يمكن أن يأخذ يوسف إجازة في ذلك اليوم؟
+A: Schreiben Sie mir bitte eine kurze Nachricht, dann kläre ich das mit der Schulleitung. || اكتبي لي من فضلك رسالة قصيرة، وسأوضح الأمر مع إدارة المدرسة.
+B: Vielen Dank für Ihr Verständnis! || شكراً جزيلاً على تفهمك!
+p: Er möchte es probieren. = يريد أن يجرّب.
+p: Die Gesundheit ist wichtiger. = الصحة أهم.
+p: Gut zu wissen. = جيد أن أعرف.
+p: Das steht so im Koran. = هكذا ورد في القرآن.
+p: Vielen Dank für Ihr Verständnis! = شكراً على تفهمك!
+v: die Pflicht, -en = الواجب / الفرض
+v: die Pubertät = البلوغ
+v: nachholen = يقضي / يعوّض
+v: aufpassen auf = ينتبه لـ
+v: die Schulleitung = إدارة المدرسة
+v: frei bekommen = يحصل على إجازة
+tip: القضاء للمريض والمسافر ثابت في البقرة 2:184 و2:185 («يريد الله بكم اليسر»). أما الإجازة المدرسية في العيد فتنظمها كل ولاية بطريقتها؛ في كثير من الولايات يمكن طلب إعفاء ليوم العيد — اسأل المدرسة. هذا للتدرّب على اللغة فقط.
+q: Was möchte Yusuf im Ramadan? || ماذا يريد يوسف في رمضان؟ || Nicht zur Schule gehen ;; *An ein paar Tagen fasten ;; Keinen Sport machen || «an ein paar Tagen probieren».
+q: Was soll Yusuf tun, wenn es ihm nicht gut geht? || ماذا يفعل يوسف إذا لم يكن بخير؟ || Nach Hause gehen ;; *Etwas trinken ;; Weiter fasten || «soll er bitte etwas trinken».
+q: Ab wann ist das Fasten Pflicht? || متى يصبح الصيام واجباً؟ || Ab sechs Jahren ;; *Ab der Pubertät ;; Ab achtzehn || «erst ab der Pubertät».
+q: Was macht ein Kranker? || ماذا يفعل المريض؟ || Er fastet trotzdem ;; *Er holt die Tage später nach ;; Er zahlt Geld || «holt die Tage später nach».
+t: Ergänzen Sie: „Die Gesundheit ist …“ || أكمل الجملة || wichtiger || Die Gesundheit ist wichtiger. || wichtiger = أهم.
+
+=== isl03 | 1 | religion | Kein Schweinefleisch, kein Alkohol | لا لحم خنزير ولا كحول
+@ حفلة نهاية السنة في الشركة. المدير يعرض على الموظفة الجديدة ليلى شراباً وطعاماً.
+A = Herr Wolf | المدير | m
+B = Laila | موظفة جديدة | f
+A: Laila, schön, dass Sie da sind! | Möchten Sie ein Glas Sekt? || ليلى، جميل أنك هنا! | هل تريدين كأس شمبانيا؟
+B: Danke, sehr nett, aber ich trinke keinen Alkohol. | Haben Sie vielleicht einen Saft? || شكراً، لطيف جداً، لكني لا أشرب الكحول. | هل عندكم عصير ربما؟
+A: Natürlich, wir haben Orangensaft und Apfelschorle. || طبعاً، عندنا عصير برتقال وعصير تفاح مع ماء غازي.
+B: Eine Apfelschorle, bitte. || عصير تفاح مع ماء غازي من فضلك.
+A: Ist das aus religiösen Gründen? || هل هذا لأسباب دينية؟
+B: Ja, ich bin Muslimin. | Wir trinken keinen Alkohol und essen kein Schweinefleisch. || نعم، أنا مسلمة. | نحن لا نشرب الكحول ولا نأكل لحم الخنزير.
+A: Oh, dann passen Sie beim Buffet auf. | Die Würstchen sind vom Schwein. || أوه، إذن انتبهي عند البوفيه. | النقانق من لحم الخنزير.
+B: Danke für den Hinweis! | Gibt es auch etwas Vegetarisches? || شكراً على التنبيه! | هل يوجد شيء نباتي أيضاً؟
+A: Ja, Gemüse, Salate und eine Gemüselasagne. | Und den Fisch können Sie auch essen, oder? || نعم، خضار وسلطات ولازانيا بالخضار. | والسمك تستطيعين أكله أيضاً، أليس كذلك؟
+B: Ja, Fisch esse ich gern. | Ist in der Soße Wein? || نعم، أحب السمك. | هل في الصلصة نبيذ؟
+A: Das weiß ich nicht, ich frage in der Küche nach. || لا أعرف، سأسأل في المطبخ.
+B: Das ist sehr freundlich, vielen Dank! || هذا لطيف جداً، شكراً جزيلاً!
+p: Ich trinke keinen Alkohol. = لا أشرب الكحول.
+p: Ich esse kein Schweinefleisch. = لا آكل لحم الخنزير.
+p: aus religiösen Gründen = لأسباب دينية
+p: Danke für den Hinweis! = شكراً على التنبيه!
+p: Ist in der Soße …? = هل في الصلصة …؟
+v: der Sekt = الشمبانيا الألمانية
+v: die Apfelschorle = عصير تفاح مع ماء غازي
+v: das Würstchen, - = النقانق
+v: vom Schwein = من الخنزير
+v: vegetarisch = نباتي
+v: die Soße, -n = الصلصة
+tip: تحريم لحم الخنزير في البقرة 2:173، واجتناب الخمر في المائدة 5:90. في ألمانيا من الطبيعي أن تقول «Ich trinke keinen Alkohol» دون أي شرح، ولا أحد يعتبر ذلك قلة أدب.
+q: Was trinkt Laila? || ماذا تشرب ليلى؟ || Sekt ;; *Apfelschorle ;; Wein || «Eine Apfelschorle, bitte.»
+q: Was ist mit den Würstchen? || ما مشكلة النقانق؟ || Sie sind kalt ;; *Sie sind vom Schwein ;; Sie sind alle || «Die Würstchen sind vom Schwein.»
+q: Was gibt es Vegetarisches? || ما الأطعمة النباتية؟ || Würstchen ;; *Gemüse, Salate und Lasagne ;; Nur Brot || «Gemüse, Salate und eine Gemüselasagne».
+q: Was macht der Chef wegen der Soße? || ماذا يفعل المدير بخصوص الصلصة؟ || Er isst sie ;; *Er fragt in der Küche ;; Er weiß es || «ich frage in der Küche nach».
+t: Ergänzen Sie: „Ich trinke … Alkohol.“ || أكمل الجملة || keinen || Ich trinke keinen Alkohol. || keinen = لا (نفي مذكّر بالحالة المفعولية).
+
+=== isl04 | 2 | religion | Eine kurze Gebetspause | استراحة قصيرة للصلاة
+@ عمر يعمل في مستودع. يريد أن يتحدث مع مسؤولة الوردية عن وقت صلاة العصر.
+A = Omar | عامل في المستودع | m
+B = Frau Schulz | مسؤولة الوردية | f
+A: Frau Schulz, haben Sie kurz Zeit? | Ich habe eine Frage. || سيدة شولتس، هل عندك دقيقة؟ | عندي سؤال.
+B: Ja, klar. | Worum geht es? || نعم طبعاً. | بخصوص ماذا؟
+A: Ich bin Muslim und bete mehrmals am Tag. | Eines der Gebete fällt in meine Arbeitszeit. || أنا مسلم وأصلي عدة مرات في اليوم. | إحدى الصلوات تقع في وقت عملي.
+B: Wie lange dauert so ein Gebet? || كم تستغرق هذه الصلاة؟
+A: Etwa zehn Minuten, mit der Waschung vorher. || حوالي عشر دقائق، مع الوضوء قبلها.
+B: Und wann genau wäre das? || ومتى بالضبط؟
+A: Im Moment gegen halb vier. | Die Zeit ändert sich aber mit den Jahreszeiten. || حالياً حوالي الثالثة والنصف. | لكن الوقت يتغير مع الفصول.
+B: Könnten Sie dafür einen Teil Ihrer Pause nehmen? || هل تستطيع أن تأخذ جزءاً من استراحتك لذلك؟
+A: Ja, das wäre perfekt. | Ich kann die Pause auch teilen. || نعم، هذا سيكون ممتازاً. | أستطيع أيضاً أن أقسم الاستراحة.
+B: Gut. | Wo möchten Sie beten? || حسناً. | أين تريد أن تصلي؟
+A: Mir reicht eine ruhige Ecke, zum Beispiel im Lagerbüro, wenn es frei ist. || تكفيني زاوية هادئة، مثلاً في مكتب المستودع إذا كان فارغاً.
+B: Das geht. | Sagen Sie nur den Kollegen Bescheid, wenn Sie kurz weg sind. || هذا ممكن. | فقط أخبر الزملاء عندما تغيب قليلاً.
+A: Mache ich. | Vielen Dank für Ihr Verständnis! || سأفعل. | شكراً جزيلاً على تفهمك!
+p: Haben Sie kurz Zeit? = هل عندك دقيقة؟
+p: Worum geht es? = بخصوص ماذا؟
+p: Das Gebet fällt in meine Arbeitszeit. = الصلاة تقع في وقت عملي.
+p: Ich kann die Pause teilen. = أستطيع تقسيم الاستراحة.
+p: Mir reicht … = يكفيني …
+p: Sagen Sie Bescheid. = أخبرني / أخبرهم.
+v: beten = يصلي
+v: die Gebetswaschung / die Waschung = الوضوء
+v: die Arbeitszeit, -en = وقت العمل
+v: die Jahreszeit, -en = الفصل (من فصول السنة)
+v: die Pause, -n = الاستراحة
+v: die Ecke, -n = الزاوية
+tip: الصلاة «كتاباً موقوتاً» (النساء 4:103)، لذلك يسأل كثير من المسلمين عن الاستراحة. اطلب الأمر بلطف واعرض حلاً بنفسك (تقسيم الاستراحة، تعويض الوقت). الحوار للتدرّب على اللغة فقط وليس استشارة قانونية.
+q: Wie lange dauert das Gebet mit Waschung? || كم تستغرق الصلاة مع الوضوء؟ || Eine Stunde ;; *Etwa zehn Minuten ;; Zwei Minuten || «Etwa zehn Minuten».
+q: Warum ändert sich die Gebetszeit? || لماذا يتغير وقت الصلاة؟ || Wegen der Schicht ;; *Wegen der Jahreszeiten ;; Wegen des Chefs || «mit den Jahreszeiten».
+q: Welche Lösung schlägt Frau Schulz vor? || ما الحل الذي تقترحه السيدة شولتس؟ || Länger arbeiten ;; *Einen Teil der Pause nehmen ;; Zu Hause beten || «einen Teil Ihrer Pause nehmen».
+q: Was soll Omar den Kollegen sagen? || ماذا يجب أن يقول عمر للزملاء؟ || Nichts ;; *Dass er kurz weg ist ;; Dass sie mitbeten sollen || «Sagen Sie nur den Kollegen Bescheid».
+t: Ergänzen Sie: „Ich kann die Pause auch …“ || أكمل الجملة || teilen || Ich kann die Pause auch teilen. || teilen = يقسم.

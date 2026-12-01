@@ -1,0 +1,136 @@
+=== isl09 | 1 | religion | Halal essen auf einer Party | طعام حلال في حفلة
+@ سارة دعت زميلتها نادية إلى حفلة عيد ميلادها، وتتصل بها قبل الحفلة لتسألها عن الطعام.
+A = Sarah | صديقة ألمانية | f
+B = Nadia | صديقة مسلمة | f
+A: Hallo Nadia! | Ich plane gerade das Essen für meine Party. | Was darfst du denn essen? || مرحباً نادية! | أنا أخطط الآن لطعام حفلتي. | ماذا يُسمح لك أن تأكلي؟
+B: Das ist lieb, dass du fragst! | Ich esse kein Schweinefleisch und trinke keinen Alkohol. || لطيف أنك تسألين! | لا آكل لحم الخنزير ولا أشرب الكحول.
+A: Und Rindfleisch oder Hähnchen? || وماذا عن لحم البقر أو الدجاج؟
+B: Am liebsten halal, also vom Halal-Metzger. | Aber mach dir keinen Stress, vegetarisch ist auch völlig okay. || الأفضل أن يكون حلالاً، أي من جزار حلال. | لكن لا تقلقي، الطعام النباتي مقبول تماماً.
+A: Ich wollte Gummibärchen kaufen. | Geht das? || كنت أريد أن أشتري حلوى الدببة الجيلاتينية. | هل هذا ممكن؟
+B: Normale Gummibärchen haben meistens Gelatine vom Schwein. | Es gibt aber welche ohne Gelatine oder mit Halal-Gelatine. || الحلوى العادية فيها غالباً جيلاتين من الخنزير. | لكن توجد أنواع بدون جيلاتين أو بجيلاتين حلال.
+A: Gut, dass du das sagst! | Und beim Grillen? || جيد أنك قلت ذلك! | وعند الشواء؟
+B: Vielleicht ein eigener Grill oder Alufolie für mein Essen, damit es nicht mit Schweinefleisch in Kontakt kommt. || ربما شوّاية منفصلة أو ورق ألومنيوم لطعامي، حتى لا يلامس لحم الخنزير.
+A: Das ist kein Problem. | Ich kaufe Halloumi und Gemüsespieße. || هذه ليست مشكلة. | سأشتري جبنة حلومي وأسياخ خضار.
+B: Super, Halloumi liebe ich! | Soll ich etwas mitbringen? || رائع، أحب الحلومي! | هل أحضر شيئاً معي؟
+A: Wenn du magst, einen Salat oder ein Dessert. || إذا أحببتِ، سلطة أو حلوى.
+B: Ich bringe Baklava mit. | Bis Samstag! || سأحضر البقلاوة. | إلى اللقاء يوم السبت!
+p: Das ist lieb, dass du fragst! = لطيف أنك تسأل/تسألين!
+p: Mach dir keinen Stress. = لا تقلق/تقلقي.
+p: Gut, dass du das sagst! = جيد أنك قلت ذلك!
+p: Soll ich etwas mitbringen? = هل أحضر شيئاً معي؟
+p: am liebsten = الأفضل عندي
+v: das Rindfleisch = لحم البقر
+v: das Hähnchen = الدجاج
+v: der Metzger, - = الجزار
+v: die Gummibärchen (Pl.) = حلوى الدببة الجيلاتينية
+v: die Alufolie = ورق الألومنيوم
+v: der Grill, -s = الشوّاية
+tip: تحريم لحم الخنزير ثابت في البقرة 2:173. أما تفاصيل الذبح واللحوم والجيلاتين ففيها أقوال مختلفة بين العلماء، لذلك تعبّر نادية عن تفضيلها الشخصي فقط. هذا الحوار للتدرّب على اللغة وليس فتوى.
+q: Was isst Nadia nicht? || ماذا لا تأكل نادية؟ || Hähnchen ;; *Schweinefleisch ;; Gemüse || «Ich esse kein Schweinefleisch».
+q: Was ist das Problem mit normalen Gummibärchen? || ما المشكلة في الحلوى العادية؟ || Zu viel Zucker ;; *Gelatine vom Schwein ;; Sie sind teuer || «haben meistens Gelatine vom Schwein».
+q: Was wünscht sich Nadia beim Grillen? || ماذا تتمنى نادية عند الشواء؟ || Mehr Fleisch ;; *Einen eigenen Grill oder Alufolie ;; Kein Grillen || «ein eigener Grill oder Alufolie».
+q: Was bringt Nadia mit? || ماذا تحضر نادية؟ || Salat ;; *Baklava ;; Saft || «Ich bringe Baklava mit.»
+t: Ergänzen Sie: „Soll ich etwas …?“ || أكمل الجملة || mitbringen || Soll ich etwas mitbringen? || mitbringen = يحضر معه.
+
+=== isl10 | 2 | religion | Beileid aussprechen | تقديم التعزية
+@ توفي والد الزميل باسل في سوريا. الزميلة كاترين تريد أن تعزيه ولا تعرف ماذا تقول.
+A = Katrin | زميلة | f
+B = Basil | زميل مسلم | m
+A: Basil, ich habe gehört, dass dein Vater gestorben ist. | Mein herzliches Beileid. || باسل، سمعت أن والدك توفي. | أحرّ التعازي.
+B: Danke, Katrin. | Das ist lieb von dir. || شكراً يا كاترين. | هذا لطف منك.
+A: Ich weiß nicht genau, was man bei euch in so einem Moment sagt. || لا أعرف بالضبط ماذا يقال عندكم في مثل هذه اللحظة.
+B: Wir sagen: Inna lillahi wa inna ilaihi radschiun. | Das heißt: Wir gehören Allah, und zu Ihm kehren wir zurück. || نحن نقول: إنا لله وإنا إليه راجعون. | معناها: نحن ملك لله، وإليه نعود.
+A: Das ist ein schöner Gedanke. | Steht das im Koran? || هذه فكرة جميلة. | هل هذا في القرآن؟
+B: Ja, in der zweiten Sure. | Aber es reicht völlig, wenn du „Mein Beileid“ sagst. || نعم، في السورة الثانية. | لكن يكفي تماماً أن تقولي «تعازيّ».
+A: Kann ich irgendetwas für dich tun? || هل أستطيع أن أفعل شيئاً من أجلك؟
+B: Ich fliege morgen zur Beerdigung. | Kannst du in der Zeit meine Kunden übernehmen? || سأسافر غداً إلى الجنازة. | هل يمكنك أن تتولي زبائني في هذه الفترة؟
+A: Natürlich, mach dir darüber keine Sorgen. | Wie lange bist du weg? || طبعاً، لا تقلق بشأن ذلك. | كم ستغيب؟
+B: Eine Woche, ich habe schon Sonderurlaub beantragt. || أسبوعاً، وقد طلبت إجازة خاصة.
+A: Ich wünsche dir und deiner Familie viel Kraft. || أتمنى لك ولعائلتك الكثير من القوة.
+B: Danke, das bedeutet mir sehr viel. || شكراً، هذا يعني لي الكثير.
+p: Mein herzliches Beileid. = أحرّ التعازي.
+p: Das ist lieb von dir. = هذا لطف منك.
+p: Kann ich etwas für dich tun? = هل أستطيع أن أفعل شيئاً من أجلك؟
+p: Mach dir keine Sorgen. = لا تقلق.
+p: Ich wünsche dir viel Kraft. = أتمنى لك الكثير من القوة.
+v: sterben (ist gestorben) = يموت (مات)
+v: das Beileid = التعزية
+v: die Beerdigung, -en = الجنازة / الدفن
+v: übernehmen = يتولّى
+v: der Sonderurlaub = الإجازة الخاصة
+v: die Kraft, die Kräfte = القوة
+tip: «إنا لله وإنا إليه راجعون» من سورة البقرة 2:156. في ألمانيا يقول الناس عادة «Mein herzliches Beileid» أو «Ich wünsche dir viel Kraft». من حقوق المسلم على المسلم اتباع الجنائز (البخاري 1240، مسلم 2162). الإجازة الخاصة تحددها العقود والقوانين — هذا للتدرّب على اللغة فقط.
+q: Was ist passiert? || ماذا حدث؟ || Basil ist krank ;; *Basils Vater ist gestorben ;; Basil hat gekündigt || «dein Vater gestorben ist».
+q: Wo steht der Satz „Inna lillahi …“? || أين ترد عبارة «إنا لله…»؟ || In einem Gedicht ;; *In der zweiten Sure ;; Im Grundgesetz || «in der zweiten Sure».
+q: Was soll Katrin übernehmen? || ماذا ستتولى كاترين؟ || Die Beerdigung ;; *Basils Kunden ;; Den Flug || «meine Kunden übernehmen».
+q: Wie lange ist Basil weg? || كم سيغيب باسل؟ || Einen Tag ;; *Eine Woche ;; Einen Monat || «Eine Woche».
+t: Ergänzen Sie: „Mein herzliches …“ || أكمل الجملة || Beileid || Mein herzliches Beileid. || das Beileid = التعزية.
+
+=== isl11 | 2 | religion | Die Nachbarin fragt nach dem Ramadan | الجارة تسأل عن رمضان
+@ في الدرج تلتقي الجارة المسنّة السيدة هوفمان بجارها يوسف ومعه صحن طعام.
+A = Frau Hoffmann | جارة مسنّة | f
+B = Yusuf | جار مسلم | m
+A: Guten Abend, Herr Yusuf! | Bei Ihnen ist es abends immer so lebhaft. | Feiern Sie etwas? || مساء الخير يا سيد يوسف! | عندكم الجو دائماً حيوي في المساء. | هل تحتفلون بشيء؟
+B: Guten Abend! | Entschuldigung, falls es zu laut ist. | Es ist Ramadan, wir essen erst nach Sonnenuntergang zusammen. || مساء الخير! | عذراً إذا كان الصوت عالياً. | إنه رمضان، ونحن نأكل معاً فقط بعد غروب الشمس.
+A: Ach, nein, laut ist es nicht. | Ich war nur neugierig. || لا، الصوت ليس عالياً. | كنت فقط فضولية.
+B: Das Fastenbrechen am Abend heißt Iftar. | Meine Frau hat Linsensuppe gekocht. | Möchten Sie probieren? || الإفطار في المساء اسمه «إفطار». | زوجتي طبخت شوربة عدس. | هل تحبين أن تتذوقي؟
+A: Oh, das ist aber nett! | Sind Sie sicher? || أوه، هذا لطيف حقاً! | هل أنت متأكد؟
+B: Ja, natürlich. | Im Ramadan teilt man gern mit den Nachbarn. || نعم طبعاً. | في رمضان نحب أن نتقاسم الطعام مع الجيران.
+A: Und morgens, frühstücken Sie dann gar nicht? || وفي الصباح، ألا تفطرون أبداً؟
+B: Doch, ganz früh, vor der Morgendämmerung. | Das nennt man Suhur. || بلى، مبكراً جداً، قبل الفجر. | هذا اسمه السحور.
+A: Da muss man ja mitten in der Nacht aufstehen! || إذن يجب أن يستيقظ الإنسان في منتصف الليل!
+B: Ja, gegen vier Uhr. | Daran gewöhnt man sich. || نعم، حوالي الرابعة. | يعتاد الإنسان على ذلك.
+A: Vielen Dank für die Suppe. | Ich bringe Ihnen morgen den Teller zurück. || شكراً جزيلاً على الشوربة. | سأعيد لك الصحن غداً.
+B: Gern geschehen. | Guten Appetit und einen schönen Abend! || عفواً. | بالهناء والشفاء وأمسية سعيدة!
+p: Feiern Sie etwas? = هل تحتفلون بشيء؟
+p: Entschuldigung, falls es zu laut ist. = عذراً إذا كان الصوت عالياً.
+p: Ich war nur neugierig. = كنت فقط فضولياً/فضولية.
+p: Möchten Sie probieren? = هل تحب/تحبين أن تتذوق؟
+p: Gern geschehen. = عفواً / لا شكر على واجب.
+v: lebhaft = حيوي
+v: das Fastenbrechen = الإفطار
+v: die Linsensuppe = شوربة العدس
+v: teilen = يتقاسم / يشارك
+v: der Teller, - = الصحن
+v: neugierig = فضولي
+tip: الإحسان إلى الجار من الأخلاق الثابتة: «ما زال يوصيني جبريل بالجار حتى ظننت أنه سيورثه» (البخاري 6014، مسلم 2624). والسحور سنّة: «تسحروا فإن في السحور بركة» (البخاري 1923، مسلم 1095). صحن طعام صغير للجيران في رمضان يفتح باب التعارف.
+q: Warum ist es abends lebhaft? || لماذا يكون الجو حيوياً في المساء؟ || Eine Hochzeit ;; *Iftar im Ramadan ;; Ein Geburtstag || «wir essen erst nach Sonnenuntergang zusammen».
+q: Was hat Yusufs Frau gekocht? || ماذا طبخت زوجة يوسف؟ || Reis ;; *Linsensuppe ;; Kuchen || «Linsensuppe».
+q: Wann isst man Suhur? || متى يأكل الصائم السحور؟ || Am Mittag ;; *Vor der Morgendämmerung ;; Nach dem Abendessen || «ganz früh, vor der Morgendämmerung».
+q: Was bringt Frau Hoffmann morgen zurück? || ماذا ستعيد السيدة هوفمان غداً؟ || Die Suppe ;; *Den Teller ;; Den Schlüssel || «den Teller zurück».
+t: Ergänzen Sie: „Gern …“ || أكمل الجملة || geschehen || Gern geschehen. || Gern geschehen = عفواً.
+
+=== isl12 | 3 | religion | Was sind die fünf Säulen? | ما أركان الإسلام الخمسة؟
+@ في استراحة القهوة يسأل الزميل ماركوس زميله طارق أسئلة عن أساسيات الإسلام.
+A = Markus | زميل في المكتب | m
+B = Tarek | زميل مسلم | m
+A: Tarek, man hört so viel über den Islam. | Was ist denn eigentlich das Wichtigste? || طارق، يسمع المرء الكثير عن الإسلام. | ما الأهم في الحقيقة؟
+B: Die Grundlage sind die fünf Säulen. | Das ist in einem bekannten Hadith überliefert. || الأساس هو الأركان الخمسة. | هذا مروي في حديث مشهور.
+A: Und welche sind das? || وما هي؟
+B: Erstens das Glaubensbekenntnis: Es gibt keinen Gott außer Allah, und Muhammad ist sein Gesandter. | Zweitens das tägliche Gebet. || أولاً الشهادتان: لا إله إلا الله، ومحمد رسوله. | ثانياً الصلاة اليومية.
+A: Das sind die fünf Gebete am Tag, oder? || هذه هي الصلوات الخمس في اليوم، صحيح؟
+B: Genau. | Drittens die Zakat, eine Pflichtabgabe für Bedürftige. | Viertens das Fasten im Ramadan. || بالضبط. | ثالثاً الزكاة، وهي فريضة مالية للمحتاجين. | رابعاً صوم رمضان.
+A: Und fünftens? || وخامساً؟
+B: Die Pilgerfahrt nach Mekka, aber nur für den, der es gesundheitlich und finanziell kann. || الحج إلى مكة، لكن فقط لمن يستطيع صحياً ومادياً.
+A: Interessant. | Und woran glaubt ihr? || مثير للاهتمام. | وبماذا تؤمنون؟
+B: An Allah, an die Engel, an die Bücher Gottes, an die Gesandten, an den Jüngsten Tag und an die Vorherbestimmung. | Das sind die sechs Glaubensgrundsätze. || بالله، وبالملائكة، وبالكتب، وبالرسل، وباليوم الآخر، وبالقدر. | هذه أركان الإيمان الستة.
+A: Glaubt ihr auch an Jesus? || هل تؤمنون بعيسى أيضاً؟
+B: Ja, als einen großen Propheten, so wie Moses und Abraham. || نعم، كنبي عظيم، مثل موسى وإبراهيم.
+A: Das wusste ich nicht. | Danke für die Erklärung! || لم أكن أعرف ذلك. | شكراً على الشرح!
+p: Was ist das Wichtigste? = ما الأهم؟
+p: Die Grundlage ist … = الأساس هو …
+p: erstens, zweitens, drittens = أولاً، ثانياً، ثالثاً
+p: Woran glaubt ihr? = بماذا تؤمنون؟
+p: Danke für die Erklärung! = شكراً على الشرح!
+v: die Säule, -n = الركن / العمود
+v: das Glaubensbekenntnis = الشهادة
+v: die Pflichtabgabe = الفريضة المالية (الزكاة)
+v: bedürftig = محتاج
+v: die Pilgerfahrt = الحج
+v: überliefert = مروي / منقول
+tip: الأركان الخمسة: «بني الإسلام على خمس» (البخاري 8، مسلم 16)، والحج «لمن استطاع إليه سبيلاً» (آل عمران 3:97). أركان الإيمان الستة من حديث جبريل (مسلم 8). والإيمان بالرسل جميعاً في البقرة 2:285: «لا نفرق بين أحد من رسله». وذكر إبراهيم وموسى وعيسى عليهم السلام في البقرة 2:136.
+q: Woher kommen die fünf Säulen? || من أين أخذت الأركان الخمسة؟ || Aus einem Buch über Deutschland ;; *Aus einem bekannten Hadith ;; Vom Imam || «in einem bekannten Hadith überliefert».
+q: Was ist die dritte Säule? || ما الركن الثالث؟ || Das Fasten ;; *Die Zakat ;; Die Pilgerfahrt || «Drittens die Zakat».
+q: Wer muss nach Mekka pilgern? || من يجب عليه الحج؟ || Jeder Muslim jedes Jahr ;; *Wer es gesundheitlich und finanziell kann ;; Nur der Imam || «nur für den, der es … kann».
+q: Wie viele Glaubensgrundsätze gibt es? || كم عدد أركان الإيمان؟ || Fünf ;; *Sechs ;; Sieben || «die sechs Glaubensgrundsätze».
+t: Ergänzen Sie: „Danke für die …!“ || أكمل الجملة || Erklärung || Danke für die Erklärung! || die Erklärung = الشرح.

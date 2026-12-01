@@ -32,18 +32,21 @@ DA.setMeta({
     reise: { ar: "السفر والفندق", de: "Reisen & Hotel", icon: "luggage", color: "#0e7490" },
     service: { ar: "البريد والبنك والخدمات", de: "Post, Bank & Service", icon: "mail", color: "#9333ea" },
     telefon: { ar: "المكالمات الهاتفية", de: "Telefonieren", icon: "phone-call", color: "#0369a1" },
-    freizeit: { ar: "الدعوات ووقت الفراغ", de: "Freizeit & Einladungen", icon: "party-popper", color: "#e11d48" }
+    freizeit: { ar: "الدعوات ووقت الفراغ", de: "Freizeit & Einladungen", icon: "party-popper", color: "#e11d48" },
+    religion: { ar: "الإسلام في الحياة اليومية", de: "Islam im Alltag", icon: "moon-star", color: "#047857" }
   },
   /* Die großen Dialoglisten (Feld col in den Dialogen) */
   collections: [
     { id: "med", ar: "عند الطبيب", de: "Beim Arzt", icon: "stethoscope", color: "#059669", sub: "50 حواراً: ألم الظهر، طبيب الأسنان، الأطفال، الطوارئ، الصيدلية…" },
     { id: "amt", ar: "الجوب سنتر والمساعدات والدوائر", de: "Jobcenter, Sozialamt & Beratung", icon: "building-2", color: "#1d4ed8", sub: "50 حواراً: Grundsicherungsgeld، الاعتراض، بدل السكن، مكتب الأجانب، الاستشارات…" },
     { id: "int", ar: "المقابلات والمراجعات الرسمية", de: "Vorstellungsgespräche & Behörden", icon: "briefcase-business", color: "#7c3aed", sub: "50 حواراً: مقابلات عمل، عقد العمل، الشرطة، المدرسة، الأحوال المدنية…" },
-    { id: "top", ar: "أكثر المحادثات طلباً", de: "Die gefragtesten Alltagsgespräche", icon: "star", color: "#d97706", sub: "50 حواراً: المطعم والمخبز، السوبرماركت والملابس، السؤال عن الطريق، التذاكر والفندق، البريد والبنك، المكالمات، الدعوات، الحياة في العمل…" }
+    { id: "top", ar: "أكثر المحادثات طلباً", de: "Die gefragtesten Alltagsgespräche", icon: "star", color: "#d97706", sub: "50 حواراً: المطعم والمخبز، السوبرماركت والملابس، السؤال عن الطريق، التذاكر والفندق، البريد والبنك، المكالمات، الدعوات، الحياة في العمل…" },
+    { id: "isl", ar: "أسئلة عن الإسلام", de: "Fragen zum Islam im Alltag", icon: "moon-star", color: "#047857", sub: "12 حواراً: رمضان في العمل والمدرسة، بلا خنزير ولا كحول، استراحة الصلاة وصلاة الجمعة، إجازة العيد، الحجاب، زيارة المسجد، طعام حلال في حفلة، التعزية… (للتدرّب على اللغة فقط)" }
   ],
   /* Wort- und Satzlisten (data/list_*.js) */
   lists: [
     { id: "fahrschule", ar: "تعليم السياقة", de: "Fahrschule", icon: "car-front", color: "#b45309", sub: "ما يقوله المدرّب والفاحص، الإشارات، الأولوية، الركن، الامتحان، الأعطال…" },
-    { id: "umgang", ar: "لغة الشارع", de: "Umgangssprache", icon: "messages-square", color: "#db2777", sub: "العامية الألمانية: كلمات مختصرة، ردود فعل، لغة الشباب، لهجة الرور والنيدرراين، مزاح…" }
+    { id: "umgang", ar: "لغة الشارع", de: "Umgangssprache", icon: "messages-square", color: "#db2777", sub: "العامية الألمانية: كلمات مختصرة، ردود فعل، لغة الشباب، لهجة الرور والنيدرراين، مزاح…" },
+    { id: "islam", ar: "الإسلام بالألماني", de: "Der Islam auf Deutsch", icon: "moon", color: "#047857", sub: "المصطلحات الإسلامية بالألمانية، أركان الإسلام الخمسة وأركان الإيمان الستة، الصلاة ورمضان والأعياد، أهم العبارات ومتى تُقال، أسئلة الألمان — بمصادر موثّقة" }
   ]
 });

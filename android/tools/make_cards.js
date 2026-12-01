@@ -31,7 +31,7 @@ for (const d of data.dialogues) {
 for (const [lid, cats] of Object.entries(data.lists)) {
   for (const c of cats) for (const it of c.items) {
     if (it.o || it.x) continue; // nur-zum-Verstehen / derbe Ausdrücke nicht auf dem Sperrbildschirm
-    let ar = it.ar; if (it.std && it.std !== it.de) ar += '\n= ' + it.std;
+    let ar = it.ar; if (it.std && it.std !== it.de) ar += '\n= ' + it.std; if (lid === 'islam' && it.note) ar += '\n' + it.note; // Quelle mit anzeigen
     S.push([lid, '', clean(it.de), ar, `${lid}/${it.i}`, c.title]);
   }
 }

@@ -5,6 +5,7 @@ import json, re, sys, glob, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 C = os.path.join(ROOT, 'content'); D = os.path.join(ROOT, 'data')
 MED_NOTE = ' (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)'
+ISL_NOTE = ' (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس فتوى ولا استشارة قانونية. المصادر: القرآن الكريم بالسورة والآية، وصحيحا البخاري ومسلم برقم الحديث.)'
 errors = []
 def err(m): errors.append(m)
 J = lambda o: json.dumps(o, ensure_ascii=False)
@@ -58,7 +59,7 @@ def parse_dialogues(path):
     return out
 
 def emit_dialogue(d, col):
-    tip = d['tip'] + (MED_NOTE if col == 'med' else '')
+    tip = d['tip'] + (MED_NOTE if col == 'med' else ISL_NOTE if col == 'isl' else '')
     s = ['{', f'  id: {J(d["id"])}, col: {J(col)}, level: {d["level"]}, topic: {J(d["topic"])},',
          f'  title: {J(d["title"])}, title_ar: {J(d["title_ar"])},',
          f'  setting_ar: {J(d["setting_ar"])},' + (' warning: true,' if d['warning'] else ''),
@@ -88,12 +89,12 @@ def parse_list(path, kind):
             c = dict(id=f[0], icon=f[1], title=f[2], title_ar=f[3], intro_ar=f[4] if len(f) > 4 else '', items=[]); cats.append(c); continue
         if c is None: err(f'{where} item before category'); continue
         f = [x.strip() for x in line.split(' || ')]
-        if kind == 'fahrschule':
+        if kind in ('fahrschule', 'islam'):
             if len(f) not in (2, 3): err(f'{where} fahrschule item needs DE || AR [|| note]'); continue
             it = dict(de=f[0], ar=f[1])
             if len(f) == 3 and f[2]: it['note'] = f[2]
             m = re.match(r'^([LSP]): (.+)$', it['de'])
-            if m: it['who'] = m.group(1); it['de'] = m.group(2)
+            if m and kind == 'fahrschule': it['who'] = m.group(1); it['de'] = m.group(2)
         else:
             if len(f) not in (4, 5): err(f'{where} umgang item needs street || std || AR || note [|| flags]'); continue
             if len(f) == 4 and re.fullmatch(r'[rxoj](\s*,\s*[rxoj])*', f[3]): f = [f[0], f[1], f[2], '', f[3]]  # nur Flags, keine Notiz
@@ -115,18 +116,18 @@ def parse_list(path, kind):
 
 def main():
     allids = set(); stats = {}
-    for col in ('med', 'amt', 'int', 'top'):
+    for col in ('med', 'amt', 'int', 'top', 'isl'):
         files = sorted(glob.glob(os.path.join(C, f'{col}_*.txt')))
         ds = [d for f in files for d in parse_dialogues(f)]
         for d in ds:
             if d['id'] in allids: err(f'duplicate id {d["id"]}')
             allids.add(d['id'])
         if ds:
-            hdr = {'med': 'Liste A – Beim Arzt (50 Dialoge)', 'amt': 'Liste B – Jobcenter, Sozialamt & Beratungsstellen (50 Dialoge)', 'int': 'Liste C – Vorstellungsgespräche & Behördengespräche (50 Dialoge)', 'top': 'Liste D – Die gefragtesten Alltagsgespräche (50 Dialoge)'}[col]
+            hdr = {'med': 'Liste A – Beim Arzt (50 Dialoge)', 'amt': 'Liste B – Jobcenter, Sozialamt & Beratungsstellen (50 Dialoge)', 'int': 'Liste C – Vorstellungsgespräche & Behördengespräche (50 Dialoge)', 'top': 'Liste D – Die gefragtesten Alltagsgespräche (50 Dialoge)', 'isl': 'Liste E – Fragen zum Islam im Alltag (Sprachübung, keine Fatwa)'}[col]
             open(os.path.join(D, f'{col}.js'), 'w', encoding='utf-8').write(
                 f'/* {hdr}\n   automatisch erzeugt aus content/{col}_*.txt mit tools/build_content.py – bitte dort bearbeiten.\n   Format: siehe data/README.md */\nDA.addDialogues([\n' + ',\n'.join(emit_dialogue(d, col) for d in ds) + '\n]);\n')
         stats[col] = len(ds)
-    for kind in ('fahrschule', 'umgang'):
+    for kind in ('fahrschule', 'umgang', 'islam'):
         p = os.path.join(C, f'list_{kind}.txt')
         if not os.path.exists(p): continue
         cats = parse_list(p, kind)

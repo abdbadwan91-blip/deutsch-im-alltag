@@ -1,0 +1,137 @@
+=== isl05 | 2 | religion | Freitagsgebet und Arbeitszeit | صلاة الجمعة ووقت العمل
+@ أحمد يعمل في ورشة تصليح سيارات. يطلب من مديره تعديل وقت استراحته يوم الجمعة.
+A = Ahmad | ميكانيكي | m
+B = Herr Krüger | صاحب الورشة | m
+A: Herr Krüger, darf ich Sie etwas fragen? || سيد كروغر، هل يمكنني أن أسألك شيئاً؟
+B: Na klar, schießen Sie los. || طبعاً، تفضّل.
+A: Am Freitag gibt es bei uns ein besonderes Gebet in der Moschee, das Freitagsgebet. | Für mich ist es sehr wichtig. || يوم الجمعة عندنا صلاة خاصة في المسجد، صلاة الجمعة. | وهي مهمة جداً بالنسبة لي.
+B: Wann ist das denn? || ومتى تكون؟
+A: Mittags, im Winter ungefähr um halb eins. | Mit Predigt dauert es etwa eine Stunde. || في الظهيرة، في الشتاء حوالي الثانية عشرة والنصف. | مع الخطبة تستغرق حوالي ساعة.
+B: Eine Stunde ist lang. | Freitags haben wir viele Kunden. || ساعة وقت طويل. | يوم الجمعة عندنا زبائن كثيرون.
+A: Ich verstehe. | Ich könnte freitags meine Mittagspause verschieben und abends eine halbe Stunde länger bleiben. || أفهم ذلك. | أستطيع أن أؤجل استراحة الغداء يوم الجمعة وأبقى في المساء نصف ساعة أطول.
+B: Hm, das klingt fair. | Ist die Moschee weit weg? || همم، هذا يبدو عادلاً. | هل المسجد بعيد؟
+A: Nein, zehn Minuten zu Fuß. || لا، عشر دقائق مشياً.
+B: Gut, dann probieren wir das einen Monat lang. | Wenn es zu stressig wird, reden wir noch mal. || حسناً، إذن نجرّب ذلك لمدة شهر. | وإذا صار الضغط كبيراً نتكلم مرة أخرى.
+A: Einverstanden. | Vielen Dank, das bedeutet mir viel. || موافق. | شكراً جزيلاً، هذا يعني لي الكثير.
+p: Darf ich Sie etwas fragen? = هل يمكنني أن أسألك شيئاً؟
+p: Schießen Sie los! = تفضّل! (قل ما عندك)
+p: die Mittagspause verschieben = تأجيل استراحة الغداء
+p: Das klingt fair. = يبدو عادلاً.
+p: Das bedeutet mir viel. = هذا يعني لي الكثير.
+v: das Freitagsgebet = صلاة الجمعة
+v: die Predigt, -en = الخطبة
+v: der Kunde, -n = الزبون
+v: verschieben = يؤجّل
+v: einverstanden = موافق
+v: zu Fuß = مشياً على الأقدام
+tip: صلاة الجمعة ثابتة في سورة الجمعة 62:9. في ألمانيا لا يوجد حق تلقائي في إجازة لصلاة الجمعة؛ الحل يكون غالباً بالاتفاق مع صاحب العمل. اعرض بنفسك تعويض الوقت. الحوار للتدرّب على اللغة فقط وليس استشارة قانونية.
+q: Wann ist das Freitagsgebet im Winter? || متى صلاة الجمعة في الشتاء؟ || Um acht Uhr ;; *Ungefähr um halb eins ;; Am Abend || «ungefähr um halb eins».
+q: Warum zögert Herr Krüger? || لماذا يتردد السيد كروغر؟ || Er mag keine Moscheen ;; *Freitags gibt es viele Kunden ;; Ahmad ist neu || «Freitags haben wir viele Kunden.»
+q: Was bietet Ahmad an? || ماذا يعرض أحمد؟ || Weniger Gehalt ;; *Abends länger bleiben ;; Am Samstag arbeiten || «abends eine halbe Stunde länger bleiben».
+q: Wie lange probieren sie das? || كم سيجربان ذلك؟ || Eine Woche ;; *Einen Monat ;; Ein Jahr || «einen Monat lang».
+t: Ergänzen Sie: „Das klingt …“ || أكمل الجملة || fair || Das klingt fair. || fair = عادل.
+
+=== isl06 | 2 | religion | Urlaub für das Opferfest | إجازة لعيد الأضحى
+@ مريم تعمل في دار رعاية المسنين. تتحدث مع المسؤولة عن خطة الإجازات.
+A = Mariam | ممرضة رعاية | f
+B = Frau Neumann | مسؤولة القسم | f
+A: Frau Neumann, ich wollte für nächsten Monat einen Tag Urlaub beantragen. || سيدة نويمان، أردت أن أطلب يوم إجازة للشهر القادم.
+B: Für welchen Tag? || لأي يوم؟
+A: Für das Opferfest. | Das ist eines unserer zwei großen Feste. || لعيد الأضحى. | إنه أحد عيدينا الكبيرين.
+B: Ah, wie Weihnachten bei uns? || آه، مثل عيد الميلاد عندنا؟
+A: Ja, ein bisschen. | Morgens gehen wir zum Festgebet, danach besuchen wir Familie und Freunde. || نعم، قليلاً. | في الصباح نذهب إلى صلاة العيد، وبعدها نزور العائلة والأصدقاء.
+B: Und welches Datum ist das genau? || وما التاريخ بالضبط؟
+A: Das kann ich erst kurz vorher sicher sagen, weil sich der Kalender nach dem Mond richtet. | Es ist aber einer von zwei möglichen Tagen. || لا أستطيع أن أحدده بدقة إلا قبل وقت قصير، لأن التقويم يعتمد على القمر. | لكنه أحد يومين محتملين.
+B: Dann trage ich Sie für beide Tage vorläufig ein. | Den anderen Tag geben Sie dann wieder frei. || إذن أسجّلك مبدئياً في اليومين. | ثم تعيدين اليوم الآخر.
+A: Das ist eine super Lösung. | Ich kann dafür gern an Weihnachten arbeiten. || هذا حل ممتاز. | أستطيع مقابل ذلك أن أعمل في عيد الميلاد بكل سرور.
+B: Oh, das freut die Kollegen bestimmt! || أوه، هذا سيُسعد الزملاء بالتأكيد!
+A: Dann wünsche ich Ihnen schon mal frohe Weihnachten. || إذن أتمنى لك من الآن عيد ميلاد سعيداً.
+B: Danke, und Ihnen ein schönes Fest! || شكراً، ولكِ عيداً سعيداً!
+p: Urlaub beantragen = طلب إجازة
+p: Das kann ich erst kurz vorher sagen. = لا أستطيع قوله إلا قبل وقت قصير.
+p: vorläufig eintragen = يسجّل مبدئياً
+p: Das ist eine super Lösung. = هذا حل ممتاز.
+p: Ich wünsche Ihnen ein schönes Fest! = أتمنى لك عيداً سعيداً!
+v: das Opferfest = عيد الأضحى
+v: das Festgebet = صلاة العيد
+v: der Urlaubstag, -e = يوم الإجازة
+v: der Mond = القمر
+v: das Datum, die Daten = التاريخ
+v: Weihnachten = عيد الميلاد
+tip: عيدا المسلمين هما عيد الفطر وعيد الأضحى. لأن التقويم الهجري قمري يتقدم موعد العيد كل سنة بنحو أحد عشر يوماً، وقد تبدأ بعض الجاليات قبل يوم أو بعد يوم. اطلب الإجازة مبكراً وقدّم بديلاً. هذا للتدرّب على اللغة فقط.
+q: Wofür möchte Mariam Urlaub? || لماذا تريد مريم إجازة؟ || Für eine Reise ;; *Für das Opferfest ;; Für einen Arzttermin || «Für das Opferfest.»
+q: Was macht man morgens am Fest? || ماذا يفعلون صباح العيد؟ || Arbeiten ;; *Zum Festgebet gehen ;; Einkaufen || «Morgens gehen wir zum Festgebet».
+q: Warum kennt Mariam das Datum nicht sicher? || لماذا لا تعرف مريم التاريخ بدقة؟ || Sie hat es vergessen ;; *Der Kalender richtet sich nach dem Mond ;; Die Moschee ist zu || «weil sich der Kalender nach dem Mond richtet».
+q: Was bietet Mariam an? || ماذا تعرض مريم؟ || Mehr Geld ;; *An Weihnachten zu arbeiten ;; Zwei Wochen Urlaub || «Ich kann dafür gern an Weihnachten arbeiten.»
+t: Ergänzen Sie: „Ich möchte einen Tag Urlaub …“ || أكمل الجملة || beantragen || Ich möchte einen Tag Urlaub beantragen. || beantragen = يطلب رسمياً.
+
+=== isl07 | 2 | religion | Fragen zum Kopftuch | أسئلة عن الحجاب
+@ في دورة الاندماج تسأل زميلة ألمانية في الاستراحة زميلتها هبة عن الحجاب.
+A = Anna | زميلة في الدورة | f
+B = Hiba | مشاركة في الدورة | f
+A: Hiba, darf ich dich etwas Persönliches fragen? || هبة، هل أستطيع أن أسألك سؤالاً شخصياً؟
+B: Klar, frag ruhig. || طبعاً، اسألي.
+A: Warum trägst du ein Kopftuch? | Musst du das tragen? || لماذا ترتدين الحجاب؟ | هل يجب عليك أن ترتديه؟
+B: Niemand zwingt mich. | Für mich gehört das Kopftuch zu meinem Glauben. || لا أحد يجبرني. | الحجاب بالنسبة لي جزء من ديني.
+A: Seit wann trägst du es? || منذ متى ترتدينه؟
+B: Seit ich sechzehn bin. | Das war meine eigene Entscheidung. || منذ أن كان عمري ستة عشر عاماً. | كان ذلك قراري الشخصي.
+A: Und trägst du es auch zu Hause? || وهل ترتدينه في البيت أيضاً؟
+B: Nein, zu Hause bei der Familie nicht. | Nur draußen und wenn fremde Männer da sind. || لا، ليس في البيت مع العائلة. | فقط في الخارج وعندما يكون هناك رجال غرباء.
+A: Ich habe gehört, dass es manche Frauen schwer haben, mit Kopftuch eine Arbeit zu finden. || سمعت أن بعض النساء يجدن صعوبة في إيجاد عمل مع الحجاب.
+B: Ja, das passiert leider. | Aber ich habe gute Erfahrungen gemacht, in meinem Praktikum war es kein Problem. || نعم، هذا يحدث للأسف. | لكن تجربتي كانت جيدة، في تدريبي العملي لم تكن هناك مشكلة.
+A: Danke, dass du so offen erzählst. || شكراً لأنك تتحدثين بهذا الانفتاح.
+B: Gern! | Fragen ist immer besser als Vorurteile. || بكل سرور! | السؤال دائماً أفضل من الأحكام المسبقة.
+p: Darf ich dich etwas Persönliches fragen? = هل أستطيع أن أسألك سؤالاً شخصياً؟
+p: Frag ruhig! = اسأل/اسألي براحتك!
+p: Niemand zwingt mich. = لا أحد يجبرني.
+p: Das war meine eigene Entscheidung. = كان ذلك قراري الشخصي.
+p: gute Erfahrungen machen = يمر بتجارب جيدة
+p: Fragen ist besser als Vorurteile. = السؤال أفضل من الأحكام المسبقة.
+v: das Kopftuch, die Kopftücher = الحجاب / غطاء الرأس
+v: der Glaube = الإيمان / الدين
+v: zwingen = يجبر
+v: die Entscheidung, -en = القرار
+v: das Praktikum, die Praktika = التدريب العملي
+v: das Vorurteil, -e = الحكم المسبق
+tip: يُستدل للحجاب عادةً بسورة النور 24:31. الإجابات في هذا الحوار شخصية للتدرّب على اللغة؛ لا تحتاج إلى نقاش فقهي مع زملائك. إذا شعرت بتمييز في البحث عن عمل فهناك مراكز استشارة ضد التمييز.
+q: Muss Hiba das Kopftuch tragen? || هل هبة مجبرة على الحجاب؟ || Ja, ihr Vater will es ;; *Niemand zwingt sie ;; Nur in der Schule || «Niemand zwingt mich.»
+q: Seit wann trägt Hiba das Kopftuch? || منذ متى ترتدي هبة الحجاب؟ || Seit sie zehn ist ;; *Seit sie sechzehn ist ;; Seit gestern || «Seit ich sechzehn bin.»
+q: Trägt sie es zu Hause? || هل ترتديه في البيت؟ || Ja, immer ;; *Nein, nicht bei der Familie ;; Nur beim Essen || «zu Hause bei der Familie nicht».
+q: Wie war es im Praktikum? || كيف كان الوضع في التدريب العملي؟ || Schwierig ;; *Kein Problem ;; Sie hat abgebrochen || «in meinem Praktikum war es kein Problem».
+t: Ergänzen Sie: „Das war meine eigene …“ || أكمل الجملة || Entscheidung || Das war meine eigene Entscheidung. || die Entscheidung = القرار.
+
+=== isl08 | 1 | religion | Besuch in der Moschee | زيارة المسجد
+@ يوم المسجد المفتوح. يأخذ خالد جاره الألماني توماس في زيارة إلى المسجد.
+A = Thomas | جار ألماني | m
+B = Khalid | جار مسلم | m
+A: Darf ich als Christ überhaupt in die Moschee? || هل يُسمح لي كمسيحي أن أدخل المسجد أصلاً؟
+B: Natürlich, du bist herzlich willkommen. | Heute ist der Tag der offenen Moschee. || طبعاً، أهلاً وسهلاً بك. | اليوم هو يوم المسجد المفتوح.
+A: Muss ich etwas Besonderes beachten? || هل يجب أن أنتبه لشيء خاص؟
+B: Zieh bitte die Schuhe aus, bevor du in den Gebetsraum gehst. | Dort stehen Regale für die Schuhe. || اخلع حذاءك من فضلك قبل أن تدخل قاعة الصلاة. | هناك رفوف للأحذية.
+A: Warum liegt hier überall Teppich? || لماذا يوجد سجاد في كل مكان هنا؟
+B: Weil wir auf dem Boden beten. | Der Teppich muss sauber bleiben. || لأننا نصلي على الأرض. | ويجب أن يبقى السجاد نظيفاً.
+A: Und was ist diese Nische in der Wand? || وما هذه الفجوة في الجدار؟
+B: Das ist die Gebetsnische. | Sie zeigt die Richtung nach Mekka, zur Kaaba. || هذا هو المحراب. | يدل على الاتجاه نحو مكة، نحو الكعبة.
+A: Und der Mann vorne, ist das der Imam? || والرجل في الأمام، هل هو الإمام؟
+B: Ja, er leitet das Gebet und hält am Freitag die Predigt. | Gleich kannst du ihm Fragen stellen. || نعم، هو يؤم الصلاة ويلقي خطبة الجمعة. | بعد قليل يمكنك أن تطرح عليه أسئلة.
+A: Darf ich Fotos machen? || هل يمكنني التقاط صور؟
+B: Frag am besten vorher, und bitte nicht während des Gebets. || الأفضل أن تسأل قبل ذلك، ومن فضلك ليس أثناء الصلاة.
+A: Danke, dass du mich mitgenommen hast! || شكراً لأنك أخذتني معك!
+p: Du bist herzlich willkommen. = أهلاً وسهلاً بك.
+p: Muss ich etwas beachten? = هل يجب أن أنتبه لشيء؟
+p: Zieh bitte die Schuhe aus. = اخلع حذاءك من فضلك.
+p: Fragen stellen = يطرح أسئلة
+p: Danke, dass du mich mitgenommen hast! = شكراً لأنك أخذتني معك!
+v: die Moschee, -n = المسجد
+v: der Gebetsraum = قاعة الصلاة
+v: der Teppich, -e = السجاد
+v: die Gebetsnische = المحراب
+v: die Richtung, -en = الاتجاه
+v: der Imam = الإمام
+v: die Predigt, -en = الخطبة
+tip: يوم المسجد المفتوح في ألمانيا هو 3 أكتوبر من كل عام. اتجاه القبلة نحو الكعبة. إذا زارك ألماني في المسجد فاشرح له ببساطة وابتسامة؛ كثير من المساجد ترحب بالزوار وتقدم جولات.
+q: Wann ist der Tag der offenen Moschee? || متى يوم المسجد المفتوح؟ || *Heute ;; Morgen ;; Am Freitag || «Heute ist der Tag der offenen Moschee.»
+q: Was muss Thomas vor dem Gebetsraum tun? || ماذا يجب أن يفعل توماس قبل قاعة الصلاة؟ || Die Jacke ausziehen ;; *Die Schuhe ausziehen ;; Die Hände waschen || «Zieh bitte die Schuhe aus».
+q: Was zeigt die Gebetsnische? || على ماذا يدل المحراب؟ || Den Ausgang ;; *Die Richtung nach Mekka ;; Die Uhrzeit || «Sie zeigt die Richtung nach Mekka».
+q: Wann soll man keine Fotos machen? || متى لا يجوز التصوير؟ || Am Eingang ;; *Während des Gebets ;; Im Café || «bitte nicht während des Gebets».
+t: Ergänzen Sie: „Du bist herzlich …“ || أكمل الجملة || willkommen || Du bist herzlich willkommen. || willkommen = مرحب به.

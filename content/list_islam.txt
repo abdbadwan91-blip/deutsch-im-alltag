@@ -1,0 +1,145 @@
+# Der Islam auf Deutsch – Begriffe und Sätze. Format: DE || AR || Notiz (Quelle)
+# Rote Linie: nur Koran (Sure:Vers) und Hadithe aus Sahih al-Buchari / Sahih Muslim mit Nummer, keine Fatwas, kein Fiqh-Streit.
+# Koranstellen auf Deutsch sind immer „sinngemäß“ (Übersetzung der Bedeutung, nicht wörtlich). Belege geprüft: docs/islam-quellen.md
+## basis | book-open | Grundbegriffe | مفاهيم أساسية | أهم الكلمات التي تحتاجها عندما تتحدث عن الإسلام بالألمانية.
+der Islam || الإسلام || الكلمة الألمانية: der Islam (مذكّر)
+der Muslim / die Muslimin || المسلم / المسلمة || الجمع: die Muslime
+muslimisch || إسلامي (صفة) || مثال: eine muslimische Familie = عائلة مسلمة
+Allah – das arabische Wort für Gott || الله || يستعمل المسيحيون العرب أيضاً كلمة «الله»
+der Koran || القرآن الكريم
+die Sure || السورة || في القرآن 114 سورة
+der Vers || الآية || تكتب المراجع هكذا: Sure 2, Vers 183 = البقرة 2:183
+der Prophet Muhammad || النبي محمد ﷺ
+der Gesandte || الرسول
+die Sunna || السنّة النبوية || أقوال النبي ﷺ وأفعاله
+der Hadith || الحديث النبوي || أشهر كتابين: صحيح البخاري وصحيح مسلم
+die Moschee || المسجد
+der Imam || الإمام
+der Gebetsruf || الأذان
+die Gebetswaschung || الوضوء
+der Gebetsteppich || سجادة الصلاة
+die Gebetsrichtung || القبلة || نحو الكعبة في مكة
+die Kaaba in Mekka || الكعبة في مكة المكرمة
+der Glaube || الإيمان
+das Bittgebet || الدعاء
+die Gemeinde || الجماعة / الجالية || مثال: die Moscheegemeinde
+halal – erlaubt || حلال
+haram – verboten || حرام
+## arkan | landmark | Die fünf Säulen des Islam | أركان الإسلام الخمسة | الأركان متفق عليها بين المسلمين، والمصدر: صحيح البخاري 8 وصحيح مسلم 16: «بني الإسلام على خمس».
+Der Islam ist auf fünf Säulen gebaut. || بني الإسلام على خمس || حديث: صحيح البخاري 8، صحيح مسلم 16
+1. Das Glaubensbekenntnis: Es gibt keinen Gott außer Allah, und Muhammad ist der Gesandte Allahs. || الشهادتان: شهادة أن لا إله إلا الله وأن محمداً رسول الله || الركن الأول — البخاري 8، مسلم 16
+2. Das Gebet: fünfmal am Tag zu festen Zeiten. || إقام الصلاة: خمس صلوات في اليوم في أوقاتها || الركن الثاني — «إن الصلاة كانت على المؤمنين كتاباً موقوتاً» (النساء 4:103)
+3. Die Zakat: eine jährliche Pflichtabgabe für Bedürftige. || إيتاء الزكاة || الركن الثالث — «وأقيموا الصلاة وآتوا الزكاة» (البقرة 2:43)، ومصارفها في التوبة 9:60
+4. Das Fasten im Monat Ramadan. || صوم رمضان || الركن الرابع — «كتب عليكم الصيام» (البقرة 2:183)
+5. Die Pilgerfahrt nach Mekka, für jeden, der es kann. || حج البيت لمن استطاع إليه سبيلاً || الركن الخامس — آل عمران 3:97
+die Schahada – das Glaubensbekenntnis || الشهادة
+das Gebet – die Salah || الصلاة
+die Zakat – die Pflichtabgabe || الزكاة || ليست تبرعاً اختيارياً، فالتبرع الاختياري اسمه الصدقة
+die Spende – die Sadaqa || الصدقة
+das Fasten – der Saum || الصوم / الصيام
+die Pilgerfahrt – der Hadsch || الحج
+## iman | heart-handshake | Die sechs Glaubensgrundsätze | أركان الإيمان الستة | من حديث جبريل في صحيح مسلم 8: «أن تؤمن بالله وملائكته وكتبه ورسله واليوم الآخر وتؤمن بالقدر خيره وشره».
+Der Glaube an Allah, den Einen. || الإيمان بالله || صحيح مسلم 8 — وسورة الإخلاص 112 (الآيات 1 إلى 4)
+Der Glaube an die Engel. || الإيمان بالملائكة || صحيح مسلم 8، البقرة 2:285
+Der Glaube an die Bücher Gottes. || الإيمان بالكتب || صحيح مسلم 8، البقرة 2:285
+Der Glaube an die Gesandten und Propheten. || الإيمان بالرسل || صحيح مسلم 8، البقرة 2:285
+Der Glaube an den Jüngsten Tag. || الإيمان باليوم الآخر || صحيح مسلم 8
+Der Glaube an die Vorherbestimmung, das Gute und das Schlechte. || الإيمان بالقدر خيره وشره || صحيح مسلم 8، والقمر 54:49
+Sinngemäß: Sag: Er ist Allah, der Eine. Allah ist der Absolute. Er zeugt nicht und wurde nicht gezeugt, und niemand ist Ihm gleich. || قل هو الله أحد ۝ الله الصمد ۝ لم يلد ولم يولد ۝ ولم يكن له كفواً أحد || سورة الإخلاص 112 (الآيات 1 إلى 4) — الألمانية ترجمة للمعنى وليست حرفية
+der Engel || الملَك / الملائكة
+der Jüngste Tag || اليوم الآخر / يوم القيامة
+die Vorherbestimmung || القدر
+## gebet | clock | Gebet und Freitagsgebet | الصلاة وصلاة الجمعة | أسماء الصلوات الخمس وعبارات مفيدة في العمل أو المدرسة.
+das Morgengebet – Fadschr || صلاة الفجر || قبل شروق الشمس
+das Mittagsgebet – Dhuhr || صلاة الظهر
+das Nachmittagsgebet – Asr || صلاة العصر
+das Abendgebet – Maghrib || صلاة المغرب || بعد غروب الشمس
+das Nachtgebet – Ischa || صلاة العشاء
+die Gebetszeiten || أوقات الصلاة || تتغير مع الفصول، لذلك تختلف من شهر لآخر
+das Freitagsgebet || صلاة الجمعة || «إذا نودي للصلاة من يوم الجمعة فاسعوا إلى ذكر الله» (الجمعة 62:9)
+die Freitagspredigt || خطبة الجمعة
+der Gebetsraum || مصلّى / غرفة للصلاة
+Ich bete fünfmal am Tag. Ein Gebet dauert nur etwa fünf bis zehn Minuten. || أصلي خمس مرات في اليوم. الصلاة الواحدة تستغرق فقط من خمس إلى عشر دقائق تقريباً.
+Gibt es hier einen ruhigen Raum, in dem ich kurz beten kann? || هل يوجد هنا مكان هادئ أستطيع أن أصلي فيه قليلاً؟ || للتدرّب على اللغة فقط — اسأل بلطف
+Kann ich meine Pause so legen, dass ich beten kann? || هل يمكنني أن أجعل استراحتي في وقت يسمح لي بالصلاة؟ || للتدرّب على اللغة فقط، وليس استشارة قانونية
+Ich arbeite die Zeit natürlich nach. || طبعاً سأعوّض الوقت بالعمل لاحقاً.
+## ramadan | moon | Fasten im Ramadan | الصيام في رمضان | الصيام من طلوع الفجر حتى غروب الشمس، كما في البقرة 2:187.
+der Fastenmonat Ramadan || شهر رمضان || «شهر رمضان الذي أنزل فيه القرآن» (البقرة 2:185)
+Sinngemäß: Euch ist das Fasten vorgeschrieben, so wie es denen vor euch vorgeschrieben war. || كتب عليكم الصيام كما كتب على الذين من قبلكم || البقرة 2:183 — الألمانية ترجمة للمعنى وليست حرفية
+Man fastet von der Morgendämmerung bis zum Sonnenuntergang. || الصيام من الفجر حتى غروب الشمس || «ثم أتموا الصيام إلى الليل» (البقرة 2:187)
+Beim Fasten isst und trinkt man nichts, auch kein Wasser. || في الصيام لا يأكل الإنسان ولا يشرب، ولا حتى الماء.
+Wer krank oder auf Reisen ist, holt die Tage später nach. || من كان مريضاً أو على سفر يقضي الأيام لاحقاً || «فمن كان منكم مريضاً أو على سفر فعدة من أيام أخر» (البقرة 2:184)
+Sinngemäß: Allah will für euch Erleichterung, Er will für euch keine Erschwernis. || يريد الله بكم اليسر ولا يريد بكم العسر || البقرة 2:185 — الألمانية ترجمة للمعنى وليست حرفية
+das Frühstück vor der Morgendämmerung – Suhur || السحور || «تسحروا فإن في السحور بركة» — البخاري 1923، مسلم 1095
+das Fastenbrechen am Abend – Iftar || الإفطار || «لا يزال الناس بخير ما عجلوا الفطر» — البخاري 1957، مسلم 1098
+Wer aus Versehen isst oder trinkt, fastet einfach weiter. || من أكل أو شرب ناسياً يتمّ صومه || «فليتم صومه فإنما أطعمه الله وسقاه» — البخاري 1933، مسلم 1155
+Ich faste. || إني امرؤ صائم || يقولها الصائم بهدوء إذا استُفزّ — البخاري 1904، مسلم 1151
+die Nacht der Bestimmung – Lailat al-Qadr || ليلة القدر || «ليلة القدر خير من ألف شهر» (القدر 97:3)
+die Spende zum Fastenbrechen – Zakat al-Fitr || زكاة الفطر || البخاري 1503، مسلم 984 — تُخرج قبل صلاة العيد
+Ramadan Mubarak! – Gesegneten Ramadan! || رمضان مبارك! || تهنئة متعارف عليها (عادة اجتماعية، وليست نصاً شرعياً)
+## feste | party-popper | Die Feste | الأعياد | للمسلمين عيدان: عيد الفطر وعيد الأضحى.
+das Fest des Fastenbrechens – Eid al-Fitr || عيد الفطر || بعد نهاية رمضان
+das Opferfest – Eid al-Adha || عيد الأضحى || في أيام الحج
+das Festgebet || صلاة العيد
+Eid Mubarak! – Gesegnetes Fest! || عيد مبارك! || تهنئة متعارف عليها (عادة اجتماعية)
+Ich wünsche dir ein schönes Fest! || أتمنى لك عيداً سعيداً!
+Der islamische Kalender richtet sich nach dem Mond. || التقويم الهجري قمري.
+Deshalb ist der Ramadan jedes Jahr etwa elf Tage früher. || لذلك يأتي رمضان كل سنة قبل موعده بنحو أحد عشر يوماً.
+Manche Gemeinden beginnen einen Tag früher oder später. || بعض الجاليات تبدأ قبل يوم أو بعد يوم. || بسبب الاختلاف بين رؤية الهلال والحساب — نذكره دون ترجيح
+## essen | utensils | Essen und Trinken | الطعام والشراب | ما يحتاجه المسلم في المطعم أو الحفلة أو المقصف.
+Muslime essen kein Schweinefleisch. || المسلمون لا يأكلون لحم الخنزير. || «إنما حرم عليكم الميتة والدم ولحم الخنزير» (البقرة 2:173)
+Muslime trinken keinen Alkohol. || المسلمون لا يشربون الكحول. || المائدة 5:90 (الخمر)
+Ist da Schweinefleisch oder Gelatine drin? || هل فيه لحم خنزير أو جيلاتين؟
+Ist da Alkohol drin? || هل فيه كحول؟
+Haben Sie auch etwas Vegetarisches? || هل عندكم شيء نباتي أيضاً؟
+Ich trinke keinen Alkohol, aber gern einen Saft. || لا أشرب الكحول، لكن عصيراً بكل سرور.
+Danke, das ist sehr nett, aber ich esse kein Schweinefleisch. || شكراً، هذا لطيف جداً، لكني لا آكل لحم الخنزير.
+das Schweinefleisch || لحم الخنزير
+die Gelatine || الجيلاتين || غالباً من الخنزير أو البقر، اقرأ المكوّنات
+das Fleisch vom Halal-Metzger || لحم من جزار حلال || أسئلة الذبح واللحوم في السوبرماركت فيها خلاف بين العلماء — اسأل جهة موثوقة
+Bismillah sagt man vor dem Essen. || «يا غلام سمّ الله، وكل بيمينك، وكل مما يليك» || البخاري 5376، مسلم 2022
+## saetze | message-circle | Wichtige Sätze und wann man sie sagt | أهم العبارات الإسلامية ومتى تقال | العبارة بالعربية، ثم شرح بالألمانية متى تُقال.
+Assalamu alaikum – Friede sei mit euch. Das ist der islamische Gruß. || السلام عليكم || «أفشوا السلام بينكم» — صحيح مسلم 54
+Wa alaikum assalam – Und auch mit euch sei Friede. Das ist die Antwort auf den Gruß. || وعليكم السلام || «وإذا حييتم بتحية فحيوا بأحسن منها أو ردوها» (النساء 4:86)
+Bismillah – Im Namen Allahs. Man sagt es vor dem Essen und vor dem Beginn einer Sache. || بسم الله || البخاري 5376، مسلم 2022؛ والبسملة: الفاتحة 1:1
+Alhamdulillah – Gelobt sei Allah. Man sagt es nach dem Essen, wenn etwas gut ist, oder auf die Frage „Wie geht's?“. || الحمد لله || «الحمد لله رب العالمين» (الفاتحة 1:2)
+Inschallah – So Gott will. Man sagt es, wenn man über die Zukunft spricht. || إن شاء الله || «ولا تقولن لشيء إني فاعل ذلك غداً إلا أن يشاء الله» (الكهف 18:23 و18:24)
+Maschallah – Was Gott will. Man sagt es, wenn man etwas Schönes sieht oder jemanden lobt. || ما شاء الله || الكهف 18:39 «ما شاء الله لا قوة إلا بالله»
+Subhanallah – Gepriesen sei Allah. Man sagt es, wenn man staunt. || سبحان الله || ذِكر ورد في صحيح مسلم 223 «وسبحان الله والحمد لله تملآن…»، وقولها عند التعجّب عادة متداولة
+Allahu akbar – Allah ist größer. Man sagt es zum Beispiel im Gebet und im Gebetsruf. || الله أكبر
+Astaghfirullah – Ich bitte Allah um Vergebung. Man sagt es, wenn man einen Fehler bereut. || أستغفر الله
+Yarhamukallah – Allah erbarme sich deiner. Das sagt man, wenn jemand niest und „Alhamdulillah“ sagt. || يرحمك الله || البخاري 6224، مسلم 2162
+La haula wa la quwwata illa billah – Es gibt keine Macht und keine Kraft außer bei Allah. Man sagt es in schwierigen Momenten. || لا حول ولا قوة إلا بالله || «كنز من كنوز الجنة» — البخاري 6384، مسلم 2704
+Inna lillahi wa inna ilaihi radschiun – Wir gehören Allah, und zu Ihm kehren wir zurück. Man sagt es, wenn jemand stirbt oder ein Unglück passiert. || إنا لله وإنا إليه راجعون || البقرة 2:156
+Sallallahu alaihi wa sallam – Allah segne ihn und schenke ihm Frieden. Man sagt es nach dem Namen des Propheten. || صلى الله عليه وسلم || الأحزاب 33:56
+Dschazakallahu khairan – Allah belohne dich mit Gutem. Man sagt es als Dank. || جزاك الله خيراً || عبارة شكر متداولة بين المسلمين
+Barakallahu fik – Allah segne dich. Man sagt es als Dank oder Glückwunsch. || بارك الله فيك || عبارة دعاء متداولة
+## ethik | hand-heart | Werte aus Koran und Sunna | قيم من القرآن والسنة | آيات وأحاديث مشهورة تصلح عندما يسألك أحد عن أخلاق الإسلام. الآيات بالألمانية «sinngemäß» = بالمعنى.
+Sinngemäß: Wir haben euch zu Völkern und Stämmen gemacht, damit ihr einander kennenlernt. || وجعلناكم شعوباً وقبائل لتعارفوا || الحجرات 49:13 — ترجمة للمعنى
+Sinngemäß: Es gibt keinen Zwang im Glauben. || لا إكراه في الدين || البقرة 2:256 — ترجمة للمعنى
+Sinngemäß: Seid gut zu euren Eltern. || وبالوالدين إحساناً || الإسراء 17:23 — ترجمة للمعنى
+Keiner von euch glaubt wirklich, bis er seinem Bruder wünscht, was er sich selbst wünscht. || لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه || البخاري 13، مسلم 45
+Wer an Allah und den Jüngsten Tag glaubt, soll Gutes sagen oder schweigen. || من كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت || البخاري 6018، مسلم 47
+Gabriel hat mir so oft den Nachbarn ans Herz gelegt, dass ich dachte, er macht ihn zum Erben. || ما زال يوصيني جبريل بالجار حتى ظننت أنه سيورثه || البخاري 6014، مسلم 2624
+Stark ist nicht, wer andere besiegt, sondern wer sich im Zorn beherrscht. || ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب || البخاري 6114، مسلم 2609
+Wer sich der Menschen nicht erbarmt, dessen erbarmt sich Allah nicht. || لا يرحم الله من لا يرحم الناس || البخاري 7376، مسلم 2319
+Macht es leicht und nicht schwer. || يسروا ولا تعسروا || البخاري 69، مسلم 1734
+Die Taten werden nach den Absichten bewertet. || إنما الأعمال بالنيات || البخاري 1، مسلم 1907
+Die Reinheit ist die Hälfte des Glaubens. || الطهور شطر الإيمان || صحيح مسلم 223
+## fragen | circle-help | Häufige Fragen von Deutschen | أسئلة يطرحها الألمان كثيراً | أسئلة تسمعها في العمل أو المدرسة أو من الجيران، مع إجابات قصيرة ومهذبة.
+Warum fastest du? || لماذا تصوم؟
+Das Fasten ist eine der fünf Säulen des Islam. || الصيام ركن من أركان الإسلام الخمسة.
+Darfst du nicht mal Wasser trinken? || ألا يُسمح لك حتى بشرب الماء؟
+Nein, bis zum Sonnenuntergang nicht. Aber es geht mir gut, danke. || لا، حتى غروب الشمس. لكني بخير، شكراً.
+Stört es dich, wenn ich vor dir esse? || هل يزعجك أن آكل أمامك؟
+Nein, überhaupt nicht. Iss ruhig! || لا، أبداً. كُل براحتك!
+Ist Allah ein anderer Gott? || هل الله إله آخر؟
+Allah ist das arabische Wort für Gott. || «الله» هي الكلمة العربية للإله.
+Warum trägst du ein Kopftuch? || لماذا ترتدين الحجاب؟
+Für mich gehört das Kopftuch zu meinem Glauben. Es ist meine eigene Entscheidung. || الحجاب بالنسبة لي جزء من ديني. وهو قراري الشخصي. || يُستدل عادة بالنور 24:31 — الإجابة هنا شخصية للتدرّب على اللغة
+Darf ich eine Moschee besuchen? || هل يمكنني زيارة مسجد؟
+Ja, gern. Viele Moscheen machen am 3. Oktober den Tag der offenen Moschee. || نعم بكل سرور. كثير من المساجد تفتح أبوابها في 3 أكتوبر (يوم المسجد المفتوح).
+Muss ich die Schuhe ausziehen? || هل يجب أن أخلع الحذاء؟
+Ja, im Gebetsraum zieht man die Schuhe aus. || نعم، في قاعة الصلاة يخلع الناس أحذيتهم.
+Gibst du Frauen die Hand? || هل تصافح النساء؟
+Ich lege lieber die Hand aufs Herz. Das ist nicht unhöflich gemeint. || أفضّل أن أضع يدي على صدري. لا أقصد بذلك قلة احترام. || مسألة فيها اختلاف بين العلماء — هذه مجرد عبارة لغوية، وليست حكماً شرعياً

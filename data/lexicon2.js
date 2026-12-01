@@ -4019,4 +4019,279 @@ Zentimeter|سنتيمتر|m|
 zurückgebe|أُرجع|v|zurückgeben
 zusätzliches|إضافي|adj|zusätzlich
 Zwölfmonatsvertrag|عقد لاثني عشر شهراً|m|
+Abendgebet|صلاة المغرب|n|das Abendgebet
+abnehmen|يخفف عن / يأخذ عن|v|abnehmen
+Abraham|إبراهيم عليه السلام|name|
+Absichten|النيات|pl|die Absicht
+Absolute|الصمد / المطلق|n|das Absolute
+akbar|أكبر (عربي)|int|
+al-Adha|الأضحى (عربي)|name|
+al-Fitr|الفطر (عربي)|name|
+al-Qadr|القدر (عربي)|name|
+alaihi|عليه (عربي)|int|
+alaikum|عليكم (عربي)|int|
+Alhamdulillah|الحمد لله|int|
+Allah|الله|name|
+Allahs|الله (حالة الملكية)|name|Allah
+Allahu|الله (عربي)|int|
+Alufolie|ورق الألومنيوم|f|die Alufolie
+anderer|آخر|adj|ander
+Asr|العصر|name|
+assalam|السلام (عربي)|int|
+Assalamu|السلام (عربي)|int|
+Astaghfirullah|أستغفر الله|int|
+außer|إلا / باستثناء|prep|
+Barakallahu|بارك الله (عربي)|int|
+Basil|باسل|name|
+Bedürftige|المحتاجون|pl|der/die Bedürftige
+Beerdigung|الجنازة / الدفن|f|die Beerdigung
+beginnen|يبدؤون / يبدأ|v|beginnen
+beherrscht|يتحكم في (نفسه)|v|sich beherrschen
+Beileid|التعزية|n|das Beileid
+belohne|يجزي / يكافئ (دعاء)|v|belohnen
+bereut|يندم على|v|bereuen
+besiegt|يغلب / يهزم|v|besiegen
+Bestimmung|القدر / التقدير|f|die Bestimmung
+bete|أصلي|v|beten
+beten|يصلي|v|beten
+bewertet|تُقيَّم / تُحسب|v|bewerten
+billah|بالله (عربي)|int|
+Bismillah|بسم الله|int|
+Bittgebet|الدعاء|n|das Bittgebet
+Christ|مسيحي|m|der Christ
+denen|الذين (ضمير)|pron|
+dessen|الذي (ضمير ملكية)|pron|
+Dessert|الحلوى (بعد الطعام)|n|das Dessert
+Dhuhr|الظهر|name|
+Drittens|ثالثاً|adv|
+Dschazakallahu|جزاك الله (عربي)|int|
+Eid|العيد (عربي)|name|
+eigener|خاص / مستقل|adj|eigen
+einander|بعضكم بعضاً|pron|
+Engel|الملَك / الملائكة|m|der Engel
+erbarme|يرحم (دعاء)|v|sich erbarmen
+erbarmt|يرحم|v|sich erbarmen
+Erben|الوارث|m|der Erbe
+Erleichterung|اليسر / التخفيف|f|die Erleichterung
+Erschwernis|العسر / التشديد|f|die Erschwernis
+erzählst|تحكي|v|erzählen
+euren|لوالديكم / لكم (ملكية)|pron|euer
+Fadschr|الفجر|name|
+faste|أصوم|v|fasten
+fasten|يصوم|v|fasten
+Fastenbrechen|الإفطار|n|das Fastenbrechen
+Fastenbrechens|الإفطار (حالة الملكية)|n|das Fastenbrechen
+Fastenmonat|شهر الصيام|m|der Fastenmonat
+fastest|تصوم|v|fasten
+fastet|يصوم|v|fasten
+Feste|الأعياد|pl|das Fest
+Festgebet|صلاة العيد|n|das Festgebet
+fik|فيك (عربي)|int|
+finanziell|مادياً|adj|
+fliege|أسافر بالطائرة|v|fliegen
+Frauen|النساء|pl|die Frau
+Freitagsgebet|صلاة الجمعة|n|das Freitagsgebet
+Freitagspredigt|خطبة الجمعة|f|die Freitagspredigt
+fremde|غرباء|adj|fremd
+Freunde|الأصدقاء|pl|der Freund
+Friede|السلام|m|der Friede
+Frieden|السلام|m|der Frieden
+frohe|سعيد|adj|froh
+frühstücken|يفطرون (وجبة الصباح)|v|frühstücken
+fünfmal|خمس مرات|adv|
+fünftens|خامساً|adv|
+Gabriel|جبريل عليه السلام|name|
+gebaut|مبني|v|bauen
+Gebet|الصلاة|n|das Gebet
+Gebete|الصلوات|pl|das Gebet
+Gebets|الصلاة (حالة الملكية)|n|das Gebet
+Gebetsnische|المحراب|f|die Gebetsnische
+Gebetsraum|قاعة الصلاة / المصلّى|m|der Gebetsraum
+Gebetsrichtung|القبلة|f|die Gebetsrichtung
+Gebetsruf|الأذان|m|der Gebetsruf
+Gebetsteppich|سجادة الصلاة|m|der Gebetsteppich
+Gebetswaschung|الوضوء|f|die Gebetswaschung
+Gebetszeiten|أوقات الصلاة|pl|die Gebetszeit
+Gedanke|فكرة|m|der Gedanke
+gehören|نَنتمي / ملك لـ|v|gehören
+gehst|تذهب|v|gehen
+gekocht|طبخت|v|kochen
+gelegt|أوصى / وضع|v|legen
+Gelobt|محمود|adj|loben
+Gemeinde|الجماعة / الجالية|f|die Gemeinde
+Gemeinden|الجاليات|pl|die Gemeinde
+Gemüsespieße|أسياخ الخضار|pl|der Gemüsespieß
+Gepriesen|مُسبَّح / سبحان|adj|preisen
+Gesandte|الرسول|m|der Gesandte
+Gesandten|الرسل / الرسول|pl|der Gesandte
+Gesandter|رسول|m|der Gesandte
+Gesegneten|مبارك|adj|gesegnet
+Gesegnetes|مبارك|adj|gesegnet
+gestorben|توفي / مات|v|sterben
+gesundheitlich|صحياً|adj|
+gewöhnt|يعتاد|v|sich gewöhnen
+gezeugt|وُلد|v|zeugen
+Glauben|الإيمان / الدين|m|der Glaube
+Glaubens|الإيمان (حالة الملكية)|m|der Glaube
+Glaubensbekenntnis|الشهادة|n|das Glaubensbekenntnis
+Glaubensgrundsätze|أركان الإيمان|pl|der Glaubensgrundsatz
+Gottes|الله (حالة الملكية)|m|der Gott
+größer|أكبر|adj|groß
+Gründen|أسباب|pl|der Grund
+Grundlage|الأساس|f|die Grundlage
+Gruß|التحية|m|der Gruß
+Gummibärchen|حلوى الدببة الجيلاتينية|pl|das Gummibärchen
+Gutem|بالخير|n|das Gute
+Hadith|الحديث النبوي|m|der Hadith
+Hadsch|الحج|m|der Hadsch
+Halal-Gelatine|جيلاتين حلال|f|die Halal-Gelatine
+Halal-Metzger|جزار حلال|m|der Halal-Metzger
+Hälfte|النصف / الشطر|f|die Hälfte
+haram|حرام|adj|
+hart|صعب|adj|
+haula|حول (عربي)|int|
+herzliches|حارّ / قلبي|adj|herzlich
+holt|يقضي / يعوّض|v|nachholen
+hört|يسمع|v|hören
+Iftar|الإفطار|m|
+ilaihi|إليه (عربي)|int|
+illa|إلا (عربي)|int|
+Imam|الإمام|m|der Imam
+inna|إنّا (عربي)|int|
+Inschallah|إن شاء الله|int|
+Interessant|مثير للاهتمام|adj|interessant
+irgendetwas|أي شيء|pron|
+Ischa|العشاء|name|
+Islam|الإسلام|m|der Islam
+islamische|الإسلامي / الهجري|adj|islamisch
+Iss|كُل|v|essen
+Jahreszeiten|فصول السنة|pl|die Jahreszeit
+jährliche|سنوي|adj|jährlich
+Jesus|عيسى عليه السلام|name|
+Jüngste|الآخر (اليوم الآخر)|adj|jüngst
+Jüngsten|الآخر (اليوم الآخر)|adj|jüngst
+Kaaba|الكعبة|f|die Kaaba
+Katrin|كاترين|name|
+kehren|نعود / نرجع|v|zurückkehren
+Keiner|لا أحد|pron|
+kennenlernt|تتعارفون|v|kennenlernen
+khairan|خيراً (عربي)|int|
+kläre|أوضّح / أحلّ|v|klären
+Kopftuch|الحجاب / غطاء الرأس|n|das Kopftuch
+Koran|القرآن الكريم|m|der Koran
+Kraft|القوة|f|die Kraft
+Krüger|كروغر|name|
+la|لا (عربي)|int|
+Lagerbüro|مكتب المستودع|n|das Lagerbüro
+Laila|ليلى|name|
+Lailat|ليلة (عربي)|int|
+lebhaft|حيوي|adj|
+leitet|يؤمّ / يقود|v|leiten
+lillahi|لله (عربي)|int|
+Linsensuppe|شوربة العدس|f|die Linsensuppe
+lobt|يمدح|v|loben
+Maghrib|المغرب|name|
+Männer|الرجال|pl|der Mann
+Maschallah|ما شاء الله|int|
+mehrmals|عدة مرات|adv|
+Mekka|مكة المكرمة|name|
+mitgenommen|أخذتَني معك|v|mitnehmen
+Mittagsgebet|صلاة الظهر|n|das Mittagsgebet
+Momenten|لحظات|pl|der Moment
+Mond|القمر|m|der Mond
+Morgendämmerung|الفجر|f|die Morgendämmerung
+Morgengebet|صلاة الفجر|n|das Morgengebet
+Moschee|المسجد|f|die Moschee
+Moscheen|المساجد|pl|die Moschee
+Moses|موسى عليه السلام|name|
+Mubarak|مبارك (عربي)|int|
+Muhammad|محمد ﷺ|name|
+Muslim|مسلم|m|der Muslim
+Muslime|المسلمون|pl|der Muslim
+Muslimin|مسلمة|f|die Muslimin
+muslimisch|إسلامي / مسلم (صفة)|adj|
+Nachmittagsgebet|صلاة العصر|n|das Nachmittagsgebet
+Nachtgebet|صلاة العشاء|n|das Nachtgebet
+neugierig|فضولي|adj|
+Neumann|نويمان|name|
+niest|يعطس|v|niesen
+Nische|الفجوة / الكوّة|f|die Nische
+Opferfest|عيد الأضحى|n|das Opferfest
+Orangensaft|عصير البرتقال|m|der Orangensaft
+Party|الحفلة|f|die Party
+passe|أنتبه|v|aufpassen
+Pflichtabgabe|الفريضة المالية (الزكاة)|f|die Pflichtabgabe
+Pilgerfahrt|الحج|f|die Pilgerfahrt
+plane|أخطط|v|planen
+Predigt|الخطبة|f|die Predigt
+Prophet|النبي|m|der Prophet
+Propheten|الأنبياء / النبي|pl|der Prophet
+Pubertät|البلوغ|f|die Pubertät
+quwwata|قوة (عربي)|int|
+radschiun|راجعون (عربي)|int|
+Ramadan|رمضان|m|der Ramadan
+Reinheit|الطهارة|f|die Reinheit
+religiösen|دينية|adj|religiös
+richtet|يعتمد على / يتبع|v|sich richten
+Rindfleisch|لحم البقر|n|das Rindfleisch
+ruhige|هادئ|adj|ruhig
+Sadaqa|الصدقة|f|
+Salah|الصلاة (عربي)|f|
+Salate|السلطات|pl|der Salat
+Sallallahu|صلى الله (عربي)|int|
+sallam|وسلّم (عربي)|int|
+Säulen|الأركان / الأعمدة|pl|die Säule
+Saum|الصوم (عربي)|m|
+Schahada|الشهادة (عربي)|f|
+schenke|يمنح / يهب (دعاء)|v|schenken
+schießen|أطلِق (تفضّل)|v|schießen
+Schlechte|الشر / السيء|n|das Schlechte
+Schulz|شولتس|name|
+schweigen|يسكت / يصمت|v|schweigen
+segne|يبارك (دعاء)|v|segnen
+Sekt|الشمبانيا الألمانية|m|der Sekt
+Sinngemäß|بالمعنى (ترجمة غير حرفية)|adv|sinngemäß
+sondern|بل|konj|
+Sonderurlaub|الإجازة الخاصة|m|der Sonderurlaub
+Sonnenuntergang|غروب الشمس|m|der Sonnenuntergang
+Spende|التبرع|f|die Spende
+Stämmen|القبائل|pl|der Stamm
+staunt|يتعجب / يندهش|v|staunen
+stirbt|يموت|v|sterben
+Subhanallah|سبحان الله|int|
+Suhur|السحور|m|
+Sunna|السنّة النبوية|f|die Sunna
+Suppe|الشوربة|f|die Suppe
+Sure|السورة|f|die Sure
+tägliche|يومي|adj|täglich
+Taten|الأعمال|pl|die Tat
+teilt|يتقاسم / يشارك|v|teilen
+Teller|الصحن|m|der Teller
+Teppich|السجاد|m|der Teppich
+trägst|ترتدين|v|tragen
+überliefert|مروي / منقول|adj|überliefern
+Unglück|المصيبة|n|das Unglück
+vegetarisch|نباتي|adj|
+Vergebung|المغفرة|f|die Vergebung
+Vers|الآية|m|der Vers
+Versehen|سهواً / خطأ|n|das Versehen
+Verständnis|التفهّم|n|das Verständnis
+Viertens|رابعاً|adv|
+Völkern|الشعوب|pl|das Volk
+vorgeschrieben|مكتوب / مفروض|adj|vorschreiben
+Vorherbestimmung|القدر|f|die Vorherbestimmung
+vorläufig|مبدئياً|adj|
+Vorurteile|الأحكام المسبقة|pl|das Vorurteil
+Waschung|الوضوء / الغسل|f|die Waschung
+Weihnachten|عيد الميلاد|n|Weihnachten
+welches|أي / الذي|pron|welcher
+Wort|الكلمة|n|das Wort
+wünscht|يتمنى|v|wünschen
+Würstchen|النقانق|pl|das Würstchen
+Yarhamukallah|يرحمك الله|int|
+Zakat|الزكاة|f|die Zakat
+zeugt|يلد / يُنجب|v|zeugen
+Zorn|الغضب|m|der Zorn
+Zwang|الإكراه|m|der Zwang
+zwingt|يجبر|v|zwingen
 `);

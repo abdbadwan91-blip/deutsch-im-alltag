@@ -33,7 +33,7 @@ tools/                سكربتات: توليد الصوت، فحص الكلم�
 
 ## الأقسام الجديدة (Sammlungen und Listen)
 - 3 أقسام × 50 حواراً: عند الطبيب (`#/list/med`)، الجوب سنتر والدوائر (`#/list/amt`)، المقابلات والمراجعات الرسمية (`#/list/int`).
-- قائمتان: تعليم السياقة (`#/list/fahrschule`) ولغة الشارع (`#/list/umgang`) مع تصنيفات، بحث، نطق، طباعة، وترجمة الكلمة/العبارة.
+- ثلاث قوائم: تعليم السياقة (`#/list/fahrschule`) ولغة الشارع (`#/list/umgang`) والإسلام بالألماني (`#/list/islam`) مع تصنيفات، بحث، نطق، طباعة، وترجمة الكلمة/العبارة.
 - المصدر النصي في `content/` (صيغة مختصرة) ← `python3 tools/build_content.py` يولّد `data/med.js, amt.js, int.js, list_*.js`.
 - القاموس الإضافي: `content/lexicon2/*.txt` ← `python3 tools/build_lex2.py` يولّد `data/lexicon2.js`؛ `node tools/missing2.js` يعرض الكلمات الناقصة.
 - الصوت: `tools/gen_audio2.py` (Piper TTS + ffmpeg) يولّد `assets/audio/<id>/<i>.mp3` ويكتب `data/audio.js`.
@@ -56,6 +56,11 @@ Auswahl nach Recherche (Nov. 2026), welche Gesprächssituationen Lernende am hä
 - Prüfungen: Goethe-Zertifikat B1 / DTZ Sprechen Teil 3 („gemeinsam etwas planen“: Feier, Besuch), BAMF-Rahmencurriculum (Handlungsfelder Einkaufen, Banken, Mobilität, Wohnen, Arbeit),
 - Lernerforen (r/German, r/germany: Telefonieren mit Hausverwaltung/Handwerker/Hotline als größte Angst), Easy German (Bäckerei, Supermarkt, Pfandautomat), Phrasen-Guides „erster Monat in Deutschland“.
 Alle Dialoge sind eigene Texte (keine Übernahme aus diesen Apps/Kursen). Neue Themen in `data/meta.js`: essen, einkaufen, reise, service, telefon, freizeit.
+
+## Liste „islam“ (الإسلام بالألماني) und Sammlung „isl“ (Fragen zum Islam im Alltag, 12 Dialoge)
+Quelle: `content/list_islam.txt` → `data/list_islam.js`, `content/isl_*.txt` → `data/isl.js` (`python3 tools/build_content.py`). Wörter: `content/lexicon2/b8.txt`.
+Inhalt: Grundbegriffe, die fünf Säulen, die sechs Glaubensgrundsätze, Gebet/Freitagsgebet, Ramadan, Feste, Essen, wichtige Sätze (Bismillah, Alhamdulillah, Inschallah, Maschallah, Salam …) mit deutscher Erklärung, wann man sie sagt, Werte aus Koran und Sunna, häufige Fragen.
+**Rote Linie:** nur Koran (Sure:Vers) und Hadithe aus Sahih al-Buchari/Sahih Muslim mit Nummer; keine Fatwas, kein strittiger Fiqh; deutsche Koranstellen als „Sinngemäß“ markiert; Arbeitssätze = Sprachübung, keine Rechtsberatung. Alle Belege geprüft: `docs/islam-quellen.md`.
 
 ## تطبيق الهاتف (أندرويد)
 - تحميل مباشر: [deutsch-im-alltag.apk](https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/deutsch-im-alltag.apk) (~1.3 MB، يعمل دون إنترنت؛ اسمح بالتثبيت من مصادر غير معروفة).

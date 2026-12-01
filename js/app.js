@@ -144,7 +144,7 @@
     <section class="hero">
       <div>
         <h1>أهلاً بك! لنتدرّب على المحادثة الألمانية ${ic("sparkles")}</h1>
-        <p>${total} حواراً واقعياً: ${DA.dialogues.filter((d) => !d.col).length} حواراً أساسياً في ثلاثة مستويات (B1.1 – B1+) و${DA.dialogues.filter((d) => d.col).length} حواراً في ${(DA.collections || []).length} أقسام، مع قائمتين خاصتين: تعليم السياقة (${listCount("fahrschule")} جملة وكلمة) ولغة الشارع (${listCount("umgang")} عبارة). انقر على أي كلمة لترى ترجمتها، وظلّل عبارة لترجمتها كاملة.</p>
+        <p>${total} حواراً واقعياً: ${DA.dialogues.filter((d) => !d.col).length} حواراً أساسياً في ثلاثة مستويات (B1.1 – B1+) و${DA.dialogues.filter((d) => d.col).length} حواراً في ${(DA.collections || []).length} أقسام، مع ${(DA.listMeta || []).length} قوائم خاصة: تعليم السياقة (${listCount("fahrschule")} جملة وكلمة) ولغة الشارع (${listCount("umgang")} عبارة) والإسلام بالألماني (${listCount("islam")} مصطلحاً وعبارة). انقر على أي كلمة لترى ترجمتها، وظلّل عبارة لترجمتها كاملة.</p>
         <div class="actions">
           ${last ? `<a class="btn primary" href="#/d/${last.id}">${ic("play")} تابع: ${esc(last.title_ar)}</a>` : `<a class="btn primary" href="#/d/${DA.dialogues[0].id}">${ic("play")} ابدأ بأول حوار</a>`}
           <a class="btn" href="#/help">${ic("info")} طريقة الاستخدام</a>
@@ -164,7 +164,7 @@
       <label class="search">${ic("search")}<input id="q" placeholder="ابحث في كل الحوارات والقوائم… (مثلاً: Rücken، Kohle، Vorfahrt، طبيب)" value="${esc(filter.q)}"></label>
     </div>
     <div class="pickrow">
-      <button class="picker" id="pk-topics" aria-haspopup="dialog">${ic("layout-grid")}<span class="pv"><b>المواضيع والأقسام</b><small>${topicsUsed.length} موضوعاً · ${(DA.collections || []).length} أقسام · قائمتان</small></span>${ic("chevron-down", "chev")}</button>
+      <button class="picker" id="pk-topics" aria-haspopup="dialog">${ic("layout-grid")}<span class="pv"><b>المواضيع والأقسام</b><small>${topicsUsed.length} موضوعاً · ${(DA.collections || []).length} أقسام · ${(DA.listMeta || []).length} قوائم</small></span>${ic("chevron-down", "chev")}</button>
       <a class="picker rev-entry" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>قائمة المراجعة</b><small>${reviewSub()}</small></span>${ic("chevron-left", "chev")}</a>
       <a class="picker fav-entry" id="pk-favs" href="#/favs"><span class="fav on">${STAR}</span><span class="pv"><b>الجمل المفضلة</b><small>${(store.favs || []).length ? (store.favs || []).length + " جملة بنجمة" : "اضغط النجمة ☆ بجانب أي جملة"}</small></span>${ic("chevron-left", "chev")}</a>
     </div>
@@ -237,7 +237,7 @@
   function topicsUsedSorted() { return [...new Set(DA.dialogues.map((d) => d.topic))].filter((t) => DA.topics[t]).sort((a, b) => topicCount(b) - topicCount(a)); }
   function openTopicMenu() {
     openSheet({ title: "المواضيع والأقسام", icon: "layout-grid", groups: [
-      { title: `الأقسام (${(DA.collections || []).length} × 50 حواراً)`, items: (DA.collections || []).map((c) => ({ value: "c:" + c.id, icon: c.icon, color: c.color, ar: c.ar, de: c.de, count: DA.dialogues.filter((d) => d.col === c.id).length, href: "#/list/" + c.id })) },
+      { title: `الأقسام (${(DA.collections || []).length} أقسام · ${DA.dialogues.filter((d) => d.col).length} حواراً)`, items: (DA.collections || []).map((c) => ({ value: "c:" + c.id, icon: c.icon, color: c.color, ar: c.ar, de: c.de, count: DA.dialogues.filter((d) => d.col === c.id).length, href: "#/list/" + c.id })) },
       { title: "القوائم الخاصة", items: (DA.listMeta || []).filter((l) => DA.lists[l.id]).map((l) => ({ value: "l:" + l.id, icon: l.icon, color: l.color, ar: l.ar, de: l.de, count: listCount(l.id), href: "#/list/" + l.id })) },
       { title: `كل المواضيع (${topicsUsedSorted().length})`, items: topicsUsedSorted().map((t) => ({ value: "t:" + t, icon: DA.topics[t].icon, color: DA.topics[t].color, ar: DA.topics[t].ar, de: DA.topics[t].de || "", count: topicCount(t), href: "#/topic/" + t })) },
     ] });
@@ -293,7 +293,7 @@
         <div class="top"><div class="tico" style="background:${l.color}">${ic(l.icon)}</div><div><h3>${esc(l.ar)}</h3><div class="de-t" lang="de">${esc(l.de)}</div></div></div>
         <p class="tsub">${esc(l.sub)}</p>
         <div class="meta"><span class="tag">${ic("book-open")} ${listCount(l.id)} عبارة وكلمة</span><span class="tag">${ic("layers")} ${DA.lists[l.id].length} قسماً</span></div></article>`).join("");
-    return `<h2 class="grp-h">${ic("layout-grid")} الأقسام <small>${DA.dialogues.filter((d) => d.col).length} حواراً في ${(DA.collections || []).length} أقسام + قائمتان</small></h2>
+    return `<h2 class="grp-h">${ic("layout-grid")} الأقسام <small>${DA.dialogues.filter((d) => d.col).length} حواراً في ${(DA.collections || []).length} أقسام + ${(DA.listMeta || []).filter((l) => DA.lists[l.id]).length} قوائم</small></h2>
       <div class="grid tiles">${tiles}</div><div class="grid tiles two">${lists}</div>`;
   }
   function searchResultsHTML() {
@@ -371,13 +371,14 @@
     document.title = m.de + " – Deutsch im Alltag";
     const qs = new URLSearchParams((location.hash.split("?")[1]) || "");
     const st = { cat: "", flag: "", q: qs.get("q") || "" };
-    const isU = id === "umgang";
+    const isU = id === "umgang", isI = id === "islam";
     view.innerHTML = `<section class="dhead">
       <button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button>
       <div class="row"><div class="tico" style="background:${m.color};width:52px;height:52px">${ic(m.icon)}</div>
       <div style="flex:1"><h1>${esc(m.ar)}</h1><div class="de-t" lang="de">${esc(m.de)}</div><p class="tsub">${esc(m.sub)}</p>
       <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${ic("book-open")} ${d.items.length} عبارة وكلمة</span><span class="tag">${ic("layers")} ${cats.length} قسماً</span></div></div></div>
       ${isU ? `<div class="alert soft">${ic("triangle-alert")}<div>هذه القائمة لكي <b>تفهم</b> ما يقوله الناس في الشارع. العبارات المعلَّمة <span class="flag rgh">خشن</span> لا تستخدمها في الدوائر أو المقابلات أو مع المدير، والمعلَّمة <span class="flag off">للفهم فقط</span> إهانات أو تهديدات — لا تقلها أبداً. <span class="flag reg">إقليمي</span> = لهجة الرور/النيدرراين/الراين (فيزل وما حولها).</div></div>`
+        : isI ? `<div class="alert soft">${ic("book-open")}<div><b>المصادر:</b> القرآن الكريم (السورة:الآية) وصحيحا البخاري ومسلم برقم الحديث، وأركان الإسلام والإيمان المتفق عليها. الآيات بالألمانية <b>«Sinngemäß»</b> = ترجمة للمعنى وليست حرفية. هذه القائمة لتعلّم اللغة فقط: ليست فتوى، ومسائل الخلاف الفقهي تُذكر بحياد أو تُترك. عبارات العمل للتدرّب على اللغة وليست استشارة قانونية.</div></div>`
         : `<div class="alert soft">${ic("info")}<div><span class="who-b" style="background:${WHO.L[1]}">المدرّب</span> ما يقوله معلم القيادة، <span class="who-b" style="background:${WHO.S[1]}">المتعلّم</span> ما تقوله أنت، <span class="who-b" style="background:${WHO.P[1]}">الفاحص</span> ما يقوله الفاحص في الامتحان. القواعد قد تتغير — المرجع النهائي هو مدرسة القيادة.</div></div>`}
     </section>
     <div class="toolbar" role="toolbar">
@@ -903,7 +904,7 @@
         <div class="pitem">${ic("volume-2")}<div class="txt"><b>الاستماع</b><div class="a">كل جملة مسجّلة بصوت ألماني مدمج (يعمل دون إنترنت). يمكنك تغيير السرعة. نطق الكلمات المفردة يستخدم صوت المتصفح الألماني إن وُجد.</div></div></div>
         <div class="pitem">${ic("eye")}<div class="txt"><b>الترجمة الكاملة</b><div class="a">زر «الترجمة الكاملة» يُظهر الترجمة العربية لكل الجمل. حاول أولاً أن تفهم دون ترجمة!</div></div></div>
         <div class="pitem">${ic("printer")}<div class="txt"><b>الطباعة</b><div class="a">اطبع أي حوار مع المفردات والأسئلة (ومفتاح الإجابات اختيارياً)، أو احفظه PDF.</div></div></div>
-        <div class="pitem">${ic("layout-grid")}<div class="txt"><b>الأقسام</b><div class="a">في الصفحة الرئيسية أربعة أقسام: عند الطبيب (50)، الجوب سنتر والمساعدات والدوائر (50)، المقابلات والمراجعات الرسمية (50)، أكثر المحادثات طلباً (50)، وقائمتا «تعليم السياقة» و«لغة الشارع». البحث يشمل كل الحوارات والقوائم.</div></div></div>
+        <div class="pitem">${ic("layout-grid")}<div class="txt"><b>الأقسام</b><div class="a">في الصفحة الرئيسية خمسة أقسام: عند الطبيب (50)، الجوب سنتر والمساعدات والدوائر (50)، المقابلات والمراجعات الرسمية (50)، أكثر المحادثات طلباً (50)، أسئلة عن الإسلام (12)، وثلاث قوائم: «تعليم السياقة» و«لغة الشارع» و«الإسلام بالألماني» (بمصادر موثّقة من القرآن والصحيحين). البحث يشمل كل الحوارات والقوائم.</div></div></div>
         <div class="pitem">${ic("smartphone")}<div class="txt"><b>تطبيق الهاتف (أندرويد)</b><div class="a">${window.AndroidApp ? "أنت تستخدم تطبيق الهاتف الآن." : `<a href="app/deutsch-im-alltag.apk" download>حمّل تطبيق الهاتف</a> (APK، نحو 1.3 ميغابايت، ثم اسمح بالتثبيت من مصادر غير معروفة).`} يعمل دون إنترنت، وفيه منبّه دراسة يومي وبطاقة اختيارية فوق شاشة القفل: جملة ألمانية والمعنى العربي عند اللمس، زر أخضر يخفيها فقط (رمز القفل يبقى كما هو)، وزر «التالي»، وزر إعدادات صغير لاختيار الجمل أو الأسئلة والقوائم والمواضيع.</div></div></div>
         <div class="pitem">${ic("list-checks")}<div class="txt"><b>الأسئلة</b><div class="a">بعد كل حوار أسئلة اختيار من متعدد وإجابات قصيرة مع شرح. تقدّمك يُحفظ على هذا الجهاز.</div></div></div>
       </div>

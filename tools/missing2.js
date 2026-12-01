@@ -5,7 +5,7 @@ const ROOT=path.join(__dirname,'..');
 const ctx={window:{},console};vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(ROOT+'/js/core.js','utf8'),ctx);
 const DA=ctx.window.DA;ctx.DA=DA;
-for(const f of ['data/lexicon.js','data/lexicon2.js','data/med.js','data/amt.js','data/int.js','data/top.js','data/list_fahrschule.js','data/list_umgang.js']) if(fs.existsSync(ROOT+'/'+f)) vm.runInContext(fs.readFileSync(ROOT+'/'+f,'utf8'),ctx);
+for(const f of ['data/lexicon.js','data/lexicon2.js','data/med.js','data/amt.js','data/int.js','data/top.js','data/isl.js','data/list_fahrschule.js','data/list_umgang.js','data/list_islam.js']) if(fs.existsSync(ROOT+'/'+f)) vm.runInContext(fs.readFileSync(ROOT+'/'+f,'utf8'),ctx);
 const exact=process.argv.includes('--exact');
 const look=w=>exact?(DA.lex.get(w)||DA.lex.get(w.toLowerCase())||DA.lex.get(w[0].toUpperCase()+w.slice(1))):DA.lookup(w);
 const RE=/[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu;
