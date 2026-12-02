@@ -20,9 +20,10 @@ public class ReminderReceiver extends BroadcastReceiver {
             notifyNow(c);
             if (!i.getBooleanExtra("test", false)) schedule(c);
         } else { // BOOT_COMPLETED, MY_PACKAGE_REPLACED, TIME_SET, TIMEZONE_CHANGED
+            // LockService zuerst, damit startForeground innerhalb des 5s-Fensters bleibt
+            LockService.sync(c);
             if (a.equals(Intent.ACTION_MY_PACKAGE_REPLACED)) Update.cleanOld(c);
             schedule(c);
-            LockService.sync(c);
         }
     }
 

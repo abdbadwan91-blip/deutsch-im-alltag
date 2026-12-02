@@ -7,10 +7,14 @@ const files = fs.readdirSync(ROOT + '/data').filter((f) => f.endsWith('.js'));
 for (const f of [...files.map((f) => 'data/' + f), ...fs.readdirSync(ROOT + '/js').map((f) => 'js/' + f)]) {
   try { new vm.Script(fs.readFileSync(ROOT + '/' + f, 'utf8'), { filename: f }); } catch (e) { errs.push(`parse ${f}: ${e.message}`); }
 }
-const ctx = { window: {}, console }; vm.createContext(ctx);
+const ctx = { window: {}, console, document: {} }; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(ROOT + '/js/core.js', 'utf8'), ctx); const DA = ctx.window.DA; ctx.DA = DA;
-const order = [...fs.readFileSync(ROOT + "/index.html", "utf8").matchAll(/src="(data\/[^"?]+)/g)].map((m) => m[1]);
-for (const f of order) vm.runInContext(fs.readFileSync(ROOT + '/' + f, 'utf8'), ctx);
+const boot = ['data/meta.js', 'data/catalog.js', 'data/lexicon.js', 'data/lexicon2.js', 'data/phrases.js', 'data/audio.js', 'data/wordaudio.js'];
+for (const f of boot) vm.runInContext(fs.readFileSync(ROOT + '/' + f, 'utf8'), ctx, { filename: f });
+for (const p of (DA.catalog && DA.catalog.packs) || []) {
+  if (boot.includes(p.src)) continue;
+  vm.runInContext(fs.readFileSync(ROOT + '/' + p.src, 'utf8'), ctx, { filename: p.src });
+}
 const ids = new Set(); const cnt = {};
 for (const d of DA.dialogues) {
   if (ids.has(d.id)) errs.push('duplicate id ' + d.id); ids.add(d.id);

@@ -59,7 +59,7 @@ public final class Cards {
         Set<String> src = Prefs.sources(c);
         boolean wantRev = src.contains("rev"), wantFav = src.contains("fav");
         List<String> personal = new ArrayList<>();
-        if (wantRev && UserLists.reviewOpen(c) > 0) personal.add("rev");
+        if (wantRev && (UserLists.reviewDue(c) > 0 || UserLists.reviewOpen(c) > 0)) personal.add("rev");
         if (wantFav && UserLists.favs(c).length() > 0) personal.add("fav");
         boolean regular = false; for (String x : src) if (!x.equals("rev") && !x.equals("fav")) regular = true;
         if (!personal.isEmpty() && (!regular || rnd.nextInt(2) == 0)) {
@@ -82,11 +82,18 @@ public final class Cards {
 
     private static Card personal(Context c, String kind) {
         JSONArray a = kind.equals("rev") ? UserLists.review(c) : UserLists.favs(c);
-        List<JSONObject> items = new ArrayList<>();
-        for (int i = 0; i < a.length(); i++) { JSONObject o = a.optJSONObject(i); if (o != null && !(kind.equals("rev") && o.optBoolean("ok"))) items.add(o); }
+        List<JSONObject> items = new ArrayList<>(), due = new ArrayList<>();
+        for (int i = 0; i < a.length(); i++) {
+            JSONObject o = a.optJSONObject(i);
+            if (o == null) continue;
+            if (kind.equals("rev") && o.optBoolean("ok")) continue;
+            items.add(o);
+            if (UserLists.isDue(o, kind.equals("rev"))) due.add(o);
+        }
         if (items.isEmpty()) return null;
-        JSONObject o = items.get(rnd.nextInt(items.size()));
-        for (int t = 0; t < 6 && items.size() > 3 && recent.contains(kind + o.optString("k")); t++) o = items.get(rnd.nextInt(items.size()));
+        List<JSONObject> pool = due.isEmpty() ? items : due;
+        JSONObject o = pool.get(rnd.nextInt(pool.size()));
+        for (int t = 0; t < 6 && pool.size() > 3 && recent.contains(kind + o.optString("k")); t++) o = pool.get(rnd.nextInt(pool.size()));
         recent.addLast(kind + o.optString("k")); while (recent.size() > 30) recent.removeFirst();
         Card k = new Card(); k.kind = kind; k.key = o.optString("k"); k.src = o.optString("src"); k.topic = o.optString("tp"); k.title = o.optString("title");
         k.audio = o.optString("src") + "/" + o.optInt("li");

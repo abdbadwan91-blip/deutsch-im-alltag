@@ -56,6 +56,8 @@ public class MainActivity extends Activity {
     @Override protected void onResume() {
         super.onResume();
         Update.tryPendingInstall(this);
+        LockService.sync(this);
+        ContentUpdate.check(this, false, contentListener());
     }
     @Override protected void onSaveInstanceState(Bundle o) { super.onSaveInstanceState(o); web.saveState(o); }
     @Override public void onBackPressed() { if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
@@ -80,6 +82,8 @@ public class MainActivity extends Activity {
                 if (f == null) return notFound();
                 return new WebResourceResponse(mime, null, 200, "OK", h, new FileInputStream(f));
             }
+            File live = ContentUpdate.liveFile(this, path);
+            if (live != null) return new WebResourceResponse(mime, ext.equals("html") || ext.equals("js") || ext.equals("css") ? "UTF-8" : null, 200, "OK", h, new FileInputStream(live));
             InputStream in = getAssets().open("www/" + path);
             return new WebResourceResponse(mime, ext.equals("html") || ext.equals("js") || ext.equals("css") ? "UTF-8" : null, 200, "OK", h, in);
         } catch (Exception e) { return notFound(); }
@@ -113,6 +117,16 @@ public class MainActivity extends Activity {
         };
     }
 
+    private ContentUpdate.Listener contentListener() {
+        return new ContentUpdate.Listener() {
+            public void onApplied(int version, boolean reload) {
+                runOnUiThread(() -> { if (reload && web != null) web.reload(); });
+            }
+            public void onCurrent(int version) {}
+            public void onError(String msg) {}
+        };
+    }
+
     /** Für die Web-App: Knopf „إعدادات الهاتف“ öffnet die nativen Einstellungen. */
     class Bridge {
         @JavascriptInterface public void openSettings() { runOnUiThread(() -> startActivity(new Intent(MainActivity.this, SettingsActivity.class))); }
@@ -137,5 +151,10 @@ public class MainActivity extends Activity {
         @JavascriptInterface public void saveReview(String json) { if (json != null && json.length() < 4_000_000) UserLists.write(MainActivity.this, "review.json", json); }
         @JavascriptInterface public void saveFavs(String json) { if (json != null && json.length() < 4_000_000) UserLists.write(MainActivity.this, "favs.json", json); }
         @JavascriptInterface public String takeReviewOps() { return UserLists.takeOps(MainActivity.this); }
+        @JavascriptInterface public String contentStatus() { return ContentUpdate.statusJson(MainActivity.this); }
+        @JavascriptInterface public void checkContent(String force) {
+            boolean f = "1".equals(force) || "true".equalsIgnoreCase(force);
+            ContentUpdate.check(MainActivity.this, f, contentListener());
+        }
     }
 }

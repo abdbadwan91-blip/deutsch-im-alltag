@@ -4,8 +4,10 @@
 # Schlüssel: KEYSTORE (Standard /workspace/android-keys/release.jks) + KS_PASS_FILE (Passwortdatei, nie ins Repo!).
 set -euo pipefail
 cd "$(dirname "$0")"
-VNAME="${VNAME:-1.5.0}"; VCODE="${VCODE:-6}"
+VNAME="${VNAME:-1.6.0}"; VCODE="${VCODE:-7}"
 UPDATE_URL="${UPDATE_URL:-https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/version.json}"
+CONTENT_URL="${CONTENT_URL:-https://abdbadwan91-blip.github.io/deutsch-im-alltag/content/manifest.json}"
+CONTENT_VERSION="${CONTENT_VERSION:-1}"
 CLEARTEXT="${CLEARTEXT:-0}"
 NOTES="${NOTES:-}"
 SDK="${ANDROID_HOME:-/workspace/android/sdk}"; BT="$SDK/build-tools/35.0.0"; JAR="$SDK/platforms/android-35/android.jar"
@@ -13,10 +15,14 @@ KEYSTORE="${KEYSTORE:-/workspace/android-keys/release.jks}"; KS_PASS_FILE="${KS_
 OUT="${OUT:-../app/deutsch-im-alltag.apk}"
 B=build; rm -rf "$B"; mkdir -p "$B"/{assets/www,res,gen,classes,src/com/abdbadwan/deutsch}
 
+echo "▸ Katalog + Content-Manifest"
+node ../tools/gen_catalog.js
+python3 tools/write_content_manifest.py --version "$CONTENT_VERSION" --min-native "$VCODE"
+
 echo "▸ Inhalte (cards.json + Web-App ohne Audio)"
 node tools/make_cards.js
 cp app/assets/cards.json "$B/assets/"
-( cd .. && cp -r index.html css js data "android/$B/assets/www/" && mkdir -p "android/$B/assets/www/assets" && cp -r assets/fonts assets/icons assets/favicon.svg "android/$B/assets/www/assets/" )
+( cd .. && cp -r index.html css js data "android/$B/assets/www/" && mkdir -p "android/$B/assets/www/assets" && cp -r assets/fonts assets/icons assets/favicon.svg "android/$B/assets/www/assets/" && mkdir -p "android/$B/assets/www/content" && cp content/manifest.json "android/$B/assets/www/content/" )
 
 echo "▸ Ressourcen"
 sed -e "s/@VCODE@/$VCODE/" -e "s/@VNAME@/$VNAME/" app/AndroidManifest.xml > "$B/AndroidManifest.xml"
@@ -29,15 +35,17 @@ fi
 
 echo "▸ Java"
 cp app/src/com/abdbadwan/deutsch/*.java "$B/src/com/abdbadwan/deutsch/"
-python3 - "$B" "$VNAME" "$VCODE" "$UPDATE_URL" <<'PY'
+python3 - "$B" "$VNAME" "$VCODE" "$UPDATE_URL" "$CONTENT_URL" "$CONTENT_VERSION" <<'PY'
 import sys
-b, name, code, url = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
+b, name, code, url, curl, cver = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5], sys.argv[6]
 open(f"{b}/src/com/abdbadwan/deutsch/BuildConfig.java","w").write(
     "package com.abdbadwan.deutsch;\n"
     "public final class BuildConfig {\n"
     f"  public static final String VERSION = \"{name}\";\n"
     f"  public static final int VERSION_CODE = {int(code)};\n"
     f"  public static final String UPDATE_URL = \"{url}\";\n"
+    f"  public static final String CONTENT_URL = \"{curl}\";\n"
+    f"  public static final int CONTENT_VERSION = {int(cver)};\n"
     "}\n"
 )
 PY
@@ -54,5 +62,5 @@ PY
 "$BT/apksigner" sign --ks "$KEYSTORE" --ks-key-alias deutsch --ks-pass "file:$KS_PASS_FILE" --out "$B/signed.apk" "$B/aligned.apk"
 "$BT/apksigner" verify --min-sdk-version 26 "$B/signed.apk"
 mkdir -p "$(dirname "$OUT")"; cp "$B/signed.apk" "$OUT"
-python3 tools/write_version.py --apk "$OUT" --vname "$VNAME" --vcode "$VCODE" --notes "$NOTES"
+python3 tools/write_version.py --apk "$OUT" --vname "$VNAME" --vcode "$VCODE" --notes "$NOTES" --content-version "$CONTENT_VERSION"
 echo "✓ $OUT ($(du -h "$OUT" | cut -f1)), Version $VNAME ($VCODE)"

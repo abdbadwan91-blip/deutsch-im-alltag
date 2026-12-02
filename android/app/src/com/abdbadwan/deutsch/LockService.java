@@ -27,9 +27,14 @@ public class LockService extends Service {
 
     public static void sync(Context c) {
         Intent i = new Intent(c, LockService.class);
-        if (Prefs.lockOn(c)) {
-            try { if (Build.VERSION.SDK_INT >= 26) c.startForegroundService(i); else c.startService(i); } catch (Exception ignored) { /* z. B. Start aus dem Hintergrund verboten */ }
-        } else c.stopService(i);
+        if (!Prefs.lockOn(c)) { try { c.stopService(i); } catch (Exception ignored) {} return; }
+        try {
+            if (Build.VERSION.SDK_INT >= 26) c.startForegroundService(i);
+            else c.startService(i);
+        } catch (Exception e) {
+            // API 31+: ForegroundServiceStartNotAllowedException – später beim Öffnen der App nachholen
+            try { if (Build.VERSION.SDK_INT < 31) c.startService(i); } catch (Exception ignored) {}
+        }
     }
 
     static void channels(Context c) {
@@ -43,20 +48,34 @@ public class LockService extends Service {
         nm.createNotificationChannel(s); nm.createNotificationChannel(k); nm.createNotificationChannel(r);
     }
 
-    @Override public void onCreate() {
-        super.onCreate();
+    private boolean fgOk;
+
+    /** Sofort in onCreate und onStartCommand aufrufen (API 26+: 5-Sekunden-Fenster nach startForegroundService, besonders nach PACKAGE_REPLACED auf API 29). */
+    private void goForeground() {
+        if (fgOk) return;
         channels(this);
         PendingIntent open = PendingIntent.getActivity(this, 0, new Intent(this, SettingsActivity.class), PendingIntent.FLAG_IMMUTABLE);
         Notification n = new Notification.Builder(this, CH_SERVICE).setSmallIcon(R.drawable.ic_stat).setContentTitle("بطاقة شاشة القفل مفعّلة")
                 .setContentText("القفل يبقى كما هو. اضغط للإعدادات.").setContentIntent(open).setOngoing(true).setShowWhen(false).build();
-        if (Build.VERSION.SDK_INT >= 34) startForeground(NOTI_SERVICE, n, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
-        else startForeground(NOTI_SERVICE, n);
+        try {
+            if (Build.VERSION.SDK_INT >= 34) startForeground(NOTI_SERVICE, n, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
+            else startForeground(NOTI_SERVICE, n);
+            fgOk = true;
+        } catch (Exception e) {
+            try { stopSelf(); } catch (Exception ignored) {}
+        }
+    }
+
+    @Override public void onCreate() {
+        super.onCreate();
+        goForeground();
         screenOff = new BroadcastReceiver() { @Override public void onReceive(Context c, Intent i) { onScreenOff(); } };
         IntentFilter f = new IntentFilter(Intent.ACTION_SCREEN_OFF);
         if (Build.VERSION.SDK_INT >= 33) registerReceiver(screenOff, f, Context.RECEIVER_NOT_EXPORTED); else registerReceiver(screenOff, f);
     }
 
     @Override public int onStartCommand(Intent intent, int flags, int startId) {
+        goForeground();
         if (!Prefs.lockOn(this)) { stopSelf(); return START_NOT_STICKY; }
         return START_STICKY;
     }

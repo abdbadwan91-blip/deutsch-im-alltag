@@ -17,7 +17,116 @@
     addList(id, cats) { this.lists[id] = cats; },
     setAudio(m) { this.audio = m; },
     setMeta(m) { this.levels = m.levels; this.topics = m.topics; this.collections = m.collections || []; this.listMeta = m.lists || []; this.groups = m.groups || []; },
+    setCatalog(c) {
+      this.catalog = c || { dialogues: [], lists: {}, packs: [] };
+      this.catById = {};
+      const list = this.catalog.dialogues || [];
+      for (let i = 0; i < list.length; i++) this.catById[list[i].id] = list[i];
+    },
   });
+  DA.CACHE = "v11";
+  DA.loadedPacks = {};
+  DA.loadingPacks = {};
+  DA.packById = function (id) {
+    const packs = (this.catalog && this.catalog.packs) || [];
+    for (let i = 0; i < packs.length; i++) if (packs[i].id === id) return packs[i];
+    return null;
+  };
+  DA.entry = function (id) { return this.byId[id] || (this.catById && this.catById[id]) || null; };
+  DA.allDialogues = function () {
+    const cat = (this.catalog && this.catalog.dialogues) || [];
+    if (!cat.length) return this.dialogues.slice();
+    const out = [];
+    for (let i = 0; i < cat.length; i++) out.push(this.byId[cat[i].id] || cat[i]);
+    return out;
+  };
+  DA.lineCount = function (d) {
+    if (!d) return 0;
+    if (d.lines && d.lines.length && d.lines[0] && d.lines[0][1] !== undefined) return d.lines.length;
+    return d.nL || 0;
+  };
+  DA.quizCount = function (d) { return (d && d.quiz && d.quiz.length) ? d.quiz.length : ((d && d.nQ) || 0); };
+  DA.listInfo = function (id) { return (this.catalog && this.catalog.lists && this.catalog.lists[id]) || null; };
+  DA.loadScript = function (src, cb) {
+    const s = document.createElement("script");
+    s.src = src + (src.indexOf("?") >= 0 ? "&" : "?") + DA.CACHE;
+    s.async = true;
+    s.onload = function () { if (cb) cb(null); };
+    s.onerror = function () { if (cb) cb(new Error("load " + src)); };
+    document.head.appendChild(s);
+  };
+  DA.ensurePack = function (id, cb) {
+    if (this.loadedPacks[id]) { if (cb) cb(null); return; }
+    if (this.loadingPacks[id]) { this.loadingPacks[id].push(cb || function () {}); return; }
+    const pack = this.packById(id);
+    if (!pack) { if (cb) cb(new Error("unknown pack")); return; }
+    this.loadingPacks[id] = [cb || function () {}];
+    const self = this;
+    this.loadScript(pack.src, function (err) {
+      if (!err) self.loadedPacks[id] = true;
+      const fns = self.loadingPacks[id] || [];
+      delete self.loadingPacks[id];
+      for (let i = 0; i < fns.length; i++) if (fns[i]) fns[i](err);
+    });
+  };
+  DA.ensurePacks = function (ids, cb) {
+    const uniq = [];
+    for (let i = 0; i < ids.length; i++) if (ids[i] && uniq.indexOf(ids[i]) < 0) uniq.push(ids[i]);
+    let left = uniq.length, err0 = null;
+    if (!left) { if (cb) cb(null); return; }
+    uniq.forEach(function (id) {
+      DA.ensurePack(id, function (err) {
+        if (err && !err0) err0 = err;
+        left--;
+        if (!left && cb) cb(err0);
+      });
+    });
+  };
+  DA.ensureDialogue = function (id, cb) {
+    const c = this.catById && this.catById[id];
+    const need = [];
+    if (c && c.pack) need.push(c.pack);
+    if (!this.loadedPacks.chunks) need.push("chunks");
+    this.ensurePacks(need, cb);
+  };
+  DA.ensureList = function (id, cb) {
+    const meta = this.listInfo(id);
+    this.ensurePack(meta && meta.pack ? meta.pack : id, cb);
+  };
+  DA.ensureGroupPacks = function (g, cb) {
+    const ids = [];
+    if (g && g.core) { ids.push("level1", "level2", "level3"); }
+    if (g && g.cols) for (let i = 0; i < g.cols.length; i++) ids.push(g.cols[i]);
+    if (g && g.lists) {
+      for (let j = 0; j < g.lists.length; j++) {
+        const lm = this.listInfo(g.lists[j]);
+        ids.push(lm && lm.pack ? lm.pack : g.lists[j]);
+      }
+    }
+    this.ensurePacks(ids, cb);
+  };
+  DA.ensureSearchPacks = function (cb) {
+    const packs = (this.catalog && this.catalog.packs) || [];
+    const ids = [];
+    for (let i = 0; i < packs.length; i++) {
+      if (packs[i].kind === "dlg" || packs[i].kind === "list" || packs[i].kind === "chunks") ids.push(packs[i].id);
+    }
+    this.ensurePacks(ids, cb);
+  };
+  DA.prefetchIdle = function () {
+    const packs = (this.catalog && this.catalog.packs) || [];
+    let i = 0;
+    const next = function () {
+      if (i >= packs.length) return;
+      const id = packs[i++].id;
+      DA.ensurePack(id, function () {
+        if (window.requestIdleCallback) requestIdleCallback(next, { timeout: 2500 });
+        else setTimeout(next, 350);
+      });
+    };
+    if (window.requestIdleCallback) requestIdleCallback(next, { timeout: 2000 });
+    else setTimeout(next, 700);
+  };
 
   // ---------- Text-Hilfen ----------
   const WORD_RE = /[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu;

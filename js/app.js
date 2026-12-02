@@ -24,6 +24,8 @@
     if (f !== lastFavSync && window.AndroidApp.saveFavs) try { window.AndroidApp.saveFavs(f); lastFavSync = f; } catch (e) {}
   }
   const updateWordCount = () => { const n = $("#words-cnt"); if (n) n.textContent = store.words.length; };
+  const dialogs = () => (DA.allDialogues ? DA.allDialogues() : dialogs());
+  const entryOf = (id) => (DA.entry ? DA.entry(id) : DA.byId[id]);
 
   // ---------- Toast ----------
   let toastT;
@@ -93,10 +95,17 @@
   function noVoice() { if (warnedVoice) return; warnedVoice = true; toast("لا يوجد صوت ألماني مثبّت في هذا المتصفح. التسجيلات المدمجة للجمل تعمل دائماً، ولنطق الكلمات المفردة ثبّت صوتاً ألمانياً من إعدادات الجهاز.", 6500); }
   // Wort/Auswahl vorlesen: 1) Wortaufnahme der App (Muttersprachler-Stimme) 2) gewählte deutsche Gerätestimme 3) Satzaufnahme
   const wordKey = (t) => t.trim().toLowerCase().replace(/[.,!?;:„“"()…]/g, "");
-  function speakText(text, d, lineIdx, opts = {}) {
+  function speakText(text, d, lineIdx, opts) {
     Player.stopSound();
     const wk = wordKey(text), wa = DA.wordAudio && DA.wordAudio[wk];
     if (!/\s/.test(wk) && wa) return Player.playFile(`assets/audio/w/${wa}.mp3?${AUDIO_V}`, (ok) => { if (!ok) speakText2(text, d, lineIdx); });
+    if (!/\s/.test(wk) && DA.ensurePack && !DA.loadedPacks.wordaudio) {
+      DA.ensurePack("wordaudio", function (err) {
+        if (!err && DA.wordAudio && DA.wordAudio[wk]) speakText(text, d, lineIdx, opts);
+        else speakText2(text, d, lineIdx);
+      });
+      return;
+    }
     speakText2(text, d, lineIdx);
   }
   function speakText2(text, d, lineIdx) {
@@ -151,7 +160,7 @@
   function groupById(id) { return groupList().find(function (g) { return g.id === id; }); }
   function dialoguesInGroup(g) {
     if (!g || g.mine) return [];
-    return DA.dialogues.filter(function (d) {
+    return dialogs().filter(function (d) {
       if (g.core && !d.col) return true;
       return !!(g.cols && g.cols.indexOf(d.col) >= 0);
     });
@@ -177,34 +186,72 @@
     return g ? groupHref(g) : "#/";
   }
 
+  let routeSeq = 0;
+  function afterRoute(tab, key) {
+    setTab(tab);
+    if (pageKey() !== key) return;
+    const h = key.replace(/^#\/?/, "");
+    const parts = h.split("/");
+    if (parts[0] === "list" && parts[2]) return;
+    const y = Object.prototype.hasOwnProperty.call(scrollMem, key) ? scrollMem[key] : 0;
+    requestAnimationFrame(function () { window.scrollTo(0, y); });
+  }
+  function showLoad() {
+    if (!$("#da-loading")) view.innerHTML = '<div class="empty da-load" id="da-loading">جاري التحميل…</div>';
+  }
   function route() {
     Player.stop(); closePop(); closeSheet();
     const key = pageKey();
+    const seq = ++routeSeq;
     const h = key.replace(/^#\/?/, "");
     const parts = h.split("/");
     const p = parts[0], id = parts[1], sub = parts[2];
-    let tab = "home";
-    if (p === "d" && DA.byId[id]) { renderDialogue(DA.byId[id]); tab = "home"; }
-    else if (p === "g" && groupById(id) && groupById(id).mine) { renderGroup(groupById(id)); tab = "home"; }
-    else if (p === "g" && groupById(id) && (groupById(id).lists || []).length === 1 && !(groupById(id).cols || []).length && !groupById(id).core) {
-      const lid = groupById(id).lists[0];
-      if (DA.lists[lid]) renderList(lid, sub); else renderGroup(groupById(id));
-      tab = "home";
+    function finish(fn, tab) {
+      fn();
+      if (seq !== routeSeq) return;
+      afterRoute(tab, key);
     }
-    else if (p === "g" && groupById(id)) { renderGroup(groupById(id)); tab = "home"; }
-    else if (p === "list" && colMeta(id)) { renderCollection(colMeta(id)); tab = "home"; }
-    else if (p === "list" && DA.lists[id]) { renderList(id, sub); tab = "home"; }
-    else if (p === "topic" && DA.topics[id]) { renderTopic(id); tab = "home"; }
-    else if (p === "words") { renderWords(); tab = "more"; }
-    else if (p === "review") { renderReview(); tab = "review"; }
-    else if (p === "favs") { renderFavs(); tab = "favs"; }
-    else if (p === "help") { renderHelp(); tab = "more"; }
-    else if (p === "more") { renderMore(); tab = "more"; }
-    else { renderHome(); tab = "home"; }
-    setTab(tab);
-    if (p === "list" && sub) return;
-    const y = Object.prototype.hasOwnProperty.call(scrollMem, key) ? scrollMem[key] : 0;
-    requestAnimationFrame(function () { window.scrollTo(0, y); });
+    function need(loader, fn, tab) {
+      showLoad();
+      loader(function () {
+        if (seq !== routeSeq) return;
+        finish(fn, tab);
+      });
+    }
+    if (p === "d") {
+      if (DA.byId[id]) finish(function () { renderDialogue(DA.byId[id]); }, "home");
+      else need(function (cb) { DA.ensureDialogue(id, cb); }, function () {
+        if (DA.byId[id]) renderDialogue(DA.byId[id]); else renderHome();
+      }, "home");
+    } else if (p === "g" && groupById(id) && groupById(id).mine) {
+      finish(function () { renderGroup(groupById(id)); }, "home");
+    } else if (p === "g" && groupById(id) && (groupById(id).lists || []).length === 1 && !(groupById(id).cols || []).length && !groupById(id).core) {
+      const g = groupById(id), lid = g.lists[0];
+      if (DA.lists[lid]) finish(function () { renderList(lid, sub); }, "home");
+      else need(function (cb) { DA.ensureGroupPacks(g, cb); }, function () {
+        if (DA.lists[lid]) renderList(lid, sub); else renderGroup(g);
+      }, "home");
+    } else if (p === "g" && groupById(id)) {
+      const g = groupById(id);
+      need(function (cb) { DA.ensureGroupPacks(g, cb); }, function () { renderGroup(g); }, "home");
+    } else if (p === "list" && colMeta(id)) {
+      need(function (cb) { DA.ensurePack(id, cb); }, function () { renderCollection(colMeta(id)); }, "home");
+    } else if (p === "list") {
+      need(function (cb) { DA.ensureList(id, cb); }, function () {
+        if (DA.lists[id]) renderList(id, sub); else renderHome();
+      }, "home");
+    } else if (p === "topic" && DA.topics[id]) {
+      need(function (cb) {
+        const ids = [], cat = (DA.catalog && DA.catalog.dialogues) || [];
+        for (let i = 0; i < cat.length; i++) if (cat[i].topic === id && cat[i].pack && ids.indexOf(cat[i].pack) < 0) ids.push(cat[i].pack);
+        DA.ensurePacks(ids, cb);
+      }, function () { renderTopic(id); }, "home");
+    } else if (p === "words") { finish(renderWords, "more"); }
+    else if (p === "review") { finish(renderReview, "review"); }
+    else if (p === "favs") { finish(renderFavs, "favs"); }
+    else if (p === "help") { finish(renderHelp, "more"); }
+    else if (p === "more") { finish(renderMore, "more"); }
+    else { finish(renderHome, "home"); }
   }
   window.addEventListener("hashchange", function () {
     scrollMem[routeKey] = window.scrollY;
@@ -323,8 +370,8 @@
   function renderHome() {
     document.title = "Deutsch im Alltag – محادثات ألمانية B1";
     setGroupTheme(null);
-    const total = DA.dialogues.length, done = DA.dialogues.filter((d) => store.done[d.id]).length;
-    const last = store.last && DA.byId[store.last];
+    const total = dialogs().length, done = dialogs().filter((d) => store.done[d.id]).length;
+    const last = store.last && entryOf(store.last);
     const openRev = (store.review || []).filter((x) => !x.ok).length;
     const favN = (store.favs || []).length;
     const groups = groupList();
@@ -332,9 +379,9 @@
     <div id="upd-banner" class="upd-banner hidden" role="button" tabindex="0"></div>
     <section class="continue">
       ${last ? `<a class="cont-card" href="#/d/${last.id}"><span class="cont-ico">${ic("play")}</span><span class="pv"><b>تابع من حيث توقفت</b><small>${esc(last.title_ar)}</small></span>${ic("chevron-left", "chev")}</a>`
-        : `<a class="cont-card" href="#/d/${DA.dialogues[0].id}"><span class="cont-ico">${ic("play")}</span><span class="pv"><b>ابدأ بأول حوار</b><small>${esc(DA.dialogues[0].title_ar)}</small></span>${ic("chevron-left", "chev")}</a>`}
+        : `<a class="cont-card" href="#/d/${dialogs()[0].id}"><span class="cont-ico">${ic("play")}</span><span class="pv"><b>ابدأ بأول حوار</b><small>${esc(dialogs()[0].title_ar)}</small></span>${ic("chevron-left", "chev")}</a>`}
       <div class="today">
-        <a class="today-pill" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>المراجعة اليوم</b><small>${reviewSub()}</small></span><strong>${openRev}</strong></a>
+        <a class="today-pill" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>المراجعة اليوم</b><small>${reviewSub()}</small></span><strong>${dueCount()}</strong></a>
         <a class="today-pill" id="pk-favs" href="#/favs"><span class="fav on">${STAR}</span><span class="pv"><b>المفضلة</b><small>${favN ? favN + " جملة بنجمة" : "اضغط النجمة ☆ بجانب أي جملة"}</small></span><strong>${favN}</strong></a>
       </div>
     </section>
@@ -370,18 +417,34 @@
     if (!q) { box.classList.add("hidden"); box.innerHTML = ""; if (grid) grid.classList.remove("hidden"); return; }
     if (grid) grid.classList.add("hidden");
     box.classList.remove("hidden");
-    // temporarily reuse home search helpers
     const host = document.createElement("div"); host.id = "levels";
+    if (!DA._searchReady) {
+      box.innerHTML = '<div class="empty da-load">جاري البحث في المحتوى…</div>';
+      if (DA.ensureSearchPacks) {
+        DA.ensureSearchPacks(function () {
+          DA._searchReady = true;
+          if ((filter.q || "").trim()) drawHomeSearch();
+        });
+      }
+      return;
+    }
     box.innerHTML = ""; box.appendChild(host);
     drawLevels();
   }
 
+  function hayOf(d) {
+    const parts = [d.title, d.title_ar, d.setting_ar || ""];
+    const T = DA.topics[d.topic];
+    if (T) parts.push(T.ar, T.de || "");
+    if (d.lines && d.lines.length && d.lines[0] && d.lines[0][1] !== undefined) {
+      for (let i = 0; i < d.lines.length; i++) parts.push(d.lines[i][1], d.lines[i][2]);
+    }
+    return parts.join(" ").toLowerCase();
+  }
   function matches(d) {
     if (filter.topic && d.topic !== filter.topic) return false;
     if (!filter.q.trim()) return true;
-    const q = filter.q.trim().toLowerCase();
-    const hay = [d.title, d.title_ar, d.setting_ar, DA.topics[d.topic].ar, ...d.lines.map((l) => l[1] + " " + l[2])].join(" ").toLowerCase();
-    return hay.includes(q);
+    return hayOf(d).includes(filter.q.trim().toLowerCase());
   }
   function drawLevels() {
     const box = $("#levels");
@@ -390,13 +453,13 @@
     let html = "";
     if (!filtering) html += sectionsHTML();
     else html += searchResultsHTML();
-    html += `<h2 class="grp-h">${ic("layers")} ${filtering ? "نتائج في الحوارات الأساسية" : "الحوارات الأساسية حسب المستوى"} <small>${DA.dialogues.filter(base).length} حواراً</small></h2>`;
+    html += `<h2 class="grp-h">${ic("layers")} ${filtering ? "نتائج في الحوارات الأساسية" : "الحوارات الأساسية حسب المستوى"} <small>${dialogs().filter(base).length} حواراً</small></h2>`;
     const lv = DA.levels.map((L) => {
       if (L.locked) return `<section class="level"><div class="level-h"><span class="lbadge" style="background:${L.color}">${L.badge}</span><div><h2>${L.title}</h2><p>${L.sub}</p></div></div>
         <div class="grid"><div class="card locked"><div class="top"><div class="tico" style="background:${L.color}">${ic("graduation-cap")}</div><div><h3>التحضير لامتحان B2</h3><div class="de-t">Prüfungsvorbereitung B2</div></div></div><div class="meta"><span class="tag">${ic("clock")} قريباً</span></div></div></div></section>`;
-      const ds = DA.dialogues.filter((d) => base(d) && d.level === L.id && matches(d));
+      const ds = dialogs().filter((d) => base(d) && d.level === L.id && matches(d));
       if (!ds.length) return "";
-      const all = DA.dialogues.filter((d) => base(d) && d.level === L.id); const dn = all.filter((d) => store.done[d.id]).length;
+      const all = dialogs().filter((d) => base(d) && d.level === L.id); const dn = all.filter((d) => store.done[d.id]).length;
       return `<section class="level"><div class="level-h"><span class="lbadge" style="background:${L.color}">${L.badge}</span><div><h2>${L.title}</h2><p>${L.sub}</p></div>
         <div class="lp">${dn}/${all.length} مكتمل<div class="bar"><i style="width:${(dn / all.length) * 100}%"></i></div></div></div>
         <div class="grid">${ds.map(cardHTML).join("")}</div></section>`;
@@ -433,12 +496,12 @@
     const onKey = (e) => { if (e.key === "Escape") closeSheet(); }; document.addEventListener("keydown", onKey); m._k = onKey;
   }
   function closeSheet() { const m = $("#sheet"); if (!m) return; document.removeEventListener("keydown", m._k); m.remove(); document.body.classList.remove("noscroll"); }
-  const topicCount = (t) => DA.dialogues.filter((d) => d.topic === t).length;
-  function topicsUsedSorted() { return [...new Set(DA.dialogues.map((d) => d.topic))].filter((t) => DA.topics[t]).sort((a, b) => topicCount(b) - topicCount(a)); }
+  const topicCount = (t) => dialogs().filter((d) => d.topic === t).length;
+  function topicsUsedSorted() { return [...new Set(dialogs().map((d) => d.topic))].filter((t) => DA.topics[t]).sort((a, b) => topicCount(b) - topicCount(a)); }
   function openTopicMenu() {
     openSheet({ title: "المواضيع والأقسام", icon: "layout-grid", groups: [
-      { title: `الأقسام (${(DA.collections || []).length} أقسام · ${DA.dialogues.filter((d) => d.col).length} حواراً)`, items: (DA.collections || []).map((c) => ({ value: "c:" + c.id, icon: c.icon, color: c.color, ar: c.ar, de: c.de, count: DA.dialogues.filter((d) => d.col === c.id).length, href: "#/list/" + c.id })) },
-      { title: "القوائم الخاصة", items: (DA.listMeta || []).filter((l) => DA.lists[l.id]).map((l) => ({ value: "l:" + l.id, icon: l.icon, color: l.color, ar: l.ar, de: l.de, count: listCount(l.id), href: "#/list/" + l.id })) },
+      { title: `الأقسام (${(DA.collections || []).length} أقسام · ${dialogs().filter((d) => d.col).length} حواراً)`, items: (DA.collections || []).map((c) => ({ value: "c:" + c.id, icon: c.icon, color: c.color, ar: c.ar, de: c.de, count: dialogs().filter((d) => d.col === c.id).length, href: "#/list/" + c.id })) },
+      { title: "القوائم الخاصة", items: (DA.listMeta || []).map((l) => ({ value: "l:" + l.id, icon: l.icon, color: l.color, ar: l.ar, de: l.de, count: listCount(l.id), href: "#/list/" + l.id })) },
       { title: `كل المواضيع (${topicsUsedSorted().length})`, items: topicsUsedSorted().map((t) => ({ value: "t:" + t, icon: DA.topics[t].icon, color: DA.topics[t].color, ar: DA.topics[t].ar, de: DA.topics[t].de || "", count: topicCount(t), href: "#/topic/" + t })) },
     ] });
   }
@@ -473,7 +536,7 @@
     if (!ids || !ids.length) return "";
     return `<h2 class="grp-h">${ic("book-open")} القوائم</h2><div class="tlist">` + ids.map(function (id) {
       const m = listMeta(id); if (!m) return "";
-      const n = listCount(id), cats = (DA.lists[id] || []).length;
+      const n = listCount(id), cats = listCatCount(id);
       return `<a class="trow" href="#/list/${id}"><span class="gico sm" style="background:${m.color}">${ic(m.icon)}</span><span class="pv"><b>${esc(m.ar)}</b><small class="de-t" lang="de">${esc(m.de || "")}</small></span><span class="tmeta"><small>${n} · ${cats} أقسام</small>${ic("chevron-left", "chev")}</span></a>`;
     }).join("") + `</div>`;
   }
@@ -496,7 +559,7 @@
       const openRev = (store.review || []).filter((x) => !x.ok).length;
       const favN = (store.favs || []).length;
       view.innerHTML = groupHeader(g) + `<div class="tlist mine">
-        <a class="trow" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>قائمة المراجعة</b><small>${reviewSub()}</small></span><strong>${openRev}</strong>${ic("chevron-left", "chev")}</a>
+        <a class="trow" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>قائمة المراجعة</b><small>${reviewSub()}</small></span><strong>${dueCount()}</strong>${ic("chevron-left", "chev")}</a>
         <a class="trow" id="pk-favs" href="#/favs"><span class="fav on">${STAR}</span><span class="pv"><b>الجمل المفضلة</b><small>${favN ? favN + " جملة بنجمة" : "اضغط النجمة ☆ بجانب أي جملة"}</small></span><strong>${favN}</strong>${ic("chevron-left", "chev")}</a>
       </div>`;
       bindGBack("#/");
@@ -543,9 +606,9 @@
 
   function renderTopic(t) {
     const T = DA.topics[t]; document.title = (T.de || T.ar) + " – Deutsch im Alltag";
-    const gT = groupList().find(function (g) { return dialoguesInGroup(g).some(function (d) { return d.topic === t; }); }) || groupOfDialogue(DA.dialogues.filter(function (d) { return d.topic === t; })[0]);
+    const gT = groupList().find(function (g) { return dialoguesInGroup(g).some(function (d) { return d.topic === t; }); }) || groupOfDialogue(dialogs().filter(function (d) { return d.topic === t; })[0]);
     setGroupTheme(gT);
-    const all = DA.dialogues.filter((d) => d.topic === t), dn = all.filter((d) => store.done[d.id]).length;
+    const all = dialogs().filter((d) => d.topic === t), dn = all.filter((d) => store.done[d.id]).length;
     const st = { q: "", lv: 0 };
     const groups = [{ id: "", ar: "الحوارات الأساسية", icon: "layers", color: "#0f172a" }, ...(DA.collections || [])];
     view.innerHTML = `<section class="dhead">
@@ -581,27 +644,32 @@
   const colMeta = (id) => (DA.collections || []).find((c) => c.id === id);
   const listMeta = (id) => (DA.listMeta || []).find((c) => c.id === id);
   const listItems = (id) => (DA.lists[id] || []).flatMap((c) => c.items.map((it) => Object.assign({ cat: c }, it)));
-  const listCount = (id) => listItems(id).length;
+  const listCount = (id) => {
+    if (DA.lists[id]) return listItems(id).length;
+    const info = DA.listInfo && DA.listInfo(id);
+    return info ? info.n : 0;
+  };
+  const listCatCount = (id) => (DA.lists[id] ? DA.lists[id].length : ((DA.listInfo && DA.listInfo(id) && DA.listInfo(id).cats) || 0));
   function sectionsHTML() {
     const tiles = (DA.collections || []).map((c) => {
-      const all = DA.dialogues.filter((d) => d.col === c.id), dn = all.filter((d) => store.done[d.id]).length;
+      const all = dialogs().filter((d) => d.col === c.id), dn = all.filter((d) => store.done[d.id]).length;
       return `<article class="card tile" data-go="#/list/${c.id}" tabindex="0" style="--tc:${c.color}">
         <div class="top"><div class="tico" style="background:${c.color}">${ic(c.icon)}</div><div><h3>${esc(c.ar)}</h3><div class="de-t" lang="de">${esc(c.de)}</div></div></div>
         <p class="tsub">${esc(c.sub)}</p>
         <div class="meta"><span class="tag">${ic("message-circle")} ${all.length} حواراً</span><span class="tag">B1.1 · B1.2 · B1+</span>${dn ? `<span class="tag ok">${ic("circle-check-big")} ${dn}/${all.length}</span>` : ""}</div>
         <div class="bar"><i style="width:${all.length ? (dn / all.length) * 100 : 0}%"></i></div></article>`;
     }).join("");
-    const lists = (DA.listMeta || []).filter((l) => DA.lists[l.id]).map((l) => `<article class="card tile list" data-go="#/list/${l.id}" tabindex="0" style="--tc:${l.color}">
+    const lists = (DA.listMeta || []).map((l) => `<article class="card tile list" data-go="#/list/${l.id}" tabindex="0" style="--tc:${l.color}">
         <div class="top"><div class="tico" style="background:${l.color}">${ic(l.icon)}</div><div><h3>${esc(l.ar)}</h3><div class="de-t" lang="de">${esc(l.de)}</div></div></div>
         <p class="tsub">${esc(l.sub)}</p>
         <div class="meta"><span class="tag">${ic("book-open")} ${listCount(l.id)} عبارة وكلمة</span><span class="tag">${ic("layers")} ${DA.lists[l.id].length} قسماً</span></div></article>`).join("");
-    return `<h2 class="grp-h">${ic("layout-grid")} الأقسام <small>${DA.dialogues.filter((d) => d.col).length} حواراً في ${(DA.collections || []).length} أقسام + ${(DA.listMeta || []).filter((l) => DA.lists[l.id]).length} قوائم</small></h2>
+    return `<h2 class="grp-h">${ic("layout-grid")} الأقسام <small>${dialogs().filter((d) => d.col).length} حواراً في ${(DA.collections || []).length} أقسام + ${(DA.listMeta || []).length} قوائم</small></h2>
       <div class="grid tiles">${tiles}</div><div class="grid tiles two">${lists}</div>`;
   }
   function searchResultsHTML() {
     let out = "";
     (DA.collections || []).forEach((c) => {
-      const ds = DA.dialogues.filter((d) => d.col === c.id && matches(d));
+      const ds = dialogs().filter((d) => d.col === c.id && matches(d));
       if (ds.length) out += `<section class="level"><div class="level-h"><div class="tico" style="background:${c.color}">${ic(c.icon)}</div><div><h2>${esc(c.ar)}</h2><p>${ds.length} نتيجة</p></div></div><div class="grid">${ds.slice(0, 24).map(cardHTML).join("")}</div>${ds.length > 24 ? `<p class="more">… و${ds.length - 24} نتائج أخرى — <a href="#/list/${c.id}">افتح القسم</a></p>` : ""}</section>`;
     });
     const q = filter.q.trim().toLowerCase();
@@ -619,7 +687,7 @@
     document.title = c.de + " – Deutsch im Alltag";
     const gC = groupList().find(function (g) { return (g.cols || []).indexOf(c.id) >= 0; });
     setGroupTheme(gC);
-    const all = DA.dialogues.filter((d) => d.col === c.id), dn = all.filter((d) => store.done[d.id]).length;
+    const all = dialogs().filter((d) => d.col === c.id), dn = all.filter((d) => store.done[d.id]).length;
     const st = { lv: 0, q: "" };
     view.innerHTML = `<section class="dhead">
       <button type="button" class="back" id="c-back">${ic("arrow-right")} ${gC ? esc(gC.ar) : "الرئيسية"}</button>
@@ -766,7 +834,7 @@
     return `<article class="card" data-id="${d.id}" tabindex="0">
       <div class="top"><div class="tico" style="background:${T.color}">${ic(T.icon)}</div>
       <div><h3>${esc(d.title_ar)}</h3><div class="de-t" lang="de">${esc(d.title)}</div></div></div>
-      <div class="meta"><span class="tag">${ic("message-circle")} ${d.lines.length} جملة</span><span class="tag">${ic("list-checks")} ${d.quiz.length} أسئلة</span>
+      <div class="meta"><span class="tag">${ic("message-circle")} ${DA.lineCount(d)} جملة</span><span class="tag">${ic("list-checks")} ${DA.quizCount(d)} أسئلة</span>
       ${d.warning ? `<span class="tag warn">${ic("triangle-alert")} موضوع حساس</span>` : ""}
       ${store.done[d.id] ? `<span class="tag ok">${ic("circle-check-big")} ${s ? s.best + "%" : "مكتمل"}</span>` : ""}</div>
     </article>`;
@@ -1031,9 +1099,97 @@
     save();
   }
   // ---------- Review-Liste (automatisch: jedes angetippte Wort / jede übersetzte Auswahl) ----------
+  const DAY = 86400000;
+  function endOfToday() { const d = new Date(); d.setHours(23, 59, 59, 999); return d.getTime(); }
+  function isDueItem(x) {
+    if (!x) return false;
+    if (x.ok) return false;
+    return x.due == null || x.due <= endOfToday();
+  }
+  function dueCount() {
+    let n = 0;
+    (store.review || []).forEach(function (x) { if (isDueItem(x)) n++; });
+    (store.favs || []).forEach(function (x) { if (isDueItem(x)) n++; });
+    return n;
+  }
+  function migrateSrs() {
+    const now = Date.now();
+    function one(x, known) {
+      if (!x || x.due != null) return;
+      if (known || x.ok) { x.ok = true; x.due = now + 180 * DAY; x.iv = 180; x.rep = Math.max(x.rep || 0, 5); x.ef = x.ef || 2.5; }
+      else { x.due = now; x.iv = 0; x.rep = 0; x.ef = 2.5; }
+    }
+    (store.review || []).forEach(function (x) { one(x, false); });
+    (store.favs || []).forEach(function (x) { one(x, false); });
+  }
+  function gradeItem(x, q) {
+    const now = Date.now();
+    if (!x.ef) x.ef = 2.5;
+    if (x.iv == null) x.iv = 0;
+    if (x.rep == null) x.rep = 0;
+    if (q === "done") {
+      x.ok = true; x.iv = 180; x.rep = Math.max(x.rep, 6); x.ef = Math.max(x.ef, 2.5); x.due = now + 180 * DAY; x.lt = now;
+      return "حفظتها ✓ — سنراجعها بعد مدة طويلة";
+    }
+    if (q === "again") {
+      x.ok = false; x.rep = 0; x.iv = 0; x.ef = Math.max(1.3, x.ef - 0.2); x.due = now; x.lt = now;
+      return "لا بأس — سنعيدها اليوم";
+    }
+    if (q === "hard") {
+      x.ok = false;
+      x.ef = Math.max(1.3, x.ef - 0.15);
+      x.iv = x.iv > 0 ? Math.max(1, Math.round(x.iv * 1.2)) : 1;
+      x.rep = (x.rep || 0) + 1;
+      x.due = now + x.iv * DAY; x.lt = now;
+      return "صعب — الموعد التالي بعد " + x.iv + (x.iv === 1 ? " يوم" : " أيام");
+    }
+    // easy
+    x.ok = false;
+    if (x.rep === 0) x.iv = 1;
+    else if (x.rep === 1) x.iv = 3;
+    else x.iv = Math.max(4, Math.round(x.iv * x.ef));
+    x.ef = Math.min(2.8, x.ef + 0.1);
+    x.rep = (x.rep || 0) + 1;
+    x.due = now + x.iv * DAY; x.lt = now;
+    return "سهل — الموعد التالي بعد " + x.iv + (x.iv === 1 ? " يوم" : " أيام");
+  }
+  function dueLabel(x) {
+    if (x.ok) return "محفوظة";
+    if (x.due == null || x.due <= endOfToday()) return "اليوم";
+    const days = Math.max(1, Math.round((x.due - Date.now()) / DAY));
+    if (days === 1) return "غداً";
+    return "بعد " + days + " أيام";
+  }
+  function sortDueFirst(arr) {
+    return arr.slice().sort(function (a, b) {
+      const ad = isDueItem(a) ? 0 : 1, bd = isDueItem(b) ? 0 : 1;
+      if (ad !== bd) return ad - bd;
+      const at = a.due == null ? 0 : a.due, bt = b.due == null ? 0 : b.due;
+      if (at !== bt) return at - bt;
+      return (b.lt || b.t || 0) - (a.lt || a.t || 0);
+    });
+  }
+  function srsButtons() {
+    return `<div class="srs" role="group" aria-label="تقييم البطاقة">
+      <button type="button" class="btn sm srs-again" id="rc-again">نسيت</button>
+      <button type="button" class="btn sm srs-hard" id="rc-hard">صعب</button>
+      <button type="button" class="btn sm srs-easy" id="rc-easy">سهل</button>
+      <button type="button" class="btn sm" id="rc-ok">${ic("check")} حفظتها</button>
+    </div>`;
+  }
+  function bindSrs(box, x, onDone) {
+    function go(q) { const msg = gradeItem(x, q); save(); toast(msg); onDone(); }
+    $("#rc-again", box).onclick = function () { go("again"); };
+    $("#rc-hard", box).onclick = function () { go("hard"); };
+    $("#rc-easy", box).onclick = function () { go("easy"); };
+    $("#rc-ok", box).onclick = function () { go("done"); };
+  }
   function reviewSub() {
-    const r = store.review || []; const open = r.filter((x) => !x.ok).length;
-    return r.length ? `${r.length} كلمة وعبارة · ${open} للمراجعة` : "تُحفظ هنا كل كلمة تترجمها تلقائياً";
+    const r = store.review || []; const open = r.filter(function (x) { return !x.ok; }).length;
+    const due = dueCount();
+    if (!r.length && !(store.favs || []).length) return "تُحفظ هنا كل كلمة تترجمها تلقائياً";
+    if (due) return (r.length ? (r.length + " كلمة وعبارة · ") : "") + due + " مستحقة اليوم";
+    return r.length ? (r.length + " كلمة وعبارة · " + open + " للمراجعة") : "لا بطاقات مستحقة اليوم";
   }
   function addReview(d, li, a, b, de, ar, plain, approx) {
     if (!d || !de || !de.trim()) return;
@@ -1048,17 +1204,18 @@
     if (i >= 0) {
       const x = store.review[i]; x.n = (x.n || 1) + 1; x.lt = now;
       Object.assign(x, { de, ar: ar || x.ar, sde, sar, src, li, title, tp, wa: wa || x.wa || "", ap: !!approx });
+      if (x.ok || (x.due != null && x.due > now)) { x.ok = false; x.due = now; }
       store.review.splice(i, 1); store.review.unshift(x);
-    } else store.review.unshift({ k, de, ar: ar || "", sde, sar, src, li, title, tp, wa, ap: !!approx, n: 1, t: now, lt: now, ok: false });
+    } else store.review.unshift({ k, de, ar: ar || "", sde, sar, src, li, title, tp, wa, ap: !!approx, n: 1, t: now, lt: now, ok: false, due: now, iv: 0, rep: 0, ef: 2.5 });
     if (store.review.length > 2000) store.review.length = 2000;
     save();
   }
   function revDoc(x) { return DA.byId[x.src] || (DA.lists[x.src] ? listPseudo(x.src) : null); }
-  function revHref(x) { return DA.byId[x.src] ? `#/d/${x.src}` : DA.lists[x.src] ? `#/list/${x.src}?q=${encodeURIComponent(x.sde.slice(0, 40))}` : "#/"; }
+  function revHref(x) { return DA.byId[x.src] ? `#/d/${x.src}` : DA.lists[x.src] ? `#/list/${x.src}?q=${encodeURIComponent((x.sde || x.de || "").slice(0, 40))}` : "#/"; }
   function markIn(sent, part) {
     const words = part.split(/\s+/).filter(Boolean); const esr = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     let m = null;
-    for (const ws of [words, words.slice(1)]) { // mit Artikel, sonst ohne (der/die/das aus dem Wörterbuch)
+    for (const ws of [words, words.slice(1)]) {
       if (!ws.length) continue;
       try { m = new RegExp(ws.map(esr).join("[^\\p{L}\\p{N}]+"), "iu").exec(sent); } catch (e) { m = null; }
       if (m) break;
@@ -1066,36 +1223,44 @@
     return !m ? esc(sent) : esc(sent.slice(0, m.index)) + "<mark>" + esc(m[0]) + "</mark>" + esc(sent.slice(m.index + m[0].length));
   }
   const fmtDate = (t) => { const d = new Date(t); return `${d.getDate()}.${d.getMonth() + 1}.${d.getFullYear()}`; };
-  function applyNativeReviewOps() { // Aktionen von der Sperrbildschirm-Karte (gelernt/gelöscht)
+  function applyNativeReviewOps() {
     if (!window.AndroidApp || !window.AndroidApp.takeReviewOps) return false;
     let ops = []; try { ops = JSON.parse(window.AndroidApp.takeReviewOps() || "[]"); } catch (e) {}
     if (!ops.length) return false;
     ops.forEach((o) => {
-      if (o.op === "fav" || o.op === "unfav") { // Stern auf der Sperrkarte, k = "<quelle>/<zeile>"
+      if (o.op === "fav" || o.op === "unfav") {
         if (!store.favs) store.favs = [];
         const j = store.favs.findIndex((f) => f.k === o.k); if (j >= 0) store.favs.splice(j, 1);
         if (o.op === "fav") { const [src, li] = [o.k.slice(0, o.k.lastIndexOf("/")), +o.k.slice(o.k.lastIndexOf("/") + 1)]; const d = DA.byId[src] || (DA.lists[src] ? listPseudo(src) : null);
           if (d && d.lines[li]) store.favs.unshift(favEntry(d, li)); }
         return;
       }
-      const i = (store.review || []).findIndex((x) => x.k === o.k); if (i < 0) return; if (o.op === "del") store.review.splice(i, 1); else if (o.op === "ok") store.review[i].ok = true;
+      const i = (store.review || []).findIndex((x) => x.k === o.k); if (i < 0) return;
+      if (o.op === "del") store.review.splice(i, 1);
+      else if (o.op === "ok") {
+        const x = store.review[i];
+        if (o.due != null) { x.ok = true; x.due = o.due; if (o.iv != null) x.iv = o.iv; if (o.ef != null) x.ef = o.ef; if (o.rep != null) x.rep = o.rep; x.lt = Date.now(); }
+        else gradeItem(x, "done");
+      }
     });
     save(); return true;
   }
-  applyNativeReviewOps(); syncReview();
+  migrateSrs(); applyNativeReviewOps(); save();
+
   document.addEventListener("visibilitychange", () => { if (!document.hidden && applyNativeReviewOps()) { if (/^#\/review/.test(location.hash)) renderReview(); else if (/^#\/favs/.test(location.hash)) renderFavs(); } });
-  let revFilter = "open";
+  let revFilter = "due";
   function renderReview() {
     document.title = "قائمة المراجعة – Deutsch im Alltag";
-    const all = (store.review || []).slice().sort((a, b) => b.lt - a.lt);
-    const open = all.filter((x) => !x.ok), done = all.filter((x) => x.ok);
-    const list = revFilter === "open" ? open : revFilter === "ok" ? done : all;
+    const all = sortDueFirst(store.review || []);
+    const open = all.filter((x) => !x.ok), done = all.filter((x) => x.ok), due = all.filter(isDueItem);
+    const list = revFilter === "due" ? due : revFilter === "open" ? open : revFilter === "ok" ? done : all;
     setGroupTheme(groupById("mine"));
     view.innerHTML = `<section class="page rev"><button type="button" class="back" id="r-back">${ic("arrow-right")} الرئيسية</button>
       <h1>${ic("list-checks")} قائمة المراجعة</h1>
-      <p class="tsub">كل كلمة تنقر عليها وكل عبارة تترجمها تُحفظ هنا تلقائياً مع جملتها. راجعها حتى لا تنساها${window.AndroidApp ? "، ويمكن عرضها على شاشة القفل (إعدادات الهاتف ← القوائم ← قائمة المراجعة)" : ""}.</p>
+      <p class="tsub">كل كلمة تنقر عليها وكل عبارة تترجمها تُحفظ هنا تلقائياً. بعد إظهار المعنى اختر «نسيت» أو «صعب» أو «سهل» — والمراجعة الذكية تحدد موعد البطاقة التالي. «حفظتها» يبعد البطاقة لفترة طويلة${window.AndroidApp ? "، ويمكن عرضها على شاشة القفل" : ""}.</p>
       <div class="rev-bar">
         <div class="seg" role="tablist">
+          <button class="${revFilter === "due" ? "on" : ""}" data-f="due">اليوم <b>${due.length}</b></button>
           <button class="${revFilter === "open" ? "on" : ""}" data-f="open">لم أحفظها بعد <b>${open.length}</b></button>
           <button class="${revFilter === "all" ? "on" : ""}" data-f="all">الكل <b>${all.length}</b></button>
           <button class="${revFilter === "ok" ? "on" : ""}" data-f="ok">حفظتها <b>${done.length}</b></button>
@@ -1103,41 +1268,43 @@
         ${list.length ? `<button class="btn primary sm" id="rev-start">${ic("play")} مراجعة سريعة</button>` : ""}
       </div>
       <div id="rev-card"></div>
-      ${list.length ? `<div class="rlist">${list.map((x) => `<div class="ritem ${x.ok ? "ok" : ""}" data-k="${esc(x.k)}">
+      ${list.length ? `<div class="rlist">${list.map((x) => `<div class="ritem ${x.ok ? "ok" : ""} ${isDueItem(x) ? "due" : ""}" data-k="${esc(x.k)}">
         <button class="ib r-say" title="استمع">${ic("volume-2")}</button>
         <div class="txt">
           <div class="g" lang="de">${artColor(x.de)}${x.n > 1 ? `<span class="rn">×${x.n}</span>` : ""}</div>
           <div class="a">${x.ar ? esc(x.ar) : "<i>—</i>"}${x.ap ? ` <small class="apx">تقريبية</small>` : ""}</div>
           <div class="s" lang="de">${markIn(x.sde, x.de)}</div>
           <div class="sa">${esc(x.sar)}</div>
-          <div class="m"><a href="${revHref(x)}">${ic("arrow-right")} ${esc(x.title)}</a> · ${fmtDate(x.lt)}</div>
+          <div class="m"><a href="${revHref(x)}">${ic("arrow-right")} ${esc(x.title)}</a> · ${fmtDate(x.lt)} · <span class="due-tag">${esc(dueLabel(x))}</span></div>
         </div>
         <div class="racts"><button class="ib r-ok ${x.ok ? "on" : ""}" title="${x.ok ? "أعدها للمراجعة" : "حفظتها"}">${ic("check")}</button><button class="ib r-del" title="حذف">${ic("x")}</button></div>
       </div>`).join("")}</div>`
-      : `<div class="empty">${ic("list-checks")}<br>${all.length ? "لا شيء هنا." : "القائمة فارغة. افتح أي حوار وانقر على كلمة أو اسحب على عبارة لترجمتها — ستُحفظ هنا تلقائياً."}</div>`}
+      : `<div class="empty">${ic("list-checks")}<br>${all.length ? (revFilter === "due" ? "لا بطاقات مستحقة اليوم. أحسنت!" : "لا شيء هنا.") : "القائمة فارغة. افتح أي حوار وانقر على كلمة أو اسحب على عبارة لترجمتها — ستُحفظ هنا تلقائياً."}</div>`}
     </section>`;
     const rb = $("#r-back"); if (rb) rb.onclick = function () { inAppBack("#/"); };
     $$(".rev-bar .seg button").forEach((b) => (b.onclick = () => { revFilter = b.dataset.f; renderReview(); }));
     const find = (el) => store.review.find((x) => x.k === el.closest(".ritem").dataset.k);
     $$(".ritem .r-say").forEach((b) => (b.onclick = () => revSay(find(b))));
-    $$(".ritem .r-ok").forEach((b) => (b.onclick = () => { const x = find(b); x.ok = !x.ok; save(); toast(x.ok ? "رائع! نُقلت إلى «حفظتها» ✓" : "أُعيدت إلى المراجعة."); renderReview(); }));
+    $$(".ritem .r-ok").forEach((b) => (b.onclick = () => { const x = find(b); if (x.ok) { x.ok = false; x.due = Date.now(); x.iv = 0; x.rep = 0; save(); toast("أُعيدت إلى المراجعة."); } else { gradeItem(x, "done"); save(); toast("رائع! نُقلت إلى «حفظتها» ✓"); } renderReview(); }));
     $$(".ritem .r-del").forEach((b) => (b.onclick = () => { const x = find(b); store.review.splice(store.review.indexOf(x), 1); save(); renderReview(); }));
-    const st = $("#rev-start"); if (st) st.onclick = () => reviewMode(list);
+    const st = $("#rev-start"); if (st) st.onclick = () => reviewMode(list.length ? list : due.length ? due : open);
   }
   function revSay(x) { const d = revDoc(x); speakText(x.de.replace(/^(der|die|das)\s+/i, ""), d, d ? x.li : null); }
   function reviewMode(list) {
-    let i = 0; const box = $("#rev-card");
+    let i = 0; const box = $("#rev-card"); const pending = list.slice();
     const draw = () => {
-      const x = list[i % list.length];
-      box.innerHTML = `<div class="rcard"><div class="rc-top"><span>${i % list.length + 1} / ${list.length}</span><button class="ib" id="rc-x" title="إغلاق">${ic("x")}</button></div>
+      if (!pending.length) { renderReview(); return; }
+      i = i % pending.length;
+      const x = pending[i];
+      box.innerHTML = `<div class="rcard"><div class="rc-top"><span>${i + 1} / ${pending.length}</span><button class="ib" id="rc-x" title="إغلاق">${ic("x")}</button></div>
         <div class="g" lang="de">${artColor(x.de)}</div><div class="s" lang="de">${markIn(x.sde, x.de)}</div>
         <button class="btn" id="rc-show">${ic("eye")} أظهر المعنى</button>
-        <div class="rc-ans hidden"><div class="a">${esc(x.ar || "—")}</div><div class="sa">${esc(x.sar)}</div></div>
-        <div class="rc-acts"><button class="ib" id="rc-say" title="استمع">${ic("volume-2")}</button><button class="btn sm" id="rc-ok">${ic("check")} حفظتها</button><button class="btn primary sm" id="rc-next">التالي ${ic("chevron-left")}</button></div></div>`;
+        <div class="rc-ans hidden"><div class="a">${esc(x.ar || "—")}</div><div class="sa">${esc(x.sar)}</div>
+        ${srsButtons()}</div>
+        <div class="rc-acts"><button class="ib" id="rc-say" title="استمع">${ic("volume-2")}</button></div></div>`;
       $("#rc-show").onclick = () => { $(".rc-ans", box).classList.remove("hidden"); $("#rc-show").remove(); };
       $("#rc-say").onclick = () => revSay(x);
-      $("#rc-next").onclick = () => { i++; draw(); };
-      $("#rc-ok").onclick = () => { x.ok = true; save(); toast("حفظتها ✓"); i++; if (list.every((y) => y.ok)) { renderReview(); return; } draw(); };
+      bindSrs(box, x, function () { pending.splice(i, 1); if (!pending.length) { renderReview(); return; } if (i >= pending.length) i = 0; draw(); });
       $("#rc-x").onclick = () => renderReview();
       box.scrollIntoView({ block: "start", behavior: "smooth" });
     };
@@ -1145,12 +1312,12 @@
   }
   // ---------- Favoriten (Stern an jeder Zeile) ----------
   const favKey = (src, i) => src + "/" + i;
-  const STAR = `<svg class="ico star" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" stroke-width="2" stroke-linejoin="round"/></svg>`; // Lucide "star" (ISC), inline, damit fill per CSS greift
+  const STAR = `<svg class="ico star" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" stroke-width="2" stroke-linejoin="round"/></svg>`;
   const isFav = (src, i) => (store.favs || []).some((f) => f.k === favKey(src, i));
   function starBtn(src, i) { const on = isFav(src, i); return `<button class="ib fav ${on ? "on" : ""}" title="${on ? "أزل من المفضلة" : "أضف إلى الجمل المفضلة"}" aria-pressed="${on}">${STAR}</button>`; }
   function favEntry(d, i) {
     const l = d.lines[i];
-    return { k: favKey(d.id, i), src: d.id, li: i, de: l[1].replace(/ \| /g, " "), ar: l[2].replace(/ \| /g, " "), title: d.title_ar || d.title || "", tp: d.topic || "", t: Date.now() };
+    return { k: favKey(d.id, i), src: d.id, li: i, de: l[1].replace(/ \| /g, " "), ar: l[2].replace(/ \| /g, " "), title: d.title_ar || d.title || "", tp: d.topic || "", t: Date.now(), due: Date.now(), iv: 0, rep: 0, ef: 2.5, ok: false };
   }
   function toggleFav(d, i) {
     if (!store.favs) store.favs = [];
@@ -1164,38 +1331,42 @@
   }
   function renderFavs() {
     document.title = "الجمل المفضلة – Deutsch im Alltag";
-    const all = (store.favs || []).slice().sort((a, b) => b.t - a.t);
+    const all = sortDueFirst(store.favs || []);
+    const due = all.filter(isDueItem);
     setGroupTheme(groupById("mine"));
     view.innerHTML = `<section class="page rev"><button type="button" class="back" id="f-back">${ic("arrow-right")} الرئيسية</button>
       <h1>${ic("star")} الجمل المفضلة</h1>
-      <p class="tsub">اضغط النجمة ☆ بجانب أي جملة في الحوارات أو القوائم لتظهر هنا${window.AndroidApp ? "، ويمكن عرضها على شاشة القفل (إعدادات الهاتف ← القوائم ← الجمل المفضلة)" : ""}.</p>
-      ${all.length ? `<div class="rev-bar"><button class="btn primary sm" id="fav-start">${ic("play")} مراجعة سريعة</button><span class="tag">${all.length} جملة</span></div>` : ""}
+      <p class="tsub">اضغط النجمة ☆ بجانب أي جملة في الحوارات أو القوائم لتظهر هنا. المراجعة السريعة تستخدم نفس أزرار «نسيت / صعب / سهل»${window.AndroidApp ? "، ويمكن عرضها على شاشة القفل" : ""}.</p>
+      ${all.length ? `<div class="rev-bar"><button class="btn primary sm" id="fav-start">${ic("play")} مراجعة سريعة</button><span class="tag">${due.length} مستحقة اليوم</span><span class="tag">${all.length} جملة</span></div>` : ""}
       <div id="rev-card"></div>
-      ${all.length ? `<div class="rlist">${all.map((x) => `<div class="ritem" data-k="${esc(x.k)}">
+      ${all.length ? `<div class="rlist">${all.map((x) => `<div class="ritem ${isDueItem(x) ? "due" : ""}" data-k="${esc(x.k)}">
         <button class="ib r-say" title="استمع">${ic("volume-2")}</button>
         <div class="txt"><div class="s fs" lang="de">${esc(x.de)}</div><div class="a">${esc(x.ar)}</div>
-          <div class="m"><a href="${revHref({ src: x.src, sde: x.de })}">${ic("arrow-right")} ${esc(x.title)}</a> · ${fmtDate(x.t)}</div></div>
+          <div class="m"><a href="${revHref({ src: x.src, sde: x.de })}">${ic("arrow-right")} ${esc(x.title)}</a> · ${fmtDate(x.t)} · <span class="due-tag">${esc(dueLabel(x))}</span></div></div>
         <div class="racts"><button class="ib fav on" title="أزل من المفضلة">${STAR}</button></div></div>`).join("")}</div>`
       : `<div class="empty">${ic("star")}<br>لا توجد جمل مفضلة بعد. افتح أي حوار أو قائمة واضغط النجمة ☆ في زاوية الجملة.</div>`}</section>`;
     const fb = $("#f-back"); if (fb) fb.onclick = function () { inAppBack("#/"); };
     const find = (el) => store.favs.find((x) => x.k === el.closest(".ritem").dataset.k);
     $$(".ritem .r-say").forEach((b) => (b.onclick = () => favSay(find(b))));
     $$(".ritem .fav").forEach((b) => (b.onclick = () => { const x = find(b); store.favs.splice(store.favs.indexOf(x), 1); save(); toast("أُزيلت من المفضلة."); renderFavs(); }));
-    const st = $("#fav-start"); if (st) st.onclick = () => favMode(all);
+    const st = $("#fav-start"); if (st) st.onclick = () => favMode(due.length ? due : all);
   }
-  function favSay(x) { const d = revDoc(x); if (d && d.lines[x.li]) Player.playLine(d, x.li); else speakText(x.de); }
+  function favSay(x) { const d = revDoc(x); if (d && d.lines && d.lines[x.li]) Player.playLine(d, x.li); else speakText(x.de); }
   function favMode(list) {
-    let i = 0; const box = $("#rev-card");
+    let i = 0; const box = $("#rev-card"); const pending = list.slice();
     const draw = () => {
-      const x = list[i % list.length];
-      box.innerHTML = `<div class="rcard"><div class="rc-top"><span>${ic("star")} ${i % list.length + 1} / ${list.length}</span><button class="ib" id="rc-x" title="إغلاق">${ic("x")}</button></div>
+      if (!pending.length) { renderFavs(); return; }
+      i = i % pending.length;
+      const x = pending[i];
+      box.innerHTML = `<div class="rcard"><div class="rc-top"><span>${ic("star")} ${i + 1} / ${pending.length}</span><button class="ib" id="rc-x" title="إغلاق">${ic("x")}</button></div>
         <div class="g" lang="de">${esc(x.de)}</div>
         <button class="btn" id="rc-show">${ic("eye")} أظهر المعنى</button>
-        <div class="rc-ans hidden"><div class="a">${esc(x.ar)}</div><div class="sa">${esc(x.title)}</div></div>
-        <div class="rc-acts"><button class="ib" id="rc-say" title="استمع">${ic("volume-2")}</button><button class="btn primary sm" id="rc-next">التالي ${ic("chevron-left")}</button></div></div>`;
+        <div class="rc-ans hidden"><div class="a">${esc(x.ar)}</div><div class="sa">${esc(x.title)}</div>
+        ${srsButtons()}</div>
+        <div class="rc-acts"><button class="ib" id="rc-say" title="استمع">${ic("volume-2")}</button></div></div>`;
       $("#rc-show").onclick = () => { $(".rc-ans", box).classList.remove("hidden"); $("#rc-show").remove(); };
       $("#rc-say").onclick = () => favSay(x);
-      $("#rc-next").onclick = () => { i++; draw(); };
+      bindSrs(box, x, function () { pending.splice(i, 1); if (!pending.length) { renderFavs(); return; } if (i >= pending.length) i = 0; draw(); });
       $("#rc-x").onclick = () => renderFavs();
       box.scrollIntoView({ block: "start", behavior: "smooth" });
     };
@@ -1221,7 +1392,7 @@
       <h1>${ic("info")} طريقة الاستخدام</h1>
       <div class="plist">
         <div class="pitem">${ic("mouse-pointer-click")}<div class="txt"><b>انقر على أي كلمة ألمانية</b><div class="a">تظهر ترجمتها، وأداة التعريف (der/die/das) ونوع الكلمة وملاحظة قصيرة، ومعنى الجملة كاملة.</div></div></div>
-        <div class="pitem">${ic("list-checks")}<div class="txt"><b>قائمة المراجعة</b><div class="a">كل كلمة تنقر عليها وكل عبارة تترجمها تُحفظ تلقائياً في «قائمة المراجعة» (من الصفحة الرئيسية) مع جملتها وتاريخها. علّم ما حفظته بـ«حفظتها»، أو احذفه، وجرّب «مراجعة سريعة». في تطبيق الهاتف يمكن عرضها على شاشة القفل.</div></div></div>
+        <div class="pitem">${ic("list-checks")}<div class="txt"><b>قائمة المراجعة</b><div class="a">كل كلمة تنقر عليها وكل عبارة تترجمها تُحفظ تلقائياً في «قائمة المراجعة» مع جملتها. بعد إظهار المعنى اختر «نسيت» أو «صعب» أو «سهل» (مراجعة متباعدة)، و«حفظتها» يبعد البطاقة لفترة طويلة. الصفحة الرئيسية تعرض عدد البطاقات المستحقة اليوم. في تطبيق الهاتف يمكن عرضها على شاشة القفل.</div></div></div>
         <div class="pitem">${ic("star")}<div class="txt"><b>الجمل المفضلة</b><div class="a">اضغط النجمة ☆ في زاوية أي جملة لتصبح ★ صفراء وتُحفظ في «الجمل المفضلة» (من الصفحة الرئيسية)، واضغطها مرة أخرى لإزالتها.${window.AndroidApp ? " يمكن عرضها أيضاً على شاشة القفل، وإضافة جملة البطاقة بنجمة البطاقة." : ""}</div></div></div>
         <div class="pitem">${ic("text-select")}<div class="txt"><b>ترجمة عبارة</b><div class="a">ظلّل كلمتين أو أكثر بالفأرة أو بالضغط المطوّل. على الهاتف يمكنك أيضاً استخدام زر «تحديد عبارة»: انقر أول كلمة ثم آخر كلمة.</div></div></div>
         <div class="pitem">${ic("volume-2")}<div class="txt"><b>الاستماع</b><div class="a">كل جملة مسجّلة بصوت ألماني مدمج (يعمل دون إنترنت). يمكنك تغيير السرعة. نطق الكلمات المفردة يستخدم صوت المتصفح الألماني إن وُجد.</div></div></div>
@@ -1295,7 +1466,7 @@
       }
     });
   }
-  function nextLink(d) { const arr = DA.dialogues.filter((x) => (x.col || "") === (d.col || "")); const i = arr.indexOf(d); const n = arr[i + 1]; return n ? `<a class="btn primary" href="#/d/${n.id}">${ic("chevron-left")} الحوار التالي: ${esc(n.title_ar)}</a>` : ""; }
+  function nextLink(d) { const arr = dialogs().filter((x) => (x.col || "") === (d.col || "")); const i = arr.indexOf(d); const n = arr[i + 1]; return n ? `<a class="btn primary" href="#/d/${n.id}">${ic("chevron-left")} الحوار التالي: ${esc(n.title_ar)}</a>` : ""; }
 
   // ---------- Drucken ----------
   function openPrintDialog(d) {
@@ -1362,7 +1533,20 @@
     $("#v-ok", m).onclick = close;
   }
 
+  function initContentToast() {
+    window.onAndroidContent = function (kind) { if (kind === "updated") toast("تم تحديث المحتوى"); };
+    if (!window.AndroidApp || !window.AndroidApp.contentStatus) return;
+    try {
+      const s = JSON.parse(window.AndroidApp.contentStatus() || "{}");
+      if (s.toast) toast("تم تحديث المحتوى");
+    } catch (e) {}
+  }
+  function boot() {
+    route();
+    if (DA.prefetchIdle) DA.prefetchIdle();
+    initContentToast();
+  }
   updateWordCount();
-  document.addEventListener("DOMContentLoaded", route);
-  if (document.readyState !== "loading") route();
+  document.addEventListener("DOMContentLoaded", boot);
+  if (document.readyState !== "loading") boot();
 })();

@@ -1,8 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5.0",
+  "versionCode": 7,
+  "versionName": "1.6.0",
   "apkUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/deutsch-im-alltag.apk",
-  "sha256": "5670d24db5ac480522b75b71ee57b7ebf3f2729a05b53937d11e7f34049f1258",
-  "size": 1454385,
-  "notes": "تنظيم جديد وألوان لكل قسم: مجموعات واضحة في الصفحة الرئيسية، شريط تنقّل أسفل الشاشة، ومظهر داكن اختياري. بياناتك تبقى كما هي."
+  "sha256": "261da544f8267f8ab55259627d4d6c3d96c046ea306c4b7e53ed51d8798a35f0",
+  "size": 1483207,
+  "notes": "أسرع عند الفتح، تحديث المحتوى بدون تثبيت، مراجعة ذكية، وإصلاح خدمة بطاقة القفل. بياناتك تبقى كما هي.",
+  "contentVersion": 1,
+  "contentUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/content/manifest.json"
 }

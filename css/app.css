@@ -529,3 +529,17 @@ html.dark .upd-banner,html.dark .picker.upd-new{background:linear-gradient(180de
 html.dark .tabbar{background:#121a24;border-top-color:#2a3544}
 html.dark .toolbar{background:rgba(23,32,42,.92);border-color:var(--line)}
 html.dark .hint,html.dark .de-t,html.dark .tsub{color:var(--muted)}
+
+/* 1.6: lazy-load placeholder + SRS buttons */
+.da-load{padding:48px 16px;text-align:center;color:var(--muted);min-height:120px}
+.ritem.due{box-shadow:inset 3px 0 0 var(--g-accent, #c45c26)}
+.due-tag{display:inline-block;font-size:11px;font-weight:700;color:#9a3412;background:#ffedd5;border-radius:8px;padding:1px 7px}
+html.dark .due-tag{color:#fed7aa;background:#3b2a14}
+.srs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.srs .btn{flex:1 1 28%;min-width:72px;justify-content:center}
+.srs-again{background:#fef2f2;color:#991b1b;border:1px solid #fecaca}
+.srs-hard{background:#fff7ed;color:#9a3412;border:1px solid #fed7aa}
+.srs-easy{background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0}
+html.dark .srs-again{background:#3a1717;color:#fecaca;border-color:#7f1d1d}
+html.dark .srs-hard{background:#3a2a12;color:#fed7aa;border-color:#9a3412}
+html.dark .srs-easy{background:#0f2e24;color:#a7f3d0;border-color:#065f46}

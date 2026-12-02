@@ -1,0 +1,133 @@
+{
+  "contentVersion": 1,
+  "minNativeVersion": 7,
+  "notes": "",
+  "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "96fc8721ffa829e5626c1084e957d1bde6d18a1f2f7d2db9f8736eaa65bf62db",
+      "size": 2023
+    },
+    {
+      "path": "css/app.css",
+      "sha256": "2e578213ecdb780137fbb24b929ea0cbd685b71a98aeceb82c8e7f9160cd5b0e",
+      "size": 40124
+    },
+    {
+      "path": "js/core.js",
+      "sha256": "d90e9e80a7abb124b4a706ab3a17df0668b94a03130cf4a16b62a05955476ce1",
+      "size": 12474
+    },
+    {
+      "path": "js/app.js",
+      "sha256": "934d105594fadc29a04832453c8d7c8ee49a526378690c584545620a9a18412d",
+      "size": 126550
+    },
+    {
+      "path": "data/amt.js",
+      "sha256": "6bb211966ae77398dcfdba30022fb32d4343ec48898b0983b7abc7ee9de2b446",
+      "size": 254156
+    },
+    {
+      "path": "data/audio.js",
+      "sha256": "f574e041e742d75662605ba125aaeca7e4de41802dcfc2d999df6cf97a51490f",
+      "size": 3823
+    },
+    {
+      "path": "data/catalog.js",
+      "sha256": "08251af91530f987296718834f15d2863a68d0a398da860b9cab2b8da431a865",
+      "size": 82604
+    },
+    {
+      "path": "data/chunks.js",
+      "sha256": "18931506c9ae9445b1f0bb091930969bb1e2e938b60f89435f466e1ba046a9a4",
+      "size": 25751
+    },
+    {
+      "path": "data/int.js",
+      "sha256": "c67a9d7709f3fcedd4c4083bb55ee0e1ca755d789fcae61192dd369e556e0355",
+      "size": 246767
+    },
+    {
+      "path": "data/isl.js",
+      "sha256": "9a8ca97078cb743b3ddf77657b644ed8ab69655cc20487fab215a9528743a3ec",
+      "size": 84264
+    },
+    {
+      "path": "data/level1.js",
+      "sha256": "9110acb271c7bd3fc868a3bdbf67e676f346ed5d1cf4f982369f4ef1f5e90470",
+      "size": 35712
+    },
+    {
+      "path": "data/level2.js",
+      "sha256": "d13a1c6aef23a8b11db8697ff9d1671a2d6300343eda1f986b7613f1605c59f3",
+      "size": 40179
+    },
+    {
+      "path": "data/level3.js",
+      "sha256": "b084145d2805fdb16480ee1e96476665bc1190ee07c5a9f0ecd5967b9ea9838d",
+      "size": 44335
+    },
+    {
+      "path": "data/lexicon.js",
+      "sha256": "b9cbd355b511e743ccfc63c38d0bab545ca53603eacf7781a41d761a4892ec28",
+      "size": 37698
+    },
+    {
+      "path": "data/lexicon2.js",
+      "sha256": "818fe7c282ad3e49875183a67d30f549980583efe73e84f7eaad528b69cb70ca",
+      "size": 152234
+    },
+    {
+      "path": "data/list_fahrschule.js",
+      "sha256": "89b1dbf6ce120399baa5eee988cdac7b67123c723972ad8fffafebff482b568d",
+      "size": 54845
+    },
+    {
+      "path": "data/list_islam.js",
+      "sha256": "b863b8ca8e853dcb526cbebcfe0d451306af68f146e9ea3b22fa47fbeba2ff41",
+      "size": 39993
+    },
+    {
+      "path": "data/list_umgang.js",
+      "sha256": "75eca982a5b1849d5c418ff9bf74d423ed469cf58f005955169c9569b46cb562",
+      "size": 91445
+    },
+    {
+      "path": "data/med.js",
+      "sha256": "d3579432b86d51408cab0648a47dce5cc383d2638e0a7af8edcee604e83052d9",
+      "size": 243477
+    },
+    {
+      "path": "data/meta.js",
+      "sha256": "98420c04ed53d05de787640237ceb1afdd944fa4e8d74337f2d9280626645753",
+      "size": 9402
+    },
+    {
+      "path": "data/phrases.js",
+      "sha256": "921c4b1c3effdb777f36a9636b8e9d166da0324b7dea2daf3ef6e687a4be4146",
+      "size": 3799
+    },
+    {
+      "path": "data/top.js",
+      "sha256": "ef14e22e8e3345db36a81ab0f301bb1db6daf6c0ff501e3edc5ec390d6dd7ff8",
+      "size": 258498
+    },
+    {
+      "path": "data/wordaudio.js",
+      "sha256": "7111af26681b5769a11895e977eb08ea80e8fc94d41a3347825d85f68f24a81f",
+      "size": 119178
+    },
+    {
+      "path": "assets/icons/sprite.js",
+      "sha256": "9eef2a9a9244e32909e8a58a7ce77d1bc2965ced240be2e5d3c613e4bb0f4a9f",
+      "size": 34847
+    },
+    {
+      "path": "assets/icons/sprite.svg",
+      "sha256": "0577ffb4f1b8237c0258cbcc36029484da731dae2671870d5ea49c8a42f6673a",
+      "size": 32149
+    }
+  ]
+}

@@ -19,6 +19,8 @@ def main():
     p.add_argument("--notes", default="")
     p.add_argument("--url", default=DEFAULT_URL)
     p.add_argument("--out", default=os.path.join(ROOT, "app", "version.json"))
+    p.add_argument("--content-version", type=int, default=int(os.environ.get("CONTENT_VERSION") or "0"))
+    p.add_argument("--content-url", default=os.environ.get("CONTENT_MANIFEST_URL") or "https://abdbadwan91-blip.github.io/deutsch-im-alltag/content/manifest.json")
     a = p.parse_args()
     if not os.path.isfile(a.apk):
         sys.exit("APK not found: " + a.apk)
@@ -30,6 +32,8 @@ def main():
         "sha256": sha256(a.apk),
         "size": os.path.getsize(a.apk),
         "notes": notes,
+        "contentVersion": a.content_version,
+        "contentUrl": a.content_url,
     }
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     with open(a.out, "w", encoding="utf-8") as f:
