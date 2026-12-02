@@ -62,6 +62,9 @@ Quelle: `content/list_islam.txt` → `data/list_islam.js`, `content/isl_*.txt` �
 Inhalt: Grundbegriffe, die fünf Säulen, die sechs Glaubensgrundsätze, Gebet/Freitagsgebet, Ramadan, Feste, Essen, wichtige Sätze (Bismillah, Alhamdulillah, Inschallah, Maschallah, Salam …) mit deutscher Erklärung, wann man sie sagt, Werte aus Koran und Sunna, häufige Fragen.
 **Rote Linie:** nur Koran (Sure:Vers) und Hadithe aus Sahih al-Buchari/Sahih Muslim mit Nummer; keine Fatwas, kein strittiger Fiqh; deutsche Koranstellen als „Sinngemäß“ markiert; Arbeitssätze = Sprachübung, keine Rechtsberatung. Alle Belege geprüft: `docs/islam-quellen.md`.
 
+Erweiterung 1.3.0: nach einem Themenvergleich mit dem Kanal „Dawah auf Deutsch“ (Khaled Dawa) nur neue Themen ergänzt (Dschihad, Hadsch/Umra, Jesus und Maria, Tawakkul, weitere Fragen; Dialoge isl13–isl18). Keine Wiederholung vorhandener Themen. Wortlaut der Videos wurde nicht übernommen.
+
+
 ## تطبيق الهاتف (أندرويد)
 - تحميل مباشر: [deutsch-im-alltag.apk](https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/deutsch-im-alltag.apk) (~1.3 MB، يعمل دون إنترنت؛ اسمح بالتثبيت من مصادر غير معروفة).
 - «قائمة المراجعة» (كل كلمة/عبارة تترجمها تُحفظ تلقائياً) و«الجمل المفضلة» (النجمة ☆ بجانب كل جملة) – في الموقع والتطبيق، ويمكن عرضهما على بطاقة شاشة القفل.

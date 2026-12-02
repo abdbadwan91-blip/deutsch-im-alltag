@@ -4,7 +4,7 @@
 # Schlüssel: KEYSTORE (Standard /workspace/android-keys/release.jks) + KS_PASS_FILE (Passwortdatei, nie ins Repo!).
 set -euo pipefail
 cd "$(dirname "$0")"
-VNAME="${VNAME:-1.2.0}"; VCODE="${VCODE:-3}"
+VNAME="${VNAME:-1.3.0}"; VCODE="${VCODE:-4}"
 SDK="${ANDROID_HOME:-/workspace/android/sdk}"; BT="$SDK/build-tools/35.0.0"; JAR="$SDK/platforms/android-35/android.jar"
 KEYSTORE="${KEYSTORE:-/workspace/android-keys/release.jks}"; KS_PASS_FILE="${KS_PASS_FILE:-/workspace/android-keys/store.pass}"
 OUT="${OUT:-../app/deutsch-im-alltag.apk}"

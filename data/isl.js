@@ -522,5 +522,241 @@ DA.addDialogues([
     { q: "Wie viele Glaubensgrundsätze gibt es?", qa: "كم عدد أركان الإيمان؟", o: ["Fünf", "Sechs", "Sieben"], a: 1, e: "«die sechs Glaubensgrundsätze»." },
     { q: "Ergänzen Sie: „Danke für die …!“", qa: "أكمل الجملة", t: 1, a: ["erklärung"], s: "Danke für die Erklärung!", e: "die Erklärung = الشرح." }
   ]
+},
+{
+  id: "isl13", col: "isl", level: 2, topic: "religion",
+  title: "Was bedeutet Dschihad?", title_ar: "ما معنى الجهاد؟",
+  setting_ar: "في استراحة القهوة يسأل الزميل توبياس زميله كريم عن كلمة سمعها في نشرة الأخبار.",
+  speakers: { A: { name: "Tobias", role: "زميل في المكتب", g: "m" }, B: { name: "Karim", role: "زميل مسلم", g: "m" } },
+  lines: [
+    ["A", "Karim, darf ich dich etwas fragen? | Im Fernsehen fällt oft das Wort Dschihad. | Viele denken dabei an Krieg.", "كريم، هل أستطيع أن أسألك شيئاً؟ | في التلفزيون كثيراً ما تُذكر كلمة جهاد. | وكثير من الناس يفكرون عندها في الحرب."],
+    ["B", "Das Wort bedeutet zuerst: sich anstrengen, sich mühen. | Auf Arabisch heißt Krieg „harb“, nicht Dschihad.", "الكلمة تعني أولاً: أن يجتهد الإنسان ويبذل جهده. | وكلمة الحرب بالعربية «حرب»، وليست «جهاد»."],
+    ["A", "Aber in den Nachrichten geht es doch oft um Gewalt?", "لكن في الأخبار كثيراً ما يكون الحديث عن العنف؟"],
+    ["B", "Es gibt im Koran auch Regeln für den Kampf, aber nur zur Verteidigung und ohne Übertretung. | Unschuldige zu töten ist verboten.", "في القرآن أيضاً أحكام للقتال، لكن للدفاع ومن دون اعتداء. | وقتل الأبرياء محرّم."],
+    ["A", "Und im Alltag? | Was heißt Dschihad dann für dich?", "وفي الحياة اليومية؟ | ماذا يعني الجهاد عندك إذن؟"],
+    ["B", "Zum Beispiel ehrlich zu bleiben, meinen Eltern beizustehen und mich zu beherrschen. | Der Prophet hat einem Mann gesagt: Wenn deine Eltern leben, dann mühe dich für sie.", "مثلاً أن أبقى صادقاً، وأن أقف مع والديّ، وأن أضبط نفسي. | النبي ﷺ قال لرجل: إذا كان والداك على قيد الحياة فجاهد فيهما."],
+    ["A", "Das klingt ganz anders als im Fernsehen.", "هذا يبدو مختلفاً تماماً عما في التلفزيون."],
+    ["B", "Deshalb erkläre ich das lieber selbst, mit Quellen. | Nicht jeder, der das Wort benutzt, meint dasselbe.", "لذلك أفضّل أن أشرحه بنفسي، مع المصادر. | وليس كل من يستخدم الكلمة يقصد المعنى نفسه."]
+  ],
+  phrases: [
+    ["sich anstrengen", "يبذل جهده / يجتهد"],
+    ["zur Verteidigung", "للدفاع"],
+    ["ohne Übertretung", "من دون اعتداء"],
+    ["Unschuldige töten ist verboten.", "قتل الأبرياء محرّم."],
+    ["Das klingt ganz anders.", "هذا يبدو مختلفاً تماماً."]
+  ],
+  vocab: [
+    ["der Dschihad", "الجهاد"],
+    ["die Nachricht, -en", "الخبر / النشرة"],
+    ["die Gewalt", "العنف"],
+    ["unschuldig", "بريء"],
+    ["beistehen", "يقف مع / يساند"]
+  ],
+  tip: "معنى الجذر «جهد» هو بذل الوسع (العنكبوت 29:69، والفرقان 25:52: الجهاد بالقرآن). القتال للدفاع بلا اعتداء في البقرة 2:190، وتحريم قتل النساء والصبيان في البخاري 3015 ومسلم 1744. وحديث خدمة الوالدين: البخاري 3004. لا تستخدم حديث «الجهاد الأكبر والأصغر» فهو ضعيف عند أهل الحديث. هذا الحوار للتدرّب على اللغة فقط. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس فتوى ولا استشارة قانونية. المصادر: القرآن الكريم بالسورة والآية، وصحيحا البخاري ومسلم برقم الحديث.)",
+  quiz: [
+    { q: "Was bedeutet das Wort Dschihad zuerst?", qa: "ما المعنى الأول لكلمة جهاد؟", o: ["Heiliger Krieg", "Sich anstrengen", "Ein Fest"], a: 1, e: "«sich anstrengen, sich mühen»." },
+    { q: "Wie heißt „Krieg“ auf Arabisch?", qa: "ما كلمة «حرب» بالعربية؟", o: ["Dschihad", "Harb", "Salam"], a: 1, e: "«heißt Krieg „harb“»." },
+    { q: "Was sagte der Prophet zu dem Mann mit lebenden Eltern?", qa: "ماذا قال النبي للرجل الذي والداه على قيد الحياة؟", o: ["Geh in den Kampf", "Mühe dich für sie", "Warte ein Jahr"], a: 1, e: "«dann mühe dich für sie»." },
+    { q: "Ist das Töten Unschuldiger erlaubt?", qa: "هل قتل الأبرياء جائز؟", o: ["Ja, im Krieg", "Nein, es ist verboten", "Nur nachts"], a: 1, e: "«Unschuldige zu töten ist verboten.»" },
+    { q: "Ergänzen Sie: „Auf Arabisch heißt Krieg …“", qa: "أكمل الجملة", t: 1, a: ["harb", "harb"], s: "Auf Arabisch heißt Krieg „harb“.", e: "harb = حرب." }
+  ]
+},
+{
+  id: "isl14", col: "isl", level: 2, topic: "religion",
+  title: "Keine Sorgen um morgen – Tawakkul", title_ar: "لا تقلق من الغد — التوكّل",
+  setting_ar: "عقد سارة ينتهي بعد شهرين. تتحدث مع زميلتها هدى في المطبخ الصغير بالشركة.",
+  speakers: { A: { name: "Sarah", role: "زميلة في العمل", g: "f" }, B: { name: "Huda", role: "زميلة مسلمة", g: "f" } },
+  lines: [
+    ["A", "Huda, ich bin so unsicher. | Mein Vertrag läuft in zwei Monaten aus.", "هدى، أنا قلقة جداً. | عقدي ينتهي بعد شهرين."],
+    ["B", "Das verstehe ich. | Hast du dich schon beworben?", "أفهم ذلك. | هل تقدّمتِ بطلبات عمل بعد؟"],
+    ["A", "Ja, bei drei Firmen. | Aber ich habe immer Angst, dass nichts klappt.", "نعم، في ثلاث شركات. | لكن يخيفني دائماً أن لا ينجح شيء."],
+    ["B", "Du hast schon den ersten Schritt gemacht, das ist wichtig. | Bei uns nennt man das Tawakkul: man tut, was man kann, und vertraut den Rest Gott an.", "لقد خطوتِ الخطوة الأولى، وهذا مهم. | عندنا نسمّي هذا التوكّل: يفعل المرء ما يستطيع، ويترك الباقي لله."],
+    ["A", "Tawakkul? | Ist das dasselbe wie Inschallah?", "توكّل؟ | هل هذا مثل إن شاء الله؟"],
+    ["B", "Es gehört zusammen. | Inschallah sagt man über die Zukunft. | Tawakkul heißt: ich arbeite, und ich weiß, dass ich nicht alles kontrollieren kann.", "هما مرتبطان. | إن شاء الله تُقال عن المستقبل. | والتوكّل يعني: أعمل، وأعلم أنني لا أتحكم في كل شيء."],
+    ["A", "Das nimmt ein bisschen den Druck weg.", "هذا يخفف الضغط قليلاً."],
+    ["B", "Im Koran steht sinngemäß: Mit der Erschwernis kommt eine Erleichterung. | Ich drücke dir die Daumen für die Bewerbungen.", "في القرآن يرد بالمعنى: مع العسر يسراً. | وأتمنى لك التوفيق في الطلبات."],
+    ["A", "Danke, das tut gut. | Ich schicke heute noch eine Bewerbung ab.", "شكراً، هذا يريحني. | سأرسل اليوم طلباً آخر."]
+  ],
+  phrases: [
+    ["Mein Vertrag läuft aus.", "عقدي ينتهي."],
+    ["den ersten Schritt machen", "يخطو الخطوة الأولى"],
+    ["den Rest anvertrauen", "يترك الباقي / يأتمن على الباقي"],
+    ["Das nimmt den Druck weg.", "هذا يخفف الضغط."],
+    ["Ich drücke dir die Daumen.", "أتمنى لك التوفيق (حظاً سعيداً)."]
+  ],
+  vocab: [
+    ["unsicher", "قلق / غير مطمئن"],
+    ["der Vertrag, die Verträge", "العقد"],
+    ["sich bewerben", "يتقدّم لوظيفة"],
+    ["das Gottvertrauen", "التوكّل"],
+    ["die Erschwernis, -se", "العسر / المشقة"],
+    ["die Erleichterung, -en", "اليسر / الفرج"]
+  ],
+  tip: "التوكّل بعد العزم في آل عمران 3:159، و«من يتوكل على الله فهو حسبه» في الطلاق 65:3. و«فإن مع العسر يسراً» في الشرح 94:5-6. إن شاء الله سبقت في قائمة العبارات (الكهف 18:23-24). الحوار للتدرّب على اللغة، وليس وعظاً. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس فتوى ولا استشارة قانونية. المصادر: القرآن الكريم بالسورة والآية، وصحيحا البخاري ومسلم برقم الحديث.)",
+  quiz: [
+    { q: "Warum ist Sarah unsicher?", qa: "لماذا سارة قلقة؟", o: ["Sie ist krank", "Ihr Vertrag läuft aus", "Sie zieht um"], a: 1, e: "«Mein Vertrag läuft in zwei Monaten aus.»" },
+    { q: "Was hat Sarah schon getan?", qa: "ماذا فعلت سارة مسبقاً؟", o: ["Nichts", "Sie hat sich bei drei Firmen beworben", "Sie hat gekündigt"], a: 1, e: "«bei drei Firmen»." },
+    { q: "Was bedeutet Tawakkul hier?", qa: "ما معنى التوكّل هنا؟", o: ["Abwarten ohne Arbeit", "Tun, was man kann, und den Rest Gott anvertrauen", "Nur beten"], a: 1, e: "«man tut, was man kann, und vertraut den Rest Gott an»." },
+    { q: "Welchen Satz aus dem Koran nennt Huda?", qa: "أي آية تذكرها هدى؟", o: ["Es gibt keinen Zwang", "Mit der Erschwernis kommt eine Erleichterung", "Fastet!"], a: 1, e: "«Mit der Erschwernis kommt eine Erleichterung.»" },
+    { q: "Ergänzen Sie: „Ich drücke dir die …“", qa: "أكمل الجملة", t: 1, a: ["daumen"], s: "Ich drücke dir die Daumen.", e: "die Daumen drücken = يتمنى التوفيق." }
+  ]
+},
+{
+  id: "isl15", col: "isl", level: 2, topic: "religion",
+  title: "Eine Einladung zu Weihnachten", title_ar: "دعوة إلى عيد الميلاد",
+  setting_ar: "الزميلة أنيا تدعو يوسف إلى حفلة عيد الميلاد في بيتها.",
+  speakers: { A: { name: "Anja", role: "زميلة", g: "f" }, B: { name: "Yusuf", role: "زميل مسلم", g: "m" } },
+  lines: [
+    ["A", "Yusuf, wir feiern am 24. Dezember zu Hause. | Du bist herzlich eingeladen!", "يوسف، نحن نحتفل في 24 ديسمبر في البيت. | أنت مدعو بكل سرور!"],
+    ["B", "Das ist sehr nett, danke! | Ich komme gern vorbei und wünsche euch ein schönes Fest.", "هذا لطيف جداً، شكراً! | سأمرّ بكل سرور وأتمنى لكم عيداً سعيداً."],
+    ["A", "Ihr feiert Weihnachten doch nicht, oder?", "أنتم لا تحتفلون بعيد الميلاد، أليس كذلك؟"],
+    ["B", "Richtig, Weihnachten ist kein islamisches Fest. | Wir haben zwei eigene Feste: das Fest des Fastenbrechens und das Opferfest.", "صحيح، عيد الميلاد ليس عيداً إسلامياً. | لنا عيدان خاصان: عيد الفطر وعيد الأضحى."],
+    ["A", "Aber ihr glaubt doch an Jesus? | Das verstehe ich nicht ganz.", "لكنكم تؤمنون بعيسى، أليس كذلك؟ | أنا لا أفهم هذا تماماً."],
+    ["B", "Ja, sehr. | Für uns ist Jesus ein großer Prophet, der Sohn der Maria. | Wir ehren ihn, aber wir feiern nicht seine Geburt wie in der Kirche.", "نعم، كثيراً. | عندنا عيسى نبي عظيم، ابن مريم. | نكرّمه، لكننا لا نحتفل بمولده كما في الكنيسة."],
+    ["A", "Schön, dass du das so ruhig erklärst. | Kann ich dir etwas Vegetarisches kochen?", "جميل أنك تشرحه بهدوء هكذا. | هل أطبخ لك شيئاً نباتياً؟"],
+    ["B", "Ja, gern, das wäre perfekt. | Ich bringe auch etwas Süßes mit.", "نعم بكل سرور، هذا سيكون ممتازاً. | وسأحضر أيضاً شيئاً حلواً."],
+    ["A", "Super. | Dann bis zum 24.!", "رائع. | إلى اللقاء في 24!"],
+    ["B", "Bis dann, und schon mal frohe Weihnachten!", "إلى اللقاء، ومن الآن عيد ميلاد سعيد!"]
+  ],
+  phrases: [
+    ["Du bist herzlich eingeladen!", "أنت مدعو بكل سرور!"],
+    ["Ich komme gern vorbei.", "سأمرّ بكل سرور."],
+    ["Das verstehe ich nicht ganz.", "لا أفهم هذا تماماً."],
+    ["etwas Süßes mitbringen", "يحضر شيئاً حلواً"],
+    ["schon mal frohe Weihnachten", "من الآن عيد ميلاد سعيد"]
+  ],
+  vocab: [
+    ["Weihnachten", "عيد الميلاد"],
+    ["die Einladung, -en", "الدعوة"],
+    ["die Geburt, -en", "الولادة / الميلاد"],
+    ["die Kirche, -n", "الكنيسة"],
+    ["vegetarisch", "نباتي"]
+  ],
+  tip: "تكريم عيسى ومريم ثابت في القرآن (النساء 4:171، آل عمران 3:45). عيدا المسلمين هما الفطر والأضحى فقط. أما تهنئة الزملاء بأعيادهم ففيها اختلاف بين العلماء؛ يوسف هنا يختار عبارة مجاملة، وهذا للتدرّب على اللغة وليس فتوى. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس فتوى ولا استشارة قانونية. المصادر: القرآن الكريم بالسورة والآية، وصحيحا البخاري ومسلم برقم الحديث.)",
+  quiz: [
+    { q: "Wann ist Anjas Feier?", qa: "متى حفلة أنيا؟", o: ["Am 31. Dezember", "Am 24. Dezember", "Am 1. Januar"], a: 1, e: "«am 24. Dezember»." },
+    { q: "Feiern Muslime Weihnachten?", qa: "هل يحتفل المسلمون بعيد الميلاد؟", o: ["Ja", "Nein, es ist kein islamisches Fest", "Nur in Deutschland"], a: 1, e: "«Weihnachten ist kein islamisches Fest.»" },
+    { q: "Wie sehen Muslime Jesus?", qa: "كيف يرى المسلمون عيسى؟", o: ["Als Gott", "Als einen großen Propheten", "Sie kennen ihn nicht"], a: 1, e: "«ein großer Prophet, der Sohn der Maria»." },
+    { q: "Was kocht Anja für Yusuf?", qa: "ماذا تطبخ أنيا ليوسف؟", o: ["Würstchen", "Etwas Vegetarisches", "Fisch mit Wein"], a: 1, e: "«etwas Vegetarisches»." },
+    { q: "Ergänzen Sie: „Du bist herzlich …!“", qa: "أكمل الجملة", t: 1, a: ["eingeladen"], s: "Du bist herzlich eingeladen!", e: "eingeladen = مدعو." }
+  ]
+},
+{
+  id: "isl16", col: "isl", level: 2, topic: "religion",
+  title: "Nach der Pilgerfahrt", title_ar: "بعد الحج",
+  setting_ar: "عاد خالد من الحج. جاره الألماني مارك يلتقيه في الدرج ويسأله عن الرحلة.",
+  speakers: { A: { name: "Marc", role: "جار", g: "m" }, B: { name: "Khalid", role: "جار مسلم", g: "m" } },
+  lines: [
+    ["A", "Khalid, willkommen zu Hause! | Du warst in Mekka, oder?", "خالد، أهلاً بعودتك! | كنت في مكة، أليس كذلك؟"],
+    ["B", "Ja, ich habe den Hadsch gemacht. | Es war anstrengend, aber sehr bewegend.", "نعم، أديت الحج. | كان مجهداً لكنه مؤثر جداً."],
+    ["A", "Was macht man da genau?", "ماذا تفعلون هناك بالضبط؟"],
+    ["B", "Zuerst kommen wir in den Weihezustand, den Ihram. | Dann umkreisen wir die Kaaba, das nennt man Tawaf.", "أولاً ندخل في الإحرام. | ثم نطوف حول الكعبة، وهذا اسمه الطواف."],
+    ["A", "Umkreisen? | Wie oft?", "تطوفون؟ | كم مرة؟"],
+    ["B", "Siebenmal. | Danach laufen wir zwischen zwei Hügeln, Safa und Marwa.", "سبع مرات. | وبعد ذلك نسعى بين تلين، الصفا والمروة."],
+    ["A", "Und der Berg, den man im Fernsehen sieht?", "والجبل الذي يظهر في التلفزيون؟"],
+    ["B", "Das ist Arafat. | Dort steht man einen Nachmittag lang und betet. | Danach feiern wir das Opferfest.", "هذا عرفات. | يقف الناس هناك عصراً ويدعون. | وبعدها نحتفل بعيد الأضحى."],
+    ["A", "Gibt es auch eine kleinere Pilgerfahrt?", "وهل توجد حجّة أصغر؟"],
+    ["B", "Ja, die Umra. | Die kann man das ganze Jahr machen, der Hadsch nur zu einer bestimmten Zeit.", "نعم، العمرة. | يمكن أداؤها طوال العام، أما الحج ففي وقت محدد."],
+    ["A", "Danke für die Erklärung! | Willkommen nochmal.", "شكراً على الشرح! | أهلاً بعودتك مرة أخرى."]
+  ],
+  phrases: [
+    ["Willkommen zu Hause!", "أهلاً بعودتك!"],
+    ["Das war sehr bewegend.", "كان مؤثراً جداً."],
+    ["das ganze Jahr", "طوال العام"],
+    ["zu einer bestimmten Zeit", "في وقت محدد"]
+  ],
+  vocab: [
+    ["die Pilgerfahrt, -en", "الحج / العمرة (رحلة الحج)"],
+    ["der Weihezustand", "الإحرام"],
+    ["umkreisen", "يطوف حول"],
+    ["der Hügel, -", "التل"],
+    ["der Nachmittag, -e", "فترة العصر / بعد الظهر"]
+  ],
+  tip: "الطواف في الحج 22:29، والصفا والمروة في البقرة 2:158، وعرفات في البقرة 2:198، وإتمام الحج والعمرة في البقرة 2:196. عدد أشواط الطواف السبعة من السنّة العملية المشهورة؛ الحوار للتدرّب على المفردات لا ليكون دليل مناسك. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس فتوى ولا استشارة قانونية. المصادر: القرآن الكريم بالسورة والآية، وصحيحا البخاري ومسلم برقم الحديث.)",
+  quiz: [
+    { q: "Was hat Khalid gemacht?", qa: "ماذا أدى خالد؟", o: ["Nur Urlaub", "Den Hadsch", "Eine Umra"], a: 1, e: "«ich habe den Hadsch gemacht.»" },
+    { q: "Wie nennt man das Umkreisen der Kaaba?", qa: "ما اسم الطواف حول الكعبة؟", o: ["Ihram", "Tawaf", "Arafat"], a: 1, e: "«das nennt man Tawaf»." },
+    { q: "Wie oft umkreist man die Kaaba?", qa: "كم مرة يُطاف حول الكعبة؟", o: ["Dreimal", "Siebenmal", "Einmal"], a: 1, e: "«Siebenmal.»" },
+    { q: "Wann kann man die Umra machen?", qa: "متى يمكن أداء العمرة؟", o: ["Nur im Ramadan", "Das ganze Jahr", "Nur im Sommer"], a: 1, e: "«das ganze Jahr»." },
+    { q: "Ergänzen Sie: „Willkommen zu …!“", qa: "أكمل الجملة", t: 1, a: ["hause", "hause"], s: "Willkommen zu Hause!", e: "zu Hause = في البيت / أهلاً بعودتك." }
+  ]
+},
+{
+  id: "isl17", col: "isl", level: 2, topic: "religion",
+  title: "Glaubt ihr an Jesus?", title_ar: "هل تؤمنون بعيسى؟",
+  setting_ar: "بعد درس اللغة تسأل المشاركة كريستينه زميلتها أمل عن عيسى ومريم.",
+  speakers: { A: { name: "Christine", role: "مشاركة في الدورة", g: "f" }, B: { name: "Amal", role: "مشاركة مسلمة", g: "f" } },
+  lines: [
+    ["A", "Amal, eine Frage, die mich schon lange beschäftigt: | Glaubt ihr Muslime eigentlich an Jesus?", "أمل، سؤال يشغلني منذ وقت طويل: | هل تؤمنون أنتم المسلمين بعيسى أصلاً؟"],
+    ["B", "Ja, unbedingt. | Für uns ist er ein großer Gesandter Gottes, der Sohn der Maria.", "نعم، بالتأكيد. | هو عندنا رسول عظيم من الله، ابن مريم."],
+    ["A", "Und Maria? | Spielt sie bei euch auch eine Rolle?", "ومريم؟ | هل لها دور عندكم أيضاً؟"],
+    ["B", "Eine sehr große. | Im Koran gibt es eine ganze Sure mit ihrem Namen. | Sie wird dort sehr respektvoll beschrieben.", "دور كبير جداً. | في القرآن سورة كاملة باسمها. | وتُذكر هناك باحترام كبير."],
+    ["A", "Ich habe gehört, ihr glaubt, dass sie Jungfrau war. | Stimmt das?", "سمعت أنكم تؤمنون أنها كانت عذراء. | هل هذا صحيح؟"],
+    ["B", "Ja. | Im Koran fragt sie: Wie soll ich ein Kind haben, wo mich kein Mann berührt hat? | Gott sagt: Es ist Ihm ein Leichtes.", "نعم. | في القرآن تسأل: أنى يكون لي غلام ولم يمسسني بشر؟ | ويقول الله: ذلك عليه هيّن."],
+    ["A", "Aber ihr sagt nicht, dass Jesus Gott ist, oder?", "لكنكم لا تقولون إن عيسى هو الله، أليس كذلك؟"],
+    ["B", "Genau. | Wir sagen: Er ist ein Gesandter, nicht Gott. | Deshalb beten wir nur Allah an, nicht Jesus.", "بالضبط. | نقول: هو رسول، وليس إلهاً. | لذلك نعبد الله وحده، لا عيسى."],
+    ["A", "Danke, dass du das so klar sagst. | Ich wusste gar nicht, dass Maria im Koran so wichtig ist.", "شكراً لأنك قلته بهذا الوضوح. | لم أكن أعلم أن مريم مهمة إلى هذا الحد في القرآن."],
+    ["B", "Viele wissen das nicht. | Deshalb erzähle ich das gern.", "كثير من الناس لا يعرفون ذلك. | لذلك أحب أن أحكيه."]
+  ],
+  phrases: [
+    ["Das beschäftigt mich schon lange.", "هذا يشغلني منذ وقت طويل."],
+    ["Ja, unbedingt.", "نعم، بالتأكيد."],
+    ["eine ganze Sure", "سورة كاملة"],
+    ["Es ist Ihm ein Leichtes.", "ذلك عليه هيّن / يسير."],
+    ["Das wusste ich gar nicht.", "لم أكن أعلم ذلك أصلاً."]
+  ],
+  vocab: [
+    ["der Gesandte, -n", "الرسول"],
+    ["respektvoll", "باحترام"],
+    ["die Jungfrau, -en", "العذراء"],
+    ["berühren", "يلمس"],
+    ["klar sagen", "يقول بوضوح"]
+  ],
+  tip: "البشارة لمريم في آل عمران 3:45، وسؤالها في مريم 19:20 والجواب في 19:21 وآل عمران 3:47. وأن عيسى كآدم بكلمة «كن» في آل عمران 3:59. وأنه رسول لا إله في النساء 4:171 والمائدة 5:75 و5:116. الحوار للتدرّب على اللغة وبأسلوب محترم، وليس مناظرة دينية. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس فتوى ولا استشارة قانونية. المصادر: القرآن الكريم بالسورة والآية، وصحيحا البخاري ومسلم برقم الحديث.)",
+  quiz: [
+    { q: "Wie sehen Muslime Jesus?", qa: "كيف ينظر المسلمون إلى عيسى؟", o: ["Als Gott", "Als einen großen Gesandten, den Sohn der Maria", "Nur als Lehrer"], a: 1, e: "«ein großer Gesandter Gottes, der Sohn der Maria»." },
+    { q: "Gibt es im Koran eine Sure über Maria?", qa: "هل في القرآن سورة عن مريم؟", o: ["Nein", "Ja, eine ganze Sure mit ihrem Namen", "Nur ein Vers"], a: 1, e: "«eine ganze Sure mit ihrem Namen»." },
+    { q: "Glauben Muslime an die Geburt ohne Vater?", qa: "هل يؤمن المسلمون بولادته من غير أب؟", o: ["Nein", "Ja", "Nur einige"], a: 1, e: "«Ja. Im Koran fragt sie: Wie soll ich ein Kind haben…»." },
+    { q: "Beten Muslime Jesus an?", qa: "هل يعبد المسلمون عيسى؟", o: ["Ja", "Nein, nur Allah", "Nur an Weihnachten"], a: 1, e: "«Deshalb beten wir nur Allah an, nicht Jesus.»" },
+    { q: "Ergänzen Sie: „Ja, …“", qa: "أكمل الجملة", t: 1, a: ["unbedingt"], s: "Ja, unbedingt.", e: "unbedingt = بالتأكيد." }
+  ]
+},
+{
+  id: "isl18", col: "isl", level: 2, topic: "religion",
+  title: "Die Kaaba ist keine Gottheit", title_ar: "الكعبة ليست إلهاً",
+  setting_ar: "في يوم المسجد المفتوح يسأل الزائر شتيفان الإمام بعد الجولة سؤالاً متردداً.",
+  speakers: { A: { name: "Stefan", role: "زائر", g: "m" }, B: { name: "Imam Yusuf", role: "إمام المسجد", g: "m" } },
+  lines: [
+    ["A", "Ich habe eine vielleicht merkwürdige Frage. | Manche sagen, Muslime würden einen schwarzen Würfel anbeten.", "عندي سؤال قد يبدو غريباً. | بعض الناس يقولون إن المسلمين يعبدون مكعباً أسود."],
+    ["B", "Das ist eine häufige Frage, danke dass Sie sie stellen. | Wir beten nicht die Kaaba an. Wir beten nur Allah an.", "هذا سؤال شائع، شكراً لأنك طرحته. | نحن لا نعبد الكعبة. نحن نعبد الله وحده."],
+    ["A", "Warum dreht ihr euch dann alle in dieselbe Richtung?", "فلماذا تتجهون جميعاً إلى جهة واحدة؟"],
+    ["B", "Die Kaaba in Mekka ist unsere gemeinsame Gebetsrichtung, die Qibla. | So beten Muslime auf der ganzen Welt zur gleichen Seite.", "الكعبة في مكة هي قبلة صلاتنا المشتركة. | وهكذا يصلي المسلمون في العالم كله إلى الجهة نفسها."],
+    ["A", "Und warum läuft man um sie herum?", "ولماذا يطوف الناس حولها؟"],
+    ["B", "Das ist ein Teil der Pilgerfahrt, der Tawaf. | Auch dabei gilt die Anbetung Allah, nicht dem Gebäude.", "هذا جزء من الحج، وهو الطواف. | وحتى عندئذٍ العبادة لله، لا للمبنى."],
+    ["A", "Ah, jetzt verstehe ich den Unterschied.", "آه، الآن فهمت الفرق."],
+    ["B", "Genau. | Die Richtung eint uns, aber Gott ist nicht in dem Gebäude.", "بالضبط. | الجهة تجمعنا، لكن الله ليس داخل المبنى."],
+    ["A", "Danke für die klare Antwort.", "شكراً على الجواب الواضح."]
+  ],
+  phrases: [
+    ["eine merkwürdige Frage", "سؤال غريب / غير مألوف"],
+    ["Danke, dass Sie sie stellen.", "شكراً لأنك طرحته."],
+    ["auf der ganzen Welt", "في العالم كله"],
+    ["Jetzt verstehe ich den Unterschied.", "الآن فهمت الفرق."]
+  ],
+  vocab: [
+    ["der Würfel, -", "المكعب"],
+    ["anbeten", "يعبد"],
+    ["die Gebetsrichtung", "القبلة"],
+    ["das Gebäude, -", "المبنى"],
+    ["eint uns", "يجمعنا / يوحّدنا"]
+  ],
+  tip: "القبلة في البقرة 2:144: «فولِّ وجهك شطر المسجد الحرام». والطواف في الحج 22:29. العبادة لله وحده (الإخلاص 112:1-4). الحوار للتدرّب على اللغة في زيارة المسجد، وليس درساً عقدياً مطوّلاً. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس فتوى ولا استشارة قانونية. المصادر: القرآن الكريم بالسورة والآية، وصحيحا البخاري ومسلم برقم الحديث.)",
+  quiz: [
+    { q: "Beten Muslime die Kaaba an?", qa: "هل يعبد المسلمون الكعبة؟", o: ["Ja", "Nein, sie beten nur Allah an", "Nur im Hadsch"], a: 1, e: "«Wir beten nicht die Kaaba an.»" },
+    { q: "Was ist die Qibla?", qa: "ما هي القبلة؟", o: ["Ein Fest", "Die gemeinsame Gebetsrichtung", "Ein Gebet"], a: 1, e: "«unsere gemeinsame Gebetsrichtung, die Qibla»." },
+    { q: "Wie nennt man das Umkreisen der Kaaba?", qa: "ما اسم الطواف حول الكعبة؟", o: ["Qibla", "Tawaf", "Ihram"], a: 1, e: "«der Tawaf»." },
+    { q: "Wozu dient die gemeinsame Richtung?", qa: "لأي شيء تُفيد الجهة المشتركة؟", o: ["Zum Laufen", "Sie eint die Muslime weltweit", "Zur Dekoration"], a: 1, e: "«So beten Muslime auf der ganzen Welt zur gleichen Seite.»" },
+    { q: "Ergänzen Sie: „Jetzt verstehe ich den …“", qa: "أكمل الجملة", t: 1, a: ["unterschied"], s: "Jetzt verstehe ich den Unterschied.", e: "der Unterschied = الفرق." }
+  ]
 }
 ]);

@@ -70,3 +70,54 @@ Geprüft am 1. Dezember 2026:
 
 ## Ohne Schriftbeleg, ausdrücklich als Brauch markiert
 Ramadan Mubarak, Eid Mubarak, Dschazakallahu khairan, Barakallahu fik, Tag der offenen Moschee (3. Oktober).
+
+# Ergänzung 2. Dezember 2026 (Themenvergleich mit „Dawah auf Deutsch“ / Khaled Dawa)
+
+Die neuen Abschnitte und Dialoge (isl13–isl18) behandeln nur Themen, die in der App noch nicht vorkamen.
+Die Kanalvideos dienten allein der Themenwahl, nicht als Wortlaut. Belege erneut geprüft
+(api.alquran.cloud: quran-simple-clean + Sahih International; Hadith-API mit Nummern wie auf sunnah.com).
+Nicht übernommen: schwacher Hadith vom „großen/kleinen Dschihad“, Tirmidhi/Abu Dawud (rote Linie: nur Buchari/Muslim),
+apokalyptische Zeichenlisten, Wunder-Listen, Aischas Alter, Streitfragen zum modernen Bankzins (nur Koran + Hinweis auf Meinungsunterschied).
+
+## Neue Koranstellen
+| Stelle | Inhalt (geprüft) | verwendet für |
+|---|---|---|
+| 29:69 | والذين جاهدوا فينا لنهدينهم سبلنا | Dschihad als Bemühen |
+| 25:52 | وجاهدهم به جهاداً كبيراً | Dschihad mit dem Koran |
+| 22:39–40 | Erlaubnis zum Kampf für die Unterdrückten; Schutz von Klöstern, Kirchen, Synagogen, Moscheen | Dschihad |
+| 2:190 | Kämpft gegen die, die euch bekämpfen, übertretet nicht | Dschihad; 2:191 nur als Hinweis auf den unmittelbaren Kontext |
+| 5:32 | Wer einen Menschen tötet … wie alle Menschen | Dschihad / Unschuldige |
+| 60:8 | Güte und Gerechtigkeit gegenüber denen, die nicht bekämpfen | Dschihad |
+| 2:196 | الحج والعمرة | Umra |
+| 2:158 | الصفا والمروة | Sa’i |
+| 2:197 | الحج أشهر معلومات | Hadsch |
+| 2:198 | فإذا أفضتم من عرفات | Arafat |
+| 22:29 | وليطوفوا بالبيت العتيق | Tawaf |
+| 3:45, 3:47, 3:59 | Verkündigung an Maria; Geburt durch „Sei!“; wie Adam | Jesus und Maria |
+| 4:171 | عيسى ابن مريم رسول الله وكلمته | Jesus |
+| 5:75, 5:116 | Messias ist ein Gesandter; Maria eine Wahrhaftige; keine Gottheit | Jesus und Maria |
+| 19:16, 19:20–21, 19:30 | Sure Maria | Maria, Jesus |
+| 2:136 | لا نفرق بين أحد منهم | Gesandte (isl12 bereits 2:136/2:285, hier bekräftigt) |
+| 3:159 | فإذا عزمت فتوكل على الله | Tawakkul |
+| 65:3 | ومن يتوكل على الله فهو حسبه | Tawakkul |
+| 3:173 | حسبنا الله ونعم الوكيل | Tawakkul |
+| 9:51 | لن يصيبنا إلا ما كتب الله لنا | Tawakkul |
+| 94:5–6 | فإن مع العسر يسراً | Erleichterung |
+| 51:56 | وما خلقت الجن والإنس إلا ليعبدون | Sinn der Erschaffung |
+| 35:15 | Gott ist auf keinen angewiesen | Sinn der Erschaffung (Notiz) |
+| 39:53 | لا تقنطوا من رحمة الله | Reue / Hoffnung |
+| 59:22–24 | الأسماء الحسنى؛ الرحمن الرحيم؛ السلام | Schöne Namen |
+| 2:144 | فولِّ وجهك شطر المسجد الحرام | Qibla, nicht Anbetung der Kaaba |
+| 2:275, 3:130 | وحرّم الربا | Zins (ohne Fatwa zu Bankprodukten) |
+| 96:1 | اقرأ باسم ربك | Beginn der Offenbarung |
+| 9:40 | إخراج من مكة، الغار | Hidschra (kurz) |
+
+## Neue Hadithe
+| Buchari | Muslim | Inhalt (geprüft) |
+|---|---|---|
+| 3004 | – | ففيهما فجاهد – sich für die Eltern mühen |
+| 3014 / 3015 | 1744 | Verbot, Frauen und Kinder zu töten |
+| 2736, 6410 | 2677 | تسعة وتسعون اسماً – ohne festgelegte Namensliste (darüber sind Gelehrte uneins) |
+| 3, 4953 | 160 | Beginn der Offenbarung in der Höhle Hira; «اقرأ» |
+| 4986, 4987 | – | Sammlung unter Abu Bakr, Abschriften unter Uthman |
+

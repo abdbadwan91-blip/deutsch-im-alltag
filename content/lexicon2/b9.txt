@@ -1,0 +1,156 @@
+al-Marwa|المروة|name|
+Allerbarmer|الرحمن / واسع الرحمة|m|der Allerbarmer
+anbeten|يعبد|v|anbeten
+Anbetung|العبادة|f|die Anbetung
+anstrengen|يجتهد / يبذل جهده|v|sich anstrengen
+Ar-Rahim|الرحيم|name|
+Ar-Rahman|الرحمن|name|
+Arafat|عرفات|name|
+as-Safa|الصفا|name|
+As-Salam|السلام (من أسماء الله)|name|
+aufgeschrieben|كُتب / دُوّن|v|aufschreiben
+Aufzeichnungen|المدوّنات / التسجيلات|pl|die Aufzeichnung
+Auswanderung|الهجرة|f|die Auswanderung
+Bankprodukten|المنتجات البنكية|pl|das Bankprodukt
+Barmherzige|الرحيم|adj|barmherzig
+Barmherzigkeit|الرحمة|f|die Barmherzigkeit
+begangen|ارتكب|v|begehen
+begann|بدأ|v|beginnen
+beherrschen|يضبط نفسه|v|sich beherrschen
+beizustehen|يقف مع / يساند|v|beistehen
+bekämpfen|يقاتلونكم|v|bekämpfen
+bekämpft|يُقاتَلون|v|bekämpfen
+bemühe|أجتهد / أبذل جهدي|v|sich bemühen
+Bemühen|بذل الجهد|n|das Bemühen
+beschäftigt|يشغلني|v|beschäftigen
+beschrieben|موصوفة / مذكورة|v|beschreiben
+Beschützer|الوكيل / الحامي|m|der Beschützer
+betet|يصلي / يعبد|v|beten
+bewegend|مؤثر|adj|
+Bewerbung|طلب العمل|f|die Bewerbung
+dasselbe|الشيء نفسه|pron|
+dienen|يعبدون / يخدم|v|dienen
+Diener|عبادي / الخدم|pl|der Diener
+diktiert|يملي|v|diktieren
+drücke|أضغط (أتمنى التوفيق)|v|drücken
+Dschihad|الجهاد|m|der Dschihad
+Dschinn|الجنّ|pl|der Dschinn
+ehren|نكرّم|v|ehren
+eint|يجمع / يوحّد|v|einen
+Erde|الأرض|f|die Erde
+erklärst|تشرح|v|erklären
+erschaffen|خلق|v|erschaffen
+erzähle|أحكي|v|erzählen
+eures|إيمانكم (ملكية)|pron|euer
+fragte|سأل|v|fragen
+Gebetszeit|وقت الصلاة|f|die Gebetszeit
+geehrt|مكرّمة|adj|ehren
+gehörte|يُصنَّف / سُمع|v|gelten
+Gelehrte|العلماء|pl|der Gelehrte
+gemeinsame|المشتركة|adj|gemeinsam
+genügt|يكفي|v|genügen
+gerecht|عادل|adj|
+geschah|حصل / وقع|v|geschehen
+getötet|قُتل|v|töten
+Gottvertrauen|التوكّل على الله|n|das Gottvertrauen
+großem|كبير|adj|groß
+gütig|لطيف / بارّ|adj|
+Hadith-Gelehrten|علماء الحديث|pl|der Hadith-Gelehrte
+handelt|يعمل بمقتضاها|v|handeln
+harb|حرب (عربي)|int|
+Hasbunallahu|حسبنا الله (عربي)|int|
+häufige|شائع|adj|häufig
+herum|حول (حولها)|adv|
+heutigen|اليوم / الحالية|adj|heutig
+Hidschra|الهجرة|f|die Hidschra
+Hira|حراء|name|
+Hoffnung|الأمل / الرجاء|f|die Hoffnung
+Höhle|الغار / الكهف|f|die Höhle
+Huda|هدى|name|
+Hügeln|التلال|pl|der Hügel
+Ihram|الإحرام|m|der Ihram
+islamisches|إسلامي|adj|islamisch
+Jungfrau|العذراء|f|die Jungfrau
+Kampf|القتال / المعركة|m|der Kampf
+kämpfen|يقاتل|v|kämpfen
+Kämpft|قاتلوا|v|kämpfen
+kennt|يعرفها|v|kennen
+Khalid|خالد|name|
+Kirchen|الكنائس|pl|die Kirche
+klare|واضح|adj|klar
+Klöster|الأديرة|pl|das Kloster
+laufen|يسعى / يجري|v|laufen
+Leichtes|هيّن / يسير|n|das Leichte
+Lies|اقرأ|v|lesen
+Maria|مريم|name|
+Marwa|المروة|name|
+Maryam|مريم (عربي)|name|
+maßlos|أسرف / تجاوز الحد|adj|
+Medina|المدينة المنورة|name|
+meint|يقصد|v|meinen
+merkwürdige|غريب / غير مألوف|adj|merkwürdig
+Messias|المسيح|m|der Messias
+Mord|القتل العمد|m|der Mord
+mühe|أجاهد / أبذل جهدي|v|sich mühen
+mühen|يجاهدون / يبذلون الجهد|v|sich mühen
+ni’mal|نعم (عربي)|int|
+Niemals|أبداً / لن|adv|
+nochmal|مرة أخرى|adv|
+Offenbarung|الوحي|f|die Offenbarung
+Paradies|الجنة|n|das Paradies
+Qibla|القبلة|f|die Qibla
+Quellen|المصادر|pl|die Quelle
+respektvoll|باحترام|adj|
+Rest|الباقي|m|der Rest
+Reue|التوبة|f|die Reue
+Riba|الربا|m|der Riba
+Rolle|الدور|f|die Rolle
+Sa’i|السعي|m|der Sa’i
+Safa|الصفا|name|
+sagte|قال|v|sagen
+saubere|نظيفة|adj|sauber
+Schreibern|الكتّاب (كتّاب الوحي)|pl|der Schreiber
+schwach|ضعيف (عند المحدّثين)|adj|
+Siebenmal|سبع مرات|adv|
+Spielt|هل لها دور|v|spielen
+Süßes|شيء حلو|n|das Süße
+Synagogen|البيع / المعابد اليهودية|pl|die Synagoge
+Tauba|التوبة (عربي)|f|
+Tawaf|الطواف|m|der Tawaf
+Tawakkul|التوكّل|m|der Tawakkul
+Terror|الإرهاب|m|der Terror
+Texten|النصوص|pl|der Text
+töten|يقتل|v|töten
+tötet|يقتل|v|töten
+trägt|تحمل / تحمل اسمها|v|tragen
+trifft|يصيب / يقع على|v|treffen
+übertretet|تعتدوا|v|übertreten
+Übertretung|الاعتداء / مجاوزة الحد|f|die Übertretung
+umkreisen|يطوف حول|v|umkreisen
+Umra|العمرة|f|die Umra
+Unheil|فساد / فساد في الأرض|n|das Unheil
+Unrecht|الظلم|n|das Unrecht
+Unschuldige|الأبرياء|pl|der/die Unschuldige
+Unsertwillen|في سبيلنا / من أجلنا|adv|
+verbietet|ينهاكم / لا يحرّم عليكم أن|v|verbieten
+verkündet|يبشّرك|v|verkünden
+verliert|لا تيأسوا / تفقدون|v|verlieren
+Verteidigung|الدفاع|f|die Verteidigung
+vertraue|أتوكّل|v|vertrauen
+vertrauenswürdigen|موثوقة|adj|vertrauenswürdig
+vertraut|يثق / يترك الأمر|v|vertrauen
+vertreiben|يخرجوكم / يطردون|v|vertreiben
+voneinander|بعضهم ببعض|adv|
+Wahrhaftige|صدّيقة|f|die Wahrhaftige
+wakil|الوكيل (عربي)|int|
+wart|كنتم / أسرفتم|v|sein
+Weihezustand|الإحرام|m|der Weihezustand
+Welt|العالم / الدنيا|f|die Welt
+widerspricht|يخالف|v|widersprechen
+willen|من أجل / في سبيل|n|der Wille
+wurden|أُعطيت / كانت|v|werden
+Würfel|المكعب|m|der Würfel
+zerstört|هُدمت / دُمّرت|v|zerstören
+Zins|الربا / الفائدة|m|der Zins
+Zinsen|الفوائد / الربا|pl|der Zins
+zurückgehalten|ردّ / دفع|v|zurückhalten
