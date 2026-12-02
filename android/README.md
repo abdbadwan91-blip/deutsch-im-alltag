@@ -11,6 +11,7 @@ APK جاهز للتحميل: **https://abdbadwan91-blip.github.io/deutsch-im-all
   - لا تظهر البطاقة في وضع «عدم الإزعاج» (قابل للتغيير) ولا أثناء مكالمة.
 - **قائمة المراجعة والجمل المفضلة** (منذ 1.1.0): كل كلمة تُنقر وكل عبارة تُترجم في التطبيق تُحفظ تلقائياً في «قائمة المراجعة»، والنجمة ☆ بجانب أي جملة تحفظها في «الجمل المفضلة». الواجهة (WebView) تنسخهما عبر الجسر `AndroidApp.saveReview/saveFavs` إلى `files/review.json` و`files/favs.json`، فتختارهما البطاقة كقائمتين ضمن القوائم. على البطاقة: «حفظتها» و«حذف» لعناصر المراجعة، ونجمة لإضافة الجملة المعروضة إلى المفضلة؛ تُجمع هذه الأفعال في `files/ops.json` وتطبّقها الواجهة عند فتح التطبيق (`AndroidApp.takeReviewOps`). إذا كانت القائمة المختارة فارغة تعرض البطاقة تنبيهاً وجملة من القوائم الأخرى.
 - **الإسلام بالألماني** (seit 1.2.0, erweitert 1.3.0): القائمة `islam` وقسم الحوارات `isl` متاحان كمصدرين لبطاقة شاشة القفل؛ بطاقات قائمة الإسلام تعرض المصدر (السورة:الآية أو رقم الحديث).
+- **التحديث من داخل التطبيق** (منذ 1.4.0): زر «آخر التحديثات» في الصفحة الرئيسية وفي إعدادات الهاتف يتحقق من `app/version.json` على GitHub Pages (مرة كل 6 ساعات تقريباً، أو عند الضغط). إذا وُجدت نسخة أحدث يومض الزر ويعرض الملاحظات، ثم يحمّل الـAPK ويتحقق من SHA-256 ويفتح مثبّت النظام. البيانات (المراجعة، المفضلة، الإعدادات) تبقى لأن التوقيع والحزمة هما نفسهما. بعد تثبيت 1.4.0 مرة واحدة من الموقع، تأتي التحديثات التالية من الزر.
 - **منبّه الدراسة**: تذكير يومي بوقت تختاره (منبّه دقيق `setExactAndAllowWhileIdle`)، يُعاد جدولته بعد إعادة التشغيل أو التحديث أو تغيير الوقت.
 
 ## الأذونات ولماذا
@@ -23,7 +24,8 @@ APK جاهز للتحميل: **https://abdbadwan91-blip.github.io/deutsch-im-all
 | `USE_EXACT_ALARM` (33+) / `SCHEDULE_EXACT_ALARM` (≤32) | منبّه الدراسة في الدقيقة المحددة. بدونه: ±10 دقائق. |
 | `RECEIVE_BOOT_COMPLETED` | إعادة جدولة المنبّه وتشغيل الخدمة بعد إعادة التشغيل. |
 | `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | اختياري، يُنصح به على سامسونج/شاومي وغيرها حتى لا تُوقف الخدمة. |
-| `INTERNET` | تحميل التسجيلات الصوتية فقط. |
+| `INTERNET` | تحميل التسجيلات الصوتية، والتحقق من التحديثات وتنزيل الـAPK. |
+| `REQUEST_INSTALL_PACKAGES` | تثبيت التحديث من داخل التطبيق عبر مثبّت النظام (بعد التحقق من SHA-256). |
 
 ## البناء (بدون Gradle)
 المتطلبات: JDK 17+، Android SDK مع `build-tools;35.0.0` و`platforms;android-35`، Node.
@@ -37,12 +39,15 @@ keytool -genkeypair -keystore release.jks -storetype PKCS12 -alias deutsch -keya
 
 # كل مرة: يبني cards.json من بيانات الموقع، ينسخ الموقع (بدون الصوت)، يترجم ويوقّع
 cd deutsch-app/android
-VNAME=1.1.1 VCODE=3 ANDROID_HOME=/workspace/android/sdk ./build.sh   # → ../app/deutsch-im-alltag.apk
+VNAME=1.4.0 VCODE=5 ANDROID_HOME=/workspace/android/sdk ./build.sh   # → ../app/deutsch-im-alltag.apk + ../app/version.json
 ```
+بعد البناء يُكتب `app/version.json` (versionCode، versionName، رابط الـAPK على Pages، sha256، الحجم، وملاحظات عربية قصيرة). انشر هذا الملف مع الـAPK على Pages في كل إصدار، حتى يجد التطبيق التحديث. يمكن تمرير الملاحظات بـ `NOTES='…' ./build.sh`.
+
 مهم: التحديثات يجب أن تُوقَّع **بنفس** `release.jks`، وإلا يرفض أندرويد التحديث (يلزم حذف التطبيق أولاً). احفظ نسخة احتياطية من المفتاح وملف كلمة المرور في مكان آمن.
 `KEYSTORE` و`KS_PASS_FILE` قابلان للتغيير بمتغيرات البيئة.
 
 ## الملفات
 - `app/AndroidManifest.xml`، `app/res/` (أيقونات Lucide كـVectorDrawable، ISC)، `app/src/com/abdbadwan/deutsch/*.java`
+- `tools/write_version.py` – يولّد `app/version.json` بعد توقيع الـAPK.
 - `tools/make_cards.js` – يولّد `assets/cards.json` (جمل الحوارات والقوائم + أسئلة الاختبارات؛ عبارات «للفهم فقط» والعبارات الفظّة لا تُعرض على شاشة القفل).
 - `tools/lucide2vd.py` – تحويل أيقونات Lucide إلى VectorDrawable.

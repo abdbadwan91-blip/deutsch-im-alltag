@@ -3,7 +3,8 @@
     package="com.abdbadwan.deutsch" android:versionCode="@VCODE@" android:versionName="@VNAME@">
   <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
 
-  <uses-permission android:name="android.permission.INTERNET"/>                       <!-- nur Tonaufnahmen nachladen -->
+  <uses-permission android:name="android.permission.INTERNET"/>                       <!-- Tonaufnahmen und Versionsprüfung/Update -->
+  <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>       <!-- In-App-Update: System-Installer -->
   <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>             <!-- Android 13+ -->
   <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
   <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/> <!-- Android 14+ -->
@@ -26,6 +27,9 @@
     </activity>
 
     <activity android:name=".SettingsActivity" android:exported="false" android:label="الإعدادات"/>
+
+    <provider android:name=".ApkProvider" android:authorities="com.abdbadwan.deutsch.apk"
+        android:exported="false" android:grantUriPermissions="true"/>
 
     <!-- Lernkarte über der Sperre: showWhenLocked (im Code), KEIN Entsperren, KEIN turnScreenOn -->
     <activity android:name=".LockCardActivity" android:exported="false" android:theme="@style/CardTheme"

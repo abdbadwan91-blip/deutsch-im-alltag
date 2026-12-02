@@ -392,3 +392,15 @@ body.noscroll{overflow:hidden}
 .ib.fav .ico.star{width:20px;height:20px}
 .picker.fav-entry .fav{display:inline-grid}
 .picker.fav-entry .ico.star{width:24px;height:24px}
+
+/* In-App-Update (nur Android-WebView) */
+.picker.upd-entry{text-decoration:none;border-color:#bbf7d0;background:linear-gradient(180deg,#f0fdf4,#fff)}
+.picker.upd-entry>.ico:first-child{color:#059669}
+.picker.upd-entry .pv small{white-space:normal;max-height:4.5em;overflow:hidden}
+.picker.upd-new{border-color:#059669;background:linear-gradient(180deg,#d1fae5,#f0fdf4);animation:upd-glow 1.8s ease-in-out infinite}
+.picker.upd-new>.ico:first-child{color:#047857}
+.picker.upd-busy{border-color:#0d9488}
+@keyframes upd-glow{
+  0%,100%{box-shadow:0 0 0 0 rgba(5,150,105,.45)}
+  50%{box-shadow:0 0 0 8px rgba(5,150,105,0)}
+}

@@ -4,7 +4,10 @@
 # Schlüssel: KEYSTORE (Standard /workspace/android-keys/release.jks) + KS_PASS_FILE (Passwortdatei, nie ins Repo!).
 set -euo pipefail
 cd "$(dirname "$0")"
-VNAME="${VNAME:-1.3.0}"; VCODE="${VCODE:-4}"
+VNAME="${VNAME:-1.4.0}"; VCODE="${VCODE:-5}"
+UPDATE_URL="${UPDATE_URL:-https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/version.json}"
+CLEARTEXT="${CLEARTEXT:-0}"
+NOTES="${NOTES:-}"
 SDK="${ANDROID_HOME:-/workspace/android/sdk}"; BT="$SDK/build-tools/35.0.0"; JAR="$SDK/platforms/android-35/android.jar"
 KEYSTORE="${KEYSTORE:-/workspace/android-keys/release.jks}"; KS_PASS_FILE="${KS_PASS_FILE:-/workspace/android-keys/store.pass}"
 OUT="${OUT:-../app/deutsch-im-alltag.apk}"
@@ -17,12 +20,27 @@ cp app/assets/cards.json "$B/assets/"
 
 echo "▸ Ressourcen"
 sed -e "s/@VCODE@/$VCODE/" -e "s/@VNAME@/$VNAME/" app/AndroidManifest.xml > "$B/AndroidManifest.xml"
+if [ "$CLEARTEXT" = "1" ]; then
+  sed -i 's/android:usesCleartextTraffic="false"/android:usesCleartextTraffic="true"/' "$B/AndroidManifest.xml"
+  echo "  (cleartext traffic enabled – nur für lokalen Test)"
+fi
 "$BT/aapt2" compile --dir app/res -o "$B/res.zip"
 "$BT/aapt2" link -I "$JAR" --manifest "$B/AndroidManifest.xml" -A "$B/assets" --java "$B/gen" -o "$B/base.apk" "$B/res.zip" --min-sdk-version 26 --target-sdk-version 35 -0 woff2 -0 mp3
 
 echo "▸ Java"
 cp app/src/com/abdbadwan/deutsch/*.java "$B/src/com/abdbadwan/deutsch/"
-printf 'package com.abdbadwan.deutsch;\npublic final class BuildConfig { public static final String VERSION = "%s"; }\n' "$VNAME" > "$B/src/com/abdbadwan/deutsch/BuildConfig.java"
+python3 - "$B" "$VNAME" "$VCODE" "$UPDATE_URL" <<'PY'
+import sys
+b, name, code, url = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
+open(f"{b}/src/com/abdbadwan/deutsch/BuildConfig.java","w").write(
+    "package com.abdbadwan.deutsch;\n"
+    "public final class BuildConfig {\n"
+    f"  public static final String VERSION = \"{name}\";\n"
+    f"  public static final int VERSION_CODE = {int(code)};\n"
+    f"  public static final String UPDATE_URL = \"{url}\";\n"
+    "}\n"
+)
+PY
 javac -nowarn --release 11 -encoding UTF-8 -classpath "$JAR" -d "$B/classes" $(find "$B/src" "$B/gen" -name '*.java')
 "$BT/d8" --release --min-api 26 --lib "$JAR" --output "$B" $(find "$B/classes" -name '*.class')
 
@@ -36,4 +54,5 @@ PY
 "$BT/apksigner" sign --ks "$KEYSTORE" --ks-key-alias deutsch --ks-pass "file:$KS_PASS_FILE" --out "$B/signed.apk" "$B/aligned.apk"
 "$BT/apksigner" verify --min-sdk-version 26 "$B/signed.apk"
 mkdir -p "$(dirname "$OUT")"; cp "$B/signed.apk" "$OUT"
+python3 tools/write_version.py --apk "$OUT" --vname "$VNAME" --vcode "$VCODE" --notes "$NOTES"
 echo "✓ $OUT ($(du -h "$OUT" | cut -f1)), Version $VNAME ($VCODE)"

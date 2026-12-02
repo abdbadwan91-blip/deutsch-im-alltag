@@ -18,6 +18,7 @@ import java.io.FileInputStream;
 import java.io.InputStream;
 import java.util.HashMap;
 import java.util.Map;
+import org.json.JSONObject;
 
 /** Die bekannte Web-App, offline aus dem APK (assets/www). Nur die MP3-Dateien kommen bei Bedarf aus dem Netz (dann gespeichert). */
 public class MainActivity extends Activity {
@@ -52,6 +53,10 @@ public class MainActivity extends Activity {
         if (b != null) web.restoreState(b); else web.loadUrl(ORIGIN + "index.html" + (hash != null ? hash : ""));
     }
 
+    @Override protected void onResume() {
+        super.onResume();
+        Update.tryPendingInstall(this);
+    }
     @Override protected void onSaveInstanceState(Bundle o) { super.onSaveInstanceState(o); web.saveState(o); }
     @Override public void onBackPressed() { if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
 
@@ -83,10 +88,51 @@ public class MainActivity extends Activity {
         return new WebResourceResponse("text/plain", "UTF-8", 404, "Not Found", new HashMap<>(), new java.io.ByteArrayInputStream(new byte[0]));
     }
 
+    private void jsEvent(String kind, String jsonArg) {
+        if (web == null) return;
+        final String src = "void(window.onAndroidUpdate&&window.onAndroidUpdate(" + JSONObject.quote(kind) + "," + (jsonArg == null || jsonArg.length() == 0 ? "null" : jsonArg) + "))";
+        runOnUiThread(() -> { try { web.evaluateJavascript(src, null); } catch (Exception ignored) {} });
+    }
+    private Update.Listener webUpdate() {
+        return new Update.Listener() {
+            public void onInfo(JSONObject info, boolean newer) {
+                try {
+                    JSONObject o = new JSONObject(info.toString());
+                    o.put("newer", newer);
+                    o.put("currentName", Update.installedName());
+                    o.put("currentCode", Update.installedCode(MainActivity.this));
+                    o.put("canInstall", Update.canInstall(MainActivity.this));
+                    jsEvent("info", o.toString());
+                } catch (Exception ignored) {}
+            }
+            public void onProgress(int pct, String msg) {
+                jsEvent("progress", "{\"pct\":" + pct + ",\"msg\":" + JSONObject.quote(msg) + "}");
+            }
+            public void onNeedPermission() { jsEvent("needPerm", "{}"); }
+            public void onError(String msg) { jsEvent("error", JSONObject.quote(msg)); }
+        };
+    }
+
     /** Für die Web-App: Knopf „إعدادات الهاتف“ öffnet die nativen Einstellungen. */
     class Bridge {
         @JavascriptInterface public void openSettings() { runOnUiThread(() -> startActivity(new Intent(MainActivity.this, SettingsActivity.class))); }
         @JavascriptInterface public String version() { return BuildConfig.VERSION; }
+        @JavascriptInterface public int versionCode() { return Update.installedCode(MainActivity.this); }
+        @JavascriptInterface public String updateInfo() {
+            JSONObject o = Update.cached(MainActivity.this);
+            return o == null ? "" : o.toString();
+        }
+        @JavascriptInterface public void checkUpdate(String force) {
+            boolean f = "1".equals(force) || "true".equalsIgnoreCase(force);
+            Update.check(MainActivity.this, f, webUpdate());
+        }
+        @JavascriptInterface public void startUpdate() {
+            runOnUiThread(() -> Update.downloadAndInstall(MainActivity.this, webUpdate()));
+        }
+        @JavascriptInterface public void openUnknownSources() {
+            runOnUiThread(() -> Update.openUnknownSources(MainActivity.this));
+        }
+        @JavascriptInterface public boolean canInstallUpdates() { return Update.canInstall(MainActivity.this); }
         /** Review-Liste / Favoriten aus localStorage spiegeln, damit die Sperrkarte sie lesen kann */
         @JavascriptInterface public void saveReview(String json) { if (json != null && json.length() < 4_000_000) UserLists.write(MainActivity.this, "review.json", json); }
         @JavascriptInterface public void saveFavs(String json) { if (json != null && json.length() < 4_000_000) UserLists.write(MainActivity.this, "favs.json", json); }

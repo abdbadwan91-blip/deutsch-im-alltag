@@ -1,0 +1,8 @@
+{
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/deutsch-im-alltag.apk",
+  "sha256": "58204b30b30de6a2b8c2828fb4a368d9aa7c8b54dedd87d661286706bfed3908",
+  "size": 1446193,
+  "notes": "زر «آخر التحديثات» داخل التطبيق يتحقق من النسخة الجديدة ويحمّلها بعد فحص SHA-256. بياناتك تبقى كما هي. بعد تثبيت 1.4.0 مرة من الموقع، تأتي التحديثات التالية من الزر."
+}

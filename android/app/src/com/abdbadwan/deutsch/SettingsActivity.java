@@ -22,18 +22,20 @@ import android.widget.Switch;
 import android.widget.TextView;
 import android.widget.Toast;
 import java.util.Locale;
+import org.json.JSONObject;
 
 /** Native Einstellungen: Sperrkarte (Standard AUS), Inhalte, Lern-Wecker, Berechtigungen. */
 public class SettingsActivity extends Activity {
     private LinearLayout body;
     private TextView countView;
+    private TextView updStatus;
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
         getWindow().setStatusBarColor(0xFF0F2A5F);
         LockService.channels(this);
     }
-    @Override protected void onResume() { super.onResume(); build(); ReminderReceiver.schedule(this); LockService.sync(this); }
+    @Override protected void onResume() { super.onResume(); build(); Update.tryPendingInstall(this); ReminderReceiver.schedule(this); LockService.sync(this); }
     private int dp(float v) { return Ui.dp(this, v); }
 
     private void build() {
@@ -55,6 +57,52 @@ public class SettingsActivity extends Activity {
         ScrollView sv = new ScrollView(this);
         body = new LinearLayout(this); body.setOrientation(LinearLayout.VERTICAL); body.setPadding(dp(14), dp(14), dp(14), dp(28));
         sv.addView(body); page.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
+
+        // ---- 0. In-App-Update
+        LinearLayout upd = section(R.drawable.ic_download, "آخر التحديثات");
+        upd.addView(Ui.text(this, "النسخة الحالية: " + Update.installedName(), 15, Ui.INK, true));
+        JSONObject have = Update.cached(this);
+        boolean newer = Update.isNewer(this, have);
+        updStatus = note(updStatusText(have, newer));
+        updStatus.setTextColor(newer ? 0xFF047857 : Ui.MUTED);
+        upd.addView(updStatus);
+        if (newer && have != null) {
+            upd.setBackground(Ui.stroke(this, 0xFFECFDF5, 0xFF34D399, 18));
+            String notes = have.optString("notes", "").trim();
+            if (notes.length() > 0) upd.addView(note(notes));
+            if (!Update.canInstall(this)) {
+                LinearLayout allow = Ui.button(this, 0, "اسمح بتثبيت التحديثات", 0xFFD97706, Color.WHITE, 14);
+                allow.setOnClickListener(v -> Update.openUnknownSources(this));
+                upd.addView(allow, top(10));
+                upd.addView(note("يجب السماح للتطبيق بتثبيت التحديثات (مصادر غير معروفة) مرة واحدة."));
+            }
+            LinearLayout go = Ui.button(this, R.drawable.ic_download, "تنزيل التحديث وتثبيته", 0xFF059669, Color.WHITE, 14);
+            go.setOnClickListener(v -> {
+                if (updStatus != null) updStatus.setText("جاري التحضير…");
+                Update.downloadAndInstall(this, updListener());
+            });
+            upd.addView(go, top(10));
+        } else {
+            LinearLayout chk = Ui.button(this, 0, "تحقق الآن", 0xFFF1F5F9, Ui.INK, 14);
+            chk.setOnClickListener(v -> {
+                if (updStatus != null) updStatus.setText("جاري التحقق…");
+                Update.check(this, true, updListener());
+            });
+            upd.addView(chk, top(10));
+        }
+        final JSONObject before = have;
+        body.post(() -> Update.check(this, false, new Update.Listener() {
+            public void onInfo(JSONObject info, boolean nvr) {
+                runOnUiThread(() -> {
+                    if (isFinishing()) return;
+                    if (before == null || !before.toString().equals(info.toString()) || nvr != Update.isNewer(SettingsActivity.this, before))
+                        build();
+                });
+            }
+            public void onProgress(int pct, String msg) {}
+            public void onNeedPermission() {}
+            public void onError(String msg) {}
+        }));
 
         // ---- 1. Sperrbildschirm-Karte
         LinearLayout lock = section(R.drawable.ic_lock_keyhole, "بطاقة شاشة القفل");
@@ -145,6 +193,49 @@ public class SettingsActivity extends Activity {
     }
     @Override public void onRequestPermissionsResult(int rc, String[] p, int[] g) { build(); }
     private void open(Intent i) { try { startActivity(i); } catch (Exception e) { try { startActivity(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getPackageName()))); } catch (Exception ignored) {} } }
+
+
+    private String updStatusText(JSONObject have, boolean newer) {
+        if (newer && have != null)
+            return "تحديث جديد: " + have.optString("versionName", "") + " (الرمز " + have.optInt("versionCode", 0) + ")";
+        if (have != null) return "عندك آخر نسخة";
+        return "جاري التحقق من التحديثات…";
+    }
+
+    private Update.Listener updListener() {
+        return new Update.Listener() {
+            public void onInfo(JSONObject info, boolean newer) {
+                runOnUiThread(() -> {
+                    if (isFinishing()) return;
+                    build();
+                });
+            }
+            public void onProgress(int pct, String msg) {
+                runOnUiThread(() -> {
+                    if (updStatus == null) return;
+                    if ("ok".equals(msg)) updStatus.setText("اكتمل التنزيل، جاري فتح المثبّت…");
+                    else if ("start".equals(msg)) updStatus.setText("جاري التنزيل…");
+                    else updStatus.setText("جاري التنزيل… " + pct + "٪");
+                });
+            }
+            public void onNeedPermission() {
+                runOnUiThread(() -> {
+                    if (isFinishing()) return;
+                    new AlertDialog.Builder(SettingsActivity.this)
+                            .setTitle("اسمح بتثبيت التحديثات")
+                            .setMessage("يجب السماح للتطبيق بتثبيت التحديثات من مصادر غير معروفة مرة واحدة. بعد الإذن ارجع إلى التطبيق لمتابعة التثبيت.")
+                            .setPositiveButton("اسمح", (d, w) -> Update.openUnknownSources(SettingsActivity.this))
+                            .setNegativeButton("لاحقاً", null).show();
+                });
+            }
+            public void onError(String msg) {
+                runOnUiThread(() -> {
+                    if ("offline".equals(msg) || "current".equals(msg)) return;
+                    if (updStatus != null) updStatus.setText("تعذّر التنزيل. حاول مرة أخرى.");
+                });
+            }
+        };
+    }
 
     // ---- Bausteine
     interface Bool { void set(boolean v); }

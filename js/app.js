@@ -130,6 +130,79 @@
     const b = document.createElement("button"); b.className = "hbtn"; b.id = "nav-phone"; b.title = "إعدادات الهاتف";
     b.innerHTML = `${ic("settings")}<span class="lbl">الهاتف</span>`; b.onclick = () => window.AndroidApp.openSettings();
     $("#nav-help").after(b); document.documentElement.classList.add("in-android");
+    initAndroidUpdate();
+  }
+
+
+  let updState = { kind: "idle" };
+  function initAndroidUpdate() {
+    if (!window.AndroidApp || !window.AndroidApp.checkUpdate) return;
+    window.onAndroidUpdate = function (kind, payload) {
+      if (kind === "info" && payload) {
+        updState = { kind: payload.newer ? "newer" : "current", versionName: payload.versionName, versionCode: payload.versionCode, notes: payload.notes || "", currentName: payload.currentName, canInstall: payload.canInstall };
+      } else if (kind === "progress" && payload) {
+        updState.kind = "progress";
+        updState.pct = payload.pct;
+      } else if (kind === "needPerm") {
+        updState.kind = "needPerm";
+      } else if (kind === "error") {
+        if (payload === "fail") updState.fail = true;
+      }
+      paintUpdate();
+    };
+    try {
+      const raw = window.AndroidApp.updateInfo ? window.AndroidApp.updateInfo() : "";
+      if (raw) {
+        const o = JSON.parse(raw);
+        const code = window.AndroidApp.versionCode ? window.AndroidApp.versionCode() : 0;
+        updState = o.versionCode > code
+          ? { kind: "newer", versionName: o.versionName, notes: o.notes || "", currentName: window.AndroidApp.version() }
+          : { kind: "current", currentName: window.AndroidApp.version() };
+      }
+    } catch (e) {}
+    try { window.AndroidApp.checkUpdate("0"); } catch (e) {}
+  }
+  function updateBtnHTML() {
+    if (!window.AndroidApp || !window.AndroidApp.checkUpdate) return "";
+    const cur = (window.AndroidApp.version && window.AndroidApp.version()) || "";
+    return `<button type="button" class="picker upd-entry" id="pk-update">${ic("download")}<span class="pv"><b>آخر التحديثات</b><small>${cur ? "النسخة " + cur : ""}</small></span></button>`;
+  }
+  function paintUpdate() {
+    const btn = $("#pk-update"); if (!btn) return;
+    const title = btn.querySelector("b"), sub = btn.querySelector("small");
+    const cur = updState.currentName || ((window.AndroidApp && window.AndroidApp.version && window.AndroidApp.version()) || "");
+    btn.classList.remove("upd-new", "upd-busy");
+    if (updState.kind === "newer") {
+      btn.classList.add("upd-new");
+      title.textContent = "تحديث جديد: " + (updState.versionName || "");
+      sub.textContent = updState.notes || "اضغط للتنزيل والتثبيت";
+    } else if (updState.kind === "progress") {
+      btn.classList.add("upd-busy");
+      title.textContent = "جاري تنزيل التحديث…";
+      sub.textContent = (updState.pct || 0) + "٪";
+    } else if (updState.kind === "needPerm") {
+      btn.classList.add("upd-new");
+      title.textContent = "يلزم إذن لتثبيت التحديث";
+      sub.textContent = "اضغط «اسمح» في الإعدادات ثم عُد هنا";
+    } else if (updState.kind === "current") {
+      title.textContent = "آخر التحديثات";
+      sub.textContent = "عندك آخر نسخة" + (cur ? " · " + cur : "");
+    } else {
+      title.textContent = "آخر التحديثات";
+      sub.textContent = cur ? "النسخة " + cur : "تحقق من التحديثات";
+    }
+    if (updState.fail && updState.kind === "newer") sub.textContent = (sub.textContent ? sub.textContent + " · " : "") + "تعذّر التنزيل، حاول مرة أخرى";
+  }
+  function onUpdateTap() {
+    if (!window.AndroidApp) return;
+    if (updState.kind === "needPerm") { try { window.AndroidApp.openUnknownSources(); } catch (e) {} return; }
+    if (updState.kind === "progress") return;
+    if (updState.kind === "newer") {
+      updState.fail = false;
+      try { window.AndroidApp.startUpdate(); } catch (e) {}
+      return;
+    }
+    try { window.AndroidApp.checkUpdate("1"); } catch (e) {}
   }
 
   // ---------- Startseite ----------
@@ -167,6 +240,7 @@
       <button class="picker" id="pk-topics" aria-haspopup="dialog">${ic("layout-grid")}<span class="pv"><b>المواضيع والأقسام</b><small>${topicsUsed.length} موضوعاً · ${(DA.collections || []).length} أقسام · ${(DA.listMeta || []).length} قوائم</small></span>${ic("chevron-down", "chev")}</button>
       <a class="picker rev-entry" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>قائمة المراجعة</b><small>${reviewSub()}</small></span>${ic("chevron-left", "chev")}</a>
       <a class="picker fav-entry" id="pk-favs" href="#/favs"><span class="fav on">${STAR}</span><span class="pv"><b>الجمل المفضلة</b><small>${(store.favs || []).length ? (store.favs || []).length + " جملة بنجمة" : "اضغط النجمة ☆ بجانب أي جملة"}</small></span>${ic("chevron-left", "chev")}</a>
+      ${updateBtnHTML()}
     </div>
     <div id="levels"></div>`;
     $("#q").oninput = (e) => { filter.q = e.target.value; drawLevels(); };
@@ -174,6 +248,7 @@
     if (filter.q) setTimeout(() => { const q = $("#q"); if (q && filter.q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }, 0);
     $("#pk-topics").onclick = openTopicMenu;
     const hps = $("#hero-phone-set"); if (hps) hps.onclick = () => window.AndroidApp.openSettings();
+    const up = $("#pk-update"); if (up) { up.onclick = onUpdateTap; paintUpdate(); }
     drawLevels();
   }
   function matches(d) {
@@ -905,7 +980,7 @@
         <div class="pitem">${ic("eye")}<div class="txt"><b>الترجمة الكاملة</b><div class="a">زر «الترجمة الكاملة» يُظهر الترجمة العربية لكل الجمل. حاول أولاً أن تفهم دون ترجمة!</div></div></div>
         <div class="pitem">${ic("printer")}<div class="txt"><b>الطباعة</b><div class="a">اطبع أي حوار مع المفردات والأسئلة (ومفتاح الإجابات اختيارياً)، أو احفظه PDF.</div></div></div>
         <div class="pitem">${ic("layout-grid")}<div class="txt"><b>الأقسام</b><div class="a">في الصفحة الرئيسية خمسة أقسام: عند الطبيب (50)، الجوب سنتر والمساعدات والدوائر (50)، المقابلات والمراجعات الرسمية (50)، أكثر المحادثات طلباً (50)، أسئلة عن الإسلام (18)، وثلاث قوائم: «تعليم السياقة» و«لغة الشارع» و«الإسلام بالألماني» (بمصادر موثّقة من القرآن والصحيحين). البحث يشمل كل الحوارات والقوائم.</div></div></div>
-        <div class="pitem">${ic("smartphone")}<div class="txt"><b>تطبيق الهاتف (أندرويد)</b><div class="a">${window.AndroidApp ? "أنت تستخدم تطبيق الهاتف الآن." : `<a href="app/deutsch-im-alltag.apk" download>حمّل تطبيق الهاتف</a> (APK، نحو 1.3 ميغابايت، ثم اسمح بالتثبيت من مصادر غير معروفة).`} يعمل دون إنترنت، وفيه منبّه دراسة يومي وبطاقة اختيارية فوق شاشة القفل: جملة ألمانية والمعنى العربي عند اللمس، زر أخضر يخفيها فقط (رمز القفل يبقى كما هو)، وزر «التالي»، وزر إعدادات صغير لاختيار الجمل أو الأسئلة والقوائم والمواضيع.</div></div></div>
+        <div class="pitem">${ic("smartphone")}<div class="txt"><b>تطبيق الهاتف (أندرويد)</b><div class="a">${window.AndroidApp ? "أنت تستخدم تطبيق الهاتف الآن. زر «آخر التحديثات» في الصفحة الرئيسية (وفي إعدادات الهاتف) يتحقق من النسخة الجديدة ويحمّلها داخل التطبيق بعد التحقق من البصمة؛ بياناتك تبقى كما هي. بعد تثبيت 1.4.0 مرة من الموقع، تأتي التحديثات التالية من هذا الزر." : `<a href="app/deutsch-im-alltag.apk" download>حمّل تطبيق الهاتف</a> (APK، نحو 1.3 ميغابايت، ثم اسمح بالتثبيت من مصادر غير معروفة).`} يعمل دون إنترنت، وفيه منبّه دراسة يومي وبطاقة اختيارية فوق شاشة القفل: جملة ألمانية والمعنى العربي عند اللمس، زر أخضر يخفيها فقط (رمز القفل يبقى كما هو)، وزر «التالي»، وزر إعدادات صغير لاختيار الجمل أو الأسئلة والقوائم والمواضيع.</div></div></div>
         <div class="pitem">${ic("list-checks")}<div class="txt"><b>الأسئلة</b><div class="a">بعد كل حوار أسئلة اختيار من متعدد وإجابات قصيرة مع شرح. تقدّمك يُحفظ على هذا الجهاز.</div></div></div>
       </div>
       <h1 style="margin-top:24px">${ic("phone")} أرقام مهمة في ألمانيا</h1>

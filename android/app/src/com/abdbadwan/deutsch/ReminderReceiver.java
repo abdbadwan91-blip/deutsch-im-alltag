@@ -20,6 +20,7 @@ public class ReminderReceiver extends BroadcastReceiver {
             notifyNow(c);
             if (!i.getBooleanExtra("test", false)) schedule(c);
         } else { // BOOT_COMPLETED, MY_PACKAGE_REPLACED, TIME_SET, TIMEZONE_CHANGED
+            if (a.equals(Intent.ACTION_MY_PACKAGE_REPLACED)) Update.cleanOld(c);
             schedule(c);
             LockService.sync(c);
         }
