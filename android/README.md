@@ -43,9 +43,9 @@ keytool -genkeypair -keystore release.jks -storetype PKCS12 -alias deutsch -keya
 
 # كل مرة: يبني cards.json من بيانات الموقع، ينسخ الموقع (بدون الصوت)، يترجم ويوقّع
 cd deutsch-app/android
-VNAME=1.7.0 VCODE=8 ANDROID_HOME=/workspace/android/sdk ./build.sh   # → ../app/deutsch-im-alltag.apk + ../app/version.json + content/manifest.json
+VNAME=1.8.0 VCODE=9 ANDROID_HOME=/workspace/android/sdk ./build.sh   # → ../app/deutsch-im-alltag.apk + ../app/version.json + content/manifest.json
 ```
-بعد البناء يُكتب `app/version.json` (versionCode، versionName، رابط الـAPK على Pages، sha256، الحجم، وملاحظات عربية قصيرة). انشر هذا الملف مع الـAPK على Pages في كل إصدار، حتى يجد التطبيق التحديث. للمحتوى المضمّن في 1.7.0 استخدم `CONTENT_VERSION=3` (الافتراضي في `build.sh`). يمكن تمرير الملاحظات بـ `NOTES='…' ./build.sh`.
+بعد البناء يُكتب `app/version.json` (versionCode، versionName، رابط الـAPK على Pages، sha256، الحجم، وملاحظات عربية قصيرة). انشر هذا الملف مع الـAPK على Pages في كل إصدار، حتى يجد التطبيق التحديث. للمحتوى المضمّن في 1.8.0 استخدم `CONTENT_VERSION=4` (الافتراضي في `build.sh`). يمكن تمرير الملاحظات بـ `NOTES='…' ./build.sh`.
 
 مهم: التحديثات يجب أن تُوقَّع **بنفس** `release.jks`، وإلا يرفض أندرويد التحديث (يلزم حذف التطبيق أولاً). احفظ نسخة احتياطية من المفتاح وملف كلمة المرور في مكان آمن.
 `KEYSTORE` و`KS_PASS_FILE` قابلان للتغيير بمتغيرات البيئة.

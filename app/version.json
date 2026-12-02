@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7.0",
+  "versionCode": 9,
+  "versionName": "1.8.0",
   "apkUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/deutsch-im-alltag.apk",
-  "sha256": "f54e0d9fbccfc00648d236ca1235c0f53849ff800c59abd4df172a1609c5b9cc",
-  "size": 1516333,
-  "notes": "احكي الدور وقلّد مع التعرّف على الكلام على جهازك (أو التسجيل للمراجعة)، وخبّي الألماني، وإحصاءات بسيطة، ونسخ احتياطي/نقل يدوي بين الموقع والهاتف بملف أو رمز، واختصار جملة اليوم على الشاشة الرئيسية. الأصوات كما في 1.6.0. بياناتك تبقى كما هي.",
-  "contentVersion": 3,
+  "sha256": "c37894057b54031eddfe23787fe1888e2dbcd2a48d549b082cc26023df9d298e",
+  "size": 2394385,
+  "notes": "أيقونة جديدة (البومة)، واسم التطبيق على الشاشة: Deutsch im Alltag. بياناتك تبقى كما هي.",
+  "contentVersion": 4,
   "contentUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/content/manifest.json"
 }

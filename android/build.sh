@@ -4,10 +4,10 @@
 # Schlüssel: KEYSTORE (Standard /workspace/android-keys/release.jks) + KS_PASS_FILE (Passwortdatei, nie ins Repo!).
 set -euo pipefail
 cd "$(dirname "$0")"
-VNAME="${VNAME:-1.7.0}"; VCODE="${VCODE:-8}"
+VNAME="${VNAME:-1.8.0}"; VCODE="${VCODE:-9}"
 UPDATE_URL="${UPDATE_URL:-https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/version.json}"
 CONTENT_URL="${CONTENT_URL:-https://abdbadwan91-blip.github.io/deutsch-im-alltag/content/manifest.json}"
-CONTENT_VERSION="${CONTENT_VERSION:-3}"
+CONTENT_VERSION="${CONTENT_VERSION:-4}"
 CLEARTEXT="${CLEARTEXT:-0}"
 NOTES="${NOTES:-}"
 SDK="${ANDROID_HOME:-/workspace/android/sdk}"; BT="$SDK/build-tools/35.0.0"; JAR="$SDK/platforms/android-35/android.jar"
@@ -22,7 +22,7 @@ python3 tools/write_content_manifest.py --version "$CONTENT_VERSION" --min-nativ
 echo "▸ Inhalte (cards.json + Web-App ohne Audio)"
 node tools/make_cards.js
 cp app/assets/cards.json "$B/assets/"
-( cd .. && cp -r index.html css js data "android/$B/assets/www/" && mkdir -p "android/$B/assets/www/assets" && cp -r assets/fonts assets/icons assets/favicon.svg "android/$B/assets/www/assets/" && mkdir -p "android/$B/assets/www/content" && cp content/manifest.json "android/$B/assets/www/content/" )
+( cd .. && cp -r index.html css js data "android/$B/assets/www/" && mkdir -p "android/$B/assets/www/assets" && cp -r assets/fonts assets/icons assets/favicon.svg assets/favicon.png assets/favicon-32.png assets/apple-touch-icon.png assets/icon-192.png assets/icon-512.png "android/$B/assets/www/assets/" && mkdir -p "android/$B/assets/www/content" && cp content/manifest.json "android/$B/assets/www/content/" )
 
 echo "▸ Ressourcen"
 sed -e "s/@VCODE@/$VCODE/" -e "s/@VNAME@/$VNAME/" app/AndroidManifest.xml > "$B/AndroidManifest.xml"

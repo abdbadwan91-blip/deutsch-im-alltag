@@ -1,13 +1,13 @@
 {
-  "contentVersion": 3,
-  "minNativeVersion": 8,
+  "contentVersion": 4,
+  "minNativeVersion": 9,
   "notes": "",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "142e326497b4c7c093c119a8da136240c9d14d265192d1ad040f46cfbf288b64",
-      "size": 2064
+      "sha256": "2ff4a7269886c2756e7e20291f370f87ace50c72b8764e3ea807102834e518e2",
+      "size": 2229
     },
     {
       "path": "css/app.css",
