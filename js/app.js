@@ -23,7 +23,7 @@
     if (j !== lastRevSync) try { window.AndroidApp.saveReview(j); lastRevSync = j; } catch (e) {}
     if (f !== lastFavSync && window.AndroidApp.saveFavs) try { window.AndroidApp.saveFavs(f); lastFavSync = f; } catch (e) {}
   }
-  const updateWordCount = () => { $("#words-cnt").textContent = store.words.length; };
+  const updateWordCount = () => { const n = $("#words-cnt"); if (n) n.textContent = store.words.length; };
 
   // ---------- Toast ----------
   let toastT;
@@ -107,30 +107,120 @@
   }
 
   // ---------- Router ----------
+  const scrollMem = {};
+  let routeKey = location.hash || "#/";
+  function applyTheme() {
+    const t = (store.settings && store.settings.theme) || "system";
+    document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.classList.toggle("dark", isDarkTheme());
+  }
+  function isDarkTheme() {
+    const t = (store.settings && store.settings.theme) || "system";
+    if (t === "dark") return true;
+    if (t === "light") return false;
+    return !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  }
+  function setGroupTheme(g) {
+    const el = document.documentElement;
+    if (!g) {
+      el.removeAttribute("data-g");
+      ["--g-bg", "--g-accent", "--g-ink", "--g-soft"].forEach(function (k) { el.style.removeProperty(k); });
+      return;
+    }
+    const dark = isDarkTheme();
+    el.setAttribute("data-g", g.id);
+    el.style.setProperty("--g-accent", g.color);
+    el.style.setProperty("--g-bg", dark && g.bgDark ? g.bgDark : g.bg);
+    el.style.setProperty("--g-ink", dark && g.inkDark ? g.inkDark : g.ink);
+    el.style.setProperty("--g-soft", g.color + "22");
+  }
+  function setTab(which) {
+    $$("#tabbar a").forEach(function (a) { a.classList.toggle("on", a.dataset.tab === which); });
+  }
+  function pageKey() {
+    return (location.hash || "#/").split("?")[0] || "#/";
+  }
+  function inAppBack(fb) {
+    const before = location.hash;
+    if (window.history.length > 1) {
+      history.back();
+      setTimeout(function () { if (location.hash === before) location.hash = fb || "#/"; }, 80);
+    } else location.hash = fb || "#/";
+  }
+  function groupList() { return DA.groups || []; }
+  function groupById(id) { return groupList().find(function (g) { return g.id === id; }); }
+  function dialoguesInGroup(g) {
+    if (!g || g.mine) return [];
+    return DA.dialogues.filter(function (d) {
+      if (g.core && !d.col) return true;
+      return !!(g.cols && g.cols.indexOf(d.col) >= 0);
+    });
+  }
+  function groupOfDialogue(d) {
+    if (!d) return groupById("everyday");
+    return groupList().find(function (g) {
+      if (g.mine) return false;
+      if (g.core && !d.col) return true;
+      return !!(g.cols && g.cols.indexOf(d.col) >= 0);
+    }) || groupById("everyday");
+  }
+  function groupOfList(id) {
+    return groupList().find(function (g) { return (g.lists || []).indexOf(id) >= 0; });
+  }
+  function groupHref(g) {
+    if (!g) return "#/";
+    if ((g.lists || []).length === 1 && !(g.cols || []).length && !g.core && !g.mine) return "#/list/" + g.lists[0];
+    return "#/g/" + g.id;
+  }
+  function groupFallback(d) {
+    const g = groupOfDialogue(d);
+    return g ? groupHref(g) : "#/";
+  }
+
   function route() {
     Player.stop(); closePop(); closeSheet();
-    const h = location.hash.replace(/^#\/?/, "").split("?")[0];
-    const [p, id, sub] = h.split("/");
-    if (p === "d" && DA.byId[id]) renderDialogue(DA.byId[id]);
-    else if (p === "list" && colMeta(id)) renderCollection(colMeta(id));
-    else if (p === "list" && DA.lists[id]) renderList(id, sub);
-    else if (p === "topic" && DA.topics[id]) renderTopic(id);
-    else if (p === "words") renderWords();
-    else if (p === "review") renderReview();
-    else if (p === "favs") renderFavs();
-    else if (p === "help") renderHelp();
-    else renderHome();
-    if (!(p === "list" && sub)) window.scrollTo(0, 0);
+    const key = pageKey();
+    const h = key.replace(/^#\/?/, "");
+    const parts = h.split("/");
+    const p = parts[0], id = parts[1], sub = parts[2];
+    let tab = "home";
+    if (p === "d" && DA.byId[id]) { renderDialogue(DA.byId[id]); tab = "home"; }
+    else if (p === "g" && groupById(id) && groupById(id).mine) { renderGroup(groupById(id)); tab = "home"; }
+    else if (p === "g" && groupById(id) && (groupById(id).lists || []).length === 1 && !(groupById(id).cols || []).length && !groupById(id).core) {
+      const lid = groupById(id).lists[0];
+      if (DA.lists[lid]) renderList(lid, sub); else renderGroup(groupById(id));
+      tab = "home";
+    }
+    else if (p === "g" && groupById(id)) { renderGroup(groupById(id)); tab = "home"; }
+    else if (p === "list" && colMeta(id)) { renderCollection(colMeta(id)); tab = "home"; }
+    else if (p === "list" && DA.lists[id]) { renderList(id, sub); tab = "home"; }
+    else if (p === "topic" && DA.topics[id]) { renderTopic(id); tab = "home"; }
+    else if (p === "words") { renderWords(); tab = "more"; }
+    else if (p === "review") { renderReview(); tab = "review"; }
+    else if (p === "favs") { renderFavs(); tab = "favs"; }
+    else if (p === "help") { renderHelp(); tab = "more"; }
+    else if (p === "more") { renderMore(); tab = "more"; }
+    else { renderHome(); tab = "home"; }
+    setTab(tab);
+    if (p === "list" && sub) return;
+    const y = Object.prototype.hasOwnProperty.call(scrollMem, key) ? scrollMem[key] : 0;
+    requestAnimationFrame(function () { window.scrollTo(0, y); });
   }
-  window.addEventListener("hashchange", route);
-  $("#brand").onclick = () => (location.hash = "#/");
-  $("#nav-words").onclick = () => (location.hash = "#/words");
-  $("#nav-help").onclick = () => (location.hash = "#/help");
-  if (window.AndroidApp) { // nur im Android-Gehäuse: native Einstellungen (Sperrkarte, Wecker)
-    const b = document.createElement("button"); b.className = "hbtn"; b.id = "nav-phone"; b.title = "إعدادات الهاتف";
-    b.innerHTML = `${ic("settings")}<span class="lbl">الهاتف</span>`; b.onclick = () => window.AndroidApp.openSettings();
-    $("#nav-help").after(b); document.documentElement.classList.add("in-android");
+  window.addEventListener("hashchange", function () {
+    scrollMem[routeKey] = window.scrollY;
+    routeKey = pageKey();
+    route();
+  });
+  $("#brand").onclick = function () { location.hash = "#/"; };
+  if (window.AndroidApp) {
+    document.documentElement.classList.add("in-android");
     initAndroidUpdate();
+  }
+  applyTheme();
+  if (window.matchMedia) {
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    if (mq.addEventListener) mq.addEventListener("change", function () { applyTheme(); });
+    else if (mq.addListener) mq.addListener(function () { applyTheme(); });
   }
 
 
@@ -168,9 +258,32 @@
     return `<button type="button" class="picker upd-entry" id="pk-update">${ic("download")}<span class="pv"><b>آخر التحديثات</b><small>${cur ? "النسخة " + cur : ""}</small></span></button>`;
   }
   function paintUpdate() {
+    const cur = updState.currentName || ((window.AndroidApp && window.AndroidApp.version && window.AndroidApp.version()) || "");
+    const newer = updState.kind === "newer" || updState.kind === "needPerm" || updState.kind === "progress";
+    $$(".upd-dot").forEach(function (d) { d.classList.toggle("hidden", !newer); d.classList.toggle("pulse", newer); });
+    const banner = $("#upd-banner");
+    if (banner) {
+      banner.classList.remove("hidden", "upd-new", "upd-busy");
+      if (updState.kind === "newer") {
+        banner.classList.add("upd-new");
+        banner.innerHTML = `<span class="upd-ico">${ic("download")}</span><span class="pv"><b>تحديث جديد: ${esc(updState.versionName || "")}</b><small>${esc(updState.notes || "اضغط للتنزيل والتثبيت")}</small></span>`;
+        banner.onclick = onUpdateTap;
+      } else if (updState.kind === "progress") {
+        banner.classList.add("upd-busy");
+        banner.innerHTML = `<span class="upd-ico">${ic("download")}</span><span class="pv"><b>جاري تنزيل التحديث…</b><small>${updState.pct || 0}٪</small></span>`;
+        banner.onclick = onUpdateTap;
+      } else if (updState.kind === "needPerm") {
+        banner.classList.add("upd-new");
+        banner.innerHTML = `<span class="upd-ico">${ic("download")}</span><span class="pv"><b>يلزم إذن لتثبيت التحديث</b><small>اضغط «اسمح» ثم عُد إلى التطبيق</small></span>`;
+        banner.onclick = onUpdateTap;
+      } else {
+        banner.classList.add("hidden");
+        banner.onclick = null;
+      }
+    }
     const btn = $("#pk-update"); if (!btn) return;
     const title = btn.querySelector("b"), sub = btn.querySelector("small");
-    const cur = updState.currentName || ((window.AndroidApp && window.AndroidApp.version && window.AndroidApp.version()) || "");
+    if (!title || !sub) return;
     btn.classList.remove("upd-new", "upd-busy");
     if (updState.kind === "newer") {
       btn.classList.add("upd-new");
@@ -209,48 +322,60 @@
   let filter = { topic: "", q: "" };
   function renderHome() {
     document.title = "Deutsch im Alltag – محادثات ألمانية B1";
+    setGroupTheme(null);
     const total = DA.dialogues.length, done = DA.dialogues.filter((d) => store.done[d.id]).length;
-    const sc = Object.values(store.scores); const avg = sc.length ? Math.round(sc.reduce((a, s) => a + s.best, 0) / sc.length) : 0;
     const last = store.last && DA.byId[store.last];
-    const topicsUsed = [...new Set(DA.dialogues.map((d) => d.topic))];
+    const openRev = (store.review || []).filter((x) => !x.ok).length;
+    const favN = (store.favs || []).length;
+    const groups = groupList();
     view.innerHTML = `
-    <section class="hero">
-      <div>
-        <h1>أهلاً بك! لنتدرّب على المحادثة الألمانية ${ic("sparkles")}</h1>
-        <p>${total} حواراً واقعياً: ${DA.dialogues.filter((d) => !d.col).length} حواراً أساسياً في ثلاثة مستويات (B1.1 – B1+) و${DA.dialogues.filter((d) => d.col).length} حواراً في ${(DA.collections || []).length} أقسام، مع ${(DA.listMeta || []).length} قوائم خاصة: تعليم السياقة (${listCount("fahrschule")} جملة وكلمة) ولغة الشارع (${listCount("umgang")} عبارة) والإسلام بالألماني (${listCount("islam")} مصطلحاً وعبارة). انقر على أي كلمة لترى ترجمتها، وظلّل عبارة لترجمتها كاملة.</p>
-        <div class="actions">
-          ${last ? `<a class="btn primary" href="#/d/${last.id}">${ic("play")} تابع: ${esc(last.title_ar)}</a>` : `<a class="btn primary" href="#/d/${DA.dialogues[0].id}">${ic("play")} ابدأ بأول حوار</a>`}
-          <a class="btn" href="#/help">${ic("info")} طريقة الاستخدام</a>
-          ${window.AndroidApp ? `<button class="btn" id="hero-phone-set">${ic("settings")} إعدادات الهاتف: بطاقة القفل والمنبّه</button>` : `<a class="btn app-dl" href="app/deutsch-im-alltag.apk" download="deutsch-im-alltag.apk" title="APK للأندرويد، 1.3 ميغابايت">${ic("download")} حمّل تطبيق الهاتف (أندرويد)</a>`}
-        </div>
-      </div>
-      <div>
-        <div class="stats">
-          <div class="stat"><b>${done}/${total}</b><span>حوارات مكتملة</span></div>
-          <div class="stat"><b>${avg}%</b><span>متوسط الأسئلة</span></div>
-          <div class="stat"><b>${store.words.length}</b><span>كلمات محفوظة</span></div>
-        </div>
-        <div class="bar" style="margin-top:12px"><i style="width:${(done / total) * 100}%"></i></div>
+    <div id="upd-banner" class="upd-banner hidden" role="button" tabindex="0"></div>
+    <section class="continue">
+      ${last ? `<a class="cont-card" href="#/d/${last.id}"><span class="cont-ico">${ic("play")}</span><span class="pv"><b>تابع من حيث توقفت</b><small>${esc(last.title_ar)}</small></span>${ic("chevron-left", "chev")}</a>`
+        : `<a class="cont-card" href="#/d/${DA.dialogues[0].id}"><span class="cont-ico">${ic("play")}</span><span class="pv"><b>ابدأ بأول حوار</b><small>${esc(DA.dialogues[0].title_ar)}</small></span>${ic("chevron-left", "chev")}</a>`}
+      <div class="today">
+        <a class="today-pill" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>المراجعة اليوم</b><small>${reviewSub()}</small></span><strong>${openRev}</strong></a>
+        <a class="today-pill" id="pk-favs" href="#/favs"><span class="fav on">${STAR}</span><span class="pv"><b>المفضلة</b><small>${favN ? favN + " جملة بنجمة" : "اضغط النجمة ☆ بجانب أي جملة"}</small></span><strong>${favN}</strong></a>
       </div>
     </section>
-    <div class="filters">
-      <label class="search">${ic("search")}<input id="q" placeholder="ابحث في كل الحوارات والقوائم… (مثلاً: Rücken، Kohle، Vorfahrt، طبيب)" value="${esc(filter.q)}"></label>
+    <div class="home-meta"><span>${done}/${total} حواراً مكتملاً</span><div class="bar"><i style="width:${total ? (done / total) * 100 : 0}%"></i></div></div>
+    <div class="filters tight">
+      <label class="search">${ic("search")}<input id="q" placeholder="ابحث في كل الحوارات والقوائم…" value="${esc(filter.q)}" autocomplete="off"></label>
     </div>
-    <div class="pickrow">
-      <button class="picker" id="pk-topics" aria-haspopup="dialog">${ic("layout-grid")}<span class="pv"><b>المواضيع والأقسام</b><small>${topicsUsed.length} موضوعاً · ${(DA.collections || []).length} أقسام · ${(DA.listMeta || []).length} قوائم</small></span>${ic("chevron-down", "chev")}</button>
-      <a class="picker rev-entry" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>قائمة المراجعة</b><small>${reviewSub()}</small></span>${ic("chevron-left", "chev")}</a>
-      <a class="picker fav-entry" id="pk-favs" href="#/favs"><span class="fav on">${STAR}</span><span class="pv"><b>الجمل المفضلة</b><small>${(store.favs || []).length ? (store.favs || []).length + " جملة بنجمة" : "اضغط النجمة ☆ بجانب أي جملة"}</small></span>${ic("chevron-left", "chev")}</a>
-      ${updateBtnHTML()}
-    </div>
-    <div id="levels"></div>`;
-    $("#q").oninput = (e) => { filter.q = e.target.value; drawLevels(); };
-    filter.topic = "";
-    if (filter.q) setTimeout(() => { const q = $("#q"); if (q && filter.q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }, 0);
-    $("#pk-topics").onclick = openTopicMenu;
-    const hps = $("#hero-phone-set"); if (hps) hps.onclick = () => window.AndroidApp.openSettings();
-    const up = $("#pk-update"); if (up) { up.onclick = onUpdateTap; paintUpdate(); }
+    <div id="home-results" class="${filter.q.trim() ? "" : "hidden"}"></div>
+    <div id="group-grid" class="ggrid ${filter.q.trim() ? "hidden" : ""}">
+      ${groups.map((g) => {
+        const ds = dialoguesInGroup(g);
+        let count = "";
+        if (g.mine) count = openRev + favN ? (openRev + " للمراجعة · " + favN + " مفضلة") : "قائمة المراجعة والمفضلة";
+        else if (ds.length && (g.lists || []).length) count = ds.length + " حواراً · " + (g.lists || []).map((id) => listCount(id) + " عبارة").join(" · ");
+        else if (ds.length) count = ds.length + " حواراً";
+        else if ((g.lists || []).length) count = (g.lists || []).map((id) => listCount(id) + " عبارة وكلمة").join(" · ");
+        const dark = isDarkTheme();
+        return `<a class="gtile" href="${groupHref(g)}" style="--g-accent:${g.color};--g-bg:${dark && g.bgDark ? g.bgDark : g.bg};--g-ink:${dark && g.inkDark ? g.inkDark : g.ink}" data-g="${g.id}">
+          <span class="gico" style="background:${g.color}">${ic(g.icon)}</span>
+          <span class="pv"><b>${esc(g.ar)}</b><small class="de-t" lang="de">${esc(g.de)}</small><small>${esc(count)}</small></span>
+        </a>`;
+      }).join("")}
+    </div>`;
+    $("#q").oninput = (e) => { filter.q = e.target.value; filter.topic = ""; drawHomeSearch(); };
+    const upb = $("#upd-banner"); if (upb) upb.onclick = onUpdateTap;
+    paintUpdate();
+    if (filter.q.trim()) drawHomeSearch();
+  }
+  function drawHomeSearch() {
+    const box = $("#home-results"), grid = $("#group-grid");
+    if (!box) return;
+    const q = (filter.q || "").trim();
+    if (!q) { box.classList.add("hidden"); box.innerHTML = ""; if (grid) grid.classList.remove("hidden"); return; }
+    if (grid) grid.classList.add("hidden");
+    box.classList.remove("hidden");
+    // temporarily reuse home search helpers
+    const host = document.createElement("div"); host.id = "levels";
+    box.innerHTML = ""; box.appendChild(host);
     drawLevels();
   }
+
   function matches(d) {
     if (filter.topic && d.topic !== filter.topic) return false;
     if (!filter.q.trim()) return true;
@@ -317,13 +442,114 @@
       { title: `كل المواضيع (${topicsUsedSorted().length})`, items: topicsUsedSorted().map((t) => ({ value: "t:" + t, icon: DA.topics[t].icon, color: DA.topics[t].color, ar: DA.topics[t].ar, de: DA.topics[t].de || "", count: topicCount(t), href: "#/topic/" + t })) },
     ] });
   }
+  function groupHeader(g, backHref, backLbl) {
+    const dark = isDarkTheme();
+    const bg = dark && g.bgDark ? g.bgDark : g.bg;
+    const ink = dark && g.inkDark ? g.inkDark : g.ink;
+    return `<section class="ghead" style="background:${bg};color:${ink};--g-accent:${g.color}">
+      <button type="button" class="back" id="g-back">${ic("arrow-right")} ${esc(backLbl || "الرئيسية")}</button>
+      <div class="row"><div class="tico" style="background:${g.color};width:52px;height:52px;color:#fff">${ic(g.icon)}</div>
+        <div style="flex:1"><h1>${esc(g.ar)}</h1><div class="de-t" lang="de">${esc(g.de)}</div>
+        <p class="gsub">${esc(g.sub || "")}</p></div></div>
+    </section>`;
+  }
+  function bindGBack(fb) {
+    const b = $("#g-back"); if (b) b.onclick = function () { inAppBack(fb || "#/"); };
+  }
+  function topicRowsHTML(ds) {
+    const ids = [];
+    ds.forEach(function (d) { if (d.topic && ids.indexOf(d.topic) < 0) ids.push(d.topic); });
+    if (!ids.length) return "";
+    const rows = ids.map(function (t) {
+      const T = DA.topics[t]; if (!T) return "";
+      const n = ds.filter(function (d) { return d.topic === t; }).length;
+      const badges = DA.levels.filter(function (L) { return !L.locked && ds.some(function (d) { return d.topic === t && d.level === L.id; }); })
+        .map(function (L) { return `<span class="lbadge" style="background:${L.color}">${L.badge}</span>`; }).join("");
+      return `<a class="trow" href="#/topic/${t}"><span class="gico sm" style="background:${T.color}">${ic(T.icon)}</span><span class="pv"><b>${esc(T.ar)}</b><small class="de-t" lang="de">${esc(T.de || "")}</small></span><span class="tmeta">${badges}<small>${n}</small>${ic("chevron-left", "chev")}</span></a>`;
+    }).join("");
+    return `<h2 class="grp-h">${ic("layout-grid")} المواضيع</h2><div class="tlist">${rows}</div>`;
+  }
+  function listRowsHTML(ids) {
+    if (!ids || !ids.length) return "";
+    return `<h2 class="grp-h">${ic("book-open")} القوائم</h2><div class="tlist">` + ids.map(function (id) {
+      const m = listMeta(id); if (!m) return "";
+      const n = listCount(id), cats = (DA.lists[id] || []).length;
+      return `<a class="trow" href="#/list/${id}"><span class="gico sm" style="background:${m.color}">${ic(m.icon)}</span><span class="pv"><b>${esc(m.ar)}</b><small class="de-t" lang="de">${esc(m.de || "")}</small></span><span class="tmeta"><small>${n} · ${cats} أقسام</small>${ic("chevron-left", "chev")}</span></a>`;
+    }).join("") + `</div>`;
+  }
+  function groupDialoguesHTML(ds) {
+    if (!ds.length) return "";
+    const byLv = {};
+    ds.forEach(function (d) { (byLv[d.level] || (byLv[d.level] = [])).push(d); });
+    return DA.levels.map(function (L) {
+      const arr = byLv[L.id]; if (!arr || !arr.length) return "";
+      const dn = arr.filter(function (d) { return store.done[d.id]; }).length;
+      return `<section class="level"><div class="level-h"><span class="lbadge" style="background:${L.color}">${L.badge}</span><div><h2>${esc(L.title)}</h2></div>
+        <div class="lp">${dn}/${arr.length} مكتمل<div class="bar"><i style="width:${(dn / arr.length) * 100}%"></i></div></div></div>
+        <div class="grid">${arr.map(cardHTML).join("")}</div></section>`;
+    }).join("");
+  }
+  function renderGroup(g) {
+    setGroupTheme(g);
+    document.title = g.ar + " – Deutsch im Alltag";
+    if (g.mine) {
+      const openRev = (store.review || []).filter((x) => !x.ok).length;
+      const favN = (store.favs || []).length;
+      view.innerHTML = groupHeader(g) + `<div class="tlist mine">
+        <a class="trow" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>قائمة المراجعة</b><small>${reviewSub()}</small></span><strong>${openRev}</strong>${ic("chevron-left", "chev")}</a>
+        <a class="trow" id="pk-favs" href="#/favs"><span class="fav on">${STAR}</span><span class="pv"><b>الجمل المفضلة</b><small>${favN ? favN + " جملة بنجمة" : "اضغط النجمة ☆ بجانب أي جملة"}</small></span><strong>${favN}</strong>${ic("chevron-left", "chev")}</a>
+      </div>`;
+      bindGBack("#/");
+      return;
+    }
+    const ds = dialoguesInGroup(g);
+    view.innerHTML = groupHeader(g) + topicRowsHTML(ds) + listRowsHTML(g.lists || []) + groupDialoguesHTML(ds);
+    bindGBack("#/");
+    $$(".card[data-id]").forEach((c) => (c.onclick = () => (location.hash = "#/d/" + c.dataset.id)));
+  }
+  function renderMore() {
+    document.title = "المزيد – Deutsch im Alltag";
+    setGroupTheme(null);
+    const cur = (window.AndroidApp && window.AndroidApp.version && window.AndroidApp.version()) || "";
+    const theme = (store.settings && store.settings.theme) || "system";
+    view.innerHTML = `<section class="page more-page">
+      <h1>${ic("settings")} المزيد</h1>
+      <div class="tlist">
+        <a class="trow" href="#/help">${ic("info")}<span class="pv"><b>طريقة الاستخدام وأرقام مهمة</b><small>النقر على الكلمات، المراجعة، الصوت والطباعة</small></span>${ic("chevron-left", "chev")}</a>
+        <a class="trow" href="#/words">${ic("bookmark")}<span class="pv"><b>كلماتي المحفوظة</b><small>${store.words.length ? store.words.length + " كلمة" : "احفظ كلمات من الحوارات"}</small></span>${ic("chevron-left", "chev")}</a>
+        <button type="button" class="trow" id="more-voice">${ic("volume-2")}<span class="pv"><b>إعدادات الصوت</b><small>الصوت المدمج وسرعة القراءة</small></span>${ic("chevron-left", "chev")}</button>
+        ${window.AndroidApp ? `<button type="button" class="trow" id="more-phone">${ic("smartphone")}<span class="pv"><b>إعدادات الهاتف</b><small>بطاقة القفل ومنبّه الدراسة</small></span>${ic("chevron-left", "chev")}</button>` : `<a class="trow app-dl-row" href="app/deutsch-im-alltag.apk" download="deutsch-im-alltag.apk">${ic("download")}<span class="pv"><b>حمّل تطبيق الهاتف (أندرويد)</b><small>APK، يعمل دون إنترنت، ثم اسمح بالتثبيت من مصادر غير معروفة</small></span>${ic("chevron-left", "chev")}</a>`}
+        ${window.AndroidApp && window.AndroidApp.checkUpdate ? `<button type="button" class="trow upd-entry" id="pk-update">${ic("download")}<span class="pv"><b>آخر التحديثات</b><small>${cur ? "النسخة " + cur : ""}</small></span>${ic("chevron-left", "chev")}</button>` : ""}
+      </div>
+      <h2 class="grp-h">${ic("moon")} المظهر</h2>
+      <div class="seg theme-seg" role="radiogroup">
+        <button type="button" data-th="system" class="${theme === "system" ? "on" : ""}">تلقائي</button>
+        <button type="button" data-th="light" class="${theme === "light" ? "on" : ""}">فاتح</button>
+        <button type="button" data-th="dark" class="${theme === "dark" ? "on" : ""}">داكن</button>
+      </div>
+      <h2 class="grp-h">${ic("rotate-ccw")} التقدّم</h2>
+      <button type="button" class="btn" id="reset">${ic("rotate-ccw")} مسح كل التقدّم والكلمات</button>
+    </section>`;
+    const vo = $("#more-voice"); if (vo) vo.onclick = openVoiceDialog;
+    const ph = $("#more-phone"); if (ph) ph.onclick = function () { window.AndroidApp.openSettings(); };
+    const up = $("#pk-update"); if (up) { up.onclick = onUpdateTap; paintUpdate(); }
+    $$(".theme-seg button").forEach(function (b) {
+      b.onclick = function () {
+        store.settings.theme = b.dataset.th; save(); applyTheme(); renderMore();
+      };
+    });
+    const rst = $("#reset"); if (rst) rst.onclick = function () { if (confirm("هل تريد فعلاً مسح كل التقدّم؟")) { store.done = {}; store.scores = {}; store.words = []; store.review = []; store.favs = []; save(); toast("تم المسح."); } };
+  }
+
   function renderTopic(t) {
     const T = DA.topics[t]; document.title = (T.de || T.ar) + " – Deutsch im Alltag";
+    const gT = groupList().find(function (g) { return dialoguesInGroup(g).some(function (d) { return d.topic === t; }); }) || groupOfDialogue(DA.dialogues.filter(function (d) { return d.topic === t; })[0]);
+    setGroupTheme(gT);
     const all = DA.dialogues.filter((d) => d.topic === t), dn = all.filter((d) => store.done[d.id]).length;
     const st = { q: "", lv: 0 };
     const groups = [{ id: "", ar: "الحوارات الأساسية", icon: "layers", color: "#0f172a" }, ...(DA.collections || [])];
     view.innerHTML = `<section class="dhead">
-      <button class="back" onclick="history.length > 1 ? history.back() : (location.hash='#/')">${ic("arrow-right")} رجوع</button>
+      <button type="button" class="back" id="t-back">${ic("arrow-right")} ${gT ? esc(gT.ar) : "رجوع"}</button>
       <div class="row"><div class="tico" style="background:${T.color || "var(--blue)"};width:52px;height:52px">${ic(T.icon)}</div>
       <div style="flex:1"><h1>${esc(T.ar)}</h1>${T.de ? `<div class="de-t" lang="de">${esc(T.de)}</div>` : ""}<p class="tsub">${all.length} حواراً في هذا الموضوع</p></div></div>
       <div class="lp">${dn}/${all.length} مكتمل<div class="bar"><i style="width:${all.length ? (dn / all.length) * 100 : 0}%"></i></div></div>
@@ -343,6 +569,7 @@
     $("#tq").oninput = (e) => { st.q = e.target.value; draw(); };
     $("#pk-topic2").onclick = openTopicMenu;
     $("#pk-lv").onclick = () => levelMenu(st.lv, (v) => { st.lv = +v; $("#lv-lbl").textContent = st.lv ? DA.levels.find((L) => L.id === st.lv).badge : "كل المستويات"; draw(); });
+    const tb = $("#t-back"); if (tb) tb.onclick = function () { inAppBack(gT ? groupHref(gT) : "#/"); };
     draw();
   }
   function levelMenu(cur, pick) {
@@ -390,10 +617,12 @@
   }
   function renderCollection(c) {
     document.title = c.de + " – Deutsch im Alltag";
+    const gC = groupList().find(function (g) { return (g.cols || []).indexOf(c.id) >= 0; });
+    setGroupTheme(gC);
     const all = DA.dialogues.filter((d) => d.col === c.id), dn = all.filter((d) => store.done[d.id]).length;
     const st = { lv: 0, q: "" };
     view.innerHTML = `<section class="dhead">
-      <button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button>
+      <button type="button" class="back" id="c-back">${ic("arrow-right")} ${gC ? esc(gC.ar) : "الرئيسية"}</button>
       <div class="row"><div class="tico" style="background:${c.color};width:52px;height:52px">${ic(c.icon)}</div>
       <div style="flex:1"><h1>${esc(c.ar)}</h1><div class="de-t" lang="de">${esc(c.de)}</div><p class="tsub">${esc(c.sub)}</p></div></div>
       <div class="lp">${dn}/${all.length} مكتمل<div class="bar"><i style="width:${(dn / all.length) * 100}%"></i></div></div>
@@ -411,6 +640,7 @@
     };
     $("#cq").oninput = (e) => { st.q = e.target.value; draw(); };
     $$("#lvchips .chip").forEach((b) => (b.onclick = () => { st.lv = +b.dataset.l; $$("#lvchips .chip").forEach((x) => x.classList.toggle("on", x === b)); draw(); }));
+    const cb = $("#c-back"); if (cb) cb.onclick = function () { inAppBack(gC ? groupHref(gC) : "#/"); };
     draw();
   }
 
@@ -444,11 +674,12 @@
     const m = listMeta(id); const cats = DA.lists[id]; const d = listPseudo(id);
     cur = d; selMode = false; anchor = null;
     document.title = m.de + " – Deutsch im Alltag";
+    const gL = groupOfList(id); setGroupTheme(gL);
     const qs = new URLSearchParams((location.hash.split("?")[1]) || "");
     const st = { cat: "", flag: "", q: qs.get("q") || "" };
     const isU = id === "umgang", isI = id === "islam";
     view.innerHTML = `<section class="dhead">
-      <button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button>
+      <button type="button" class="back" id="l-back">${ic("arrow-right")} ${gL && gL.cols && gL.cols.length && gL.lists && gL.lists.length ? esc(gL.ar) : "الرئيسية"}</button>
       <div class="row"><div class="tico" style="background:${m.color};width:52px;height:52px">${ic(m.icon)}</div>
       <div style="flex:1"><h1>${esc(m.ar)}</h1><div class="de-t" lang="de">${esc(m.de)}</div><p class="tsub">${esc(m.sub)}</p>
       <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${ic("book-open")} ${d.items.length} عبارة وكلمة</span><span class="tag">${ic("layers")} ${cats.length} قسماً</span></div></div></div>
@@ -505,6 +736,7 @@
       groups: [{ items: [{ value: "", icon: "list-filter", ar: "كل العبارات", count: d.items.length },
         ...Object.entries(FLAGS).map(([f, v]) => ({ value: f, html: `<span class="flag ${v[1]}" style="font-size:10px;padding:0 5px">${f.toUpperCase()}</span>`, ar: v[0], count: d.items.filter((it) => it[f]).length })),
         { value: "-", icon: "circle", ar: "عادية (بدون علامة)", count: d.items.filter((it) => !Object.keys(FLAGS).some((f) => it[f])).length }] }] });
+    const lb = $("#l-back"); if (lb) lb.onclick = function () { inAppBack(gL && gL.cols && gL.cols.length ? groupHref(gL) : "#/"); };
     draw();
     if (sub != null && sub !== "" && d.items[+sub]) {
       const el = $("#it-" + (+sub));
@@ -545,11 +777,15 @@
   function renderDialogue(d) {
     cur = d; store.last = d.id; save();
     document.title = d.title + " – Deutsch im Alltag";
+    const G = groupOfDialogue(d);
+    setGroupTheme(G);
     const T = DA.topics[d.topic], L = DA.levels.find((l) => l.id === d.level);
     const spk = d.speakers;
+    const backLbl = G ? G.ar : (d.col && colMeta(d.col) ? colMeta(d.col).ar : "الرئيسية");
+    const backFb = groupFallback(d);
     view.innerHTML = `
     <section class="dhead">
-      <button class="back" onclick="location.hash='${d.col ? "#/list/" + d.col : "#/"}'">${ic("arrow-right")} ${d.col && colMeta(d.col) ? esc(colMeta(d.col).ar) : "كل الحوارات"}</button>
+      <button type="button" class="back" id="d-back">${ic("arrow-right")} ${esc(backLbl)}</button>
       <div class="row"><div class="tico" style="background:${T.color};width:52px;height:52px">${ic(T.icon)}</div>
         <div style="flex:1"><h1>${esc(d.title_ar)}</h1><div class="de-t" lang="de">${esc(d.title)}</div>
         <div class="meta" style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap"><span class="lbadge" style="background:${L.color};font-size:12px">${L.badge}</span><span class="tag">${ic(T.icon)} ${T.ar}</span>${store.done[d.id] ? `<span class="tag ok">${ic("circle-check-big")} مكتمل</span>` : ""}</div></div></div>
@@ -559,20 +795,25 @@
     </section>
     <div class="toolbar" role="toolbar">
       <button class="btn sm primary" id="btn-playall"></button>
-      <select id="rate" title="سرعة القراءة"><option value="0.75">بطيء 0.75×</option><option value="0.9">0.9×</option><option value="1">عادي 1×</option><option value="1.15">1.15×</option></select>
-      <span class="sep"></span>
       <button class="btn sm ${store.settings.showAr ? "on" : ""}" id="btn-ar">${ic(store.settings.showAr ? "eye-off" : "eye")}<span class="lbl">${store.settings.showAr ? "إخفاء الترجمة" : "الترجمة الكاملة"}</span></button>
-      <button class="btn sm ${selMode ? "on" : ""}" id="btn-sel" title="انقر على كلمة البداية ثم كلمة النهاية">${ic("text-select")}<span class="lbl">تحديد عبارة</span></button>
-      <button class="btn sm" id="btn-print">${ic("printer")}<span class="lbl">طباعة</span></button>
-      <button class="btn sm" id="btn-voice" title="إعدادات الصوت">${ic("settings")}</button>
+      <span class="toolbar-extras" id="tb-extras">
+        <select id="rate" title="سرعة القراءة"><option value="0.75">بطيء 0.75×</option><option value="0.9">0.9×</option><option value="1">عادي 1×</option><option value="1.15">1.15×</option></select>
+        <button class="btn sm ${selMode ? "on" : ""}" id="btn-sel" title="انقر على كلمة البداية ثم كلمة النهاية">${ic("text-select")}<span class="lbl">تحديد عبارة</span></button>
+        <button class="btn sm" id="btn-print">${ic("printer")}<span class="lbl">طباعة</span></button>
+        <button class="btn sm" id="btn-voice" title="إعدادات الصوت">${ic("settings")}</button>
+      </span>
+      <button class="btn sm toolbar-more" id="btn-tools" title="المزيد" aria-expanded="false">${ic("list-filter")}</button>
     </div>
-    <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ${ic("hand")} اضغط مطوّلاً على كلمة ثم اسحب على الكلمات التالية، وارفع إصبعك لترى ترجمة العبارة • ${ic("volume-2")} لسماع الجملة</div>
+    <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ${ic("hand")} اضغط مطوّلاً ثم اسحب لترجمة عبارة • ${ic("volume-2")} لسماع الجملة</div>
     <div class="secnav"><a class="chip" href="javascript:void 0" data-go="sec-dlg">${ic("message-circle")} الحوار</a><a class="chip" data-go="sec-ph" href="javascript:void 0">${ic("star")} عبارات مفيدة</a><a class="chip" data-go="sec-vo" href="javascript:void 0">${ic("book-open")} المفردات</a><a class="chip" data-go="sec-q" href="javascript:void 0">${ic("list-checks")} الأسئلة</a></div>
     <section class="dlg selzone" id="sec-dlg">${d.lines.map((l, i) => lineHTML(d, l, i)).join("")}</section>
     <section class="sec" id="sec-tip"><h2>${ic("lightbulb")} نصيحة</h2><div class="tip">${ic("info")}<div>${esc(d.tip)}</div></div></section>
     <section class="sec" id="sec-ph"><h2>${ic("star")} عبارات مفيدة من الحوار</h2><div class="plist">${d.phrases.map(([g, a], i) => `<div class="pitem"><button class="ib" data-say="${esc(g)}" title="استمع">${ic("volume-2")}</button><div class="txt"><div class="g" lang="de">${esc(g)}</div><div class="a">${esc(a)}</div></div></div>`).join("")}</div></section>
     <section class="sec" id="sec-vo"><h2>${ic("book-open")} المفردات</h2><table class="vocab">${d.vocab.map(([g, a]) => `<tr><td class="g" lang="de">${artColor(g)}</td><td>${esc(a)}</td><td style="width:1%"><button class="ib" data-save-v="${esc(g)}|${esc(a)}" title="احفظ في كلماتي">${ic(isSaved(g) ? "bookmark-check" : "bookmark")}</button></td></tr>`).join("")}</table></section>
     <section class="sec" id="sec-q"><h2>${ic("list-checks")} الأسئلة والتمارين</h2><div id="quiz"></div></section>`;
+    const dBack = $("#d-back"); if (dBack) dBack.onclick = function () { inAppBack(backFb); };
+    const tools = $("#btn-tools"), extras = $("#tb-extras");
+    if (tools && extras) tools.onclick = function () { const on = extras.classList.toggle("open"); tools.classList.toggle("on", on); tools.setAttribute("aria-expanded", on ? "true" : "false"); };
     // toolbar
     updatePlayBtn();
     $("#btn-playall").onclick = () => (Player.playing ? Player.stop() : Player.playAll(d));
@@ -849,7 +1090,8 @@
     const all = (store.review || []).slice().sort((a, b) => b.lt - a.lt);
     const open = all.filter((x) => !x.ok), done = all.filter((x) => x.ok);
     const list = revFilter === "open" ? open : revFilter === "ok" ? done : all;
-    view.innerHTML = `<section class="page rev"><button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button>
+    setGroupTheme(groupById("mine"));
+    view.innerHTML = `<section class="page rev"><button type="button" class="back" id="r-back">${ic("arrow-right")} الرئيسية</button>
       <h1>${ic("list-checks")} قائمة المراجعة</h1>
       <p class="tsub">كل كلمة تنقر عليها وكل عبارة تترجمها تُحفظ هنا تلقائياً مع جملتها. راجعها حتى لا تنساها${window.AndroidApp ? "، ويمكن عرضها على شاشة القفل (إعدادات الهاتف ← القوائم ← قائمة المراجعة)" : ""}.</p>
       <div class="rev-bar">
@@ -874,6 +1116,7 @@
       </div>`).join("")}</div>`
       : `<div class="empty">${ic("list-checks")}<br>${all.length ? "لا شيء هنا." : "القائمة فارغة. افتح أي حوار وانقر على كلمة أو اسحب على عبارة لترجمتها — ستُحفظ هنا تلقائياً."}</div>`}
     </section>`;
+    const rb = $("#r-back"); if (rb) rb.onclick = function () { inAppBack("#/"); };
     $$(".rev-bar .seg button").forEach((b) => (b.onclick = () => { revFilter = b.dataset.f; renderReview(); }));
     const find = (el) => store.review.find((x) => x.k === el.closest(".ritem").dataset.k);
     $$(".ritem .r-say").forEach((b) => (b.onclick = () => revSay(find(b))));
@@ -922,7 +1165,8 @@
   function renderFavs() {
     document.title = "الجمل المفضلة – Deutsch im Alltag";
     const all = (store.favs || []).slice().sort((a, b) => b.t - a.t);
-    view.innerHTML = `<section class="page rev"><button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button>
+    setGroupTheme(groupById("mine"));
+    view.innerHTML = `<section class="page rev"><button type="button" class="back" id="f-back">${ic("arrow-right")} الرئيسية</button>
       <h1>${ic("star")} الجمل المفضلة</h1>
       <p class="tsub">اضغط النجمة ☆ بجانب أي جملة في الحوارات أو القوائم لتظهر هنا${window.AndroidApp ? "، ويمكن عرضها على شاشة القفل (إعدادات الهاتف ← القوائم ← الجمل المفضلة)" : ""}.</p>
       ${all.length ? `<div class="rev-bar"><button class="btn primary sm" id="fav-start">${ic("play")} مراجعة سريعة</button><span class="tag">${all.length} جملة</span></div>` : ""}
@@ -933,6 +1177,7 @@
           <div class="m"><a href="${revHref({ src: x.src, sde: x.de })}">${ic("arrow-right")} ${esc(x.title)}</a> · ${fmtDate(x.t)}</div></div>
         <div class="racts"><button class="ib fav on" title="أزل من المفضلة">${STAR}</button></div></div>`).join("")}</div>`
       : `<div class="empty">${ic("star")}<br>لا توجد جمل مفضلة بعد. افتح أي حوار أو قائمة واضغط النجمة ☆ في زاوية الجملة.</div>`}</section>`;
+    const fb = $("#f-back"); if (fb) fb.onclick = function () { inAppBack("#/"); };
     const find = (el) => store.favs.find((x) => x.k === el.closest(".ritem").dataset.k);
     $$(".ritem .r-say").forEach((b) => (b.onclick = () => favSay(find(b))));
     $$(".ritem .fav").forEach((b) => (b.onclick = () => { const x = find(b); store.favs.splice(store.favs.indexOf(x), 1); save(); toast("أُزيلت من المفضلة."); renderFavs(); }));
@@ -958,9 +1203,11 @@
   }
   function renderWords() {
     document.title = "كلماتي – Deutsch im Alltag";
-    view.innerHTML = `<section class="page"><button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button><h1>${ic("bookmark")} كلماتي المحفوظة</h1>
+    setGroupTheme(null);
+    view.innerHTML = `<section class="page"><button type="button" class="back" id="w-back">${ic("arrow-right")} المزيد</button><h1>${ic("bookmark")} كلماتي المحفوظة</h1>
       ${store.words.length ? `<div class="plist">${store.words.map((w, i) => `<div class="pitem"><button class="ib" data-say="${esc(w.key || w.de)}">${ic("volume-2")}</button><div class="txt"><div class="g" lang="de">${artColor(w.de)}</div><div class="a">${esc(w.ar)}</div>${w.from && DA.byId[w.from] ? `<a href="#/d/${w.from}" style="font-size:12px;color:#64748b">من: ${esc(DA.byId[w.from].title_ar)}</a>` : "" + (w.from && DA.lists[w.from] && (DA.listMeta || []).find((x) => x.id === w.from) ? `<a href="#/list/${w.from}" style="font-size:12px;color:#64748b">من: ${esc((DA.listMeta || []).find((x) => x.id === w.from).ar)}</a>` : "")}</div><button class="ib" data-del="${i}" title="حذف">${ic("x")}</button></div>`).join("")}</div>
       <div style="margin-top:14px"><button class="btn" id="print-words">${ic("printer")} طباعة القائمة</button></div>` : `<div class="empty">${ic("bookmark")}<br>لم تحفظ أي كلمة بعد. انقر على كلمة في أي حوار ثم اضغط «احفظ».</div>`}</section>`;
+    const wb = $("#w-back"); if (wb) wb.onclick = function () { inAppBack("#/more"); };
     $$("[data-say]").forEach((b) => (b.onclick = () => speakText(b.dataset.say)));
     $$("[data-del]").forEach((b) => (b.onclick = () => { store.words.splice(+b.dataset.del, 1); save(); renderWords(); }));
     const pw = $("#print-words"); if (pw) pw.onclick = () => { $("#print-root").innerHTML = `<div class="brand"><span>Deutsch im Alltag</span><span>كلماتي</span></div><h1>كلماتي المحفوظة</h1><table>${store.words.map((w) => `<tr><td class="g">${esc(w.de)}</td><td>${esc(w.ar)}</td></tr>`).join("")}</table>`; window.print(); };
@@ -969,7 +1216,8 @@
   // ---------- Hilfe ----------
   function renderHelp() {
     document.title = "مساعدة – Deutsch im Alltag";
-    view.innerHTML = `<section class="page"><button class="back" onclick="location.hash='#/'">${ic("arrow-right")} الرئيسية</button>
+    setGroupTheme(null);
+    view.innerHTML = `<section class="page"><button type="button" class="back" id="h-back">${ic("arrow-right")} المزيد</button>
       <h1>${ic("info")} طريقة الاستخدام</h1>
       <div class="plist">
         <div class="pitem">${ic("mouse-pointer-click")}<div class="txt"><b>انقر على أي كلمة ألمانية</b><div class="a">تظهر ترجمتها، وأداة التعريف (der/die/das) ونوع الكلمة وملاحظة قصيرة، ومعنى الجملة كاملة.</div></div></div>
@@ -979,8 +1227,8 @@
         <div class="pitem">${ic("volume-2")}<div class="txt"><b>الاستماع</b><div class="a">كل جملة مسجّلة بصوت ألماني مدمج (يعمل دون إنترنت). يمكنك تغيير السرعة. نطق الكلمات المفردة يستخدم صوت المتصفح الألماني إن وُجد.</div></div></div>
         <div class="pitem">${ic("eye")}<div class="txt"><b>الترجمة الكاملة</b><div class="a">زر «الترجمة الكاملة» يُظهر الترجمة العربية لكل الجمل. حاول أولاً أن تفهم دون ترجمة!</div></div></div>
         <div class="pitem">${ic("printer")}<div class="txt"><b>الطباعة</b><div class="a">اطبع أي حوار مع المفردات والأسئلة (ومفتاح الإجابات اختيارياً)، أو احفظه PDF.</div></div></div>
-        <div class="pitem">${ic("layout-grid")}<div class="txt"><b>الأقسام</b><div class="a">في الصفحة الرئيسية خمسة أقسام: عند الطبيب (50)، الجوب سنتر والمساعدات والدوائر (50)، المقابلات والمراجعات الرسمية (50)، أكثر المحادثات طلباً (50)، أسئلة عن الإسلام (18)، وثلاث قوائم: «تعليم السياقة» و«لغة الشارع» و«الإسلام بالألماني» (بمصادر موثّقة من القرآن والصحيحين). البحث يشمل كل الحوارات والقوائم.</div></div></div>
-        <div class="pitem">${ic("smartphone")}<div class="txt"><b>تطبيق الهاتف (أندرويد)</b><div class="a">${window.AndroidApp ? "أنت تستخدم تطبيق الهاتف الآن. زر «آخر التحديثات» في الصفحة الرئيسية (وفي إعدادات الهاتف) يتحقق من النسخة الجديدة ويحمّلها داخل التطبيق بعد التحقق من البصمة؛ بياناتك تبقى كما هي. بعد تثبيت 1.4.0 مرة من الموقع، تأتي التحديثات التالية من هذا الزر." : `<a href="app/deutsch-im-alltag.apk" download>حمّل تطبيق الهاتف</a> (APK، نحو 1.3 ميغابايت، ثم اسمح بالتثبيت من مصادر غير معروفة).`} يعمل دون إنترنت، وفيه منبّه دراسة يومي وبطاقة اختيارية فوق شاشة القفل: جملة ألمانية والمعنى العربي عند اللمس، زر أخضر يخفيها فقط (رمز القفل يبقى كما هو)، وزر «التالي»، وزر إعدادات صغير لاختيار الجمل أو الأسئلة والقوائم والمواضيع.</div></div></div>
+        <div class="pitem">${ic("layout-grid")}<div class="txt"><b>تنظيم التطبيق</b><div class="a">الصفحة الرئيسية تعرض مجموعات ملوّنة: اليوميات، الدوائر والجوب سنتر، العمل، الصحة، تعليم السياقة، لغة الشارع، الإسلام، وقوائمك. كل مجموعة بلون ثابت، وفي داخلها المواضيع والحوارات أو القوائم. أسفل الشاشة أربعة تبويبات: الرئيسية، المراجعة، المفضلة، والمزيد (المساعدة، الكلمات، الصوت، المظهر، وتطبيق الهاتف). البحث في الرئيسية يشمل كل الحوارات والقوائم. الروابط القديمة مثل #/list/islam و#/d/… لا تزال تعمل.</div></div></div>
+        <div class="pitem">${ic("smartphone")}<div class="txt"><b>تطبيق الهاتف (أندرويد)</b><div class="a">${window.AndroidApp ? "أنت تستخدم تطبيق الهاتف الآن. إذا ظهر شريط «تحديث جديد» في الرئيسية أو نقطة على «المزيد»، اضغط عليه لتحميل النسخة بعد التحقق من البصمة؛ بياناتك تبقى كما هي. ثبّت 1.4.0 مرة من الموقع، ثم تأتي التحديثات من هذا الزر." : `<a href="app/deutsch-im-alltag.apk" download>حمّل تطبيق الهاتف</a> (APK، نحو 1.4 ميغابايت، ثم اسمح بالتثبيت من مصادر غير معروفة).`} يعمل دون إنترنت، وفيه منبّه دراسة يومي وبطاقة اختيارية فوق شاشة القفل: جملة ألمانية والمعنى العربي عند اللمس، زر أخضر يخفيها فقط (رمز القفل يبقى كما هو)، وزر «التالي»، وزر إعدادات صغير لاختيار الجمل أو الأسئلة والقوائم والمواضيع.</div></div></div>
         <div class="pitem">${ic("list-checks")}<div class="txt"><b>الأسئلة</b><div class="a">بعد كل حوار أسئلة اختيار من متعدد وإجابات قصيرة مع شرح. تقدّمك يُحفظ على هذا الجهاز.</div></div></div>
       </div>
       <h1 style="margin-top:24px">${ic("phone")} أرقام مهمة في ألمانيا</h1>
@@ -996,6 +1244,7 @@
       <h1 style="margin-top:24px">${ic("rotate-ccw")} التقدّم</h1>
       <button class="btn" id="reset">${ic("rotate-ccw")} مسح كل التقدّم والكلمات</button>
     </section>`;
+    const hb = $("#h-back"); if (hb) hb.onclick = function () { inAppBack("#/more"); };
     $("#reset").onclick = () => { if (confirm("هل تريد فعلاً مسح كل التقدّم؟")) { store.done = {}; store.scores = {}; store.words = []; store.review = []; store.favs = []; save(); toast("تم المسح."); } };
   }
 

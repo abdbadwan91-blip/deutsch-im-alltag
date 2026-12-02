@@ -16,7 +16,7 @@
     lists: {},
     addList(id, cats) { this.lists[id] = cats; },
     setAudio(m) { this.audio = m; },
-    setMeta(m) { this.levels = m.levels; this.topics = m.topics; this.collections = m.collections || []; this.listMeta = m.lists || []; },
+    setMeta(m) { this.levels = m.levels; this.topics = m.topics; this.collections = m.collections || []; this.listMeta = m.lists || []; this.groups = m.groups || []; },
   });
 
   // ---------- Text-Hilfen ----------

@@ -4,7 +4,7 @@
 # Schlüssel: KEYSTORE (Standard /workspace/android-keys/release.jks) + KS_PASS_FILE (Passwortdatei, nie ins Repo!).
 set -euo pipefail
 cd "$(dirname "$0")"
-VNAME="${VNAME:-1.4.0}"; VCODE="${VCODE:-5}"
+VNAME="${VNAME:-1.5.0}"; VCODE="${VCODE:-6}"
 UPDATE_URL="${UPDATE_URL:-https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/version.json}"
 CLEARTEXT="${CLEARTEXT:-0}"
 NOTES="${NOTES:-}"

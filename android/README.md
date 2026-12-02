@@ -39,7 +39,7 @@ keytool -genkeypair -keystore release.jks -storetype PKCS12 -alias deutsch -keya
 
 # كل مرة: يبني cards.json من بيانات الموقع، ينسخ الموقع (بدون الصوت)، يترجم ويوقّع
 cd deutsch-app/android
-VNAME=1.4.0 VCODE=5 ANDROID_HOME=/workspace/android/sdk ./build.sh   # → ../app/deutsch-im-alltag.apk + ../app/version.json
+VNAME=1.5.0 VCODE=6 ANDROID_HOME=/workspace/android/sdk ./build.sh   # → ../app/deutsch-im-alltag.apk + ../app/version.json
 ```
 بعد البناء يُكتب `app/version.json` (versionCode، versionName، رابط الـAPK على Pages، sha256، الحجم، وملاحظات عربية قصيرة). انشر هذا الملف مع الـAPK على Pages في كل إصدار، حتى يجد التطبيق التحديث. يمكن تمرير الملاحظات بـ `NOTES='…' ./build.sh`.
 

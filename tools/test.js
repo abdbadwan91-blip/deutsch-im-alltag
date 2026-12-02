@@ -7,14 +7,15 @@ const BASE='http://localhost:8765/index.html';
  const ctx=await b.newContext({viewport:{width:1280,height:900},deviceScaleFactor:1,locale:'ar'});
  const p=await ctx.newPage();
  p.on('console',m=>{if(m.type()==='error')errs.push(m.text())}); p.on('pageerror',e=>errs.push(e.message));
- await p.goto(BASE); await p.waitForSelector('.card');
+ await p.goto(BASE); await p.waitForSelector('.gtile');
  const r={};
- r.cards=await p.locator('.card[data-id]').count();
+ r.groups=await p.locator('.gtile').count();
+ r.cards=0;
  r.dir=await p.evaluate(()=>document.documentElement.dir);
  await p.screenshot({path:SS+'01-home.png',fullPage:false});
  await p.screenshot({path:SS+'01-home-full.png',fullPage:true});
  // dialogue
- await p.click('.card[data-id="d05"]'); await p.waitForSelector('#sec-dlg .w');
+ await p.goto(BASE+'#/d/d05'); await p.waitForSelector('#sec-dlg .w');
  r.deDir=await p.evaluate(()=>getComputedStyle(document.querySelector('p.de')).direction);
  r.playAll=await p.locator('#btn-playall').isVisible(); r.linePlay=await p.locator('.ln .play').count();
  // word click
@@ -73,11 +74,13 @@ const BASE='http://localhost:8765/index.html';
  // mobile
  const m=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true});
  const mp=await m.newPage(); mp.on('pageerror',e=>errs.push('m:'+e.message));
- await mp.goto(BASE); await mp.waitForSelector('.card'); await mp.screenshot({path:SS+'08-mobile-home.png'});
+ await mp.goto(BASE); await mp.waitForSelector('.gtile'); await mp.screenshot({path:SS+'08-mobile-home.png'});
  await mp.goto(BASE+'#/d/d07'); await mp.waitForSelector('.w');
  await mp.locator('.ln[data-i="1"] .w',{hasText:/^Adresse$/}).first().tap(); await mp.waitForSelector('.pop'); await mp.waitForTimeout(300);
  await mp.screenshot({path:SS+'09-mobile-word-sheet.png'});
  await mp.locator('.pop .x').tap(); 
+ const tools=mp.locator('#btn-tools');
+ if (await tools.isVisible()) await tools.tap();
  await mp.locator('#btn-sel').tap(); await mp.waitForTimeout(100);
  // line 1 of d07: "Guten Tag. Ich bin vor einer Woche umgezogen und möchte meine neue Adresse anmelden."
  await mp.locator('.w[data-l="1"][data-w="2"]').tap(); await mp.locator('.w[data-l="1"][data-w="7"]').tap(); await mp.waitForSelector('.pop'); await mp.waitForTimeout(300);

@@ -11,14 +11,14 @@ const { chromium } = require('playwright');
   await p.locator('.pop .x').click();
   await p.locator('#sec-dlg .ln[data-i="2"] .w').nth(1).click(); await p.locator('.pop .x').click(); // zweites Mal → Zähler
   // Mehrwort-Auswahl über Auswahl-Modus
-  await p.locator('#btn-sel').click(); await p.locator('#sec-dlg .ln[data-i="4"] .w').nth(0).click(); await p.locator('#sec-dlg .ln[data-i="4"] .w').nth(2).click();
+  const tools = p.locator('#btn-tools'); if (await tools.isVisible()) await tools.click(); await p.locator('#btn-sel').click(); await p.locator('#sec-dlg .ln[data-i="4"] .w').nth(0).click(); await p.locator('#sec-dlg .ln[data-i="4"] .w').nth(2).click();
   await p.waitForSelector('.pop'); out.phrase = await p.locator('.pop .gw').textContent(); await p.locator('.pop .x').click();
   // Stern
   await p.locator('#sec-dlg .ln[data-i="3"] .fav').click(); out.starOn = await p.locator('#sec-dlg .ln[data-i="3"] .fav').evaluate((e) => e.classList.contains('on'));
   await p.screenshot({ path: shots + 'web_star_on_line.png' });
   const st = await p.evaluate(() => JSON.parse(localStorage.getItem('deutschApp.v1')));
   out.review = st.review.map((x) => [x.de, x.ar, x.n, x.src, x.li, x.sde.slice(0, 40)]); out.favs = st.favs.map((f) => [f.k, f.de.slice(0, 40)]);
-  await p.goto(base + '#/'); out.homeRev = await p.locator('#pk-review small').textContent(); out.homeFav = await p.locator('#pk-favs small').textContent();
+  await p.goto(base + '#/'); await p.waitForSelector('#pk-review'); out.homeRev = await p.locator('#pk-review small').textContent(); out.homeFav = await p.locator('#pk-favs small').textContent();
   await p.locator('#pk-review').click(); await p.waitForSelector('.ritem'); out.revItems = await p.locator('.ritem').count(); out.mark = await p.locator('.ritem mark').first().textContent();
   await p.screenshot({ path: shots + 'web_review_list.png', fullPage: true });
   await p.locator('#rev-start').click(); await p.locator('#rc-show').click(); await p.screenshot({ path: shots + 'web_review_mode.png' });

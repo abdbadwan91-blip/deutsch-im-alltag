@@ -12,14 +12,46 @@ import java.util.Set;
 public final class Picker {
     private Picker() {}
 
-    static TextView chip(Context c, String label, boolean on) {
-        TextView t = Ui.text(c, label, 14, on ? Color.WHITE : Ui.INK, on);
-        t.setPadding(Ui.dp(c, 12), Ui.dp(c, 8), Ui.dp(c, 12), Ui.dp(c, 8));
-        style(c, t, on); return t;
+    /** Gruppenfarben wie in der Web-App (1.5). */
+    static int sourceColor(String id) {
+        if (id == null) return Ui.BLUE;
+        switch (id) {
+            case "med": return 0xFF0369A1;
+            case "amt": return 0xFF4338CA;
+            case "int": return 0xFFD97706;
+            case "top":
+            case "d": return 0xFFC45C26;
+            case "isl":
+            case "islam": return 0xFF0F766E;
+            case "fahrschule": return 0xFFDC4A1D;
+            case "umgang": return 0xFF7E22CE;
+            case "rev":
+            case "fav": return 0xFF0F2A5F;
+            default: return Ui.BLUE;
+        }
     }
-    static void style(Context c, TextView t, boolean on) {
-        Ui.ripple(t, on ? Ui.round(c, Ui.BLUE, 20) : Ui.stroke(c, 0xFFF8FAFC, Ui.LINE, 20), 0x332563EB);
-        t.setTextColor(on ? Color.WHITE : Ui.INK);
+    static int topicColor(String id) {
+        if (id == null) return Ui.BLUE;
+        switch (id) {
+            case "arzt": case "apotheke": return 0xFF0369A1;
+            case "amt": case "jobcenter": case "sozial": case "beratung": case "polizei": return 0xFF4338CA;
+            case "arbeit": case "bewerbung": return 0xFFD97706;
+            case "fuehrerschein": return 0xFFDC4A1D;
+            case "religion": return 0xFF0F766E;
+            default: return 0xFFC45C26;
+        }
+    }
+    static TextView chip(Context c, String label, boolean on) { return chip(c, label, on, Ui.BLUE); }
+    static TextView chip(Context c, String label, boolean on, int accent) {
+        TextView t = Ui.text(c, label, 14, on ? Color.WHITE : accent, on);
+        t.setPadding(Ui.dp(c, 12), Ui.dp(c, 8), Ui.dp(c, 12), Ui.dp(c, 8));
+        style(c, t, on, accent); return t;
+    }
+    static void style(Context c, TextView t, boolean on) { style(c, t, on, Ui.BLUE); }
+    static void style(Context c, TextView t, boolean on, int accent) {
+        int soft = Color.argb(0x22, Color.red(accent), Color.green(accent), Color.blue(accent));
+        Ui.ripple(t, on ? Ui.round(c, accent, 20) : Ui.stroke(c, 0xFFF8FAFC, accent, 20), soft | 0x33000000);
+        t.setTextColor(on ? Color.WHITE : accent);
         t.setTypeface(android.graphics.Typeface.create("sans-serif", on ? android.graphics.Typeface.BOLD : android.graphics.Typeface.NORMAL));
     }
 
@@ -54,8 +86,8 @@ public final class Picker {
         for (String id : Prefs.ALL_SOURCES) {
             String label = sourceName(c, id);
             if (counts) label += "  " + Cards.count(c, false, java.util.Collections.singleton(id), java.util.Collections.emptySet()) + " جملة";
-            TextView t = chip(c, label, Prefs.sources(c).contains(id));
-            t.setOnClickListener(v -> { Set<String> s = Prefs.sources(c); boolean on = !s.contains(id); if (on) s.add(id); else s.remove(id); Prefs.setSources(c, s); style(c, t, on); changed.run(); });
+            TextView t = chip(c, label, Prefs.sources(c).contains(id), sourceColor(id));
+            t.setOnClickListener(v -> { Set<String> s = Prefs.sources(c); boolean on = !s.contains(id); if (on) s.add(id); else s.remove(id); Prefs.setSources(c, s); style(c, t, on, sourceColor(id)); changed.run(); });
             f.addView(t);
         }
         return f;
@@ -65,9 +97,9 @@ public final class Picker {
         Cards.load(c);
         FlowLayout f = new FlowLayout(c);
         for (String id : Cards.TOPICS.keySet()) {
-            TextView t = chip(c, Cards.TOPICS.get(id)[0], Prefs.topics(c).contains(id));
+            TextView t = chip(c, Cards.TOPICS.get(id)[0], Prefs.topics(c).contains(id), topicColor(id));
             t.setTextSize(13);
-            t.setOnClickListener(v -> { Set<String> s = Prefs.topics(c); boolean on = !s.contains(id); if (on) s.add(id); else s.remove(id); Prefs.setTopics(c, s); style(c, t, on); changed.run(); });
+            t.setOnClickListener(v -> { Set<String> s = Prefs.topics(c); boolean on = !s.contains(id); if (on) s.add(id); else s.remove(id); Prefs.setTopics(c, s); style(c, t, on, topicColor(id)); changed.run(); });
             f.addView(t);
         }
         return f;
