@@ -8,6 +8,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.view.Window;
 import android.webkit.JavascriptInterface;
+import android.webkit.PermissionRequest;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
@@ -47,10 +48,45 @@ public class MainActivity extends Activity {
             @Override public boolean onConsoleMessage(android.webkit.ConsoleMessage m) {
                 android.util.Log.i("DeutschWeb", m.messageLevel() + " " + m.message() + " @" + m.sourceId() + ":" + m.lineNumber()); return true;
             }
+            @Override public void onPermissionRequest(final PermissionRequest request) {
+                runOnUiThread(() -> {
+                    try {
+                        if (android.Manifest.permission.RECORD_AUDIO.equals(micNeed(request))
+                                && checkSelfPermission(android.Manifest.permission.RECORD_AUDIO) == android.content.pm.PackageManager.PERMISSION_GRANTED) {
+                            request.grant(request.getResources());
+                        } else if (micNeed(request) != null) {
+                            pendingWebPerm = request;
+                            Voice.requestMic(MainActivity.this);
+                        } else {
+                            request.deny();
+                        }
+                    } catch (Exception e) { try { request.deny(); } catch (Exception ignored) {} }
+                });
+            }
         });
         setContentView(web);
         String hash = getIntent().getStringExtra("hash");
         if (b != null) web.restoreState(b); else web.loadUrl(ORIGIN + "index.html" + (hash != null ? hash : ""));
+    }
+
+    private PermissionRequest pendingWebPerm;
+
+    private static String micNeed(PermissionRequest r) {
+        if (r == null || r.getResources() == null) return null;
+        for (String x : r.getResources()) {
+            if (PermissionRequest.RESOURCE_AUDIO_CAPTURE.equals(x)) return android.Manifest.permission.RECORD_AUDIO;
+        }
+        return null;
+    }
+
+    @Override protected void onNewIntent(Intent i) {
+        super.onNewIntent(i);
+        setIntent(i);
+        String hash = i.getStringExtra("hash");
+        if (hash != null && web != null) {
+            final String src = "void(location.hash=" + JSONObject.quote(hash) + ")";
+            web.post(() -> { try { web.evaluateJavascript(src, null); } catch (Exception ignored) {} });
+        }
     }
 
     @Override protected void onResume() {
@@ -58,9 +94,38 @@ public class MainActivity extends Activity {
         Update.tryPendingInstall(this);
         LockService.sync(this);
         ContentUpdate.check(this, false, contentListener());
+        try { DayWidget.refreshAll(this, false); } catch (Exception ignored) {}
+    }
+    @Override protected void onDestroy() {
+        Voice.release();
+        super.onDestroy();
     }
     @Override protected void onSaveInstanceState(Bundle o) { super.onSaveInstanceState(o); web.saveState(o); }
     @Override public void onBackPressed() { if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
+
+    @Override public void onRequestPermissionsResult(int code, String[] perms, int[] res) {
+        boolean ok = res != null && res.length > 0 && res[0] == android.content.pm.PackageManager.PERMISSION_GRANTED;
+        if (code == Voice.REQ_MIC) {
+            if (ok && pendingWebPerm != null) {
+                try { pendingWebPerm.grant(pendingWebPerm.getResources()); } catch (Exception ignored) {}
+            } else if (pendingWebPerm != null) {
+                try { pendingWebPerm.deny(); } catch (Exception ignored) {}
+            }
+            pendingWebPerm = null;
+            jsEvent2("speech", "perm", "{\"granted\":" + (ok ? "true" : "false") + "}");
+        }
+    }
+
+    @Override protected void onActivityResult(int code, int result, Intent data) {
+        super.onActivityResult(code, result, data);
+        if (code == BackupIO.REQ_OPEN && result == RESULT_OK && data != null) {
+            String json = BackupIO.readUri(this, data.getData());
+            if (json != null && json.length() > 0) {
+                final String src = "void(window.onAndroidBackup&&window.onAndroidBackup(\"import\"," + JSONObject.quote(json) + "))";
+                if (web != null) web.post(() -> { try { web.evaluateJavascript(src, null); } catch (Exception ignored) {} });
+            }
+        }
+    }
 
     private static final Map<String, String> MIME = new HashMap<>();
     static {
@@ -96,6 +161,17 @@ public class MainActivity extends Activity {
         if (web == null) return;
         final String src = "void(window.onAndroidUpdate&&window.onAndroidUpdate(" + JSONObject.quote(kind) + "," + (jsonArg == null || jsonArg.length() == 0 ? "null" : jsonArg) + "))";
         runOnUiThread(() -> { try { web.evaluateJavascript(src, null); } catch (Exception ignored) {} });
+    }
+    private void jsEvent2(String fn, String kind, String jsonArg) {
+        if (web == null) return;
+        String hook = "onAndroidUpdate";
+        if ("speech".equals(fn)) hook = "onAndroidSpeech";
+        else if ("backup".equals(fn)) hook = "onAndroidBackup";
+        final String src = "void(window." + hook + "&&window." + hook + "(" + JSONObject.quote(kind) + "," + (jsonArg == null || jsonArg.length() == 0 ? "null" : jsonArg) + "))";
+        runOnUiThread(() -> { try { web.evaluateJavascript(src, null); } catch (Exception ignored) {} });
+    }
+    private Voice.Sink speechSink() {
+        return (kind, json) -> jsEvent2("speech", kind, json);
     }
     private Update.Listener webUpdate() {
         return new Update.Listener() {
@@ -155,6 +231,27 @@ public class MainActivity extends Activity {
         @JavascriptInterface public void checkContent(String force) {
             boolean f = "1".equals(force) || "true".equalsIgnoreCase(force);
             ContentUpdate.check(MainActivity.this, f, contentListener());
+        }
+
+        @JavascriptInterface public String micState() { return Voice.micState(MainActivity.this); }
+        @JavascriptInterface public void requestMic() { runOnUiThread(() -> Voice.requestMic(MainActivity.this)); }
+        @JavascriptInterface public boolean canListen() { return Voice.canListen(MainActivity.this); }
+        @JavascriptInterface public void startListen() { Voice.startListen(MainActivity.this, speechSink()); }
+        @JavascriptInterface public void stopListen() { Voice.stopListen(); }
+        @JavascriptInterface public void startRec() { Voice.startRec(MainActivity.this, speechSink()); }
+        @JavascriptInterface public void stopRec() { Voice.stopRec(true, speechSink()); }
+        @JavascriptInterface public void playRec() { Voice.playRec(speechSink()); }
+        @JavascriptInterface public void stopPlay() { Voice.stopPlay(); }
+
+        @JavascriptInterface public void shareBackup(String json) {
+            if (json == null || json.length() > 5_000_000) return;
+            runOnUiThread(() -> BackupIO.share(MainActivity.this, json));
+        }
+        @JavascriptInterface public void openBackup() {
+            runOnUiThread(() -> BackupIO.openPicker(MainActivity.this));
+        }
+        @JavascriptInterface public void refreshWidget() {
+            runOnUiThread(() -> { try { DayWidget.refreshAll(MainActivity.this, false); } catch (Exception ignored) {} });
         }
     }
 }

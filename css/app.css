@@ -543,3 +543,51 @@ html.dark .due-tag{color:#fed7aa;background:#3b2a14}
 html.dark .srs-again{background:#3a1717;color:#fecaca;border-color:#7f1d1d}
 html.dark .srs-hard{background:#3a2a12;color:#fed7aa;border-color:#9a3412}
 html.dark .srs-easy{background:#0f2e24;color:#a7f3d0;border-color:#065f46}
+
+/* 1.7: role play, shadowing, hide-German, stats, backup */
+.stats-card{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px;padding:12px 14px;border-radius:16px;background:#fff;border:1px solid var(--line);text-decoration:none;color:inherit}
+.stats-card .st{flex:1 1 28%;min-width:72px}
+.stats-card b{display:block;font-size:18px;color:var(--navy)}
+.stats-card small{color:var(--muted);font-size:11.5px}
+.stats-card .st-go{display:flex;align-items:center;color:var(--muted)}
+html.dark .stats-card{background:var(--card,#1a2330);border-color:var(--line)}
+html.dark .stats-card b{color:#e5e7eb}
+.practice{margin:10px 0 16px;padding:12px 14px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+html.dark .practice{background:var(--card,#1a2330)}
+.practice h3{margin:0 0 8px;font-size:16px;display:flex;align-items:center;gap:8px}
+.spk-pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.spk-pick button{border-radius:999px}
+.role-line{margin:10px 0;padding:10px 12px;border-radius:12px;background:#f8fafc;border:1px solid var(--line)}
+html.dark .role-line{background:#121a24}
+.role-line .exp{font-size:18px;line-height:1.6}
+.role-line .exp .ok{color:#047857;background:#d1fae5;border-radius:4px;padding:0 2px}
+.role-line .exp .miss{color:#c2410c;background:#ffedd5;border-radius:4px;padding:0 2px;text-decoration:underline;text-decoration-style:wavy}
+html.dark .role-line .exp .ok{color:#6ee7b7;background:#064e3b}
+html.dark .role-line .exp .miss{color:#fdba74;background:#3b2a14}
+.role-score{font-weight:700;font-size:20px;margin:6px 0}
+.perm-box{margin:8px 0;padding:10px 12px;border-radius:12px;background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a}
+html.dark .perm-box{background:#172554;border-color:#1e3a8a;color:#bfdbfe}
+.rec-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#dc2626;margin-inline-end:6px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hide-de .ln:not(.shown) > .bub > p.de{display:none}
+.hide-de .ln:not(.shown) > .bub > .ar{display:block !important}
+.hide-de .ln.shown > .bub > p.de{display:block}
+.rev-page.hide-de .ritem:not(.shown) .g,
+.rev-page.hide-de .ritem:not(.shown) .s{display:none}
+.rev-page.hide-de .ritem:not(.shown) .a,
+.rev-page.hide-de .ritem:not(.shown) .sa{display:block}
+.tap-hint{font-size:12px;color:var(--muted);margin-top:4px}
+.shadow-box .steps{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.shadow-box .steps span{font-size:12px;padding:2px 8px;border-radius:999px;background:#f1f5f9;color:var(--muted)}
+.shadow-box .steps span.on{background:var(--navy);color:#fff}
+.st-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:12px 0}
+.st-box{padding:14px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.st-box b{display:block;font-size:22px;color:var(--navy)}
+.st-box small{color:var(--muted)}
+html.dark .st-box{background:var(--card,#1a2330)}
+html.dark .st-box b{color:#e5e7eb}
+.bak-code{width:100%;min-height:90px;font-family:ui-monospace,monospace;font-size:12px;border-radius:10px;border:1px solid var(--line);padding:8px;direction:ltr;text-align:left}
+.bak-note{font-size:13px;color:var(--muted);margin:8px 0 14px}
+#qr-box{display:flex;justify-content:center;margin:12px 0}
+#qr-box img,#qr-box canvas{max-width:220px;background:#fff;padding:8px;border-radius:8px}
+.ln .shd{margin-inline-start:2px}

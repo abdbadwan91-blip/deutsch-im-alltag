@@ -10,3 +10,5 @@
 - Schriften: Inter, Noto Sans Arabic, Cairo – SIL Open Font License 1.1.
 - Optionale Online-Übersetzung: MyMemory API (https://mymemory.translated.net), nur auf Knopfdruck.
 - Idee „Wort antippen → Übersetzung“: inspiriert von Lute v3 (MIT) und Lector (AGPL, kein Code übernommen).
+- QR-Code (nur in der Backup-Seite, wenn die Daten kurz genug sind): qrcode-generator von Kazuhiko Arase (MIT, https://github.com/kazuhikoarase/qrcode-generator). „QR Code“ ist eine eingetragene Marke von DENSO WAVE INCORPORATED.
+- Spracherkennung: im Browser die Web Speech API (de-DE), in der Android-App der System-SpeechRecognizer; Aufnahmen bleiben auf dem Gerät und werden nicht hochgeladen.

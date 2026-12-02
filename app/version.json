@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6.0",
+  "versionCode": 8,
+  "versionName": "1.7.0",
   "apkUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/deutsch-im-alltag.apk",
-  "sha256": "261da544f8267f8ab55259627d4d6c3d96c046ea306c4b7e53ed51d8798a35f0",
-  "size": 1483207,
-  "notes": "أسرع عند الفتح، تحديث المحتوى بدون تثبيت، مراجعة ذكية، وإصلاح خدمة بطاقة القفل. بياناتك تبقى كما هي.",
-  "contentVersion": 2,
+  "sha256": "f54e0d9fbccfc00648d236ca1235c0f53849ff800c59abd4df172a1609c5b9cc",
+  "size": 1516333,
+  "notes": "احكي الدور وقلّد مع التعرّف على الكلام على جهازك (أو التسجيل للمراجعة)، وخبّي الألماني، وإحصاءات بسيطة، ونسخ احتياطي/نقل يدوي بين الموقع والهاتف بملف أو رمز، واختصار جملة اليوم على الشاشة الرئيسية. الأصوات كما في 1.6.0. بياناتك تبقى كما هي.",
+  "contentVersion": 3,
   "contentUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/content/manifest.json"
 }

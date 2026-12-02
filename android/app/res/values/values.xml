@@ -3,6 +3,8 @@
   <color name="icon_bg">#F5B301</color>
   <string name="app_name">ألماني يومي</string>
   <string name="fgs_reason">Zeigt beim Aufwecken eine Lernkarte über der (weiterhin gesperrten) Sperre an; dafür muss ein SCREEN_OFF-Empfänger aktiv bleiben.</string>
+  <string name="widget_desc">جملة ألمانية لليوم مع ترجمتها العربية</string>
+  <string name="widget_name">جملة اليوم</string>
   <style name="CardTheme" parent="@android:style/Theme.Material.NoActionBar">
     <item name="android:windowBackground">#FF0F2A5F</item>
     <item name="android:colorAccent">#2563EB</item>

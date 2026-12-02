@@ -1,18 +1,18 @@
 {
-  "contentVersion": 2,
-  "minNativeVersion": 7,
-  "notes": "تصحيح حجم الـAPK في صفحة المساعدة وذكر أن التثبيت الأول يكفي من 1.4.0 أو أحدث.",
+  "contentVersion": 3,
+  "minNativeVersion": 8,
+  "notes": "",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "96fc8721ffa829e5626c1084e957d1bde6d18a1f2f7d2db9f8736eaa65bf62db",
-      "size": 2023
+      "sha256": "142e326497b4c7c093c119a8da136240c9d14d265192d1ad040f46cfbf288b64",
+      "size": 2064
     },
     {
       "path": "css/app.css",
-      "sha256": "2e578213ecdb780137fbb24b929ea0cbd685b71a98aeceb82c8e7f9160cd5b0e",
-      "size": 40124
+      "sha256": "df70455b695cda8f4c56a0ffd38b083220941379803ee1b8309069854bbaaf3d",
+      "size": 43508
     },
     {
       "path": "js/core.js",
@@ -21,8 +21,8 @@
     },
     {
       "path": "js/app.js",
-      "sha256": "3fc839f76eb89180e57ef480827ea6e899b36be223cecbaf05ee979f98a4723a",
-      "size": 126564
+      "sha256": "1631b106739c744166a3e7f4e81426d2a4bf3c860ddd15a23eff3d4bbd222f76",
+      "size": 165545
     },
     {
       "path": "data/amt.js",
@@ -121,13 +121,13 @@
     },
     {
       "path": "assets/icons/sprite.js",
-      "sha256": "9eef2a9a9244e32909e8a58a7ce77d1bc2965ced240be2e5d3c613e4bb0f4a9f",
-      "size": 34847
+      "sha256": "8f17895564adff4c45855f7a970c231b1e6bb2def4336a7c26db80bdf6787b7e",
+      "size": 36907
     },
     {
       "path": "assets/icons/sprite.svg",
-      "sha256": "0577ffb4f1b8237c0258cbcc36029484da731dae2671870d5ea49c8a42f6673a",
-      "size": 32149
+      "sha256": "840e42d0c94f30e2bf8ebece46890b9d388ac454fcbd47dbf5dbbf225ec13b48",
+      "size": 34029
     }
   ]
 }

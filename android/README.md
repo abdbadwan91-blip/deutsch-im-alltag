@@ -14,6 +14,7 @@ APK جاهز للتحميل: **https://abdbadwan91-blip.github.io/deutsch-im-all
 - **الإسلام بالألماني** (seit 1.2.0, erweitert 1.3.0): القائمة `islam` وقسم الحوارات `isl` متاحان كمصدرين لبطاقة شاشة القفل؛ بطاقات قائمة الإسلام تعرض المصدر (السورة:الآية أو رقم الحديث).
 - **التحديث من داخل التطبيق** (منذ 1.4.0): زر «آخر التحديثات» في الصفحة الرئيسية وفي إعدادات الهاتف يتحقق من `app/version.json` على GitHub Pages (مرة كل 6 ساعات تقريباً، أو عند الضغط). إذا وُجدت نسخة أحدث يومض الزر ويعرض الملاحظات، ثم يحمّل الـAPK ويتحقق من SHA-256 ويفتح مثبّت النظام. البيانات (المراجعة، المفضلة، الإعدادات) تبقى لأن التوقيع والحزمة هما نفسهما. بعد تثبيت 1.4.0 مرة واحدة من الموقع، تأتي التحديثات التالية من الزر.
 - **تحديث المحتوى دون تثبيت APK** (منذ 1.6.0): عند فتح التطبيق يتحقق (مثل فحص النسخة، كل نحو 6 ساعات) من `content/manifest.json` على GitHub Pages. إذا كان `contentVersion` أحدث و`minNativeVersion` لا يتجاوز نسخة التطبيق، تُحمَّل الملفات المتغيّرة (data، js، css، index.html) عبر HTTPS فقط، ويُتحقق من SHA-256 لكل ملف، ثم تُستبدل ذرّياً في `files/content/live`. عند الفشل يُعاد آخر نسخة سليمة أو المحتوى المضمّن في الـAPK. إذا لزم تغيير أصلي أو جسر JS يظهر التحديث عبر الـAPK (`minNativeVersion`). بعد التحديث تظهر رسالة «تم تحديث المحتوى» وتُعاد تحميل الواجهة. يُولَّد البيان بـ `android/tools/write_content_manifest.py` أثناء `build.sh` (متغيرات `CONTENT_VERSION` و`CONTENT_URL`).
+- **احكي الدور وقلّد وإحصاءات ونسخ احتياطي واختصار الشاشة** (منذ 1.7.0، الرمز 8): جسر `SpeechRecognizer` (de-DE) مع إذن `RECORD_AUDIO` وخطوة «اسمح»، وتسجيل محلي لا يُرفع. اختصار «جملة اليوم» (`DayWidget`) يأخذ من مصادر بطاقة القفل ويفضّل البطاقات المستحقة، بألوان المجموعات. صفحة «نسخ احتياطي / نقل» تصدّر عبر ورقة المشاركة أو ملف. واجهة 1.7.0 تحتاج الجسر الجديد لذلك `contentVersion` 3 مع `minNativeVersion` 8 حتى لا تُطبَّق على مستخدمي 1.6.0 قبل تحديث الـAPK.
 - **منبّه الدراسة**: تذكير يومي بوقت تختاره (منبّه دقيق `setExactAndAllowWhileIdle`)، يُعاد جدولته بعد إعادة التشغيل أو التحديث أو تغيير الوقت.
 
 ## الأذونات ولماذا
@@ -26,6 +27,7 @@ APK جاهز للتحميل: **https://abdbadwan91-blip.github.io/deutsch-im-all
 | `USE_EXACT_ALARM` (33+) / `SCHEDULE_EXACT_ALARM` (≤32) | منبّه الدراسة في الدقيقة المحددة. بدونه: ±10 دقائق. |
 | `RECEIVE_BOOT_COMPLETED` | إعادة جدولة المنبّه وتشغيل الخدمة بعد إعادة التشغيل. |
 | `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | اختياري، يُنصح به على سامسونج/شاومي وغيرها حتى لا تُوقف الخدمة. |
+| `RECORD_AUDIO` | نطق الدور والتقليد والتعرّف على الكلام (على الجهاز فقط، لا رفع). |
 | `INTERNET` | تحميل التسجيلات الصوتية، والتحقق من التحديثات وتنزيل الـAPK. |
 | `REQUEST_INSTALL_PACKAGES` | تثبيت التحديث من داخل التطبيق عبر مثبّت النظام (بعد التحقق من SHA-256). |
 
@@ -41,9 +43,9 @@ keytool -genkeypair -keystore release.jks -storetype PKCS12 -alias deutsch -keya
 
 # كل مرة: يبني cards.json من بيانات الموقع، ينسخ الموقع (بدون الصوت)، يترجم ويوقّع
 cd deutsch-app/android
-VNAME=1.6.0 VCODE=7 ANDROID_HOME=/workspace/android/sdk ./build.sh   # → ../app/deutsch-im-alltag.apk + ../app/version.json + content/manifest.json
+VNAME=1.7.0 VCODE=8 ANDROID_HOME=/workspace/android/sdk ./build.sh   # → ../app/deutsch-im-alltag.apk + ../app/version.json + content/manifest.json
 ```
-بعد البناء يُكتب `app/version.json` (versionCode، versionName، رابط الـAPK على Pages، sha256، الحجم، وملاحظات عربية قصيرة). انشر هذا الملف مع الـAPK على Pages في كل إصدار، حتى يجد التطبيق التحديث. يمكن تمرير الملاحظات بـ `NOTES='…' ./build.sh`.
+بعد البناء يُكتب `app/version.json` (versionCode، versionName، رابط الـAPK على Pages، sha256، الحجم، وملاحظات عربية قصيرة). انشر هذا الملف مع الـAPK على Pages في كل إصدار، حتى يجد التطبيق التحديث. للمحتوى المضمّن في 1.7.0 استخدم `CONTENT_VERSION=3` (الافتراضي في `build.sh`). يمكن تمرير الملاحظات بـ `NOTES='…' ./build.sh`.
 
 مهم: التحديثات يجب أن تُوقَّع **بنفس** `release.jks`، وإلا يرفض أندرويد التحديث (يلزم حذف التطبيق أولاً). احفظ نسخة احتياطية من المفتاح وملف كلمة المرور في مكان آمن.
 `KEYSTORE` و`KS_PASS_FILE` قابلان للتغيير بمتغيرات البيئة.
