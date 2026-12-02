@@ -1,7 +1,7 @@
 {
-  "contentVersion": 1,
+  "contentVersion": 2,
   "minNativeVersion": 7,
-  "notes": "",
+  "notes": "تصحيح حجم الـAPK في صفحة المساعدة وذكر أن التثبيت الأول يكفي من 1.4.0 أو أحدث.",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
@@ -21,8 +21,8 @@
     },
     {
       "path": "js/app.js",
-      "sha256": "934d105594fadc29a04832453c8d7c8ee49a526378690c584545620a9a18412d",
-      "size": 126550
+      "sha256": "3fc839f76eb89180e57ef480827ea6e899b36be223cecbaf05ee979f98a4723a",
+      "size": 126564
     },
     {
       "path": "data/amt.js",
