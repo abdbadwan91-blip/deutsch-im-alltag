@@ -89,6 +89,14 @@ def parse_list(path, kind):
             c = dict(id=f[0], icon=f[1], title=f[2], title_ar=f[3], intro_ar=f[4] if len(f) > 4 else '', items=[]); cats.append(c); continue
         if c is None: err(f'{where} item before category'); continue
         f = [x.strip() for x in line.split(' || ')]
+        extra = {}
+        if kind == 'umgang':  # optionale Zusatzfelder: lit: / ex: / exar: (Redewendungen)
+            rest = []
+            for x in f:
+                m = re.match(r'^(lit|ex|exar): (.+)$', x)
+                if m and rest: extra[m.group(1)] = m.group(2)
+                else: rest.append(x)
+            f = rest
         if kind in ('fahrschule', 'islam'):
             if len(f) not in (2, 3): err(f'{where} fahrschule item needs DE || AR [|| note]'); continue
             it = dict(de=f[0], ar=f[1])
@@ -110,6 +118,9 @@ def parse_list(path, kind):
             O = 'للفهم فقط — لا تقلها'
             if it.get('o') and 'للفهم فقط' not in it['note']: it['note'] = (it['note'] + ' — ' if it['note'] not in ('', '—', 'خشنة') else '') + O
             if it['note'] == '—': it['note'] = ''
+        if extra:
+            if set(extra) != {'lit', 'ex', 'exar'}: err(f'{where} lit/ex/exar must come together')
+            it.update(extra)
         if '|' in it['de'] or '|' in it['ar']: err(f'{where} stray pipe')
         c['items'].append(it)
     return cats

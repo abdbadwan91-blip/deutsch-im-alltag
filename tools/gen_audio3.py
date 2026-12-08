@@ -80,7 +80,9 @@ def main():
             for it in c['items']:
                 if lid == 'fahrschule': v = {'L': 'm1', 'S': 'f1', 'P': 'm2'}.get(it.get('who'), 'f1' if k % 2 else 'm1')
                 else: v = 'm1' if k % 2 == 0 else 'f1'
-                jobs.append((lid, str(it['i']), it['de'], v, BITRATE)); k += 1
+                jobs.append((lid, str(it['i']), it['de'], v, BITRATE))
+                if it.get('ex'): jobs.append((lid, 'e' + str(it['i']), it['ex'], 'f1' if v == 'm1' else 'm1', BITRATE))  # Beispielsatz, andere Stimme
+                k += 1
     wmap = {}
     if words:
         seen = {}

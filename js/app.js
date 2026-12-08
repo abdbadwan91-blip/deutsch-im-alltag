@@ -771,7 +771,7 @@
     const q = filter.q.trim().toLowerCase();
     if (q && !filter.topic) {
       (DA.listMeta || []).forEach((l) => {
-        const hits = listItems(l.id).filter((it) => [it.de, it.std || "", it.ar, it.note || ""].join(" ").toLowerCase().includes(q));
+        const hits = listItems(l.id).filter((it) => [it.de, it.std || "", it.ar, it.note || "", it.lit || "", it.ex || "", it.exar || ""].join(" ").toLowerCase().includes(q));
         if (hits.length) out += `<section class="level"><div class="level-h"><div class="tico" style="background:${l.color}">${ic(l.icon)}</div><div><h2>${esc(l.ar)}</h2><p>${hits.length} نتيجة</p></div></div>
           <div class="plist">${hits.slice(0, 12).map((it) => `<a class="pitem hit" href="#/list/${l.id}/${it.i}"><span class="ib">${ic(it.cat.icon || l.icon)}</span><div class="txt"><div class="g" lang="de">${esc(it.de)}</div>${it.std && it.std !== it.de ? `<div class="std" lang="de">= ${esc(it.std)}</div>` : ""}<div class="a">${esc(it.ar)}</div></div></a>`).join("")}</div>
           ${hits.length > 12 ? `<p class="more">… و${hits.length - 12} نتائج أخرى — <a href="#/list/${l.id}?q=${encodeURIComponent(filter.q.trim())}">اعرضها كلها في القائمة</a></p>` : ""}</section>`;
@@ -830,7 +830,9 @@
         <div class="lrow"><p class="de" lang="de" dir="ltr">${who}${de}</p>
           <span class="tools"><button class="ib play" title="استمع">${ic("volume-2")}</button><button class="ib sv" title="احفظ في كلماتي">${ic(isSaved(it.de) ? "bookmark-check" : "bookmark")}</button>${starBtn(id, it.i)}</span></div>
         ${it.std && it.std !== it.de ? `<div class="std" lang="de" dir="ltr"><small>Standard:</small> ${esc(it.std)}</div>` : ""}
-        <div class="ar-m">${esc(it.ar)}</div>
+        ${it.lit ? `<div class="lit"><b>حرفياً:</b> ${esc(it.lit)}</div>` : ""}
+        <div class="ar-m">${it.lit ? "<b>المعنى الحقيقي:</b> " : ""}${esc(it.ar)}</div>
+        ${it.ex ? `<div class="exrow"><button class="ib playx" title="استمع إلى المثال">${ic("volume-2")}</button><div class="exb"><p class="exde" lang="de" dir="ltr">${esc(it.ex)}</p><p class="exar">${esc(it.exar || "")}</p></div></div>` : ""}
         ${it.note || flags ? `<div class="note">${flags}${it.note ? `<span>${esc(it.note)}</span>` : ""}</div>` : ""}
       </div></div>`;
   }
@@ -877,6 +879,7 @@
         const i = +el.dataset.i; const it = d.items[i];
         $(".play", el).onclick = (e) => { e.stopPropagation(); Player.playing = false; Player.playLine(d, i); };
         bindStar(el, d, i);
+        const px = $(".playx", el); if (px) px.onclick = (e) => { e.stopPropagation(); Speech.stop(); Player.playing = false; Player.playFile(`assets/audio/${d.id}/e${i}.mp3?${AUDIO_V}`, (ok) => { if (!ok) speakText2(it.ex, d, i); }); };
         $(".sv", el).onclick = (e) => { e.stopPropagation(); toggleSave({ de: it.de, key: it.de, ar: it.ar, info: it.std && it.std !== it.de ? "= " + it.std : "" }); $(".sv", el).innerHTML = ic(isSaved(it.de) ? "bookmark-check" : "bookmark"); };
       });
       $$("#lbody .w").forEach((w) => w.addEventListener("click", onWordClick));

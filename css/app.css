@@ -274,6 +274,12 @@ footer.foot{max-width:1080px;margin:0 auto;padding:0 16px 40px;color:var(--muted
 .litem .lrow .de{flex:1;margin:0;direction:ltr;text-align:left;font-size:17px;font-weight:600;color:var(--navy);line-height:1.6}
 .litem .tools{display:flex;gap:2px;flex:none}
 .litem .ar-m{font-size:15px;color:#334155;margin-top:2px}
+.litem .lit{font-size:14px;color:#7c2d12;background:#fff7ed;border:1px dashed #fdba74;border-radius:8px;padding:3px 8px;margin-top:4px}
+.litem .ar-m b{color:var(--navy)}
+.litem .exrow{display:flex;gap:6px;align-items:flex-start;margin-top:8px;padding-top:6px;border-top:1px solid var(--line)}
+.litem .exb{flex:1}
+.litem .exde{margin:0;direction:ltr;text-align:left;font-size:15px;color:var(--navy);line-height:1.5}
+.litem .exar{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
 .litem .note{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;font-size:13px;color:var(--muted)}
 .who-b{display:inline-block;color:#fff;border-radius:6px;padding:0 6px;font-size:11.5px;font-family:var(--ar);font-weight:600;margin-inline-end:6px;vertical-align:2px}
 .flag{display:inline-block;border-radius:99px;padding:0 8px;font-size:12px;font-weight:600}

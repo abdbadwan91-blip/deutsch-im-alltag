@@ -1,18 +1,18 @@
 {
-  "contentVersion": 9,
+  "contentVersion": 10,
   "minNativeVersion": 8,
-  "notes": "حوار جديد في قسم الدين: عيد مبارك وتهنئة العيد بعد رمضان (مع المصادر)، وتدقيق ترجمات الكلمات والجمل في الحوارات الجديدة وتصحيح عدد منها",
+  "notes": "تعابير ألمانية جديدة لا تُترجم حرفياً (81 تعبيراً مع المعنى الحرفي والحقيقي ومثال صوتي) في قسم لغة الشارع",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "d1d6fd6781a56cf2bf6d1f1109da350c408734e72a6b9a5a35a2c5d603237683",
+      "sha256": "160bedf86a35d0cf413510b3c5f66d7c95730d3d0a581cd9b1f5ee9fcfee9f86",
       "size": 2220
     },
     {
       "path": "css/app.css",
-      "sha256": "37dde2eb4b2579185863c31e20edb310a8091712e27e10fb51894f52facda5f7",
-      "size": 50144
+      "sha256": "843f3da52963818ff1e7f38a8860dbecaed510507a8543f19d21cd318ea5eb3e",
+      "size": 50624
     },
     {
       "path": "js/core.js",
@@ -21,8 +21,8 @@
     },
     {
       "path": "js/app.js",
-      "sha256": "96651b6b67cbb627b854486b4426fb1e04bfe8394a20a3cf60c3c028bb743919",
-      "size": 169626
+      "sha256": "785e1af1f5512bb9193bdcbfc8022e1361f2ee628cd73423db5b44aca1074349",
+      "size": 170306
     },
     {
       "path": "data/amt.js",
@@ -31,12 +31,12 @@
     },
     {
       "path": "data/audio.js",
-      "sha256": "1052b98a46c34c699b99d7f3b00d1b1a477174d62e5b9dfdeed8ab7e039a4215",
+      "sha256": "461435c02711e599fffc5d55765c17b8fa5a2f4a67bada1de9a8b651c664db0a",
       "size": 4356
     },
     {
       "path": "data/catalog.js",
-      "sha256": "ad4da7b975fdf2529b319d468798ee6a898a34d741498955da1967cc1d041c6b",
+      "sha256": "4e0a2664dc837c39e1a1fb63eedad3e3cdbcf7237a2b1f84a0edc3e2bbcdc77e",
       "size": 102772
     },
     {
@@ -76,8 +76,8 @@
     },
     {
       "path": "data/lexicon2.js",
-      "sha256": "ad57c2d872352606f461e375031aabb3a291f6dc504b3721de9f6dd4c0a08ecf",
-      "size": 184491
+      "sha256": "d5ac285705dd015a9e5e3b4d43b887de203fa1398c53d35a4a5a190b16c9328e",
+      "size": 187948
     },
     {
       "path": "data/list_fahrschule.js",
@@ -91,8 +91,8 @@
     },
     {
       "path": "data/list_umgang.js",
-      "sha256": "75eca982a5b1849d5c418ff9bf74d423ed469cf58f005955169c9569b46cb562",
-      "size": 91445
+      "sha256": "26b9cc7b99e4049738a2d7d82274cd8bf24b3f2995cfe7e25fce6f0a78c78375",
+      "size": 120831
     },
     {
       "path": "data/med.js",
@@ -116,8 +116,8 @@
     },
     {
       "path": "data/wordaudio.js",
-      "sha256": "74a4eb20cfc2eb1a02fab4e3d00ca6a329294764c393e17b2c9743fc3540b231",
-      "size": 134586
+      "sha256": "dafe10b449f709b8483748a7f883bc61079a41c8ae99a24f0363246aee3e06d7",
+      "size": 136219
     },
     {
       "path": "assets/icons/sprite.js",

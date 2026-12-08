@@ -1347,6 +1347,85 @@ Mondsichel|الهلال|f|die Mondsichel
 Muslimen|المسلمين|pl|der Muslim
 Sichtung|الرؤية (رؤية الهلال)|f|die Sichtung
 Vorabend|الليلة السابقة / عشية|m|der Vorabend
+Abwarten|الانتظار / أن تنتظر|n|das Abwarten
+Angel|مفصّل الباب (Tür und Angel = على عجل)|f|die Angel
+Apfel|تفاحة|m|der Apfel
+Ärmel|كمّ (القميص)|m|der Ärmel
+aufgestanden|نهض / قام من النوم|v|aufstehen
+Bärendienst|خدمة سيئة تضرّ صاحبها|m|der Bärendienst
+Bauch|بطن|m|der Bauch
+beißen|يعضّ|v|biss, hat gebissen
+Blume|زهرة|f|die Blume
+böhmische|بوهيمية (من منطقة بوهيميا)|adj|böhmisch
+brechen|يكسر|v|brach, hat gebrochen
+Brei|عصيدة|m|der Brei
+dazugeben|يضيف / يُدلي بـ|v|gab dazu, hat dazugegeben
+Decke|سقف / بطانية|f|die Decke
+Dicke|سميكة / كثيفة|adj|dick
+dickes|سميك|adj|dick
+Dörfer|قرى|pl|das Dorf
+Drücker|الزناد / المقبض (auf den letzten Drücker = في آخر لحظة)|m|der Drücker
+dumm|غبي|adj|
+Eis|جليد / آيس كريم|n|das Eis
+Elefanten|فيل (مفعول به)|m|der Elefant
+enger|أضيق|adj|eng
+erweisen|يُقدّم / يُظهر|v|erwies, hat erwiesen
+falschen|الخاطئ|adj|falsch
+Fell|فروة الحيوان|n|das Fell
+Fix|سريع|adj|fix
+Flamme|لهب|f|die Flamme
+Flinte|بندقية صيد|f|die Flinte
+Frosch|ضفدع|m|der Frosch
+fünfte|الخامس|adj|fünf
+Gipfel|قمّة (الجبل)|m|der Gipfel
+glühenden|متّقد / متوهّج|adj|glühend
+greifen|يُمسك / يمدّ يده|v|griff, hat gegriffen
+Groschen|عملة صغيرة قديمة (10 فينيغ)|m|der Groschen
+Gürtel|حزام|m|der Gürtel
+Haar|شعرة / شعر|n|das Haar
+Hase|أرنب بري|m|der Hase
+herumführen|يُدير حول / يُضلّل|v|führte herum, hat herumgeführt
+herumreden|يدور حول الموضوع|v|redete herum, hat herumgeredet
+Herzen|قلب (مع Stein vom Herzen)|n|das Herz
+Himmel|سماء|m|der Himmel
+Holzweg|طريق الحطّابين (auf dem Holzweg = على طريق خاطئ)|m|der Holzweg
+Hörnern|قرون|pl|das Horn
+kalte|باردة|adj|kalt
+Karten|أوراق اللعب|pl|die Karte
+Kaugummi|علكة|m|der Kaugummi
+Kohlen|فحم|pl|die Kohle
+Korn|حبوب / قمح|n|das Korn
+Mücke|بعوضة|f|die Mücke
+Murmeltier|المرموط (حيوان يسبت في الشتاء)|n|das Murmeltier
+Musik|موسيقى|f|die Musik
+Nerven|أعصاب|pl|der Nerv
+packen|يُمسك بقوة / يحزم|v|packte, hat gepackt
+Palme|نخلة|f|die Palme
+Ponyhof|مزرعة مهور (مكان لطيف)|m|der Ponyhof
+Runden|دورات / جولات|pl|die Runde
+Sand|رمل|m|der Sand
+sauren|الحامض|adj|sauer
+Schimmer|بصيص / لمعة (keinen Schimmer = لا فكرة)|m|der Schimmer
+Schmetterlinge|فراشات|pl|der Schmetterling
+Senf|خردل|m|der Senf
+spanisch|إسباني|adj|
+Staub|غبار|m|der Staub
+Stein|حجر|m|der Stein
+Stier|ثور|m|der Stier
+Strich|خطّ / شطبة|m|der Strich
+Ton|نغمة / نبرة الصوت|m|der Ton
+verkaufen|يبيع|v|verkaufte, hat verkauft
+Wind|ريح|m|der Wind
+Wink|إشارة / تلميح|m|der Wink
+Wolken|غيوم|pl|die Wolke
+Zaunpfahl|عمود السياج|m|der Zaunpfahl
+Zeilen|أسطر|pl|die Zeile
+zerbrechen|يكسر / ينكسر|v|zerbrach, hat zerbrochen
+Zeug|أدوات / عدّة (sich ins Zeug legen = يبذل جهده)|n|das Zeug
+zudrücken|يُغلق بالضغط|v|drückte zu, hat zugedrückt
+zulegen|يُضيف / يقتني|v|legte zu, hat zugelegt
+Zunge|لسان|f|die Zunge
+zusammenbeißen|يشدّ على أسنانه|v|biss zusammen, hat zusammengebissen
 Schei|(بداية كلمة Scheibenkleister/Scheiße)|int|
 Cybermobbing|تنمّر إلكتروني|n|
 falsch|خطأ|adj|
