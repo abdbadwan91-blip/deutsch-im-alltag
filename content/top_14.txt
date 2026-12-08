@@ -1,0 +1,242 @@
+# Neue Dialoge (importiert aus deutsch-app-new-dialogues/new_05.txt)
+=== top66 | 1 | vertraege | Strom anmelden nach dem Umzug | تسجيل الكهرباء بعد الانتقال
+@ السيدة أمل انتقلت مع عائلتها إلى شقة جديدة في فيزل في 1 مارس. تتصل بخدمة العملاء في شركة المرافق البلدية (Stadtwerke) لتسجيل الكهرباء باسمها.
+A = Herr Wolff | موظف خدمة العملاء في Stadtwerke | m
+B = Frau Amal | زبونة جديدة | f
+A: Stadtwerke, Kundenservice, Wolff. | Was kann ich für Sie tun? || شركة المرافق البلدية، خدمة العملاء، فولف. | ماذا أستطيع أن أفعل لكِ؟
+B: Guten Tag, mein Name ist Amal Darwish. | Wir sind umgezogen und ich möchte den Strom für die neue Wohnung anmelden. || نهارك سعيد، اسمي أمل درويش. | انتقلنا وأريد تسجيل الكهرباء للشقة الجديدة.
+A: Gern. | Wie ist die neue Adresse? || بكل سرور. | ما العنوان الجديد؟
+B: Goethestraße 15 in Wesel, erster Stock rechts. || شارع غوته رقم 15 في فيزل، الطابق الأول يمين.
+A: Und seit wann wohnen Sie dort? || ومنذ متى تسكنين هناك؟
+B: Seit dem 1. März. || منذ 1 مارس.
+A: Haben Sie die Zählernummer? | Sie steht vorne auf dem Stromzähler. || هل عندكِ رقم العدّاد؟ | إنه مكتوب في الأمام على عدّاد الكهرباء.
+B: Ja, Moment, ich sehe sie. | Ich lese sie Ihnen vor. || نعم، لحظة، أراه. | سأقرؤه لك.
+A: Danke. | Und den Zählerstand vom Einzugstag? || شكراً. | وقراءة العدّاد من يوم الانتقال؟
+B: Ich habe am 1. März ein Foto gemacht. | Der Zähler stand bei 23.518 Kilowattstunden. || صوّرته يوم 1 مارس. | العدّاد كان يشير إلى 23.518 كيلوواط ساعي.
+A: Sehr gut, das ist wichtig. | Wie viele Personen wohnen im Haushalt? || ممتاز، هذا مهمّ. | كم شخصاً يعيش في البيت؟
+B: Vier, mein Mann, ich und zwei Kinder. || أربعة، زوجي وأنا وطفلان.
+A: Dann schlage ich einen monatlichen Abschlag von 95 Euro vor. | Nach einem Jahr bekommen Sie eine Abrechnung. || إذن أقترح دفعة شهرية قدرها 95 يورو. | بعد سنة تحصلين على كشف حساب.
+B: Gibt es auch einen günstigeren Tarif? || هل يوجد أيضاً تعرفة أرخص؟
+A: Ja, unseren Online-Tarif mit zwölf Monaten Laufzeit. | Dann kostet die Kilowattstunde etwas weniger. || نعم، تعرفتنا عبر الإنترنت بمدّة اثني عشر شهراً. | عندها يكلّف الكيلوواط ساعي أقلّ قليلاً.
+B: Den nehme ich. | Kann das Geld automatisch von meinem Konto abgebucht werden? || سآخذها. | هل يمكن أن يُسحب المال تلقائياً من حسابي؟
+A: Ja, per Lastschrift. | Nennen Sie mir bitte Ihre IBAN. || نعم، بالخصم المباشر. | أعطيني من فضلك رقم IBAN الخاص بكِ.
+B: Moment, ich lese sie Ihnen vor. | Bekomme ich danach eine Bestätigung? || لحظة، سأقرؤه لك. | هل أحصل بعد ذلك على تأكيد؟
+A: Ja, in den nächsten Tagen per Post und per E-Mail. | Dort steht auch Ihre Kundennummer. || نعم، في الأيام القادمة بالبريد وبالبريد الإلكتروني. | وفيه أيضاً رقم الزبون الخاص بكِ.
+B: Super, vielen Dank für Ihre Hilfe! || رائع، شكراً جزيلاً على مساعدتك!
+p: Ich möchte den Strom anmelden = أريد تسجيل الكهرباء
+p: Seit wann wohnen Sie dort? = منذ متى تسكن هناك؟
+p: Der Zähler stand bei … = العدّاد كان يشير إلى …
+p: Ich schlage einen Abschlag von … vor = أقترح دفعة شهرية قدرها …
+p: Gibt es einen günstigeren Tarif? = هل توجد تعرفة أرخص؟
+p: Den nehme ich = سآخذه
+p: vom Konto abbuchen = يسحب من الحساب
+p: Bekomme ich eine Bestätigung? = هل أحصل على تأكيد؟
+v: die Stadtwerke (Pl.) = شركة المرافق البلدية (كهرباء، غاز، ماء)
+v: der Stromzähler, - = عدّاد الكهرباء
+v: die Zählernummer, -n = رقم العدّاد
+v: der Zählerstand, -¨e = قراءة العدّاد
+v: die Kilowattstunde, -n = الكيلوواط ساعي
+v: der Abschlag, -¨e = الدفعة الشهرية المسبقة
+v: der Tarif, -e = التعرفة
+v: die Laufzeit, -en = مدّة العقد
+v: die Lastschrift, -en = الخصم المباشر
+tip: صوّر عدّاد الكهرباء والغاز والماء يوم الانتقال — هذه الصورة تحميك من دفع استهلاك الساكن السابق. إذا لم تختر شركة، تحصل تلقائياً على الكهرباء من المزوّد الأساسي في منطقتك (Grundversorgung)، لكنها غالباً أغلى. قارن الأسعار، وانتبه لمدّة العقد. الدفعة الشهرية (Abschlag) تقدير فقط، والحساب النهائي يأتي مرة في السنة.
+q: Seit wann wohnt Familie Darwish in der neuen Wohnung? || منذ متى تسكن العائلة في الشقة الجديدة؟ || Seit dem 1. Januar ;; *Seit dem 1. März ;; Seit gestern || «Seit dem 1. März».
+q: Wo steht die Zählernummer? || أين يوجد رقم العدّاد؟ || Im Mietvertrag ;; *Vorne auf dem Stromzähler ;; Auf der Rechnung des Vormieters || هذا ما قاله الموظف.
+q: Wie hoch ist der monatliche Abschlag? || كم الدفعة الشهرية؟ || 65 Euro ;; *95 Euro ;; 120 Euro || «einen monatlichen Abschlag von 95 Euro».
+q: Wie bezahlt Frau Amal? || كيف تدفع أمل؟ || Bar ;; *Per Lastschrift ;; Mit Kreditkarte || «Ja, per Lastschrift».
+t: Ergänzen Sie: „Gibt es auch einen günstigeren …?“ || أكمل || tarif || Tarif || «der Tarif» = التعرفة.
+
+=== top67 | 2 | vertraege | Ein Schaden für die Haftpflichtversicherung | ضرر لتأمين المسؤولية الشخصية
+@ أثناء زيارة عند صديقه ماركو، أوقع السيد يوسف دون قصد حاسوب صديقه المحمول عن الطاولة، فانكسرت الشاشة. يوسف عنده تأمين مسؤولية شخصية، فيتصل بشركة التأمين.
+A = Frau Roth | موظفة في قسم الأضرار في شركة التأمين | f
+B = Herr Yousef | مؤمَّن عليه | m
+A: Schadenservice, Roth, guten Tag. || خدمة الأضرار، روت، نهارك سعيد.
+B: Guten Tag. | Ich möchte einen Schaden für meine Privathaftpflicht melden. | Meine Versicherungsnummer ist 4471-0932. || نهارك سعيد. | أريد أن أبلغ عن ضرر لتأمين المسؤولية الشخصية. | رقم تأميني هو 4471-0932.
+A: Danke, Herr Yousef, ich habe Ihren Vertrag gefunden. | Was ist passiert? || شكراً يا سيد يوسف، وجدت عقدك. | ماذا حدث؟
+B: Ich war am Samstagabend bei einem Freund zu Besuch. | Beim Aufstehen bin ich am Kabel hängen geblieben, und sein Laptop ist vom Tisch gefallen. | Jetzt ist der Bildschirm kaputt. || كنت مساء السبت في زيارة عند صديق. | عند وقوفي علقت قدمي بالسلك، فوقع حاسوبه المحمول عن الطاولة. | والآن الشاشة مكسورة.
+A: Das ist ärgerlich. | Hatten Sie den Laptop ausgeliehen, oder haben Sie ihn nur aus Versehen heruntergerissen? || هذا مزعج. | هل كنت قد استعرت الحاسوب، أم أوقعته فقط دون قصد؟
+B: Nein, ausgeliehen hatte ich ihn nicht. | Er stand auf dem Tisch, und mein Freund hat damit gearbeitet. || لا، لم أكن قد استعرته. | كان على الطاولة، وصديقي كان يعمل عليه.
+A: Gut, das ist wichtig für uns. | Wie alt ist der Laptop, und was hat er gekostet? || جيد، هذا مهمّ بالنسبة لنا. | كم عمر الحاسوب، وكم كان ثمنه؟
+B: Er ist drei Jahre alt und hat damals 900 Euro gekostet. | Mein Freund hat noch die Rechnung. || عمره ثلاث سنوات وكان ثمنه آنذاك 900 يورو. | صديقي ما زال يحتفظ بالفاتورة.
+A: Bitte beachten Sie: | Die Haftpflicht zahlt nicht den Neupreis, sondern den Zeitwert, also was der Laptop heute noch wert ist. | Oder die Reparatur, wenn sie günstiger ist. || انتبه من فضلك: | تأمين المسؤولية لا يدفع سعر الجهاز الجديد، بل قيمته الحالية، أي ما يساوي الحاسوب اليوم. | أو تكلفة الإصلاح، إذا كانت أرخص.
+B: Verstehe. | Was brauchen Sie von mir? || فهمت. | ماذا تحتاجين منّي؟
+A: Füllen Sie bitte die Schadenmeldung online aus. | Schicken Sie uns Fotos vom Schaden, die Rechnung und einen Kostenvoranschlag für die Reparatur. | Ihr Freund kann den Kostenvoranschlag in einem Computergeschäft machen lassen. || املأ من فضلك نموذج الإبلاغ عن الضرر عبر الإنترنت. | أرسل لنا صور الضرر، والفاتورة، وتقديراً لتكلفة الإصلاح. | صديقك يستطيع أن يطلب تقدير التكلفة من محل كمبيوتر.
+B: Das mache ich. | Soll ich meinem Freund schon Geld geben? || سأفعل ذلك. | هل أعطي صديقي مالاً منذ الآن؟
+A: Bitte versprechen Sie ihm noch keine bestimmte Summe. | Wir prüfen den Fall und zahlen dann direkt an ihn. || من فضلك لا تعده بعد بمبلغ محدّد. | سنفحص الحالة ثم ندفع له مباشرة.
+B: Und muss ich eine Selbstbeteiligung zahlen? || وهل يجب أن أدفع مساهمة ذاتية؟
+A: In Ihrem Tarif gibt es keine Selbstbeteiligung. | Ich gebe Ihnen noch die Schadennummer: 2026-HV-58813. || في تعرفتك لا توجد مساهمة ذاتية. | سأعطيك أيضاً رقم الضرر: 2026-HV-58813.
+B: Danke, ich habe sie notiert. | Wie lange dauert die Bearbeitung ungefähr? || شكراً، سجّلته. | كم تستغرق المعالجة تقريباً؟
+A: Wenn alle Unterlagen da sind, meistens zwei bis drei Wochen. || عندما تصل كل الأوراق، غالباً من أسبوعين إلى ثلاثة.
+B: Prima. | Vielen Dank, Frau Roth. || ممتاز. | شكراً جزيلاً يا سيدة روت.
+p: einen Schaden melden = يبلغ عن ضرر
+p: am Kabel hängen bleiben = تعلق قدمه بالسلك
+p: aus Versehen = دون قصد
+p: Das ist wichtig für uns = هذا مهمّ بالنسبة لنا
+p: Bitte beachten Sie = انتبه من فضلك
+p: nicht den Neupreis, sondern den Zeitwert = ليس سعر الجديد، بل القيمة الحالية
+p: einen Kostenvoranschlag machen lassen = يطلب تقديراً للتكلفة
+p: Bitte versprechen Sie noch keine Summe = من فضلك لا تعد بعد بمبلغ
+p: Wie lange dauert die Bearbeitung? = كم تستغرق المعالجة؟
+v: die Privathaftpflichtversicherung = تأمين المسؤولية الشخصية
+v: der Schaden, -¨ = الضرر
+v: die Versicherungsnummer, -n = رقم التأمين
+v: ausleihen = يستعير
+v: der Zeitwert = القيمة الحالية (بعد الاستهلاك)
+v: der Neupreis = سعر الشراء جديداً
+v: die Schadenmeldung, -en = الإبلاغ عن الضرر
+v: der Kostenvoranschlag, -¨e = تقدير التكلفة
+v: die Selbstbeteiligung = المساهمة الذاتية (جزء تدفعه بنفسك)
+v: die Schadennummer, -n = رقم ملف الضرر
+tip: تأمين المسؤولية الشخصية (Privathaftpflicht) من أهمّ التأمينات في ألمانيا وسعره غالباً منخفض. يدفع عندما تُلحق ضرراً بالآخرين دون قصد، لكنه يدفع عادةً القيمة الحالية لا سعر الجديد. انتبه: أضرار الأشياء المستعارة أو المستأجرة مستثناة في بعض العقود، والأضرار بين أفراد العائلة الذين يسكنون معك غير مشمولة. أبلغ عن الضرر بسرعة، واحتفظ بالصور والفواتير.
+q: Was ist kaputtgegangen? || ما الذي انكسر؟ || Ein Handy ;; *Der Bildschirm eines Laptops ;; Ein Fernseher || «Jetzt ist der Bildschirm kaputt».
+q: Was zahlt die Haftpflichtversicherung? || ماذا يدفع تأمين المسؤولية؟ || Immer den Neupreis ;; *Den Zeitwert oder die günstigere Reparatur ;; Gar nichts || هذا ما شرحته الموظفة.
+q: Welche Unterlagen soll Yousef schicken? || ما الأوراق التي يجب أن يرسلها يوسف؟ || Seinen Pass ;; *Fotos, Rechnung und Kostenvoranschlag ;; Seinen Mietvertrag || هذا ما طلبته.
+q: Muss Yousef eine Selbstbeteiligung zahlen? || هل يجب أن يدفع يوسف مساهمة ذاتية؟ || Ja, 150 Euro ;; *Nein ;; Ja, die Hälfte || «In Ihrem Tarif gibt es keine Selbstbeteiligung».
+t: Ergänzen Sie: „Ich möchte einen … für meine Privathaftpflicht melden.“ || أكمل || schaden || Schaden || «einen Schaden melden» = يبلغ عن ضرر.
+
+=== top68 | 2 | vertraege | Kfz-Versicherung für das erste Auto | تأمين السيارة لأول سيارة
+@ السيد عمر اشترى أول سيارة له: فولكسفاغن غولف مستعملة عمرها اثنا عشر عاماً. قبل تسجيلها يذهب إلى وكيل تأمين في فيزل.
+A = Herr Schäfer | وكيل تأمين | m
+B = Herr Omar | مشترٍ لأول سيارة | m
+A: Guten Tag, Herr Omar. | Sie brauchen eine Kfz-Versicherung, richtig? || نهارك سعيد يا سيد عمر. | تحتاج إلى تأمين سيارة، صحيح؟
+B: Ja, für meinen ersten eigenen Wagen, einen Golf, Baujahr 2014. | Ich verstehe aber den Unterschied zwischen den Versicherungen nicht. || نعم، لأول سيارة خاصّة بي، غولف موديل 2014. | لكنني لا أفهم الفرق بين التأمينات.
+A: Ich erkläre es Ihnen. | Die Kfz-Haftpflicht ist Pflicht. | Sie zahlt, wenn Sie mit Ihrem Auto anderen Menschen oder fremden Sachen einen Schaden machen. || سأشرح لك. | تأمين المسؤولية للسيارة إلزامي. | يدفع عندما تُلحق بسيارتك ضرراً بأشخاص آخرين أو بممتلكات الغير.
+B: Und mein eigenes Auto? || وسيارتي أنا؟
+A: Dafür gibt es die Kasko. | Die Teilkasko zahlt zum Beispiel bei Diebstahl, Glasbruch, Sturm, Hagel oder einem Unfall mit einem Reh. | Die Vollkasko zahlt zusätzlich, wenn Sie selbst einen Unfall verursachen oder jemand Ihr Auto mutwillig beschädigt. || لذلك يوجد تأمين «كاسكو». | الكاسكو الجزئي يدفع مثلاً عند السرقة، أو كسر الزجاج، أو العاصفة، أو البَرَد، أو حادث مع غزال. | والكاسكو الكامل يدفع بالإضافة إلى ذلك عندما تتسبّب أنت بحادث، أو عندما يُتلف أحدٌ سيارتك عمداً.
+B: Was empfehlen Sie mir? || بماذا تنصحني؟
+A: Bei einem zwölf Jahre alten Auto lohnt sich die Vollkasko meistens nicht mehr. | Haftpflicht und Teilkasko sind da eine gute Lösung. || لسيارة عمرها اثنا عشر عاماً لا يكون الكاسكو الكامل مجدياً غالباً. | المسؤولية والكاسكو الجزئي حلّ جيد في هذه الحالة.
+B: Wie viel kostet das ungefähr? || كم يكلّف ذلك تقريباً؟
+A: Das hängt von Ihrer Schadenfreiheitsklasse ab. | Seit wann haben Sie den Führerschein? || هذا يعتمد على درجة خلوّك من الحوادث. | منذ متى عندك رخصة القيادة؟
+B: Seit vier Jahren, aber ich hatte noch nie ein Auto auf meinen Namen. || منذ أربع سنوات، لكن لم تكن عندي أبداً سيارة باسمي.
+A: Dann beginnen Sie als Fahranfänger mit einer niedrigen Klasse. | Jedes Jahr ohne Unfall wird die Versicherung dann günstiger. | Fahren außer Ihnen noch andere Personen das Auto? || إذن تبدأ كسائق مبتدئ بدرجة منخفضة. | وكل سنة دون حادث يصبح التأمين أرخص. | هل يقود السيارة أشخاص آخرون غيرك؟
+B: Nur meine Frau, sie ist 30. || فقط زوجتي، عمرها 30 سنة.
+A: Gut. | Und wie viele Kilometer fahren Sie im Jahr? || جيد. | وكم كيلومتراً تقود في السنة؟
+B: Ungefähr 12.000. | Ich fahre jeden Tag zur Arbeit nach Dinslaken. || حوالي 12.000. | أذهب كل يوم إلى العمل في دينسلاكن.
+A: Dann komme ich mit 150 Euro Selbstbeteiligung bei der Teilkasko auf etwa 52 Euro im Monat. | Wenn Sie jährlich zahlen, wird es etwas günstiger. || إذن مع مساهمة ذاتية قدرها 150 يورو في الكاسكو الجزئي أصل إلى حوالي 52 يورو شهرياً. | إذا دفعت سنوياً، يصبح أرخص قليلاً.
+B: Das ist in Ordnung. | Was brauche ich für die Zulassungsstelle? || هذا مقبول. | ماذا أحتاج لمكتب تسجيل السيارات؟
+A: Ich gebe Ihnen jetzt Ihre eVB-Nummer, die elektronische Versicherungsbestätigung. | Ohne diese Nummer können Sie das Auto nicht zulassen. || سأعطيك الآن رقم eVB، أي تأكيد التأمين الإلكتروني. | دون هذا الرقم لا تستطيع تسجيل السيارة.
+B: Und wenn ich später die Versicherung wechseln möchte? || وإذا أردت لاحقاً تغيير شركة التأمين؟
+A: Die meisten Verträge laufen bis zum 31. Dezember. | Dann müssen Sie bis spätestens 30. November kündigen. | Nach einem Schaden oder einer Beitragserhöhung gibt es außerdem ein Sonderkündigungsrecht. || معظم العقود تسري حتى 31 ديسمبر. | لذلك يجب أن تُلغي حتى 30 نوفمبر على أبعد تقدير. | وبعد حادث أو رفع للقسط يوجد أيضاً حقّ إلغاء استثنائي.
+B: Danke, das war sehr verständlich erklärt. || شكراً، كان الشرح مفهوماً جداً.
+p: Die Kfz-Haftpflicht ist Pflicht = تأمين المسؤولية للسيارة إلزامي
+p: einen Schaden machen / verursachen = يُلحق ضرراً / يتسبّب بضرر
+p: Was empfehlen Sie mir? = بماذا تنصحني؟
+p: Das lohnt sich nicht mehr = لم يعد ذلك مجدياً
+p: Das hängt von … ab = هذا يعتمد على …
+p: jedes Jahr ohne Unfall = كل سنة دون حادث
+p: Ich komme auf etwa … = أصل إلى حوالي …
+p: ein Auto zulassen = يسجّل سيارة
+p: das war sehr verständlich erklärt = كان الشرح مفهوماً جداً
+v: die Kfz-Versicherung, -en = تأمين السيارة
+v: die Teilkasko / die Vollkasko = الكاسكو الجزئي / الكاسكو الكامل
+v: der Diebstahl, -¨e = السرقة
+v: der Glasbruch = كسر الزجاج
+v: der Hagel = البَرَد
+v: die Schadenfreiheitsklasse (SF-Klasse) = درجة الخلوّ من الحوادث
+v: der Fahranfänger, - = السائق المبتدئ
+v: die eVB-Nummer = رقم تأكيد التأمين الإلكتروني
+v: die Zulassungsstelle, -n = مكتب تسجيل السيارات
+v: das Sonderkündigungsrecht = حقّ الإلغاء الاستثنائي
+tip: كل سيارة مسجّلة في ألمانيا يجب أن يكون لها تأمين مسؤولية. الكاسكو اختياري: الجزئي يغطّي السرقة والزجاج والطقس والحوادث مع الحيوانات البرّية، والكامل يغطّي أيضاً أضرار سيارتك عندما تكون أنت المتسبّب. السعر يعتمد على درجة الخلوّ من الحوادث (SF-Klasse)، والعمر، ومن يقود، والكيلومترات. أحياناً يمكن نقل درجة SF من أحد الوالدين أو الزوج — اسأل عن ذلك. موعد تغيير التأمين المعتاد: الإلغاء حتى 30 نوفمبر.
+q: Welche Versicherung ist Pflicht? || أيّ تأمين إلزامي؟ || Die Vollkasko ;; *Die Kfz-Haftpflicht ;; Die Teilkasko || «Die Kfz-Haftpflicht ist Pflicht».
+q: Wann zahlt die Teilkasko? || متى يدفع الكاسكو الجزئي؟ || Wenn Omar einen Unfall verursacht ;; *Bei Diebstahl, Glasbruch oder Sturm ;; Bei einem Strafzettel || هذا ما شرحه الوكيل.
+q: Warum empfiehlt Herr Schäfer keine Vollkasko? || لماذا لا ينصح بالكاسكو الكامل؟ || Weil Omar keinen Führerschein hat ;; *Weil das Auto schon zwölf Jahre alt ist ;; Weil sie verboten ist || «lohnt sich die Vollkasko meistens nicht mehr».
+q: Was braucht Omar für die Zulassungsstelle? || ماذا يحتاج عمر لمكتب التسجيل؟ || Die Rechnung vom Händler ;; *Die eVB-Nummer ;; Ein Foto vom Auto || «Ohne diese Nummer können Sie das Auto nicht zulassen».
+t: Bis wann muss man meistens kündigen, um die Versicherung zu wechseln? || حتى متى يجب الإلغاء غالباً لتغيير التأمين؟ || 30. november ;; dreißigsten november ;; november || Bis zum 30. November. || «bis spätestens 30. November».
+
+=== top69 | 2 | vertraege | Den Stromvertrag kündigen: Anruf bei der Hotline | إلغاء عقد الكهرباء: اتصال بالخط الساخن
+@ وصلت السيد خالد رسالة من شركة الكهرباء: السعر سيرتفع بعد ستة أسابيع. وجد عرضاً أرخص ويريد الإلغاء. يتصل بالخط الساخن، وموظف خدمة العملاء يحاول إقناعه بالبقاء.
+A = Herr Sommer | موظف في الخط الساخن لشركة الكهرباء | m
+B = Herr Khaled | زبون | m
+A: Energie Plus, Sommer am Apparat, was kann ich für Sie tun? || إنرجي بلوس، معك زومر، ماذا أستطيع أن أفعل لك؟
+B: Guten Tag. | Ich habe einen Brief bekommen, dass der Strompreis ab dem 1. Februar steigt. | Deshalb möchte ich meinen Vertrag kündigen. || نهارك سعيد. | وصلتني رسالة أن سعر الكهرباء سيرتفع ابتداءً من 1 فبراير. | لذلك أريد إلغاء عقدي.
+A: Das tut mir leid. | Darf ich Ihre Kundennummer haben? || يؤسفني ذلك. | هل أستطيع الحصول على رقم الزبون الخاص بك؟
+B: Ja, 300 718 442. || نعم، 300 718 442.
+A: Danke, Herr Khaled. | Sie sind schon seit drei Jahren bei uns. | Ich kann Ihnen einen Treuebonus von 50 Euro anbieten, wenn Sie bleiben. || شكراً يا سيد خالد. | أنت معنا منذ ثلاث سنوات. | أستطيع أن أعرض عليك مكافأة وفاء بقيمة 50 يورو إذا بقيت.
+B: Danke für das Angebot, aber ich habe es schon verglichen. | Bei einem anderen Anbieter spare ich im Jahr über 200 Euro. | Ich bleibe bei meiner Entscheidung. || شكراً على العرض، لكنني قارنت مسبقاً. | عند مزوّد آخر أوفّر في السنة أكثر من 200 يورو. | سأبقى على قراري.
+A: Verstehe. | Wir könnten den Arbeitspreis für Sie auch für ein Jahr festschreiben. || فهمت. | يمكننا أيضاً أن نثبّت لك سعر الاستهلاك لمدّة سنة.
+B: Nein, danke. | Ich habe bei einer Preiserhöhung doch ein Sonderkündigungsrecht, oder? || لا، شكراً. | لديّ عند رفع السعر حقّ إلغاء استثنائي، أليس كذلك؟
+A: Ja, das stimmt. | Sie können zu dem Tag kündigen, an dem die Preiserhöhung wirksam wird, also zum 31. Januar. || نعم، هذا صحيح. | تستطيع الإلغاء اعتباراً من اليوم الذي يسري فيه رفع السعر، أي حتى 31 يناير.
+B: Gut. | Dann kündige ich hiermit zum 31. Januar. || جيد. | إذن أُلغي بهذا العقد اعتباراً من 31 يناير.
+A: Am Telefon kann ich die Kündigung leider nicht annehmen. | Bei Stromverträgen ist die Textform vorgeschrieben. | Das heißt: per E-Mail, per Brief oder über den Kündigungsbutton auf unserer Webseite. || للأسف لا أستطيع قبول الإلغاء عبر الهاتف. | في عقود الكهرباء الشكل النصّي إلزامي. | يعني: بالبريد الإلكتروني، أو برسالة، أو عبر زرّ الإلغاء في موقعنا.
+B: In Ordnung. | Was muss in der E-Mail stehen? || حسناً. | ماذا يجب أن يُكتب في الرسالة الإلكترونية؟
+A: Ihr Name, Ihre Adresse, die Kundennummer, die Zählernummer und der Satz, dass Sie zum 31. Januar kündigen. || اسمك، وعنوانك، ورقم الزبون، ورقم العدّاد، وجملة أنك تُلغي حتى 31 يناير.
+B: Und bekomme ich eine Bestätigung? || وهل أحصل على تأكيد؟
+A: Ja, Sie bekommen eine Kündigungsbestätigung per E-Mail. | Am letzten Tag notieren Sie bitte den Zählerstand und schicken ihn uns für die Schlussrechnung. || نعم، ستحصل على تأكيد الإلغاء بالبريد الإلكتروني. | وفي اليوم الأخير سجّل من فضلك قراءة العدّاد وأرسلها لنا من أجل الفاتورة النهائية.
+B: Mache ich. | Mein neuer Anbieter kümmert sich übrigens um den Wechsel. | Ich möchte nur sicher sein, dass ich nicht zwei Verträge habe. || سأفعل. | مزوّدي الجديد بالمناسبة يتولّى أمور الانتقال. | أريد فقط أن أتأكّد أنه لن يكون عندي عقدان.
+A: Keine Sorge. | Wenn Ihr neuer Anbieter Sie anmeldet, bekommen wir automatisch eine Nachricht. || لا تقلق. | عندما يسجّلك مزوّدك الجديد، تصلنا رسالة تلقائياً.
+B: Perfekt. | Dann schicke ich die Kündigung heute noch per E-Mail. | Auf Wiederhören! || ممتاز. | إذن سأرسل الإلغاء اليوم بالبريد الإلكتروني. | إلى اللقاء (على الهاتف)!
+p: Ich möchte meinen Vertrag kündigen = أريد إلغاء عقدي
+p: Danke für das Angebot, aber … = شكراً على العرض، لكن …
+p: Ich bleibe bei meiner Entscheidung = سأبقى على قراري
+p: Ich habe ein Sonderkündigungsrecht = لديّ حقّ إلغاء استثنائي
+p: Hiermit kündige ich zum … = بهذا أُلغي اعتباراً من …
+p: Die Textform ist vorgeschrieben = الشكل النصّي إلزامي
+p: Ich möchte sicher sein, dass … = أريد أن أتأكّد أن …
+p: Auf Wiederhören! = إلى اللقاء (على الهاتف)
+v: der Strompreis, -e = سعر الكهرباء
+v: die Preiserhöhung, -en = رفع السعر
+v: der Treuebonus = مكافأة الوفاء
+v: der Anbieter, - = المزوّد / الشركة المقدّمة للخدمة
+v: der Arbeitspreis = سعر الاستهلاك (لكل كيلوواط ساعي)
+v: die Textform = الشكل النصّي (بريد إلكتروني، رسالة…)
+v: der Kündigungsbutton = زرّ الإلغاء على الإنترنت
+v: die Kündigungsbestätigung = تأكيد الإلغاء
+v: die Schlussrechnung = الفاتورة النهائية
+tip: عند رفع سعر الكهرباء أو الغاز يحقّ لك عادةً الإلغاء دون مهلة اعتباراً من يوم سريان السعر الجديد. إلغاء عقود الطاقة يجب أن يكون بالشكل النصّي (بريد إلكتروني أو رسالة)، والمكالمة الهاتفية وحدها لا تكفي. العقود التي تُبرم عبر الإنترنت يجب أن يكون لها «زرّ إلغاء» على موقع الشركة. اطلب دائماً تأكيداً مكتوباً للإلغاء، ولا تقل «نعم» على الهاتف لعرض جديد قبل أن تقرأه.
+q: Warum will Herr Khaled kündigen? || لماذا يريد خالد الإلغاء؟ || Er zieht um ;; *Der Strompreis steigt ;; Der Service ist schlecht || «dass der Strompreis ab dem 1. Februar steigt».
+q: Was bietet Herr Sommer zuerst an? || ماذا يعرض زومر أولاً؟ || Einen Rabatt von 10 Prozent ;; *Einen Treuebonus von 50 Euro ;; Ein neues Handy || «einen Treuebonus von 50 Euro».
+q: Warum kann Herr Sommer die Kündigung am Telefon nicht annehmen? || لماذا لا يستطيع قبول الإلغاء عبر الهاتف؟ || Er hat keine Zeit ;; *Bei Stromverträgen ist die Textform vorgeschrieben ;; Khaled hat keine Kundennummer || هذا ما قاله.
+q: Wie viel spart Khaled beim neuen Anbieter? || كم يوفّر خالد عند المزوّد الجديد؟ || 50 Euro im Jahr ;; *Über 200 Euro im Jahr ;; Nichts || «spare ich im Jahr über 200 Euro».
+t: Ergänzen Sie: „Ich bleibe bei meiner …“ || أكمل || entscheidung || Entscheidung || «Ich bleibe bei meiner Entscheidung» = سأبقى على قراري.
+
+=== top70 | 3 | vertraege | Welche Versicherungen brauche ich? Bei der Verbraucherzentrale | ما التأمينات التي أحتاجها؟ في مركز حماية المستهلك
+@ السيد ياسين (32 سنة، متزوّج، طفلان، سائق حافلة) وقّع قبل ثلاثة أسابيع في بيته ثلاثة عقود تأمين عند «مستشار مالي» من معارفه. الأوراق وصلته قبل اثني عشر يوماً. الآن يشكّ في الأمر ويذهب إلى مركز حماية المستهلك.
+A = Frau Lehmann | مستشارة في مركز حماية المستهلك | f
+B = Herr Yasin | مُراجِع | m
+A: Herr Yasin, Sie haben mir drei Verträge mitgebracht. | Erzählen Sie mal, wie es dazu kam. || سيد ياسين، أحضرت لي ثلاثة عقود. | احكِ لي كيف حدث ذلك.
+B: Ein Bekannter ist Finanzberater. | Er war bei uns zu Hause und hat gesagt, jede Familie braucht diese Versicherungen. | Jetzt zahle ich jeden Monat 175 Euro, und das ist zu viel für uns. || أحد معارفي مستشار مالي. | كان عندنا في البيت وقال إن كل عائلة تحتاج إلى هذه التأمينات. | الآن أدفع كل شهر 175 يورو، وهذا كثير علينا.
+A: Schauen wir mal: | eine private Rentenversicherung für 120 Euro, eine Unfallversicherung für 35 Euro und eine Handyversicherung für 20 Euro. | Haben Sie eine Privathaftpflichtversicherung? || لنرَ: | تأمين تقاعد خاص بـ120 يورو، وتأمين ضد الحوادث بـ35 يورو، وتأمين للهاتف بـ20 يورو. | هل عندك تأمين مسؤولية شخصية؟
+B: Nein, darüber hat er nicht gesprochen. || لا، لم يتحدث عن ذلك.
+A: Das ist eigentlich die wichtigste Versicherung überhaupt. | Wenn Sie aus Versehen einen großen Schaden verursachen, kann das sonst Ihre Existenz kosten. | Für eine Familie kostet sie oft weniger als 100 Euro im Jahr. || هذا في الحقيقة أهمّ تأمين على الإطلاق. | إذا تسبّبت دون قصد بضرر كبير، فقد يكلّفك ذلك وإلا كل ما تملك. | للعائلة يكلّف غالباً أقلّ من 100 يورو في السنة.
+B: Und die anderen Versicherungen? || والتأمينات الأخرى؟
+A: Die Handyversicherung ist meistens überflüssig. | Und bei der Rentenversicherung sind in den ersten Jahren oft hohe Kosten enthalten. | Für Sie als Familienvater sind andere Dinge wichtiger. || تأمين الهاتف غالباً لا داعي له. | وفي تأمين التقاعد تكون في السنوات الأولى غالباً تكاليف مرتفعة. | بالنسبة لك كأب لعائلة هناك أشياء أهمّ.
+B: Zum Beispiel? || مثلاً؟
+A: Eine Berufsunfähigkeitsversicherung, falls Sie wegen Krankheit nicht mehr als Busfahrer arbeiten können. | Und eine Risikolebensversicherung, damit Ihre Familie abgesichert ist, wenn Ihnen etwas passiert. || تأمين ضد العجز المهني، في حال لم تعد تستطيع العمل كسائق حافلة بسبب المرض. | وتأمين على الحياة ضد المخاطر، لكي تكون عائلتك مؤمَّنة إذا حدث لك شيء.
+B: Das klingt sinnvoll. | Aber kann ich die drei Verträge überhaupt noch loswerden? | Ich habe vor drei Wochen unterschrieben. || هذا يبدو منطقياً. | لكن هل أستطيع أصلاً التخلّص من العقود الثلاثة؟ | وقّعت قبل ثلاثة أسابيع.
+A: Wann haben Sie die Versicherungsunterlagen mit der Widerrufsbelehrung bekommen? || متى استلمت أوراق التأمين مع التعليمات الخاصة بحقّ التراجع؟
+B: Vor zwölf Tagen kam alles mit der Post. || قبل اثني عشر يوماً وصل كل شيء بالبريد.
+A: Dann haben Sie Glück. | Die Widerrufsfrist beginnt erst, wenn Sie alle Unterlagen bekommen haben. | Bei den meisten Versicherungen sind es vierzehn Tage, bei der Rentenversicherung sogar dreißig Tage. | Sie können also alle drei Verträge noch widerrufen. || إذن أنت محظوظ. | مهلة التراجع لا تبدأ إلا عندما تستلم كل الأوراق. | في معظم التأمينات هي أربعة عشر يوماً، وفي تأمين التقاعد ثلاثون يوماً. | إذن تستطيع أن تتراجع عن العقود الثلاثة كلها.
+B: Muss ich einen Grund nennen? || هل يجب أن أذكر سبباً؟
+A: Nein, ein Widerruf in Textform ohne Begründung reicht. | Aber bei der Unfall- und der Handyversicherung haben Sie nur noch zwei Tage. | Wir schreiben die Widerrufe am besten jetzt sofort zusammen. || لا، التراجع بالشكل النصّي دون سبب يكفي. | لكن في تأمين الحوادث وتأمين الهاتف لم يبقَ لك إلا يومان. | الأفضل أن نكتب رسائل التراجع معاً الآن فوراً.
+B: Ja, bitte! | Und wie schicke ich sie? || نعم، من فضلك! | وكيف أرسلها؟
+A: Per E-Mail und zusätzlich per Einschreiben, dann haben Sie einen Nachweis. | Bereits gezahlte Beiträge bekommen Sie in der Regel zurück. || بالبريد الإلكتروني وبالإضافة إلى ذلك بالبريد المسجّل، فيكون لديك دليل. | الأقساط التي دفعتها تسترجعها عادةً.
+B: Vielen Dank. | Und in Zukunft unterschreibe ich nichts mehr sofort, auch nicht bei Bekannten. || شكراً جزيلاً. | وفي المستقبل لن أوقّع على أي شيء فوراً، ولا حتى عند المعارف.
+A: Das ist eine gute Regel. | Vergleichen Sie in Ruhe und lassen Sie sich unabhängig beraten. || هذه قاعدة جيدة. | قارن بهدوء واطلب استشارة مستقلّة.
+p: Wie kam es dazu? = كيف حدث ذلك؟
+p: die wichtigste Versicherung überhaupt = أهمّ تأمين على الإطلاق
+p: Das kann Ihre Existenz kosten = قد يكلّفك ذلك كل ما تملك
+p: Das ist meistens überflüssig = غالباً لا داعي لذلك
+p: damit Ihre Familie abgesichert ist = لكي تكون عائلتك مؤمَّنة
+p: einen Vertrag loswerden = يتخلّص من عقد
+p: Dann haben Sie Glück = إذن أنت محظوظ
+p: einen Vertrag widerrufen = يتراجع عن عقد
+p: ohne Begründung = دون سبب
+p: Lassen Sie sich unabhängig beraten = اطلب استشارة مستقلّة
+v: die Verbraucherzentrale = مركز حماية المستهلك
+v: der Finanzberater, - = المستشار المالي
+v: die Rentenversicherung, -en = تأمين التقاعد
+v: die Unfallversicherung, -en = التأمين ضد الحوادث
+v: die Berufsunfähigkeitsversicherung = التأمين ضد العجز المهني
+v: die Risikolebensversicherung = التأمين على الحياة ضد المخاطر
+v: der Widerruf, -e = التراجع عن العقد
+v: die Widerrufsbelehrung = تعليمات حقّ التراجع
+v: die Widerrufsfrist, -en = مهلة التراجع
+v: der Beitrag, -¨e = القسط / الاشتراك
+tip: أولويات التأمين للعائلة حسب مراكز حماية المستهلك: أولاً تأمين المسؤولية الشخصية (رخيص ومهمّ جداً)، ثم تأمين العجز المهني، وللعائلة التي يعتمد دخلها على شخص واحد تأمين الحياة ضد المخاطر. تأمين الهاتف والنظارات وما شابه غالباً لا داعي له. يمكنك التراجع عن عقد التأمين عادةً خلال 14 يوماً، وعن تأمين الحياة/التقاعد خلال 30 يوماً — والمهلة تبدأ عند استلام كل الأوراق وتعليمات التراجع. قبل أي عقد مالي: لا توقّع فوراً، وقارن، واطلب استشارة مستقلّة.
+q: Wie viel zahlt Herr Yasin jeden Monat für die drei Verträge? || كم يدفع ياسين شهرياً للعقود الثلاثة؟ || 120 Euro ;; *175 Euro ;; 35 Euro || «jeden Monat 175 Euro».
+q: Welche wichtige Versicherung fehlt ihm? || ما التأمين المهمّ الذي ينقصه؟ || Die Handyversicherung ;; *Die Privathaftpflichtversicherung ;; Die Rentenversicherung || «die wichtigste Versicherung überhaupt».
+q: Wie lange ist die Widerrufsfrist bei der Rentenversicherung? || كم مهلة التراجع في تأمين التقاعد؟ || 14 Tage ;; *30 Tage ;; 3 Monate || «bei der Rentenversicherung sogar dreißig Tage».
+q: Wann beginnt die Widerrufsfrist? || متى تبدأ مهلة التراجع؟ || Am Tag der Unterschrift ;; *Wenn man alle Unterlagen bekommen hat ;; Nach einem Monat || هذا ما شرحته المستشارة.
+t: Ergänzen Sie: „Sie können alle drei Verträge noch …“ || أكمل || widerrufen || widerrufen || «einen Vertrag widerrufen» = يتراجع عن عقد.

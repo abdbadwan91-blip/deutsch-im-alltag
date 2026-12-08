@@ -1,0 +1,237 @@
+# Neue Dialoge (importiert aus deutsch-app-new-dialogues/new_04.txt)
+=== top61 | 2 | wohnung | Fragen zum Mietvertrag vor der Unterschrift | أسئلة عن عقد الإيجار قبل التوقيع
+@ السيد نبيل وجد شقة من ثلاث غرف في فيزل. قبل التوقيع يجلس مع المؤجّرة ويسأل عن كل البنود التي لا يفهمها في العقد.
+A = Frau Hoffmann | المؤجّرة | f
+B = Herr Nabil | مستأجر جديد | m
+A: So, Herr Nabil, hier ist der Mietvertrag. | Lesen Sie ihn in Ruhe durch, und fragen Sie mich, wenn etwas unklar ist. || إذن يا سيد نبيل، هذا هو عقد الإيجار. | اقرأه بهدوء، واسألني إذا كان شيء غير واضح.
+B: Danke. | Hier steht: Kaltmiete 540 Euro und 190 Euro Vorauszahlung für Betriebskosten. | Ist die Heizung da schon dabei? || شكراً. | مكتوب هنا: الإيجار الأساسي 540 يورو و190 يورو دفعة مسبقة للتكاليف الجارية. | هل التدفئة مشمولة فيها؟
+A: Ja, Heizung und Warmwasser sind in den 190 Euro enthalten. | Strom zahlen Sie aber selbst direkt an Ihren Stromanbieter. || نعم، التدفئة والماء الساخن مشمولان في الـ190 يورو. | لكن الكهرباء تدفعها بنفسك مباشرة لشركة الكهرباء.
+B: Und wenn ich mehr verbrauche als gedacht? || وإذا استهلكت أكثر من المتوقّع؟
+A: Einmal im Jahr bekommen Sie eine Betriebskostenabrechnung. | Dann zahlen Sie entweder etwas nach, oder Sie bekommen Geld zurück. || مرة في السنة تحصل على كشف حساب التكاليف الجارية. | عندها إمّا أن تدفع مبلغاً إضافياً، أو تسترجع مالاً.
+B: Verstehe. | Die Kaution ist 1.620 Euro, also drei Kaltmieten. | Muss ich das alles auf einmal bezahlen? || فهمت. | التأمين 1.620 يورو، أي ثلاثة إيجارات أساسية. | هل يجب أن أدفع كل ذلك دفعة واحدة؟
+A: Nein, Sie dürfen die Kaution in drei Monatsraten zahlen. | Die erste Rate ist zum Mietbeginn fällig. || لا، يحقّ لك أن تدفع التأمين على ثلاثة أقساط شهرية. | القسط الأول مستحقّ عند بداية الإيجار.
+B: Das hilft mir sehr. | Ist der Vertrag befristet? || هذا يساعدني كثيراً. | هل العقد محدّد المدّة؟
+A: Nein, unbefristet. | Wenn Sie ausziehen möchten, haben Sie eine Kündigungsfrist von drei Monaten. || لا، غير محدّد المدّة. | إذا أردت أن تخرج من الشقة، فمهلة الإشعار ثلاثة أشهر.
+B: Gut. | Und hier steht etwas über Schönheitsreparaturen. | Muss ich beim Auszug alles streichen? || جيد. | وهنا مكتوب شيء عن إصلاحات التجديد. | هل يجب أن أطلي كل شيء عند الخروج؟
+A: Die Wohnung ist frisch renoviert. | Wenn Sie die Wände in kräftigen Farben streichen, müssen sie beim Auszug wieder hell und neutral sein. || الشقة مجدّدة حديثاً. | إذا طليت الجدران بألوان قويّة، يجب أن تعود فاتحة ومحايدة عند الخروج.
+B: Das ist fair. | Dürfen wir eine Katze halten? | Meine Kinder wünschen sich so sehr eine. || هذا عادل. | هل يُسمح لنا بتربية قطة؟ | أطفالي يتمنّون واحدة كثيراً.
+A: Eine Katze ist nach Absprache in Ordnung. | Sagen Sie mir einfach vorher Bescheid. || قطة مقبولة بعد الاتفاق. | أخبرني فقط مسبقاً.
+B: Mache ich. | Und brauche ich noch etwas von Ihnen für die Anmeldung im Bürgerbüro? || سأفعل. | وهل أحتاج منكِ إلى شيء آخر للتسجيل في مكتب المواطنين؟
+A: Ja, die Wohnungsgeberbestätigung. | Die bekommen Sie bei der Schlüsselübergabe. | Sie müssen sich innerhalb von zwei Wochen nach dem Einzug anmelden. || نعم، تأكيد مالك السكن. | ستحصل عليه عند تسليم المفاتيح. | يجب أن تسجّل نفسك خلال أسبوعين من الانتقال.
+B: Und wie ist es mit der Hausordnung? || وماذا عن نظام البيت؟
+A: Die Ruhezeit ist von 22 bis 6 Uhr. | Und das Treppenhaus putzen die Mieter abwechselnd, der Plan hängt unten im Flur. || وقت الهدوء من العاشرة ليلاً حتى السادسة صباحاً. | ودرج العمارة ينظّفه المستأجرون بالتناوب، والجدول معلّق في الأسفل في الممرّ.
+B: Alles klar. | Bei der Schlüsselübergabe machen wir dann zusammen ein Übergabeprotokoll, oder? || كل شيء واضح. | عند تسليم المفاتيح نعمل معاً محضر تسليم، أليس كذلك؟
+A: Genau, mit allen Zählerständen und eventuellen Schäden. | Dann gibt es später keinen Streit. || بالضبط، مع كل قراءات العدّادات والأضرار المحتملة إن وُجدت. | هكذا لا يحدث خلاف لاحقاً.
+B: Prima. | Dann unterschreibe ich jetzt. || ممتاز. | إذن سأوقّع الآن.
+p: Lesen Sie ihn in Ruhe durch = اقرأه بهدوء
+p: Ist die Heizung schon dabei? = هل التدفئة مشمولة؟
+p: Muss ich das alles auf einmal bezahlen? = هل يجب أن أدفع كل ذلك دفعة واحدة؟
+p: in drei Monatsraten zahlen = يدفع على ثلاثة أقساط شهرية
+p: Ist der Vertrag befristet? = هل العقد محدّد المدّة؟
+p: nach Absprache = بعد الاتفاق
+p: Sagen Sie mir vorher Bescheid = أخبرني مسبقاً
+p: Dann gibt es später keinen Streit = هكذا لا يحدث خلاف لاحقاً
+v: der Mietvertrag, -¨e = عقد الإيجار
+v: die Kaltmiete = الإيجار الأساسي (دون التكاليف الجارية)
+v: die Betriebskosten (Pl.) = التكاليف الجارية للسكن
+v: die Vorauszahlung, -en = الدفعة المسبقة
+v: die Kaution, -en = التأمين / الضمان المالي
+v: befristet / unbefristet = محدّد المدّة / غير محدّد المدّة
+v: die Schönheitsreparaturen (Pl.) = إصلاحات التجديد (طلاء وغيره)
+v: die Wohnungsgeberbestätigung = تأكيد مالك السكن (للتسجيل)
+v: das Übergabeprotokoll, -e = محضر التسليم
+v: der Zählerstand, -¨e = قراءة العدّاد
+tip: التأمين (Kaution) لا يجوز أن يتجاوز ثلاثة إيجارات أساسية، ويحقّ لك دفعه على ثلاثة أقساط شهرية. بعد الانتقال يجب التسجيل في مكتب المواطنين خلال أسبوعين، وتحتاج لذلك «Wohnungsgeberbestätigung» من المؤجّر. اطلب دائماً محضر تسليم مع صور عند استلام المفاتيح. وكثير من بنود «Schönheitsreparaturen» في العقود غير صالحة قانونياً — إذا كنت غير متأكد، اسأل جمعية المستأجرين (Mieterverein).
+q: Wie hoch ist die Kaltmiete? || كم الإيجار الأساسي؟ || 190 Euro ;; *540 Euro ;; 730 Euro || «Kaltmiete 540 Euro».
+q: Wie darf Herr Nabil die Kaution zahlen? || كيف يحقّ لنبيل دفع التأمين؟ || Nur bar ;; *In drei Monatsraten ;; In zwölf Raten || «in drei Monatsraten».
+q: Was ist in den 190 Euro nicht enthalten? || ما الذي ليس مشمولاً في الـ190 يورو؟ || Die Heizung ;; *Der Strom ;; Das Warmwasser || «Strom zahlen Sie aber selbst».
+q: Bis wann muss er sich im Bürgerbüro anmelden? || حتى متى يجب أن يسجّل في مكتب المواطنين؟ || Innerhalb von drei Monaten ;; *Innerhalb von zwei Wochen ;; Sofort am ersten Tag || «innerhalb von zwei Wochen nach dem Einzug».
+t: Ergänzen Sie: „Eine Katze ist nach … in Ordnung.“ || أكمل || absprache || Absprache || «nach Absprache» = بعد الاتفاق.
+
+=== top62 | 2 | wohnung | Schimmel im Schlafzimmer melden | الإبلاغ عن العفن في غرفة النوم
+@ السيد طارق اكتشف بقعاً سوداء من العفن خلف الخزانة في غرفة النوم وفي زاوية النافذة. يتصل بإدارة العقار ليبلغ عن العيب.
+A = Frau Krämer | موظفة في إدارة العقار | f
+B = Herr Tarek | مستأجر | m
+A: Hausverwaltung Rheinblick, Krämer, guten Tag. || إدارة عقارات راينبليك، كريمر، نهارك سعيد.
+B: Guten Tag, hier spricht Tarek Mansour aus der Bahnhofstraße 8, zweiter Stock links. | Ich möchte einen Mangel melden. | In unserem Schlafzimmer ist Schimmel. || نهارك سعيد، معكِ طارق منصور من شارع بانهوف رقم 8، الطابق الثاني يسار. | أريد أن أبلغ عن عيب. | في غرفة نومنا يوجد عفن.
+A: Oh, das ist unangenehm. | Wo genau ist der Schimmel, und wie groß ist die Fläche? || أوه، هذا مزعج. | أين بالضبط يوجد العفن، وما حجم المساحة؟
+B: An der Außenwand hinter dem Kleiderschrank, ungefähr einen halben Quadratmeter. | Und in der Ecke am Fenster gibt es auch schwarze Flecken. || على الجدار الخارجي خلف خزانة الملابس، حوالي نصف متر مربع. | وفي الزاوية عند النافذة توجد أيضاً بقع سوداء.
+A: Darf ich fragen, wie Sie lüften und heizen? || هل أستطيع أن أسأل كيف تهوّي وتدفّئ؟
+B: Wir lüften drei- bis viermal am Tag, immer fünf bis zehn Minuten mit weit geöffnetem Fenster. | Das Schlafzimmer heizen wir auf etwa achtzehn Grad. | Wir haben sogar ein Hygrometer gekauft, es zeigt meistens um die fünfzig Prozent Luftfeuchtigkeit. || نهوّي ثلاث إلى أربع مرات في اليوم، دائماً من خمس إلى عشر دقائق مع نافذة مفتوحة بالكامل. | ندفّئ غرفة النوم على حوالي ثماني عشرة درجة. | بل اشترينا جهاز قياس الرطوبة، وهو يُظهر غالباً حوالي خمسين بالمئة رطوبة.
+A: Das klingt richtig. | Steht der Schrank direkt an der Wand? || هذا يبدو صحيحاً. | هل الخزانة ملاصقة للجدار مباشرة؟
+B: Nein, wir haben schon zehn Zentimeter Abstand gelassen. | Ich glaube, die Außenwand ist einfach sehr kalt, vielleicht ist die Dämmung kaputt. || لا، تركنا مسافة عشرة سنتيمترات. | أعتقد أن الجدار الخارجي بارد جداً ببساطة، ربما العزل تالف.
+A: Das muss sich ein Fachmann ansehen. | Können Sie mir Fotos per E-Mail schicken? || يجب أن يفحص ذلك مختصّ. | هل تستطيع أن ترسل لي صوراً بالبريد الإلكتروني؟
+B: Ja, heute noch. | Ich schicke Ihnen außerdem eine schriftliche Mängelanzeige mit den Fotos. | Ich bitte Sie, den Mangel innerhalb von zwei Wochen zu prüfen. || نعم، اليوم. | سأرسل لكِ أيضاً إشعاراً كتابياً بالعيب مع الصور. | أرجو أن تفحصوا العيب خلال أسبوعين.
+A: Das ist in Ordnung. | Ich schicke einen Gutachter. | Wann sind Sie zu Hause? || هذا مقبول. | سأرسل خبيراً. | متى تكونون في البيت؟
+B: Vormittags ist meine Frau immer da. | Wir haben ein Baby, deshalb machen wir uns Sorgen um die Gesundheit. | Soll ich den Schimmel schon wegmachen? || في الصباح زوجتي موجودة دائماً. | عندنا طفل رضيع، لذلك نقلق على الصحة. | هل يجب أن أزيل العفن منذ الآن؟
+A: Bitte nicht einfach überstreichen, sonst sieht der Gutachter nichts. | Lassen Sie das Baby bis dahin am besten nicht in dem Zimmer schlafen. || من فضلك لا تطلِه ببساطة، وإلا لن يرى الخبير شيئاً. | الأفضل ألّا تدعوا الطفل ينام في تلك الغرفة حتى ذلك الحين.
+B: Machen wir. | Noch eine Frage: | Können wir die Miete mindern, solange der Schimmel da ist? || سنفعل. | سؤال آخر: | هل نستطيع تخفيض الإيجار طالما العفن موجود؟
+A: Darüber sprechen wir, wenn die Ursache klar ist. | Erst einmal muss der Gutachter kommen. || سنتحدث عن ذلك عندما يتّضح السبب. | أولاً يجب أن يأتي الخبير.
+B: Gut. | Dann warte ich auf Ihren Anruf für den Termin. | Vielen Dank, Frau Krämer. || جيد. | إذن سأنتظر اتصالكِ لتحديد الموعد. | شكراً جزيلاً يا سيدة كريمر.
+p: Ich möchte einen Mangel melden = أريد أن أبلغ عن عيب
+p: Wie groß ist die Fläche? = ما حجم المساحة؟
+p: mit weit geöffnetem Fenster lüften = يهوّي مع نافذة مفتوحة بالكامل
+p: Das muss sich ein Fachmann ansehen = يجب أن يفحص ذلك مختصّ
+p: eine schriftliche Mängelanzeige schicken = يرسل إشعاراً كتابياً بالعيب
+p: innerhalb von zwei Wochen prüfen = يفحص خلال أسبوعين
+p: Wir machen uns Sorgen um … = نقلق على …
+p: Bitte nicht einfach überstreichen = من فضلك لا تطلِه ببساطة
+p: die Miete mindern = يخفّض الإيجار
+v: der Schimmel = العفن
+v: der Mangel, -¨ = العيب / الخلل
+v: die Mängelanzeige, -n = إشعار العيب
+v: die Außenwand, -¨e = الجدار الخارجي
+v: lüften = يهوّي
+v: die Luftfeuchtigkeit = رطوبة الهواء
+v: das Hygrometer, - = جهاز قياس الرطوبة
+v: die Dämmung = العزل الحراري
+v: der Gutachter, - = الخبير المقيِّم
+v: die Mietminderung = تخفيض الإيجار
+tip: المستأجر ملزَم بإبلاغ المؤجّر بأي عيب فوراً، والأفضل كتابياً مع صور وتاريخ ومهلة. التهوية الصحيحة: «Stoßlüften» أي فتح النافذة بالكامل لبضع دقائق عدة مرات يومياً، ورطوبة بين 40 و60 بالمئة تقريباً. تخفيض الإيجار (Mietminderung) ممكن قانونياً عند العيوب، لكن لا تخفّضه وحدك دون استشارة جمعية المستأجرين، لأن الخطأ قد يكون مكلفاً.
+q: Wo ist der Schimmel? || أين العفن؟ || Im Bad ;; *Hinter dem Kleiderschrank und am Fenster ;; In der Küche || هذا ما قاله طارق.
+q: Wie oft lüftet Familie Mansour? || كم مرة تهوّي العائلة؟ || Einmal pro Woche ;; *Drei- bis viermal am Tag ;; Nie || هذا ما قاله.
+q: Warum soll Tarek den Schimmel nicht überstreichen? || لماذا لا يطلي طارق العفن؟ || Weil die Farbe teuer ist ;; *Weil der Gutachter sonst nichts sieht ;; Weil das verboten ist || «sonst sieht der Gutachter nichts».
+q: Was schickt Tarek der Hausverwaltung? || ماذا يرسل طارق لإدارة العقار؟ || Nur eine SMS ;; *Fotos und eine schriftliche Mängelanzeige ;; Die Miete || هذا ما وعد به.
+t: Ergänzen Sie: „Ich möchte einen … melden.“ || أكمل || mangel || Mangel || «einen Mangel melden» = يبلغ عن عيب.
+
+=== top63 | 3 | wohnung | Mieterhöhung: Beratung beim Mieterverein | زيادة الإيجار: استشارة في جمعية المستأجرين
+@ السيدة سميرة تسكن منذ أربع سنوات في شقتها في فيزل ولم يُرفع الإيجار من قبل. يوم 15 أكتوبر وصلتها رسالة: الإيجار الأساسي يرتفع من 480 إلى 560 يورو. تذهب إلى جمعية المستأجرين التي هي عضوة فيها.
+A = Herr Kaiser | مستشار في جمعية المستأجرين | m
+B = Frau Samira | مستأجرة | f
+A: Frau Samira, ich habe mir das Schreiben Ihres Vermieters angesehen. | Er möchte Ihre Zustimmung zu einer Mieterhöhung auf die ortsübliche Vergleichsmiete. || سيدة سميرة، اطّلعت على رسالة مؤجّركِ. | هو يطلب موافقتكِ على رفع الإيجار إلى مستوى الإيجار المعتاد في المنطقة.
+B: Darf er die Miete einfach so um 80 Euro erhöhen? | Das ist sehr viel für uns. || هل يحقّ له أن يرفع الإيجار هكذا ببساطة بمقدار 80 يورو؟ | هذا كثير جداً علينا.
+A: Wir prüfen das Schritt für Schritt. | Erstens: Die Miete darf frühestens fünfzehn Monate nach dem Einzug oder der letzten Erhöhung steigen. | Das ist bei Ihnen erfüllt. || سنفحص ذلك خطوة بخطوة. | أولاً: لا يجوز أن يرتفع الإيجار إلا بعد خمسة عشر شهراً على الأقل من الانتقال أو من آخر زيادة. | وهذا الشرط متحقّق عندكِ.
+B: Und zweitens? || وثانياً؟
+A: Zweitens gibt es die Kappungsgrenze. | In Wesel darf die Miete innerhalb von drei Jahren um höchstens zwanzig Prozent steigen. | Bei 480 Euro wären das maximal 576 Euro. | 560 Euro liegen also noch unter dieser Grenze. || ثانياً يوجد الحدّ الأقصى للزيادة. | في فيزل لا يجوز أن يرتفع الإيجار خلال ثلاث سنوات بأكثر من عشرين بالمئة. | عند 480 يورو يكون الحدّ الأقصى 576 يورو. | إذن 560 يورو ما زالت تحت هذا الحدّ.
+B: Oh. | Dann muss ich also zustimmen? || أوه. | إذن يجب أن أوافق؟
+A: Nicht unbedingt. | Drittens muss die neue Miete wirklich ortsüblich sein. | Ihr Vermieter nennt als Begründung drei Vergleichswohnungen. | Aber schauen Sie: Zwei davon sind deutlich neuer und haben einen Balkon. || ليس بالضرورة. | ثالثاً يجب أن يكون الإيجار الجديد فعلاً معتاداً في المنطقة. | مؤجّركِ يذكر كتبرير ثلاث شقق للمقارنة. | لكن انظري: اثنتان منها أحدث بكثير وفيهما شرفة.
+B: Unsere Wohnung hat keinen Balkon, und die Fenster sind alt. || شقتنا ليس فيها شرفة، والنوافذ قديمة.
+A: Genau. | Dann sind diese Wohnungen nicht wirklich vergleichbar. | Ich würde vorschlagen, dass wir nur einer kleineren Erhöhung zustimmen, zum Beispiel auf 515 Euro. || بالضبط. | إذن هذه الشقق ليست قابلة للمقارنة فعلاً. | أقترح أن نوافق فقط على زيادة أصغر، مثلاً إلى 515 يورو.
+B: Geht das, nur einen Teil zuzustimmen? || هل هذا ممكن، أن أوافق على جزء فقط؟
+A: Ja, eine Teilzustimmung ist möglich. | Ich schreibe das für Sie an den Vermieter. | Sie haben dafür Zeit bis zum Ende des zweiten Monats nach Erhalt des Schreibens, also bis zum 31. Dezember. || نعم، الموافقة الجزئية ممكنة. | سأكتب ذلك للمؤجّر نيابةً عنكِ. | لديكِ لذلك وقت حتى نهاية الشهر الثاني بعد استلام الرسالة، أي حتى 31 ديسمبر.
+B: Und ab wann müsste ich die neue Miete zahlen? || ومن متى يجب أن أدفع الإيجار الجديد؟
+A: Erst ab dem dritten Monat, also ab dem 1. Januar. | Ganz wichtig: Zahlen Sie bis dahin nicht einfach die höhere Miete. | Das könnte sonst als Zustimmung gelten. || ابتداءً من الشهر الثالث فقط، أي من 1 يناير. | مهمّ جداً: لا تدفعي حتى ذلك الحين الإيجار الأعلى ببساطة. | وإلا قد يُعتبر ذلك موافقة.
+B: Was passiert, wenn der Vermieter mit 515 Euro nicht einverstanden ist? || ماذا يحدث إذا لم يوافق المؤجّر على 515 يورو؟
+A: Dann kann er Sie innerhalb von drei Monaten auf Zustimmung verklagen. | Dann entscheidet das Gericht. | Aber oft einigt man sich vorher. || عندها يستطيع أن يرفع عليكِ دعوى للموافقة خلال ثلاثة أشهر. | وعندها تقرّر المحكمة. | لكن غالباً يتّفق الطرفان قبل ذلك.
+B: Gut, dass ich Mitglied im Mieterverein bin. | Und falls die Miete trotzdem steigt, kann ich dann mehr Wohngeld bekommen? || جيد أنني عضوة في جمعية المستأجرين. | وإذا ارتفع الإيجار رغم ذلك، هل أستطيع عندها الحصول على دعم سكن أكبر؟
+A: Das ist möglich. | Stellen Sie dann beim Wohngeldamt einen neuen Antrag, das kann sich lohnen. || هذا ممكن. | قدّمي عندها طلباً جديداً لدى مكتب دعم السكن، فقد يكون ذلك مفيداً.
+B: Vielen Dank, Herr Kaiser, jetzt verstehe ich viel mehr. || شكراً جزيلاً يا سيد كايزر، الآن أفهم أكثر بكثير.
+p: Schritt für Schritt = خطوة بخطوة
+p: Das ist bei Ihnen erfüllt = هذا الشرط متحقّق عندك
+p: Dann muss ich also zustimmen? = إذن يجب أن أوافق؟
+p: Nicht unbedingt = ليس بالضرورة
+p: Die Wohnungen sind nicht vergleichbar = الشقق ليست قابلة للمقارنة
+p: einer kleineren Erhöhung zustimmen = يوافق على زيادة أصغر
+p: Das könnte als Zustimmung gelten = قد يُعتبر ذلك موافقة
+p: auf Zustimmung verklagen = يرفع دعوى للموافقة
+p: Das kann sich lohnen = قد يكون ذلك مفيداً
+v: die Mieterhöhung, -en = زيادة الإيجار
+v: der Mieterverein, -e = جمعية المستأجرين
+v: die Zustimmung = الموافقة
+v: die ortsübliche Vergleichsmiete = الإيجار المعتاد في المنطقة
+v: die Kappungsgrenze = الحدّ الأقصى للزيادة
+v: die Vergleichswohnung, -en = شقة للمقارنة
+v: die Teilzustimmung = الموافقة الجزئية
+v: der Mietspiegel, - = جدول الإيجارات المحلي
+v: das Wohngeld = دعم السكن (بدل الإيجار)
+tip: قواعد رفع الإيجار إلى المستوى المعتاد: لا تُطلب الزيادة إلا بعد سنة من آخر زيادة، ولا تسري إلا بعد 15 شهراً. الحدّ الأقصى 20% خلال ثلاث سنوات (في بعض مدن NRW مثل كولونيا ودوسلدورف 15%، أمّا في فيزل فـ20% حسب وضع 2026). لديك مهلة للتفكير حتى نهاية الشهر الثاني بعد استلام الرسالة، والإيجار الجديد يسري من بداية الشهر الثالث. لا تدفع المبلغ الأعلى قبل أن تقرّر. جمعيات المستأجرين تقدّم استشارة لأعضائها مقابل اشتراك. هذا الحوار للتدرّب على اللغة وليس استشارة قانونية.
+q: Um wie viel Euro soll die Miete steigen? || بكم يورو يجب أن يرتفع الإيجار؟ || Um 40 Euro ;; *Um 80 Euro ;; Um 96 Euro || من 480 إلى 560 = 80 يورو.
+q: Wie hoch ist die Kappungsgrenze in Wesel? || كم الحدّ الأقصى للزيادة في فيزل؟ || 10 Prozent ;; 15 Prozent ;; *20 Prozent in drei Jahren || «um höchstens zwanzig Prozent».
+q: Warum sind die Vergleichswohnungen nicht vergleichbar? || لماذا شقق المقارنة غير قابلة للمقارنة؟ || Sie sind in einer anderen Stadt ;; *Sie sind neuer und haben einen Balkon ;; Sie sind kleiner || هذا ما قاله المستشار.
+q: Was soll Frau Samira bis zur Entscheidung nicht tun? || ماذا يجب ألّا تفعل سميرة حتى القرار؟ || Mit dem Vermieter sprechen ;; *Einfach die höhere Miete zahlen ;; Wohngeld beantragen || «Das könnte sonst als Zustimmung gelten».
+t: Bis wann muss Frau Samira antworten? || حتى متى يجب أن تجيب سميرة؟ || 31. dezember ;; einunddreißigsten dezember ;; ende dezember ;; dezember || Bis zum 31. Dezember. || نهاية الشهر الثاني بعد استلام الرسالة.
+
+=== top64 | 2 | wohnung | Die Wohnung kündigen | إنهاء عقد إيجار الشقة
+@ السيد بلال وجد عملاً في دويسبورغ ويريد مع زوجته الانتقال إلى هناك. يتصل بإدارة العقار ليسأل كيف يُنهي عقد الإيجار بشكل صحيح.
+A = Frau Schmitz | موظفة في إدارة العقار | f
+B = Herr Bilal | مستأجر | m
+A: Hausverwaltung Niederrhein, Schmitz am Apparat. || إدارة عقارات نيدرراين، معكِ شميتس.
+B: Guten Tag, Bilal Khoury aus der Kurfürstenstraße 3. | Ich habe eine neue Stelle in Duisburg und möchte meine Wohnung kündigen. | Wie mache ich das richtig? || نهارك سعيد، بلال خوري من شارع كورفورستن رقم 3. | عندي وظيفة جديدة في دويسبورغ وأريد إنهاء عقد إيجار شقتي. | كيف أفعل ذلك بشكل صحيح؟
+A: Herzlichen Glückwunsch zur neuen Stelle! | Die Kündigung muss schriftlich sein, also ein Brief mit Ihrer Unterschrift. | Eine E-Mail oder WhatsApp reicht leider nicht. || مبروك الوظيفة الجديدة! | يجب أن يكون الإنهاء مكتوباً، أي رسالة بتوقيعك. | البريد الإلكتروني أو الواتساب لا يكفي للأسف.
+B: Verstehe. | Meine Frau steht auch im Mietvertrag. | Muss sie auch unterschreiben? || فهمت. | زوجتي أيضاً مذكورة في عقد الإيجار. | هل يجب أن توقّع هي أيضاً؟
+A: Ja, unbedingt. | Alle Mieter, die im Vertrag stehen, müssen unterschreiben. | Sonst ist die Kündigung nicht wirksam. || نعم، بالتأكيد. | كل المستأجرين المذكورين في العقد يجب أن يوقّعوا. | وإلا لا يكون الإنهاء صالحاً.
+B: Gut zu wissen. | Wie lange ist die Kündigungsfrist? || من الجيد معرفة ذلك. | كم مهلة الإشعار؟
+A: Drei Monate. | Wichtig ist, wann der Brief bei uns ankommt. | Wenn er bis zum dritten Werktag im März bei uns ist, endet der Mietvertrag am 31. Mai. || ثلاثة أشهر. | المهمّ متى تصل الرسالة إلينا. | إذا وصلت إلينا حتى ثالث يوم عمل في مارس، ينتهي عقد الإيجار في 31 مايو.
+B: Und wenn er erst am zehnten März ankommt? || وإذا وصلت في العاشر من مارس فقط؟
+A: Dann endet der Vertrag erst am 30. Juni. | Schicken Sie den Brief am besten per Einwurf-Einschreiben, dann haben Sie einen Nachweis. || عندها ينتهي العقد في 30 يونيو فقط. | الأفضل أن ترسل الرسالة بالبريد المسجّل مع إثبات الإيداع، فيكون لديك دليل.
+B: Kann ich früher raus, wenn ich einen Nachmieter finde? | Ein Kollege sucht gerade eine Wohnung. || هل أستطيع الخروج أبكر إذا وجدت مستأجراً بديلاً؟ | زميل يبحث حالياً عن شقة.
+A: Wir sind dazu nicht verpflichtet. | Aber schicken Sie uns gern seine Unterlagen, dann prüfen wir das. || لسنا ملزمين بذلك. | لكن أرسل لنا أوراقه بكل سرور، وسنفحص الأمر.
+B: Das mache ich. | Muss ich die Wohnung renovieren, bevor ich ausziehe? || سأفعل ذلك. | هل يجب أن أجدّد الشقة قبل أن أخرج؟
+A: Das hängt von Ihrem Vertrag und vom Zustand der Wohnung ab. | Wir machen etwa vier Wochen vorher eine Vorbesichtigung. | Dann sagen wir Ihnen genau, was zu tun ist. || هذا يعتمد على عقدك وعلى حالة الشقة. | سنقوم بمعاينة مسبقة قبل حوالي أربعة أسابيع. | وعندها نقول لك بالضبط ما يجب فعله.
+B: Prima. | Und am letzten Tag? || ممتاز. | وفي اليوم الأخير؟
+A: Dann machen wir die Wohnungsübergabe mit Protokoll. | Bringen Sie bitte alle Schlüssel mit, auch für Briefkasten und Keller. | Und notieren Sie für Ihre Stromfirma den Zählerstand. || عندها نقوم بتسليم الشقة مع محضر. | أحضر من فضلك كل المفاتيح، وأيضاً مفاتيح صندوق البريد والقبو. | وسجّل قراءة العدّاد لشركة الكهرباء.
+B: Alles klar, vielen Dank für die Infos! || كل شيء واضح، شكراً جزيلاً على المعلومات!
+A: Gern, und viel Erfolg in Duisburg! || عفواً، وبالتوفيق في دويسبورغ!
+p: … am Apparat = معك … (على الهاتف)
+p: Ich möchte meine Wohnung kündigen = أريد إنهاء عقد إيجار شقتي
+p: Die Kündigung muss schriftlich sein = يجب أن يكون الإنهاء مكتوباً
+p: Sonst ist die Kündigung nicht wirksam = وإلا لا يكون الإنهاء صالحاً
+p: Wichtig ist, wann der Brief ankommt = المهمّ متى تصل الرسالة
+p: Dann haben Sie einen Nachweis = عندها يكون لديك دليل
+p: Wir sind dazu nicht verpflichtet = لسنا ملزمين بذلك
+p: Das hängt von … ab = هذا يعتمد على …
+p: Viel Erfolg! = بالتوفيق!
+v: die Kündigung, -en = الإنهاء / الإلغاء
+v: die Kündigungsfrist, -en = مهلة الإشعار
+v: das Einwurf-Einschreiben = بريد مسجّل مع إثبات الإيداع في الصندوق
+v: der Nachweis, -e = الدليل / الإثبات
+v: der Nachmieter, - = المستأجر البديل / التالي
+v: renovieren = يجدّد
+v: die Vorbesichtigung, -en = المعاينة المسبقة
+v: die Wohnungsübergabe = تسليم الشقة
+v: der Briefkasten, -¨ = صندوق البريد
+tip: إنهاء عقد الإيجار من طرف المستأجر: مكتوب على ورق وبتوقيع كل المستأجرين المذكورين في العقد. المهلة القانونية ثلاثة أشهر، ويجب أن تصل الرسالة حتى ثالث يوم عمل من الشهر ليُحسب هذا الشهر. أرسلها بالبريد المسجّل أو سلّمها باليد مع شاهد. المؤجّر غير ملزَم عادةً بقبول مستأجر بديل، إلا إذا اتُّفق على ذلك.
+q: Wie muss die Kündigung sein? || كيف يجب أن يكون الإنهاء؟ || Per E-Mail ;; *Schriftlich mit Unterschrift ;; Am Telefon || «ein Brief mit Ihrer Unterschrift».
+q: Wer muss unterschreiben? || من يجب أن يوقّع؟ || Nur Herr Bilal ;; *Alle Mieter im Vertrag ;; Die Hausverwaltung || «Alle Mieter, die im Vertrag stehen».
+q: Wann endet der Vertrag, wenn der Brief am zehnten März ankommt? || متى ينتهي العقد إذا وصلت الرسالة في 10 مارس؟ || Am 31. Mai ;; *Am 30. Juni ;; Am 31. März || لأنها وصلت بعد ثالث يوم عمل.
+q: Muss die Hausverwaltung einen Nachmieter akzeptieren? || هل يجب على الإدارة قبول مستأجر بديل؟ || Ja, immer ;; *Nein, sie ist nicht verpflichtet ;; Nur im Sommer || «Wir sind dazu nicht verpflichtet».
+t: Wie lange ist die Kündigungsfrist für Mieter? || كم مهلة الإشعار للمستأجر؟ || drei monate ;; 3 monate ;; drei || Drei Monate. || المهلة القانونية ثلاثة أشهر.
+
+=== top65 | 3 | wohnung | Wohnungsübergabe und Kaution | تسليم الشقة واسترداد التأمين
+@ اليوم الأخير في الشقة القديمة. السيدة داليا تسلّم الشقة للمؤجّر السيد براندت. يمرّان معاً على الغرف، ويتحدثان عن الأضرار والمفاتيح والتأمين.
+A = Herr Brandt | المؤجّر | m
+B = Frau Dalia | مستأجرة تغادر الشقة | f
+A: Guten Morgen, Frau Dalia. | Dann gehen wir mal zusammen durch die Wohnung. | Ich schreibe alles ins Übergabeprotokoll. || صباح الخير يا سيدة داليا. | إذن لنمرّ معاً على الشقة. | سأكتب كل شيء في محضر التسليم.
+B: Guten Morgen. | Ich habe alles geputzt und die Dübellöcher zugespachtelt. || صباح الخير. | نظّفت كل شيء وسددت ثقوب البراغي بالمعجون.
+A: Das sieht gut aus. | Aber hier im Wohnzimmer hat das Parkett einige Kratzer. || هذا يبدو جيداً. | لكن هنا في غرفة الجلوس فيها خدوش على الباركيه.
+B: Wir haben hier sechs Jahre gewohnt. | Das sind normale Gebrauchsspuren vom Wohnen, keine Beschädigung. || سكنّا هنا ستّ سنوات. | هذه آثار استعمال عادية من السكن، وليست ضرراً.
+A: Hm, da haben Sie wohl recht, das ist normale Abnutzung. | Aber was ist mit dem Fleck im Teppich im Kinderzimmer? || همم، معكِ حقّ على ما يبدو، هذا اهتراء عادي. | لكن ماذا عن البقعة في السجّادة في غرفة الأطفال؟
+B: Der Teppich war beim Einzug schon da. | Schauen Sie, im alten Übergabeprotokoll steht: „Teppich Kinderzimmer, Fleck neben der Tür“. | Ich habe auch ein Foto von damals. || السجّادة كانت موجودة عند الانتقال. | انظر، في محضر التسليم القديم مكتوب: «سجّادة غرفة الأطفال، بقعة بجانب الباب». | وعندي أيضاً صورة من ذلك الوقت.
+A: Stimmt, das sehe ich. | Dann ist das kein Problem. | Jetzt die Zählerstände: Strom, Wasser und die Heizungszähler. || صحيح، أرى ذلك. | إذن ليست مشكلة. | الآن قراءات العدّادات: الكهرباء، والماء، وعدّادات التدفئة.
+B: Ich habe heute Morgen schon Fotos von allen Zählern gemacht. | Der Stromzähler steht bei 48.215 Kilowattstunden. || صوّرت صباح اليوم كل العدّادات. | عدّاد الكهرباء يشير إلى 48.215 كيلوواط ساعي.
+A: Stimmt, ich trage es ein. | Und die Schlüssel? || صحيح، سأسجّله. | والمفاتيح؟
+B: Hier: drei Wohnungsschlüssel, ein Briefkastenschlüssel und ein Kellerschlüssel. | Genau so viele, wie ich bekommen habe. || تفضّل: ثلاثة مفاتيح للشقة، ومفتاح صندوق البريد، ومفتاح القبو. | العدد نفسه الذي استلمته.
+A: Sehr gut. | Dann können wir beide das Protokoll unterschreiben. | Sie bekommen eine Kopie. || ممتاز. | إذن نستطيع كلانا أن نوقّع المحضر. | ستحصلين على نسخة.
+B: Danke. | Und wann bekomme ich meine Kaution zurück? | Es sind 1.500 Euro plus Zinsen. || شكراً. | ومتى أسترجع التأمين؟ | المبلغ 1.500 يورو بالإضافة إلى الفوائد.
+A: Die Nebenkostenabrechnung für dieses Jahr kommt erst im nächsten Sommer. | Deshalb behalte ich 300 Euro, bis die Abrechnung fertig ist. | Den Rest überweise ich Ihnen innerhalb von vier Wochen. || كشف حساب التكاليف الجارية لهذه السنة يأتي في الصيف القادم فقط. | لذلك سأحتفظ بـ300 يورو حتى ينتهي الكشف. | والباقي سأحوّله لكِ خلال أربعة أسابيع.
+B: Sind 300 Euro nicht ein bisschen viel? | Die letzten Jahre musste ich nie mehr als 100 Euro nachzahlen. || أليست 300 يورو كثيرة قليلاً؟ | في السنوات الأخيرة لم أدفع أبداً أكثر من 100 يورو كمبلغ إضافي.
+A: Na gut, sagen wir 150 Euro. || حسناً، لنقل 150 يورو.
+B: Einverstanden. | Können wir das bitte mit ins Protokoll schreiben, mit dem Datum für die Überweisung? || موافقة. | هل نستطيع من فضلك أن نكتب ذلك في المحضر، مع موعد التحويل؟
+A: Natürlich, das schreibe ich dazu. | Ich brauche noch Ihre neue Adresse und Ihre Bankverbindung. || طبعاً، سأضيف ذلك. | أحتاج أيضاً إلى عنوانكِ الجديد وبياناتكِ البنكية.
+B: Hier, ich habe Ihnen alles aufgeschrieben. | Vielen Dank für die faire Übergabe. || تفضّل، كتبت لك كل شيء. | شكراً جزيلاً على التسليم العادل.
+A: Ich danke Ihnen. | Sie waren immer eine sehr angenehme Mieterin. || أنا من يشكركِ. | كنتِ دائماً مستأجرة لطيفة جداً.
+p: Dann gehen wir mal zusammen durch die Wohnung = إذن لنمرّ معاً على الشقة
+p: normale Gebrauchsspuren = آثار استعمال عادية
+p: Da haben Sie wohl recht = معك حقّ على ما يبدو
+p: Das war beim Einzug schon da = كان موجوداً عند الانتقال
+p: Ich trage es ein = سأسجّله
+p: Genau so viele, wie ich bekommen habe = العدد نفسه الذي استلمته
+p: Ist das nicht ein bisschen viel? = أليس هذا كثيراً قليلاً؟
+p: Sagen wir … = لنقل …
+p: mit ins Protokoll schreiben = يكتب في المحضر أيضاً
+v: die Wohnungsübergabe = تسليم الشقة
+v: das Dübelloch, -¨er = ثقب البرغي في الجدار
+v: zuspachteln = يسدّ بالمعجون
+v: das Parkett = الباركيه (الأرضية الخشبية)
+v: der Kratzer, - = الخدش
+v: die Abnutzung = الاهتراء / آثار الاستعمال
+v: der Fleck, -en = البقعة
+v: die Kaution, -en = التأمين / الضمان المالي
+v: die Zinsen (Pl.) = الفوائد
+v: die Bankverbindung, -en = البيانات البنكية
+tip: عند تسليم الشقة: صوّر كل الغرف والعدّادات، وأحضر محضر الاستلام القديم. آثار الاستعمال العادية (خدوش خفيفة، ثقوب براغي بعدد معقول) لا يدفعها المستأجر عادةً. يجوز للمؤجّر أن يحتفظ بجزء مناسب من التأمين حتى كشف التكاليف الجارية، والباقي يُعاد خلال مدّة معقولة (غالباً 3 إلى 6 أشهر). التأمين يجب أن يُودَع في حساب منفصل، والفوائد من حقّ المستأجر. اطلب كتابة كل الاتفاقات في المحضر.
+q: Warum muss Frau Dalia für die Kratzer im Parkett nicht zahlen? || لماذا لا تدفع داليا ثمن خدوش الباركيه؟ || Weil sie kein Geld hat ;; *Weil das normale Abnutzung ist ;; Weil der Vermieter sie mag || «das ist normale Abnutzung».
+q: Wie beweist Dalia, dass der Fleck schon da war? || كيف تثبت داليا أن البقعة كانت موجودة؟ || Mit einem Zeugen ;; *Mit dem alten Übergabeprotokoll und einem Foto ;; Gar nicht || هذا ما أظهرته.
+q: Wie viel Geld behält der Vermieter am Ende? || كم يحتفظ المؤجّر في النهاية؟ || 300 Euro ;; *150 Euro ;; 1.500 Euro || «sagen wir 150 Euro» — «Einverstanden».
+q: Warum behält er einen Teil der Kaution? || لماذا يحتفظ بجزء من التأمين؟ || Für eine Renovierung ;; *Bis die Nebenkostenabrechnung fertig ist ;; Für die Schlüssel || هذا ما قاله.
+t: Ergänzen Sie: „Das sind normale … vom Wohnen.“ || أكمل || gebrauchsspuren || Gebrauchsspuren || «Gebrauchsspuren» = آثار الاستعمال.

@@ -1,0 +1,213 @@
+# Neue Dialoge (importiert aus deutsch-app-new-dialogues/new_08.txt)
+=== top71 | 1 | komplimente | Glückwünsche zur Hochzeit | التهاني بالزواج
+@ زميلة السيد عمر في المكتب، يانا، تزوّجت في عطلة نهاية الأسبوع. اليوم أول يوم لها في العمل بعد الزفاف. عمر يهنّئها ويعطيها بطاقة من الفريق.
+A = Jana | زميلة تزوّجت حديثاً | f
+B = Omar | زميل | m
+B: Guten Morgen, Jana! | Herzlichen Glückwunsch zur Hochzeit! || صباح الخير يا يانا! | مبروك الزواج!
+A: Oh, danke schön, Omar! | Das ist lieb von dir. || أوه، شكراً جزيلاً يا عمر! | هذا لطيف منك.
+B: Wie war die Feier? | Hattet ihr schönes Wetter? || كيف كانت الحفلة؟ | هل كان الطقس جميلاً عندكم؟
+A: Ja, zum Glück! | Wir haben im Garten von meinen Eltern gefeiert. | Es war wunderschön, aber auch sehr anstrengend. || نعم، لحسن الحظ! | احتفلنا في حديقة والديّ. | كان الأمر رائعاً جداً، لكنه متعب جداً أيضاً.
+B: Das glaube ich. | Wie viele Gäste waren da? || أصدّق ذلك. | كم ضيفاً كان هناك؟
+A: Ungefähr sechzig. | Bei euch sind Hochzeiten ja oft viel größer, oder? || حوالي ستين. | عندكم الأعراس غالباً أكبر بكثير، أليس كذلك؟
+B: Ja, bei uns kommen oft dreihundert Gäste oder mehr. | Die ganze Familie, alle Nachbarn und Freunde. || نعم، عندنا يأتي غالباً ثلاثمئة ضيف أو أكثر. | العائلة كلها، وكل الجيران والأصدقاء.
+A: Dreihundert! | Das kann ich mir kaum vorstellen. || ثلاثمئة! | لا أستطيع أن أتخيّل ذلك تقريباً.
+B: Hier ist übrigens eine Karte vom ganzen Team. | Und eine Kleinigkeit für eure Hochzeitsreise. || بالمناسبة، هذه بطاقة من الفريق كله. | وشيء بسيط لرحلة شهر العسل.
+A: Oh, wie schön! | Vielen Dank, da freue ich mich sehr. | Ich lese sie nachher in Ruhe. || أوه، كم هذا جميل! | شكراً جزيلاً، هذا يسعدني كثيراً. | سأقرؤها لاحقاً بهدوء.
+B: Habt ihr schon Fotos? | Ich würde gern dein Kleid sehen. || هل عندكم صور؟ | أودّ أن أرى فستانكِ.
+A: Klar, hier, schau mal. || طبعاً، تفضّل، انظر.
+B: Wow, ihr seht wirklich toll aus! | Das Kleid ist wunderschön. || واو، تبدوان رائعين حقاً! | الفستان جميل جداً.
+A: Danke! | Mein Mann und ich fliegen nächsten Monat nach Portugal. || شكراً! | أنا وزوجي سنسافر الشهر القادم إلى البرتغال.
+B: Dann wünsche ich euch eine wunderschöne Reise. | Und alles Gute für eure gemeinsame Zukunft! || إذن أتمنّى لكما رحلة رائعة. | وكل التوفيق لمستقبلكما المشترك!
+p: Herzlichen Glückwunsch zur Hochzeit! = مبروك الزواج!
+p: Das ist lieb von dir = هذا لطيف منك
+p: Wie war die Feier? = كيف كانت الحفلة؟
+p: Das kann ich mir kaum vorstellen = لا أستطيع أن أتخيّل ذلك تقريباً
+p: eine Kleinigkeit = شيء بسيط (هدية صغيرة)
+p: Da freue ich mich sehr = هذا يسعدني كثيراً
+p: Ihr seht toll aus! = تبدوان رائعين!
+p: Alles Gute für eure gemeinsame Zukunft! = كل التوفيق لمستقبلكما المشترك!
+v: die Hochzeit, -en = الزواج / العرس
+v: die Feier, -n = الحفلة / الاحتفال
+v: der Gast, -¨e = الضيف
+v: die Karte, -n = البطاقة
+v: die Hochzeitsreise, -n = رحلة شهر العسل
+v: das Kleid, -er = الفستان
+v: gemeinsam = مشترك / معاً
+tip: في العمل يجمع الزملاء غالباً مالاً لهدية مشتركة ويكتبون بطاقة. العبارات الأساسية: «Herzlichen Glückwunsch zur Hochzeit!» و«Alles Gute für eure gemeinsame Zukunft!». الهدية المالية في بطاقة «für die Hochzeitsreise» شائعة ومقبولة. ومدح الصور والفستان مجاملة لطيفة دائماً.
+q: Wo hat Jana gefeiert? || أين احتفلت يانا؟ || Im Restaurant ;; *Im Garten ihrer Eltern ;; In der Kirche || «im Garten von meinen Eltern».
+q: Wie viele Gäste waren auf Janas Hochzeit? || كم ضيفاً كان في عرس يانا؟ || Dreihundert ;; *Ungefähr sechzig ;; Zwanzig || «Ungefähr sechzig».
+q: Was bekommt Jana vom Team? || ماذا تحصل يانا من الفريق؟ || Blumen ;; *Eine Karte und eine Kleinigkeit für die Hochzeitsreise ;; Einen Kuchen || هذا ما أعطاه عمر.
+q: Wohin fliegt Jana? || إلى أين تسافر يانا؟ || Nach Spanien ;; *Nach Portugal ;; In die Türkei || «nach Portugal».
+t: Ergänzen Sie: „Herzlichen Glückwunsch zur …!“ || أكمل || hochzeit || Hochzeit || «Herzlichen Glückwunsch zur Hochzeit!» = مبروك الزواج!
+
+=== top72 | 1 | komplimente | Besuch nach der Geburt | زيارة بعد الولادة
+@ جارة السيدة رنا، كاترين، ولدت طفلة قبل عشرة أيام. رنا اتصلت أولاً وسألت إن كانت الزيارة مناسبة، والآن تزورها لوقت قصير مع هدية صغيرة.
+A = Katrin | جارة أنجبت حديثاً | f
+B = Rana | جارة | f
+A: Hallo, Rana, komm rein! | Schön, dass du da bist. || مرحباً يا رنا، تفضّلي! | جميل أنكِ جئتِ.
+B: Hallo, Katrin! | Herzlichen Glückwunsch zur Geburt eurer Tochter! | Wie geht es dir? || مرحباً يا كاترين! | مبروك ولادة ابنتكما! | كيف حالكِ؟
+A: Danke! | Ich bin müde, aber sehr glücklich. | Die Nächte sind kurz. || شكراً! | أنا متعبة، لكنني سعيدة جداً. | الليالي قصيرة.
+B: Das kenne ich gut, ich habe ja drei Kinder. | Ich bleibe auch nicht lange, du brauchst sicher Ruhe. || أعرف ذلك جيداً، فعندي ثلاثة أطفال. | ولن أبقى طويلاً، فأنتِ تحتاجين إلى الراحة بالتأكيد.
+A: Das ist lieb. | Möchtest du die Kleine sehen? | Sie schläft gerade. || هذا لطيف. | هل تريدين رؤية الصغيرة؟ | إنها نائمة الآن.
+B: Oh, sehr gern! | Ich wasche mir nur kurz die Hände. || أوه، بكل سرور! | سأغسل يديّ فقط بسرعة.
+A: Klar, das Bad ist gleich links. | Komm dann ins Schlafzimmer. || طبعاً، الحمّام على اليسار مباشرة. | تعالي بعدها إلى غرفة النوم.
+B: Ach, ist die süß! | Sie hat so schöne dunkle Haare. | Wie heißt sie denn? || آه، كم هي لطيفة! | شعرها الداكن جميل جداً. | ما اسمها؟
+A: Sie heißt Mia. | Sie hat 3.400 Gramm gewogen. || اسمها ميا. | كان وزنها 3.400 غرام.
+B: Ein schöner Name! | Hier, ich habe euch eine Kleinigkeit mitgebracht. | Einen Strampler, in Größe 68, dann passt er ihr später auch noch. || اسم جميل! | تفضّلي، أحضرت لكم شيئاً بسيطاً. | لباس رضيع (سالوبيت) بمقاس 68، فيناسبها لاحقاً أيضاً.
+A: Oh, wie niedlich! | Vielen Dank, das ist eine tolle Idee. || أوه، كم هو لطيف! | شكراً جزيلاً، هذه فكرة رائعة.
+B: Und ich habe eine Suppe für euch gekocht. | Bei uns bringt man der Familie nach einer Geburt oft Essen. || وطبخت لكم شوربة. | عندنا يحضر الناس للعائلة غالباً طعاماً بعد الولادة.
+A: Das ist ja eine wunderbare Tradition! | Dann muss mein Mann heute nicht kochen. || هذا تقليد رائع! | إذن لن يضطرّ زوجي للطبخ اليوم.
+B: Wenn du Hilfe brauchst, sag einfach Bescheid. | Ich kann auch mal einkaufen gehen. || إذا احتجتِ إلى مساعدة، أخبريني فقط. | أستطيع أيضاً أن أذهب للتسوّق مرةً.
+A: Danke, Rana, das ist wirklich nett. | Ich komme bestimmt darauf zurück. || شكراً يا رنا، هذا لطيف حقاً. | سأطلب ذلك منكِ بالتأكيد.
+B: Gern. | Jetzt lasse ich euch in Ruhe. | Alles Gute für euch drei! || بكل سرور. | الآن أترككم ترتاحون. | كل الخير لكم أنتم الثلاثة!
+p: Herzlichen Glückwunsch zur Geburt! = مبروك الولادة!
+p: Ich bleibe nicht lange = لن أبقى طويلاً
+p: Du brauchst sicher Ruhe = تحتاج إلى الراحة بالتأكيد
+p: Ach, ist die süß! = آه، كم هي لطيفة!
+p: Ich habe euch eine Kleinigkeit mitgebracht = أحضرت لكم شيئاً بسيطاً
+p: Sag einfach Bescheid = أخبرني فقط
+p: Ich komme darauf zurück = سأطلب ذلك منك (لاحقاً)
+p: Alles Gute für euch drei! = كل الخير لكم أنتم الثلاثة!
+v: die Geburt, -en = الولادة
+v: die Tochter, -¨ = الابنة
+v: müde = متعب
+v: wiegen = يزن
+v: der Strampler, - = لباس الرضيع (سالوبيت)
+v: niedlich / süß = لطيف (للأطفال)
+v: die Tradition, -en = التقليد / العادة
+tip: في ألمانيا اتصل دائماً قبل زيارة عائلة أنجبت حديثاً، واجعل الزيارة قصيرة (نصف ساعة إلى ساعة). اغسل يديك قبل لمس الطفل، ولا تحمله دون أن تسأل. هدايا مناسبة: ملابس رضيع بمقاس أكبر قليلاً (68 أو 74)، أو طعام مطبوخ. عبارة التهنئة: «Herzlichen Glückwunsch zur Geburt!».
+q: Wie geht es Katrin? || كيف حال كاترين؟ || Sie ist krank ;; *Sie ist müde, aber glücklich ;; Sie ist traurig || «Ich bin müde, aber sehr glücklich».
+q: Wie heißt das Baby? || ما اسم الطفلة؟ || Lea ;; *Mia ;; Lina || «Sie heißt Mia».
+q: Was bringt Rana mit? || ماذا تُحضر رنا معها؟ || Blumen und Schokolade ;; *Einen Strampler und eine Suppe ;; Ein Spielzeug || هذا ما أحضرته.
+q: Was bietet Rana an? || ماذا تعرض رنا؟ || Auf das Baby aufzupassen ;; *Einkaufen zu gehen ;; Die Wohnung zu putzen || «Ich kann auch mal einkaufen gehen».
+t: Ergänzen Sie: „Herzlichen Glückwunsch zur … eurer Tochter!“ || أكمل || geburt || Geburt || «zur Geburt» = بالولادة.
+
+=== top73 | 1 | komplimente | Glückwunsch zur neuen Stelle | تهنئة بالوظيفة الجديدة
+@ صديق السيد خالد، علي، كان يبحث عن عمل منذ أشهر طويلة. اليوم يتصل بخالد ليخبره بخبر سعيد.
+A = Ali | صديق | m
+B = Khaled | صديق | m
+B: Hallo, Ali! | Wie geht's? || أهلاً يا علي! | كيف الحال؟
+A: Khaled, ich habe super Neuigkeiten! | Ich habe die Stelle bei der Spedition bekommen! || خالد، عندي أخبار رائعة! | حصلت على الوظيفة في شركة الشحن!
+B: Echt jetzt? | Herzlichen Glückwunsch! | Das freut mich riesig für dich! || حقاً؟ | مبروك! | أنا سعيد جداً من أجلك!
+A: Danke! | Ich kann es selbst noch gar nicht glauben. | Nach so vielen Bewerbungen! || شكراً! | أنا نفسي لا أصدّق ذلك بعد. | بعد كل هذه الطلبات!
+B: Du hast so viel dafür getan. | Du hast es dir wirklich verdient. || عملت كثيراً من أجل ذلك. | أنت تستحقّ ذلك فعلاً.
+A: Ohne deine Hilfe beim Lebenslauf hätte ich das nicht geschafft. || لولا مساعدتك في السيرة الذاتية لما نجحت في ذلك.
+B: Ach was, du hast das Vorstellungsgespräch ganz allein gemacht. | Wann fängst du an? || لا داعي للشكر، أنت أجريت مقابلة العمل وحدك تماماً. | متى تبدأ؟
+A: Am ersten Oktober. | Ich arbeite als Disponent im Büro. || في الأول من أكتوبر. | سأعمل منسّقاً للنقل في المكتب.
+B: Das klingt toll! | Bist du schon aufgeregt? || هذا يبدو رائعاً! | هل أنت متوتّر منذ الآن؟
+A: Ein bisschen. | Ich habe Angst, dass ich am Telefon nicht alles verstehe. || قليلاً. | أخاف ألّا أفهم كل شيء على الهاتف.
+B: Das schaffst du! | Am Anfang ist alles neu, aber die Kollegen helfen dir bestimmt. | Ich drücke dir die Daumen für den ersten Tag! || ستنجح في ذلك! | في البداية كل شيء جديد، لكن الزملاء سيساعدونك بالتأكيد. | أتمنّى لك التوفيق في اليوم الأول!
+A: Danke, Khaled. | Am Wochenende möchte ich das feiern. | Kommst du mit deiner Familie zum Essen zu uns? || شكراً يا خالد. | في نهاية الأسبوع أريد أن أحتفل بذلك. | هل تأتي مع عائلتك إلى الأكل عندنا؟
+B: Sehr gern! | Was können wir mitbringen? || بكل سرور! | ماذا نستطيع أن نُحضر معنا؟
+A: Nichts, nur gute Laune! || لا شيء، فقط المزاج الجيد!
+B: Dann bringe ich Baklava mit, ohne geht es nicht! | Bis Samstag, und nochmal: Glückwunsch, du hast das super gemacht! || إذن سأحضر البقلاوة، فلا يمكن دونها! | إلى اللقاء يوم السبت، ومرة أخرى: مبروك، لقد أبدعت!
+p: Ich habe super Neuigkeiten! = عندي أخبار رائعة!
+p: Echt jetzt? = حقاً؟
+p: Das freut mich riesig für dich! = أنا سعيد جداً من أجلك!
+p: Du hast es dir verdient = أنت تستحقّ ذلك
+p: Ach was! = لا داعي لذلك! / لا شيء!
+p: Das schaffst du! = ستنجح في ذلك!
+p: Ich drücke dir die Daumen = أتمنّى لك التوفيق (حرفياً: أضغط إبهاميّ لك)
+p: Du hast das super gemacht! = لقد أبدعت!
+v: die Neuigkeit, -en = الخبر الجديد
+v: die Stelle, -n = الوظيفة
+v: die Spedition, -en = شركة الشحن
+v: die Bewerbung, -en = طلب التوظيف
+v: verdienen = يستحقّ / يكسب
+v: der Disponent, -en = منسّق النقل / المخطّط
+v: aufgeregt = متوتّر / متحمّس
+v: die Laune = المزاج
+tip: الألمان يقولون «Ich drücke dir die Daumen» (أضغط إبهاميّ لك) ليتمنّوا لك الحظ قبل امتحان أو يوم مهمّ، وأحياناً «Toi, toi, toi!». وبعد النجاح: «Herzlichen Glückwunsch! Du hast es dir verdient.» — هذه الجملة تمدح جهد الشخص، وهي مجاملة قويّة جداً.
+q: Wo hat Ali eine Stelle bekommen? || أين حصل علي على وظيفة؟ || Im Krankenhaus ;; *Bei einer Spedition ;; In einer Bäckerei || «die Stelle bei der Spedition».
+q: Wann fängt Ali an? || متى يبدأ علي؟ || Am ersten September ;; *Am ersten Oktober ;; Morgen || «Am ersten Oktober».
+q: Wovor hat Ali ein bisschen Angst? || مِمّ يخاف علي قليلاً؟ || Vor dem Chef ;; *Dass er am Telefon nicht alles versteht ;; Vor dem langen Arbeitsweg || هذا ما قاله.
+q: Was bringt Khaled am Samstag mit? || ماذا يُحضر خالد يوم السبت؟ || Blumen ;; *Baklava ;; Nichts || «Dann bringe ich Baklava mit».
+t: Ergänzen Sie: „Ich drücke dir die …“ || أكمل || daumen || Daumen || «Ich drücke dir die Daumen» = أتمنّى لك التوفيق.
+
+=== top74 | 2 | komplimente | Sich richtig entschuldigen | الاعتذار بالشكل الصحيح
+@ السيدة مريم وعدت صديقتها زارا أن تأتي إلى عيد ميلادها يوم السبت، لكنها نسيت تماماً ولم تتصل. في اليوم التالي تتصل بها لتعتذر.
+A = Sarah | صديقة | f
+B = Maryam | صديقة | f
+A: Hallo. || مرحباً.
+B: Hallo, Sarah, hier ist Maryam. | Ich rufe an, weil ich mich bei dir entschuldigen möchte. | Es tut mir wirklich leid, dass ich gestern nicht zu deinem Geburtstag gekommen bin. || مرحباً يا زارا، معكِ مريم. | أتصل لأنني أريد أن أعتذر منكِ. | أنا آسفة حقاً لأنني لم آتِ أمس إلى عيد ميلادكِ.
+A: Ja, ich habe auf dich gewartet. | Ich hatte sogar extra Falafel für dich gemacht. | Du hast nicht mal angerufen. || نعم، انتظرتكِ. | حتى إنني حضّرت فلافل خصيصاً من أجلكِ. | ولم تتصلي حتى.
+B: Ich weiß, und das war nicht in Ordnung von mir. | Ich habe es ehrlich gesagt einfach vergessen. | Ich will keine Ausrede suchen. || أعرف، وكان هذا تصرّفاً غير لائق منّي. | بصراحة نسيت ببساطة. | لا أريد أن أبحث عن عذر.
+A: Vergessen? | Wir haben doch noch am Donnerstag darüber gesprochen. || نسيتِ؟ | لقد تحدّثنا عن ذلك يوم الخميس فقط.
+B: Ja, und das macht es noch schlimmer. | Meine Woche war sehr chaotisch, aber das ist keine Entschuldigung. | Ich verstehe, dass du enttäuscht bist. || نعم، وهذا يجعل الأمر أسوأ. | كان أسبوعي فوضوياً جداً، لكن هذا ليس عذراً. | أفهم أنكِ خائبة الأمل.
+A: Ich war vor allem traurig. | Ich dachte, du hast keine Lust auf meine Freunde. || كنت حزينة قبل كل شيء. | ظننت أنه ليس لديكِ رغبة في لقاء أصدقائي.
+B: Nein, auf keinen Fall! | Ich hatte mich sehr auf deine Feier gefreut. | Darf ich das wiedergutmachen? || لا، أبداً! | كنت متشوّقة جداً لحفلتكِ. | هل تسمحين لي أن أعوّض ذلك؟
+A: Wie denn? || وكيف؟
+B: Ich möchte dich nächste Woche zum Frühstück einladen, in dem Café am Großen Markt, das du so magst. | Nur wir zwei, und ich bezahle. || أريد أن أدعوكِ الأسبوع القادم إلى الفطور، في المقهى عند الساحة الكبرى الذي تحبّينه كثيراً. | نحن الاثنتين فقط، وأنا أدفع.
+A: Hm, das klingt gut. || همم، هذا يبدو جيداً.
+B: Und dein Geschenk habe ich auch noch. | Das bringe ich dann mit. || وهديّتكِ ما زالت عندي. | سأحضرها معي عندها.
+A: Okay, Maryam. | Ich nehme deine Entschuldigung an. | Danke, dass du so ehrlich bist. || حسناً يا مريم. | أقبل اعتذاركِ. | شكراً لأنكِ صريحة إلى هذا الحد.
+B: Danke, dass du mir nicht mehr böse bist. | Ab jetzt trage ich wichtige Termine sofort in mein Handy ein, mit Erinnerung! || شكراً لأنكِ لم تعودي غاضبة منّي. | من الآن سأسجّل المواعيد المهمّة فوراً في هاتفي، مع تذكير!
+A: Gute Idee. | Dann bis nächste Woche, und ich freue mich auf das Frühstück. || فكرة جيدة. | إذن إلى اللقاء الأسبوع القادم، وأنا متشوّقة للفطور.
+p: Ich möchte mich bei dir entschuldigen = أريد أن أعتذر منك
+p: Es tut mir wirklich leid, dass … = أنا آسف حقاً لأن …
+p: Das war nicht in Ordnung von mir = كان هذا تصرّفاً غير لائق منّي
+p: Ich will keine Ausrede suchen = لا أريد أن أبحث عن عذر
+p: Das ist keine Entschuldigung = هذا ليس عذراً
+p: Ich verstehe, dass du enttäuscht bist = أفهم أنك خائب الأمل
+p: Darf ich das wiedergutmachen? = هل تسمح لي أن أعوّض ذلك؟
+p: Ich nehme deine Entschuldigung an = أقبل اعتذارك
+p: Bist du mir noch böse? = هل ما زلت غاضباً منّي؟
+v: sich entschuldigen = يعتذر
+v: die Entschuldigung, -en = الاعتذار / العذر
+v: die Ausrede, -n = الحجّة / العذر (غير الحقيقي)
+v: enttäuscht = خائب الأمل
+v: wiedergutmachen = يعوّض / يصلح الخطأ
+v: annehmen = يقبل
+v: böse sein (auf + Akk.) = يكون غاضباً من
+v: die Erinnerung, -en = التذكير
+tip: الاعتذار الجيد بالألمانية له أربع خطوات: 1) اعترف بالخطأ بوضوح («Das war nicht in Ordnung von mir»). 2) لا تبحث عن أعذار طويلة. 3) أظهر أنك تفهم مشاعر الآخر («Ich verstehe, dass du enttäuscht bist»). 4) اعرض تعويضاً («Darf ich das wiedergutmachen?»). والألمان يقدّرون الصراحة كثيراً، فجملة «Ich habe es einfach vergessen» أفضل من قصة غير صحيحة.
+q: Warum ruft Maryam an? || لماذا تتصل مريم؟ || Sie möchte ein Rezept ;; *Sie möchte sich entschuldigen ;; Sie hat Geburtstag || «weil ich mich bei dir entschuldigen möchte».
+q: Warum ist Maryam nicht gekommen? || لماذا لم تأتِ مريم؟ || Sie war krank ;; *Sie hat es einfach vergessen ;; Ihr Auto war kaputt || «Ich habe es ehrlich gesagt einfach vergessen».
+q: Wie möchte Maryam es wiedergutmachen? || كيف تريد مريم أن تعوّض؟ || Mit Blumen ;; *Mit einer Einladung zum Frühstück ;; Mit Geld || هذا ما اقترحته.
+q: Was macht Maryam ab jetzt mit wichtigen Terminen? || ماذا تفعل مريم من الآن بالمواعيد المهمّة؟ || Sie schreibt sie auf Papier ;; *Sie trägt sie sofort ins Handy ein, mit Erinnerung ;; Sie fragt ihren Mann || هذا ما وعدت به.
+t: Ergänzen Sie: „Ich nehme deine Entschuldigung …“ || أكمل || an || an || «eine Entschuldigung annehmen» = يقبل اعتذاراً.
+
+=== top75 | 2 | komplimente | Ein Kompliment bei der Arbeit – und wie man es annimmt | مجاملة في العمل — وكيف تتقبّلها
+@ السيدة لينا عرضت في اجتماع الفريق خطّة جديدة لتنظيم المستودع. بعد الاجتماع تمدحها رئيستها، والسيدة لينا تتعلّم كيف تتقبّل المديح على الطريقة الألمانية، وكيف تمدح زميلاً بشكل مناسب.
+A = Frau Berger | رئيسة الفريق | f
+B = Frau Lina | موظفة | f
+A: Frau Lina, haben Sie einen Moment? | Ich wollte Ihnen noch sagen: | Ihre Präsentation heute war wirklich sehr gut. || سيدة لينا، هل عندكِ لحظة؟ | أردت أن أقول لكِ: | عرضكِ اليوم كان جيداً جداً حقاً.
+B: Oh, ach, das war doch nichts Besonderes. | Ich habe nur ein paar Ideen gesammelt. || أوه، لم يكن شيئاً مميّزاً. | جمعت فقط بعض الأفكار.
+A: Doch, doch! | Ihr Plan für das Lager ist klar und praktisch. | Und Sie haben sehr ruhig und verständlich gesprochen. || بل كان كذلك! | خطّتكِ للمستودع واضحة وعملية. | وتكلّمتِ بهدوء كبير وبشكل مفهوم.
+B: Bei uns sagt man aus Bescheidenheit oft, dass es nichts war. | Aber in Deutschland sagt man einfach „Danke“, oder? || عندنا يقول الناس غالباً من باب التواضع إن الأمر لم يكن شيئاً. | لكن في ألمانيا يقول الناس ببساطة «شكراً»، أليس كذلك؟
+A: Genau. | Wenn Sie sagen, dass es nichts war, denkt Ihr Gegenüber vielleicht, dass Sie das Kompliment nicht ernst nehmen. || بالضبط. | إذا قلتِ إن الأمر لم يكن شيئاً، فقد يظنّ الشخص المقابل أنكِ لا تأخذين المديح بجدّية.
+B: Dann versuche ich es noch einmal: | Vielen Dank, das freut mich sehr! | Ich habe mir auch viel Mühe gegeben. || إذن سأحاول مرة أخرى: | شكراً جزيلاً، هذا يسعدني كثيراً! | وقد بذلت فعلاً جهداً كبيراً.
+A: Perfekt! | So macht man das. || ممتاز! | هكذا يُفعل ذلك.
+B: Darf ich Sie auch etwas fragen? | Herr Klein aus dem Einkauf hat mir sehr geholfen. | Wie kann ich ihm ein Kompliment machen, ohne dass es komisch klingt? || هل أستطيع أن أسألكِ شيئاً أيضاً؟ | السيد كلاين من قسم المشتريات ساعدني كثيراً. | كيف أستطيع أن أمدحه دون أن يبدو الأمر غريباً؟
+A: Am besten loben Sie konkret, was er gemacht hat. | Zum Beispiel: „Danke für Ihre Zahlen, die waren eine große Hilfe.“ || الأفضل أن تمدحي بشكل محدّد ما فعله. | مثلاً: «شكراً على أرقامك، كانت مساعدة كبيرة».
+B: Und Komplimente über das Aussehen? | Bei uns sagt man auch unter Kollegen: „Du siehst heute schön aus.“ || وماذا عن المجاملات حول المظهر؟ | عندنا يقول الناس بين الزملاء أيضاً: «تبدو جميلاً اليوم».
+A: Da wäre ich bei der Arbeit vorsichtig. | Über eine neue Brille oder eine schöne Jacke freuen sich viele. | Aber Kommentare über Körper oder Gewicht sind tabu. || في العمل كنت سأكون حذرة. | كثيرون يفرحون بمديح نظّارة جديدة أو جاكيت جميلة. | لكن التعليقات على الجسم أو الوزن ممنوعة تماماً.
+B: Gut zu wissen. | Ich lobe also lieber die Arbeit als das Aussehen. || من الجيد معرفة ذلك. | إذن الأفضل أن أمدح العمل لا المظهر.
+A: Genau. | Und bei Ihnen kann ich das ja auch: | Ihre Arbeit im Lager ist ein großer Gewinn für unser Team. || بالضبط. | وأنا أستطيع ذلك معكِ أيضاً: | عملكِ في المستودع مكسب كبير لفريقنا.
+B: Vielen Dank, Frau Berger. | Das motiviert mich sehr. || شكراً جزيلاً يا سيدة برغر. | هذا يحفّزني كثيراً.
+p: Haben Sie einen Moment? = هل عندك لحظة؟
+p: Das war doch nichts Besonderes = لم يكن شيئاً مميّزاً
+p: Doch, doch! = بل كان كذلك!
+p: das Kompliment ernst nehmen = يأخذ المديح بجدّية
+p: Vielen Dank, das freut mich sehr! = شكراً جزيلاً، هذا يسعدني كثيراً!
+p: Ich habe mir viel Mühe gegeben = بذلت جهداً كبيراً
+p: konkret loben = يمدح بشكل محدّد
+p: Da wäre ich vorsichtig = كنت سأكون حذراً في ذلك
+p: Das ist tabu = هذا ممنوع / من المحرّمات
+p: Das motiviert mich sehr = هذا يحفّزني كثيراً
+v: die Präsentation, -en = العرض التقديمي
+v: das Kompliment, -e = المديح / المجاملة
+v: die Bescheidenheit = التواضع
+v: das Gegenüber = الشخص المقابل
+v: loben = يمدح
+v: konkret = محدّد / ملموس
+v: das Aussehen = المظهر
+v: das Gewicht = الوزن
+v: tabu = ممنوع اجتماعياً
+v: der Gewinn = المكسب
+tip: في ألمانيا يُتقبَّل المديح بشكر بسيط: «Danke, das freut mich!». أمّا رفض المديح من باب التواضع («Das war nichts») فقد يُفهم كأنك لا تأخذ كلام الآخر بجدّية. في العمل امدح العمل والأفكار بشكل محدّد، وكن حذراً مع مديح المظهر، وتجنّب تماماً التعليقات على الجسم أو الوزن.
+q: Wofür lobt Frau Berger Lina? || على ماذا تمدح السيدة برغر لينا؟ || Für ihre Kleidung ;; *Für ihre Präsentation ;; Für ihre Pünktlichkeit || «Ihre Präsentation heute war wirklich sehr gut».
+q: Wie reagiert Lina zuerst? || كيف تردّ لينا في البداية؟ || Sie sagt einfach Danke ;; *Sie sagt, es war nichts Besonderes ;; Sie lacht nur || «das war doch nichts Besonderes».
+q: Wie soll Lina Herrn Klein loben? || كيف تمدح لينا السيد كلاين؟ || Über sein Aussehen ;; *Konkret für seine Hilfe ;; Gar nicht || «loben Sie konkret, was er gemacht hat».
+q: Was ist bei Komplimenten bei der Arbeit tabu? || ما الممنوع في المجاملات في العمل؟ || Lob für gute Arbeit ;; *Kommentare über Körper oder Gewicht ;; Danke sagen || هذا ما قالته.
+t: Ergänzen Sie: „Vielen Dank, das … mich sehr!“ || أكمل || freut || freut || «Das freut mich sehr» = هذا يسعدني كثيراً.

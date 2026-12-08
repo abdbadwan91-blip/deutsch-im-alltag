@@ -1,0 +1,228 @@
+# Neue Dialoge (importiert aus deutsch-app-new-dialogues/new_02.txt)
+=== top56 | 2 | rassismus | „Für eine Ausländerin sprechen Sie gut Deutsch“ | «بالنسبة لأجنبية تتكلّمين الألمانية جيداً»
+@ اجتماع أولياء الأمور في مدرسة ابتدائية في فيزل. أثناء الاستراحة تتحدث أمّ أخرى مع السيدة رنا، وتقول جُملاً جارحة دون أن تنتبه. رنا تردّ بهدوء ووضوح.
+A = Frau Lange | أمّ في اجتماع الأهل | f
+B = Frau Rana | أمّ | f
+A: Sie sind die Mutter von Adam, oder? | Für eine Ausländerin sprechen Sie aber wirklich gut Deutsch! || أنتِ والدة آدم، أليس كذلك؟ | بالنسبة لأجنبية تتكلّمين الألمانية جيداً حقاً!
+B: Danke. | Ich lebe seit acht Jahren hier und habe viel gelernt. | Aber das „für eine Ausländerin“ brauchen Sie nicht zu sagen. || شكراً. | أعيش هنا منذ ثماني سنوات وتعلّمت كثيراً. | لكن لا داعي لقول «بالنسبة لأجنبية».
+A: Oh, so habe ich das nicht gemeint. | Ich wollte Ihnen ein Kompliment machen. || أوه، لم أقصد ذلك. | أردت أن أمدحكِ.
+B: Das glaube ich Ihnen. | Ein einfaches „Sie sprechen gut Deutsch“ ist ein schönes Kompliment. || أصدّقكِ. | جملة بسيطة مثل «تتكلّمين الألمانية جيداً» مديح جميل.
+A: Verstehe. | Und, dürfen Sie eigentlich alleine zum Elternabend kommen? || فهمت. | وهل يُسمح لكِ في الحقيقة أن تأتي وحدكِ إلى اجتماع الأهل؟
+B: Wie meinen Sie das? || ماذا تقصدين بذلك؟
+A!: Na ja, bei Ihnen in der Kultur bestimmen doch die Männer, was die Frauen machen. || حسناً، عندكم في ثقافتكم الرجال هم من يقرّرون ما تفعله النساء.
+B: Das ist ein Vorurteil, und es stimmt nicht. | Ich bin hier, weil ich mich für die Schule meines Sohnes interessiere. | Mein Mann ist heute bei der Arbeit. || هذا حكم مسبق، وهو غير صحيح. | أنا هنا لأنني أهتمّ بمدرسة ابني. | زوجي اليوم في العمل.
+A: Entschuldigung, das war vielleicht ungeschickt von mir. | Man hört ja so viel. || عذراً، ربما كان هذا تصرّفاً غير لبق منّي. | يسمع المرء أشياء كثيرة.
+B: Schon gut. | Wenn Sie etwas wissen möchten, fragen Sie mich lieber direkt. | Das ist besser, als etwas über „alle“ zu glauben. || لا بأس. | إذا أردتِ أن تعرفي شيئاً، فاسأليني مباشرة. | هذا أفضل من تصديق شيء عن «الجميع».
+A: Da haben Sie recht. | Was arbeiten Sie denn, wenn ich fragen darf? || معكِ حق. | ماذا تعملين إذن، إذا سمحتِ لي بالسؤال؟
+B: Ich bin Zahnmedizinische Fachangestellte in einer Praxis hier in Wesel. || أنا مساعدة طبيب أسنان في عيادة هنا في فيزل.
+A: Ach, interessant! | Unser Sohn hat bald einen Termin beim Zahnarzt und hat große Angst. || آه، مثير للاهتمام! | ابننا عنده قريباً موعد عند طبيب الأسنان وهو خائف جداً.
+B: Das ist ganz normal. | Wenn Sie möchten, gebe ich Ihnen nachher ein paar Tipps für Kinder. || هذا طبيعي تماماً. | إذا أردتِ، أعطيكِ بعد قليل بعض النصائح للأطفال.
+A: Das wäre sehr nett. | Und danke, dass Sie so ruhig geblieben sind. || سيكون هذا لطيفاً جداً. | وشكراً لأنكِ بقيتِ هادئة إلى هذا الحد.
+p: So habe ich das nicht gemeint = لم أقصد ذلك
+p: Das brauchen Sie nicht zu sagen = لا داعي لقول ذلك
+p: Wie meinen Sie das? = ماذا تقصد بذلك؟
+p: Das ist ein Vorurteil = هذا حكم مسبق
+p: Das stimmt nicht = هذا غير صحيح
+p: Das war ungeschickt von mir = كان هذا تصرّفاً غير لبق منّي
+p: Fragen Sie mich lieber direkt = اسألني مباشرة أفضل
+p: Danke, dass Sie so ruhig geblieben sind = شكراً لأنك بقيت هادئاً
+v: der Elternabend, -e = اجتماع أولياء الأمور
+v: das Kompliment, -e = المديح / المجاملة
+v: das Vorurteil, -e = الحكم المسبق
+v: bestimmen = يقرّر / يحدّد
+v: ungeschickt = غير لبق / أخرق
+v: die Kultur, -en = الثقافة
+v: die Zahnmedizinische Fachangestellte = مساعدة طبيب الأسنان
+tip: بعض الجمل «المجاملة» تحمل حكماً مسبقاً دون قصد. يمكنك أن تشكر وتصحّح في نفس الوقت: «Danke. Aber das „für eine Ausländerin“ brauchen Sie nicht zu sagen.» أمام الأحكام العامة استعمل ثلاث خطوات: اسأل «Wie meinen Sie das?»، ثم قل بوضوح «Das ist ein Vorurteil»، ثم أعطِ مثالاً من حياتك. الهدوء يجعل الطرف الآخر يفكّر.
+q: Was sagt Frau Lange am Anfang? || ماذا تقول السيدة لانغه في البداية؟ || Sie sprechen schlecht Deutsch ;; *Für eine Ausländerin sprechen Sie gut Deutsch ;; Sie sind neu hier || هذه جملتها الأولى.
+q: Wie reagiert Rana auf die Frage zum Elternabend? || كيف تردّ رنا على السؤال عن اجتماع الأهل؟ || Sie geht weg ;; *Sie sagt ruhig, dass es ein Vorurteil ist ;; Sie lacht nur || «Das ist ein Vorurteil, und es stimmt nicht».
+q: Wo ist Ranas Mann heute? || أين زوج رنا اليوم؟ || Zu Hause ;; *Bei der Arbeit ;; Im Urlaub || «Mein Mann ist heute bei der Arbeit».
+q: Was rät Rana Frau Lange? || ماذا تنصح رنا السيدة لانغه؟ || Nichts mehr zu fragen ;; *Lieber direkt zu fragen ;; Im Internet zu lesen || «fragen Sie mich lieber direkt».
+t: Ergänzen Sie: „Oh, so habe ich das nicht …“ || أكمل || gemeint || gemeint || «So habe ich das nicht gemeint» = لم أقصد ذلك.
+
+=== top57 | 3 | rassismus | Taschenkontrolle im Supermarkt – nur bei mir? | تفتيش الحقيبة في السوبرماركت — لي وحدي؟
+@ السيد خالد يتسوّق في سوبرماركت في فيزل. عند المخرج يوقفه موظف الأمن ويريد تفتيش حقيبة ظهره، مع أنه لا يوقف أحداً غيره. خالد يبقى هادئاً، وتتدخّل زبونة شاهدت الموقف.
+A = Herr Mertens | موظف أمن في السوبرماركت | m
+B = Herr Khaled | زبون | m
+C = Frau Wagner | زبونة وشاهدة | f
+A: Moment mal, bleiben Sie bitte stehen! | Ich möchte in Ihren Rucksack schauen. || لحظة، توقّف من فضلك! | أريد أن أنظر في حقيبة ظهرك.
+B: Warum denn? | Ich habe alles an der Kasse bezahlt, hier ist der Kassenbon. || لماذا؟ | دفعت كل شيء عند الصندوق، هذا هو الإيصال.
+A: Das ist eine normale Kontrolle. | Zeigen Sie mir bitte den Rucksack. || هذا تفتيش عادي. | أرني حقيبة الظهر من فضلك.
+B: Ich habe gesehen, dass Sie vor mir niemanden kontrolliert haben. | Gibt es einen konkreten Verdacht gegen mich? || رأيت أنك لم تفتّش أحداً قبلي. | هل يوجد شكّ محدّد ضدّي؟
+A!: Leute wie Sie stehlen hier öfter, das weiß doch jeder. || أشخاص مثلك يسرقون هنا كثيراً، الجميع يعرف ذلك.
+B: „Leute wie ich“? | Das ist eine Unterstellung, und das ist diskriminierend. | Freiwillig zeige ich Ihnen den Rucksack nicht, aber ich habe nichts zu verbergen. | Rufen Sie gern den Marktleiter oder die Polizei. || «أشخاص مثلي»؟ | هذا اتّهام بلا دليل، وهذا تمييز. | لن أريك الحقيبة طوعاً، لكن ليس عندي ما أخفيه. | تفضّل واتصل بمدير السوق أو بالشرطة.
+C: Entschuldigung, ich habe alles gesehen. | Der Herr hat ganz normal bezahlt. | Sie haben nur ihn angehalten, sonst niemanden. || عذراً، رأيت كل شيء. | السيد دفع بشكل عادي تماماً. | أوقفته هو فقط، ولم توقف أحداً غيره.
+A: Das geht Sie nichts an. || هذا لا يعنيكِ.
+C: Doch, das geht mich etwas an. | Ich bin Zeugin, wenn er das braucht. || بل يعنيني. | أنا شاهدة إذا احتاج إلى ذلك.
+B: Vielen Dank, das ist sehr nett von Ihnen. | Darf ich Ihren Namen und Ihre Telefonnummer aufschreiben? || شكراً جزيلاً، هذا لطيف جداً منكِ. | هل أستطيع أن أكتب اسمكِ ورقم هاتفكِ؟
+C: Natürlich, ich bin Petra Wagner. | Ich schreibe Ihnen meine Nummer auf. || طبعاً، أنا بيترا فاغنر. | سأكتب لك رقمي.
+A: Na gut, gehen Sie weiter. || حسناً، تابع طريقك.
+B: Nein, ich möchte jetzt bitte mit dem Marktleiter sprechen. | Und sagen Sie mir bitte Ihren Namen. | Ich möchte mich über diesen Vorfall beschweren. || لا، أريد الآن من فضلك أن أتحدث مع مدير السوق. | وقل لي اسمك من فضلك. | أريد أن أقدّم شكوى على هذه الحادثة.
+A: Mertens. | Der Marktleiter kommt gleich. || ميرتنس. | مدير السوق سيأتي حالاً.
+B: Danke. | Frau Wagner, ich schreibe heute noch ein Gedächtnisprotokoll mit Uhrzeit und allen Details. | Darf ich Sie anrufen, falls ich eine Beratungsstelle einschalte? || شكراً. | سيدة فاغنر، سأكتب اليوم محضراً من الذاكرة بالوقت وكل التفاصيل. | هل أستطيع الاتصال بكِ إذا لجأت إلى جهة استشارية؟
+C: Jederzeit. | So etwas darf man nicht einfach hinnehmen. || في أي وقت. | مثل هذا الأمر لا يجوز السكوت عنه ببساطة.
+p: Gibt es einen konkreten Verdacht gegen mich? = هل يوجد شكّ محدّد ضدّي؟
+p: Das ist eine Unterstellung = هذا اتّهام بلا دليل
+p: Das ist diskriminierend = هذا تمييز
+p: Ich habe nichts zu verbergen = ليس عندي ما أخفيه
+p: Rufen Sie gern die Polizei = تفضّل واتصل بالشرطة
+p: Ich bin Zeugin / Zeuge = أنا شاهدة / شاهد
+p: Ich möchte mich über diesen Vorfall beschweren = أريد تقديم شكوى على هذه الحادثة
+p: Sagen Sie mir bitte Ihren Namen = قل لي اسمك من فضلك
+p: So etwas darf man nicht hinnehmen = مثل هذا لا يجوز السكوت عنه
+v: der Rucksack, -¨e = حقيبة الظهر
+v: der Kassenbon, -s = إيصال الصندوق
+v: der Verdacht = الشكّ / الاشتباه
+v: die Unterstellung, -en = الاتّهام بلا دليل
+v: der Marktleiter, - = مدير السوبرماركت
+v: der Zeuge, -n / die Zeugin, -nen = الشاهد / الشاهدة
+v: der Vorfall, -¨e = الحادثة
+v: das Gedächtnisprotokoll, -e = محضر مكتوب من الذاكرة
+v: einschalten = يُشرك / يلجأ إلى (جهة)
+tip: موظف الأمن الخاص ليس شرطياً: لا يحقّ له عادةً تفتيش حقيبتك بالقوّة دون شكّ ملموس، لكن إذا رآك تسرق فعلاً يجوز له أن يوقفك حتى تصل الشرطة. التفتيش بسبب المظهر أو الأصل فقط يمكن أن يكون تمييزاً ممنوعاً حسب قانون المساواة (AGG). ابقَ هادئاً، واطلب اسم الموظف ومدير السوق، وخذ بيانات الشهود، واكتب محضراً من الذاكرة في نفس اليوم. الاستشارة المجانية: Antidiskriminierungsstelle des Bundes على الرقم 0800 546 546 5. الحقوق حسب AGG يجب المطالبة بها بسرعة — حالياً خلال شهرين.
+q: Warum will Herr Mertens den Rucksack sehen? || لماذا يريد السيد ميرتنس رؤية الحقيبة؟ || Der Alarm hat gepiept ;; *Er hat ein Vorurteil, es gibt keinen konkreten Verdacht ;; Khaled hat nicht bezahlt || «Leute wie Sie stehlen hier öfter …» — حكم مسبق، لا دليل.
+q: Was macht Frau Wagner? || ماذا تفعل السيدة فاغنر؟ || Sie geht schnell weg ;; *Sie bietet sich als Zeugin an ;; Sie ruft die Polizei || «Ich bin Zeugin, wenn er das braucht».
+q: Was verlangt Khaled am Ende? || ماذا يطلب خالد في النهاية؟ || Einen Gutschein ;; *Den Marktleiter und den Namen des Mitarbeiters ;; Sein Geld zurück || هذا ما طلبه.
+q: Was will Khaled noch am selben Tag schreiben? || ماذا يريد خالد أن يكتب في نفس اليوم؟ || Eine Bewertung im Internet ;; *Ein Gedächtnisprotokoll ;; Einen Brief an die Zeitung || «ein Gedächtnisprotokoll mit Uhrzeit und allen Details».
+t: Ergänzen Sie: „Ich habe nichts zu …“ || أكمل || verbergen || verbergen || «Ich habe nichts zu verbergen» = ليس عندي ما أخفيه.
+
+=== top58 | 3 | rassismus | Anzeige wegen Beleidigung bei der Polizei | بلاغ بسبب الإهانة لدى الشرطة
+@ أمس شتم رجلٌ السيدةَ هبة في موقف الحافلات بسبب حجابها وصرخ عليها أمام الناس. اليوم تذهب إلى مركز الشرطة في فيزل لتقديم بلاغ.
+A = Polizeioberkommissar Brandt | شرطي في مركز الشرطة | m
+B = Frau Hiba | مُراجِعة | f
+A: Guten Tag, was kann ich für Sie tun? || نهارك سعيد، ماذا أستطيع أن أفعل لكِ؟
+B: Guten Tag. | Ich möchte eine Anzeige erstatten. | Ich wurde gestern an der Bushaltestelle beleidigt. || نهارك سعيد. | أريد تقديم بلاغ. | تعرّضت أمس للإهانة في موقف الحافلات.
+A: Das tut mir leid. | Erzählen Sie bitte genau, was passiert ist. | Wann und wo war das? || يؤسفني ذلك. | احكي لي من فضلك بالضبط ماذا حدث. | متى وأين كان ذلك؟
+B: Gestern gegen 17:30 Uhr, an der Haltestelle am Bahnhof. | Ein Mann hat mich wegen meines Kopftuchs beschimpft. | Er hat laut gerufen, ich soll zurück in mein Land gehen. | Und er hat noch schlimmere Wörter benutzt. || أمس حوالي الساعة الخامسة والنصف مساءً، في الموقف عند محطة القطار. | رجل شتمني بسبب حجابي. | صرخ بصوت عالٍ أنه يجب أن أعود إلى بلدي. | واستعمل كلمات أسوأ أيضاً.
+A: Können Sie sich an die Wörter erinnern? | Für die Anzeige ist es wichtig, sie möglichst genau aufzuschreiben, auch wenn es unangenehm ist. || هل تتذكّرين الكلمات؟ | للبلاغ من المهم أن تُكتب بأكبر دقة ممكنة، حتى لو كان ذلك مزعجاً.
+B: Ja, ich habe sie mir gestern Abend sofort aufgeschrieben. | Hier ist der Zettel. || نعم، كتبتها مساء أمس فوراً. | هذه هي الورقة.
+A: Sehr gut, das hilft uns sehr. | Hat er Sie auch angefasst oder bedroht? || ممتاز، هذا يساعدنا كثيراً. | هل لمسكِ أيضاً أو هدّدكِ؟
+B: Nein, aber er ist ganz nah an mich herangekommen. | Ich hatte große Angst. || لا، لكنه اقترب منّي جداً. | كنت خائفة جداً.
+A: Das verstehe ich gut. | Können Sie den Mann beschreiben? || أفهم ذلك جيداً. | هل تستطيعين وصف الرجل؟
+B: Etwa fünfzig Jahre alt, groß, kurze graue Haare, eine schwarze Jacke. | Er ist danach in den Bus Richtung Hamminkeln gestiegen. || حوالي خمسين سنة، طويل، شعر رمادي قصير، جاكيت سوداء. | ركب بعدها الحافلة باتجاه هامينكلن.
+A: Gab es Zeugen? || هل كان هناك شهود؟
+B: Ja, eine junge Frau hat alles gesehen. | Sie hat mir ihre Telefonnummer gegeben. || نعم، امرأة شابة رأت كل شيء. | أعطتني رقم هاتفها.
+A: Prima. | Beleidigung ist eine Straftat. | Damit wir ermitteln können, brauchen wir Ihren Strafantrag mit Ihrer Unterschrift. | Dafür haben Sie drei Monate Zeit, aber wir machen das am besten gleich heute. || ممتاز. | الإهانة جريمة يعاقب عليها القانون. | لكي نستطيع التحقيق، نحتاج إلى طلب ملاحقة جنائية بتوقيعكِ. | لديكِ لذلك ثلاثة أشهر، لكن الأفضل أن نفعل ذلك اليوم فوراً.
+B: Ja, bitte. | Was passiert dann weiter? || نعم، من فضلك. | وماذا يحدث بعد ذلك؟
+A: Wir prüfen zum Beispiel die Videoaufnahmen aus dem Bus und befragen die Zeugin. | Dann geht die Akte an die Staatsanwaltschaft. | Sie bekommen von uns eine Vorgangsnummer. || نفحص مثلاً تسجيلات الفيديو من الحافلة ونسأل الشاهدة. | ثم يذهب الملفّ إلى النيابة العامة. | ستحصلين منّا على رقم المعاملة.
+B: Danke. | Gibt es auch Hilfe für mich? | Ich schlafe seit gestern schlecht. || شكراً. | هل توجد مساعدة لي أيضاً؟ | أنام بشكل سيّئ منذ أمس.
+A: Ja. | Es gibt Opferberatungsstellen, zum Beispiel den Weißen Ring. | Ich gebe Ihnen gleich einen Flyer mit. | Und, Frau Hiba: Es war richtig, dass Sie gekommen sind. || نعم. | توجد مراكز لاستشارة الضحايا، مثلاً «Weißer Ring». | سأعطيكِ الآن منشوراً. | وسيدة هبة: كان من الصواب أنكِ جئتِ.
+p: Ich möchte eine Anzeige erstatten = أريد تقديم بلاغ
+p: Ich wurde beleidigt = تعرّضت للإهانة
+p: Er hat mich beschimpft = شتمني
+p: Können Sie den Mann beschreiben? = هل تستطيع وصف الرجل؟
+p: Gab es Zeugen? = هل كان هناك شهود؟
+p: Beleidigung ist eine Straftat = الإهانة جريمة يعاقب عليها القانون
+p: einen Strafantrag stellen = يقدّم طلب ملاحقة جنائية
+p: Was passiert dann weiter? = وماذا يحدث بعد ذلك؟
+p: Es war richtig, dass Sie gekommen sind = كان من الصواب أنك جئت
+v: die Anzeige, -n = البلاغ
+v: die Beleidigung, -en = الإهانة / الشتيمة
+v: beschimpfen = يشتم
+v: bedrohen = يهدّد
+v: die Straftat, -en = الجريمة / الجنحة
+v: der Strafantrag, -¨e = طلب الملاحقة الجنائية
+v: ermitteln = يحقّق
+v: die Staatsanwaltschaft = النيابة العامة
+v: die Vorgangsnummer, -n = رقم المعاملة / رقم القضية
+v: die Opferberatung = استشارة الضحايا
+tip: الإهانة (Beleidigung) جريمة حسب القانون الجنائي الألماني. تُلاحق عادةً فقط إذا قدّمت الضحية طلب ملاحقة (Strafantrag) خلال ثلاثة أشهر من معرفة الفاعل والواقعة — لذلك لا تتأخّر. اكتب الكلمات والوقت والمكان ووصف الشخص فوراً، وخذ أرقام الشهود. يمكنك تقديم البلاغ في أي مركز شرطة، وفي NRW أيضاً عبر الإنترنت (Internetwache). وفي حالة الخطر الفوري اتصل بـ110. لمساعدة نفسية وقانونية للضحايا: Weißer Ring (رقم مجاني 116 006) ومراكز استشارة ضحايا العنف العنصري.
+q: Wo wurde Frau Hiba beleidigt? || أين تعرّضت هبة للإهانة؟ || Im Supermarkt ;; *An der Bushaltestelle am Bahnhof ;; Bei der Arbeit || «an der Haltestelle am Bahnhof».
+q: Warum hat der Mann sie beschimpft? || لماذا شتمها الرجل؟ || Wegen ihres Autos ;; *Wegen ihres Kopftuchs ;; Wegen eines Streits um einen Sitzplatz || «wegen meines Kopftuchs».
+q: Wie lange hat man Zeit für einen Strafantrag wegen Beleidigung? || كم من الوقت لتقديم طلب الملاحقة بسبب الإهانة؟ || Zwei Wochen ;; *Drei Monate ;; Ein Jahr || «Dafür haben Sie drei Monate Zeit».
+q: Was bekommt Frau Hiba von der Polizei? || ماذا تحصل هبة عليه من الشرطة؟ || Geld ;; *Eine Vorgangsnummer und einen Flyer ;; Einen Anwalt || هذا ما قاله الشرطي.
+t: Ergänzen Sie: „Ich möchte eine Anzeige …“ || أكمل || erstatten || erstatten || «eine Anzeige erstatten» = يقدّم بلاغاً.
+
+=== top59 | 3 | rassismus | Absage wegen des Kopftuchs? Anruf bei der Antidiskriminierungsstelle | رفض بسبب الحجاب؟ اتصال بمكتب مكافحة التمييز
+@ السيدة مريم تقدّمت لوظيفة مساعدة طبيب أسنان. في المقابلة قال لها الطبيب: «الحجاب لا يناسب عندنا مع المرضى»، ثم وصلها رفض بالبريد الإلكتروني. تتصل بخط الاستشارة لدى Antidiskriminierungsstelle des Bundes.
+A = Frau Dr. Engel | مستشارة قانونية في مكتب مكافحة التمييز | f
+B = Frau Maryam | متقدّمة لوظيفة | f
+A: Antidiskriminierungsstelle des Bundes, Beratung, mein Name ist Engel. | Wie kann ich Ihnen helfen? || مكتب مكافحة التمييز الاتحادي، قسم الاستشارة، اسمي إنغل. | كيف أستطيع مساعدتكِ؟
+B: Guten Tag, mein Name ist Maryam Al-Ali. | Ich glaube, ich habe eine Stelle wegen meines Kopftuchs nicht bekommen. || نهارك سعيد، اسمي مريم العلي. | أعتقد أنني لم أحصل على وظيفة بسبب حجابي.
+A: Das tut mir leid. | Erzählen Sie mir bitte, was genau passiert ist. || يؤسفني ذلك. | احكي لي من فضلك ماذا حدث بالضبط.
+B: Ich hatte am 2. Oktober ein Vorstellungsgespräch in einer Zahnarztpraxis. | Der Zahnarzt hat gesagt, meine Zeugnisse sind sehr gut. | Aber dann meinte er: „Mit Kopftuch geht das bei uns im Patientenkontakt leider nicht.“ || كانت عندي مقابلة عمل في عيادة أسنان يوم 2 أكتوبر. | قال طبيب الأسنان إن شهاداتي جيدة جداً. | لكنه قال بعد ذلك: «مع الحجاب لا يمكن ذلك عندنا للأسف في التعامل مع المرضى».
+A: Hat das jemand außer Ihnen gehört? || هل سمع ذلك أحد غيركِ؟
+B: Ja, eine Mitarbeiterin von ihm war dabei. | Und drei Tage später kam die Absage per E-Mail, ohne Begründung. || نعم، كانت موظّفة عنده حاضرة. | وبعد ثلاثة أيام وصل الرفض بالبريد الإلكتروني، دون سبب.
+A: Ich gebe Ihnen eine erste rechtliche Einschätzung. | Das Allgemeine Gleichbehandlungsgesetz, kurz AGG, schützt im Arbeitsleben auch vor Benachteiligung wegen der Religion. | Ein Kopftuchverbot ist bei privaten Arbeitgebern nur in engen Ausnahmen erlaubt. | Nach Ihrer Schilderung spricht einiges für eine Benachteiligung. || سأعطيكِ تقييماً قانونياً أولياً. | قانون المساواة العام، واختصاره AGG، يحمي في الحياة المهنية أيضاً من التمييز بسبب الدين. | منع الحجاب لدى أصحاب العمل الخاصّين مسموح فقط في استثناءات ضيّقة. | حسب روايتكِ هناك ما يدلّ على تمييز.
+B: Was kann ich denn jetzt tun? || فماذا أستطيع أن أفعل الآن؟
+A: Sie können eine Entschädigung verlangen. | Ganz wichtig ist die Frist: | Sie müssen Ihren Anspruch innerhalb von zwei Monaten nach der Absage schriftlich beim Arbeitgeber geltend machen. || تستطيعين المطالبة بتعويض. | المهلة مهمّة جداً: | يجب أن تطالبي بحقّكِ كتابياً لدى صاحب العمل خلال شهرين من الرفض.
+B: Zwei Monate? | Die Absage kam am 5. Oktober, dann habe ich ja nicht mehr viel Zeit! || شهران؟ | الرفض وصل يوم 5 أكتوبر، إذن لم يبقَ لي وقت كثير!
+A: Genau, deshalb sollten Sie schnell handeln. | Wenn der Arbeitgeber nicht zahlt, gibt es danach noch eine Frist von drei Monaten für eine Klage beim Arbeitsgericht. || بالضبط، لذلك يجب أن تتصرّفي بسرعة. | إذا لم يدفع صاحب العمل، توجد بعد ذلك مهلة أخرى مدّتها ثلاثة أشهر لرفع دعوى أمام محكمة العمل.
+B: Muss ich das alles alleine machen? | Ich kenne mich mit Gesetzen nicht aus. || هل يجب أن أفعل كل ذلك وحدي؟ | لا أفهم في القوانين.
+A: Nein. | Wir können Ihnen eine Beratungsstelle in Ihrer Nähe vermitteln, die Sie begleitet. | Für das Schreiben an den Arbeitgeber empfehle ich Ihnen außerdem eine Anwältin für Arbeitsrecht. || لا. | نستطيع أن نوصلكِ بمركز استشارة قريب منكِ يرافقكِ. | ولكتابة الرسالة لصاحب العمل أنصحكِ أيضاً بمحامية مختصّة بقانون العمل.
+B: Und was soll ich jetzt schon vorbereiten? || وماذا يجب أن أحضّر من الآن؟
+A: Schreiben Sie ein Gedächtnisprotokoll vom Gespräch: Datum, Uhrzeit, wer dabei war und die genauen Sätze. | Heben Sie die Stellenanzeige und die Absage-E-Mail auf. | Und wenn Sie einverstanden sind, können wir die Praxis auch um eine Stellungnahme bitten. || اكتبي محضراً من الذاكرة عن المقابلة: التاريخ، الوقت، من كان حاضراً، والجُمل بالضبط. | احتفظي بإعلان الوظيفة ورسالة الرفض. | وإذا وافقتِ، نستطيع أيضاً أن نطلب من العيادة إبداء رأيها.
+B: Muss die Praxis darauf antworten? || هل يجب على العيادة أن تجيب على ذلك؟
+A: Nein, verpflichtet ist sie nicht. | Aber oft hilft so ein Schreiben, eine gütliche Lösung zu finden. || لا، ليست ملزمة. | لكن مثل هذه الرسالة تساعد غالباً في إيجاد حلّ وديّ.
+B: Vielen Dank, das hilft mir sehr. | Ich schreibe das Protokoll noch heute. || شكراً جزيلاً، هذا يساعدني كثيراً. | سأكتب المحضر اليوم.
+p: eine erste rechtliche Einschätzung = تقييم قانوني أولي
+p: Benachteiligung wegen der Religion = التمييز بسبب الدين
+p: Es spricht einiges für … = هناك ما يدلّ على …
+p: eine Entschädigung verlangen = المطالبة بتعويض
+p: einen Anspruch schriftlich geltend machen = المطالبة بحقّ كتابياً
+p: Sie sollten schnell handeln = يجب أن تتصرّف بسرعة
+p: Ich kenne mich mit … nicht aus = لا أفهم في …
+p: eine Beratungsstelle vermitteln = يوصل بمركز استشارة
+p: um eine Stellungnahme bitten = يطلب إبداء الرأي
+p: eine gütliche Lösung = حلّ وديّ
+v: die Antidiskriminierungsstelle = مكتب مكافحة التمييز
+v: das Allgemeine Gleichbehandlungsgesetz (AGG) = قانون المساواة العام
+v: die Benachteiligung, -en = التمييز / الإجحاف
+v: die Absage, -n = الرفض
+v: die Entschädigung, -en = التعويض
+v: die Frist, -en = المهلة
+v: das Arbeitsgericht, -e = محكمة العمل
+v: das Gedächtnisprotokoll, -e = محضر مكتوب من الذاكرة
+v: die Stellungnahme, -n = إبداء الرأي / الردّ الرسمي
+v: verpflichtet = ملزَم
+tip: الاستشارة القانونية لدى Antidiskriminierungsstelle des Bundes مجانية: الهاتف 0800 546 546 5 (أيام العمل، صباحاً وبعد الظهر) أو عبر نموذج الاتصال في موقعها. الجهة لا ترفع دعوى نيابةً عنك، لكنها تقيّم حالتك وتوصلك بمراكز استشارة محلية. أهم شيء هو المهلة: حالياً يجب المطالبة بالحقوق حسب AGG كتابياً خلال شهرين، ثم رفع الدعوى خلال ثلاثة أشهر. (يوجد مشروع قانون لتمديد المهلة إلى أربعة أشهر، لكنه لم يصبح نافذاً بعد — تحقّق من الوضع الحالي). هذا الحوار للتدرّب على اللغة وليس استشارة قانونية.
+q: Was hat der Zahnarzt im Gespräch gesagt? || ماذا قال طبيب الأسنان في المقابلة؟ || Ihre Zeugnisse sind schlecht ;; *Mit Kopftuch geht das im Patientenkontakt nicht ;; Die Stelle ist schon weg || هذه جملته.
+q: Welches Gesetz schützt vor Benachteiligung wegen der Religion im Arbeitsleben? || أيّ قانون يحمي من التمييز بسبب الدين في العمل؟ || Das Mietrecht ;; *Das AGG ;; Die Straßenverkehrsordnung || «Das Allgemeine Gleichbehandlungsgesetz, kurz AGG».
+q: Wie lange hat Maryam Zeit, ihren Anspruch schriftlich geltend zu machen? || كم من الوقت لدى مريم للمطالبة بحقّها كتابياً؟ || Zwei Wochen ;; *Zwei Monate ;; Ein Jahr || «innerhalb von zwei Monaten nach der Absage».
+q: Muss die Praxis auf die Bitte um Stellungnahme antworten? || هل يجب على العيادة الردّ على طلب إبداء الرأي؟ || Ja, sofort ;; *Nein, sie ist nicht verpflichtet ;; Nur vor Gericht || «verpflichtet ist sie nicht».
+t: Ergänzen Sie: „Sie können eine … verlangen.“ || أكمل || entschädigung || Entschädigung || «eine Entschädigung verlangen» = المطالبة بتعويض.
+
+=== top60 | 2 | rassismus | Mein Sohn wird in der Schule beleidigt | ابني يتعرّض للإهانة في المدرسة
+@ آدم، ابن السيد سمير، عمره تسع سنوات. منذ أسابيع يناديه بعض زملائه في الصف بأسماء مهينة بسبب أصله. سمير يطلب موعداً مع المعلّمة المسؤولة عن الصف.
+A = Frau Hartmann | معلّمة الصف | f
+B = Herr Samir | والد آدم | m
+A: Guten Tag, Herr Samir, schön, dass Sie da sind. | Bitte setzen Sie sich. || نهارك سعيد يا سيد سمير، جميل أنك جئت. | تفضّل اجلس.
+B: Danke, dass Sie so schnell Zeit hatten. | Es geht um Adam. | Er will seit zwei Wochen morgens nicht mehr in die Schule. || شكراً لأنك وجدتِ وقتاً بهذه السرعة. | الأمر يتعلّق بآدم. | منذ أسبوعين لا يريد في الصباح أن يذهب إلى المدرسة.
+A: Oh, das wusste ich nicht. | Hat er Ihnen gesagt, warum? || أوه، لم أكن أعرف ذلك. | هل قال لك لماذا؟
+B: Ja, zwei Jungen aus der Klasse beschimpfen ihn in der Pause. | Sie sagen, er soll „zurück in die Wüste“ gehen, und lachen über sein Pausenbrot. || نعم، ولدان من الصف يشتمانه في الاستراحة. | يقولان إنه يجب أن يعود «إلى الصحراء»، ويضحكان على سندويشته.
+A: Das ist nicht in Ordnung, und das nehme ich sehr ernst. | Danke, dass Sie mir das sagen. || هذا غير مقبول، وأنا آخذه بجدّية كبيرة. | شكراً لأنك أخبرتني بذلك.
+B: Adam hat mir die Namen gesagt. | Ich habe auch aufgeschrieben, wann es passiert ist. || آدم قال لي الأسماء. | وكتبت أيضاً متى حدث ذلك.
+A: Das hilft mir sehr. | Ich werde zuerst mit den beiden Jungen einzeln sprechen. | Danach informiere ich auch ihre Eltern. || هذا يساعدني كثيراً. | سأتحدث أولاً مع الولدين كلٍّ على حدة. | بعد ذلك سأبلغ أهلهما أيضاً.
+B: Und was passiert, wenn es nicht aufhört? || وماذا يحدث إذا لم يتوقّف ذلك؟
+A: Dann gibt es Konsequenzen nach den Regeln der Schule. | Ich beziehe dann auch die Schulleitung ein. | Außerdem möchte ich in der Klasse ein Projekt zum Thema Respekt und Vielfalt machen. || عندها ستكون هناك عواقب حسب قواعد المدرسة. | وسأُشرك إدارة المدرسة أيضاً. | بالإضافة إلى ذلك أريد أن أقوم في الصف بمشروع عن الاحترام والتنوّع.
+B: Das finde ich gut. | Aber bitte so, dass Adam nicht noch mehr im Mittelpunkt steht. | Er schämt sich schon jetzt. || هذا يعجبني. | لكن من فضلكِ بطريقة لا تجعل آدم محطّ الأنظار أكثر. | هو يشعر بالخجل منذ الآن.
+A: Natürlich, ich mache das allgemein, ohne seinen Namen zu nennen. | Möchte Adam vielleicht auch mit unserer Schulsozialarbeiterin sprechen? || طبعاً، سأفعل ذلك بشكل عام، دون ذكر اسمه. | هل يريد آدم ربما أن يتحدث أيضاً مع الأخصائية الاجتماعية في مدرستنا؟
+B: Ich frage ihn. | Ich glaube, das würde ihm helfen. || سأسأله. | أعتقد أن ذلك سيساعده.
+A: Und bitte sagen Sie Adam: Er hat nichts falsch gemacht. | Es war mutig von ihm, Ihnen das zu erzählen. || ومن فضلك قل لآدم: هو لم يرتكب أي خطأ. | كان شجاعاً منه أن يحكي لك ذلك.
+B: Das sage ich ihm. | Können wir in zwei Wochen noch einmal sprechen, wie es dann aussieht? || سأقول له ذلك. | هل نستطيع أن نتحدث مرة أخرى بعد أسبوعين عن الوضع حينها؟
+A: Sehr gern. | Ich schlage Dienstag in zwei Wochen um 14 Uhr vor. | Und wenn vorher etwas passiert, schreiben Sie mir sofort. || بكل سرور. | أقترح يوم الثلاثاء بعد أسبوعين الساعة الثانية بعد الظهر. | وإذا حدث شيء قبل ذلك، اكتب لي فوراً.
+B: Vielen Dank, Frau Hartmann. || شكراً جزيلاً يا سيدة هارتمان.
+p: Es geht um … = الأمر يتعلّق بـ…
+p: Das ist nicht in Ordnung = هذا غير مقبول
+p: Das nehme ich sehr ernst = آخذ ذلك بجدّية كبيرة
+p: Was passiert, wenn es nicht aufhört? = ماذا يحدث إذا لم يتوقّف ذلك؟
+p: die Schulleitung einbeziehen = إشراك إدارة المدرسة
+p: im Mittelpunkt stehen = يكون محطّ الأنظار
+p: Er hat nichts falsch gemacht = لم يرتكب أي خطأ
+p: Es war mutig von ihm = كان شجاعاً منه
+p: Wie sieht es dann aus? = كيف سيكون الوضع حينها؟
+v: die Klassenlehrerin, -nen = معلّمة الصف المسؤولة
+v: beschimpfen = يشتم
+v: das Pausenbrot, -e = سندويشة الاستراحة
+v: die Konsequenz, -en = العاقبة / النتيجة
+v: die Schulleitung = إدارة المدرسة
+v: die Vielfalt = التنوّع
+v: sich schämen = يخجل
+v: die Schulsozialarbeiterin, -nen = الأخصائية الاجتماعية في المدرسة
+v: mutig = شجاع
+tip: إذا تعرّض طفلك للإهانة العنصرية في المدرسة: صدّقه وامدحه لأنه تكلّم، واكتب ما حدث (التاريخ، الكلمات، الأسماء)، ثم اطلب موعداً مع معلّم الصف. إذا لم يتحسّن الوضع، توجّه إلى إدارة المدرسة ثم إلى الجهة المشرفة على المدارس (Schulaufsicht/Schulamt). اتفق دائماً على موعد متابعة — هذا يُظهر أنك تتابع الأمر بجدّية دون عدوانية.
+q: Seit wann will Adam nicht mehr in die Schule? || منذ متى لا يريد آدم الذهاب إلى المدرسة؟ || Seit zwei Tagen ;; *Seit zwei Wochen ;; Seit den Ferien || «seit zwei Wochen».
+q: Was macht die Lehrerin zuerst? || ماذا تفعل المعلّمة أولاً؟ || Sie ruft die Polizei ;; *Sie spricht mit den beiden Jungen einzeln ;; Sie wechselt Adams Klasse || «zuerst mit den beiden Jungen einzeln sprechen».
+q: Was wünscht sich Herr Samir für das Projekt? || ماذا يتمنّى سمير بخصوص المشروع؟ || Dass Adam es leitet ;; *Dass Adam nicht im Mittelpunkt steht ;; Dass es ausfällt || «… dass Adam nicht noch mehr im Mittelpunkt steht».
+q: Wann treffen sie sich wieder? || متى يلتقيان مرة أخرى؟ || Morgen ;; *Dienstag in zwei Wochen um 14 Uhr ;; Nächsten Monat || هذا ما اقترحته المعلّمة.
+t: Ergänzen Sie: „Das ist nicht in …“ || أكمل || ordnung || Ordnung || «Das ist nicht in Ordnung» = هذا غير مقبول.

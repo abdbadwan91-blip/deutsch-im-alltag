@@ -1,0 +1,218 @@
+# Neue Dialoge (importiert aus deutsch-app-new-dialogues/new_01.txt)
+=== top51 | 1 | kennenlernen | Auf dem Spielplatz | في ساحة اللعب
+@ بعد الظهر في ساحة لعب في فيزل. السيدة رنا تجلس على مقعد وابنتها ليا تلعب في الرمل. أمّ أخرى تجلس بجانبها وتبدأ الحديث.
+A = Julia | أمّ في ساحة اللعب | f
+B = Rana | أمّ | f
+A: Hallo! | Ist das deine Tochter da im Sandkasten? || مرحباً! | هل هذه ابنتكِ هناك في صندوق الرمل؟
+B: Ja, das ist Lea. | Sie ist drei Jahre alt. || نعم، هذه ليا. | عمرها ثلاث سنوات.
+A: Und das ist mein Sohn Ben, er ist auch drei. | Die beiden spielen ja schon zusammen! || وهذا ابني بن، عمره أيضاً ثلاث سنوات. | الاثنان يلعبان معاً منذ الآن!
+B: Stimmt, das ist schön. | Ich bin übrigens Rana. || صحيح، هذا جميل. | بالمناسبة، أنا رنا.
+A: Freut mich, ich bin Julia. | Seid ihr oft hier? || تشرّفت، أنا يوليا. | هل تأتون إلى هنا كثيراً؟
+B: Fast jeden Nachmittag, wenn das Wetter gut ist. | Wir wohnen gleich da drüben in der Schillerstraße. || تقريباً كل يوم بعد الظهر عندما يكون الطقس جيداً. | نسكن قريباً جداً هناك في شارع شيلر.
+A: Ach, wirklich? | Wir wohnen nur zwei Straßen weiter. | Geht Lea schon in die Kita? || حقاً؟ | نحن نسكن على بُعد شارعين فقط. | هل تذهب ليا إلى الروضة؟
+B: Ja, seit dem Sommer. | Am Anfang hat sie viel geweint, aber jetzt geht sie gern hin. || نعم، منذ الصيف. | في البداية بكت كثيراً، لكنها الآن تذهب بكل سرور.
+A: Das kenne ich! | Ben war auch zwei Wochen lang nur traurig. | Woher kommt ihr eigentlich, wenn ich fragen darf? || أعرف ذلك! | بن أيضاً كان حزيناً طوال أسبوعين. | من أين أنتم في الأصل، إذا سمحتِ لي بالسؤال؟
+B: Aus Syrien. | Wir sind seit vier Jahren in Deutschland. || من سوريا. | نحن في ألمانيا منذ أربع سنوات.
+A: Dein Deutsch ist echt gut! || ألمانيتكِ جيدة حقاً!
+B: Danke, ich gebe mir Mühe. | Mit Kindern lernt man auch viele neue Wörter. || شكراً، أبذل جهدي. | مع الأطفال يتعلّم المرء أيضاً كلمات جديدة كثيرة.
+A: Das glaube ich! | Sollen wir uns mal hier verabreden, damit die Kinder zusammen spielen können? || أصدّق ذلك! | هل نتّفق على موعد هنا مرةً، حتى يلعب الطفلان معاً؟
+B: Sehr gern! | Gib mir doch deine Nummer, dann schreibe ich dir. || بكل سرور! | أعطيني رقمكِ إذن، وسأكتب لكِ.
+A: Klar, ich schreibe sie dir auf. | Bis bald, Rana! || طبعاً، سأكتبه لكِ. | إلى اللقاء قريباً يا رنا!
+B: Tschüss, Julia! | Lea, sag Tschüss zu Ben! || مع السلامة يا يوليا! | ليا، قولي مع السلامة لِبن!
+p: Ist das deine Tochter? = هل هذه ابنتك؟
+p: Ich bin übrigens … = بالمناسبة، أنا …
+p: Seid ihr oft hier? = هل تأتون إلى هنا كثيراً؟
+p: nur zwei Straßen weiter = على بُعد شارعين فقط
+p: wenn ich fragen darf = إذا سمحت لي بالسؤال
+p: Ich gebe mir Mühe = أبذل جهدي
+p: Sollen wir uns mal verabreden? = هل نتّفق على موعد مرةً؟
+p: Gib mir doch deine Nummer = أعطني رقمك إذن
+v: der Spielplatz, -¨e = ساحة اللعب
+v: der Sandkasten, -¨ = صندوق الرمل
+v: die Kita, -s = الروضة / الحضانة
+v: weinen = يبكي
+v: traurig = حزين
+v: sich verabreden = يتّفق على موعد (لقاء)
+v: da drüben = هناك (في الجهة المقابلة)
+tip: في ساحات اللعب يتخاطب الأهل الشباب غالباً بـ«du» منذ البداية، وهذا طبيعي وودّي. الحديث عن الأطفال (العمر، الروضة، النوم) أسهل طريقة لبدء التعارف. إذا سُئلت «Woher kommt ihr?» فهذا غالباً فضول ودّي، ويكفي جواب قصير.
+q: Wie alt ist Lea? || كم عمر ليا؟ || Zwei Jahre ;; *Drei Jahre ;; Vier Jahre || «Sie ist drei Jahre alt».
+q: Seit wann geht Lea in die Kita? || منذ متى تذهب ليا إلى الروضة؟ || Seit dem Winter ;; *Seit dem Sommer ;; Seit einer Woche || «seit dem Sommer».
+q: Wie weit wohnt Julia von Rana entfernt? || كم تبعد يوليا في السكن عن رنا؟ || Im selben Haus ;; *Zwei Straßen weiter ;; In einer anderen Stadt || «nur zwei Straßen weiter».
+q: Was schlägt Julia vor? || ماذا تقترح يوليا؟ || Zusammen einkaufen ;; *Sich zum Spielen verabreden ;; Die Kita wechseln || «Sollen wir uns mal hier verabreden …?»
+t: Ergänzen Sie: „Danke, ich gebe mir …“ || أكمل || mühe || Mühe || «Ich gebe mir Mühe» = أبذل جهدي.
+
+=== top52 | 1 | smalltalk | Beim Straßenfest | في حفلة الشارع
+@ في يوم سبت صيفي يقيم سكان أحد الشوارع في فيزل حفلة للجيران. السيد خالد أحضر صينية فلافل، ويتعرّف على جار مسنّ لم يتحدث معه من قبل.
+A = Herr Schulte | جار مسنّ | m
+B = Herr Khaled | جار جديد نسبياً | m
+A: Guten Tag! | Sie wohnen doch in der Nummer zwölf, oder? || نهارك سعيد! | أنت تسكن في الرقم اثني عشر، أليس كذلك؟
+B: Ja, genau, seit letztem Herbst. | Khaled Haddad, freut mich. || نعم بالضبط، منذ الخريف الماضي. | خالد حدّاد، تشرّفت.
+A: Schulte, Werner Schulte. | Ich wohne schon seit vierzig Jahren hier in der Straße. || شولته، فيرنر شولته. | أسكن في هذا الشارع منذ أربعين عاماً.
+B: Vierzig Jahre! | Dann kennen Sie hier ja jeden. || أربعون عاماً! | إذن أنت تعرف كل الناس هنا.
+A: Fast jeden, ja. | Was haben Sie denn da Leckeres mitgebracht? || تقريباً كل واحد، نعم. | ما هذا الشيء اللذيذ الذي أحضرته؟
+B: Das sind Falafel, aus Kichererbsen, mit Petersilie und Gewürzen. | Meine Frau hat sie heute Morgen gemacht. | Möchten Sie probieren? || هذه أقراص فلافل، من الحمّص مع البقدونس والبهارات. | زوجتي صنعتها صباح اليوم. | هل تحب أن تتذوّق؟
+A: Gern! | Mmh, die sind ja noch warm. | Sehr lecker! || بكل سرور! | ممم، ما زالت دافئة. | لذيذة جداً!
+B: Danke, das freut mich. | Das sage ich meiner Frau. || شكراً، هذا يسعدني. | سأقول ذلك لزوجتي.
+A: Gibt es so ein Straßenfest bei Ihnen in der Heimat auch? || هل توجد في بلدك أيضاً حفلة شارع كهذه؟
+B: Nicht genau so. | Aber bei uns sitzen die Nachbarn abends oft zusammen vor dem Haus und trinken Tee. || ليس بهذا الشكل تماماً. | لكن عندنا يجلس الجيران مساءً غالباً معاً أمام البيت ويشربون الشاي.
+A: Das klingt gemütlich. | Früher war das hier auch so. || هذا يبدو لطيفاً ومريحاً. | في الماضي كان الأمر هنا هكذا أيضاً.
+B: Und das Wetter ist heute zum Glück perfekt. || والطقس اليوم لحسن الحظ ممتاز.
+A: Ja, endlich mal kein Regen! | Kommen Sie, ich stelle Ihnen Frau Becker vor. | Sie organisiert das Fest jedes Jahr. || نعم، أخيراً لا مطر! | تعال، سأعرّفك على السيدة بيكر. | هي تنظّم الحفلة كل سنة.
+B: Gern. | Vielleicht kann ich nächstes Jahr beim Organisieren helfen. || بكل سرور. | ربما أستطيع في السنة القادمة المساعدة في التنظيم.
+A: Das hört sie bestimmt gern! || هذا ستسمعه بالتأكيد بسرور!
+p: Sie wohnen doch in …, oder? = أنت تسكن في …، أليس كذلك؟
+p: Dann kennen Sie hier ja jeden = إذن أنت تعرف كل الناس هنا
+p: Was haben Sie da Leckeres mitgebracht? = ما هذا الشيء اللذيذ الذي أحضرته؟
+p: Möchten Sie probieren? = هل تحب أن تتذوّق؟
+p: Das klingt gemütlich = هذا يبدو لطيفاً ومريحاً
+p: endlich mal kein Regen = أخيراً لا مطر
+p: Ich stelle Ihnen … vor = سأعرّفك على …
+p: beim Organisieren helfen = المساعدة في التنظيم
+v: das Straßenfest, -e = حفلة الشارع / حفلة الحيّ
+v: die Kichererbse, -n = الحمّص (الحبّ)
+v: die Petersilie = البقدونس
+v: das Gewürz, -e = البهار / التوابل
+v: probieren = يتذوّق / يجرّب
+v: gemütlich = مريح ودافئ (جوّ لطيف)
+v: organisieren = ينظّم
+tip: حفلات الشارع (Straßenfest) والجيران (Nachbarschaftsfest) فرصة ممتازة للتعارف. إحضار طبق من مطبخك يفتح الحديث فوراً. والطقس موضوع الحديث الودّي رقم واحد في ألمانيا، فجملة مثل «Endlich mal kein Regen!» تنجح دائماً.
+q: Seit wann wohnt Herr Schulte in der Straße? || منذ متى يسكن السيد شولته في الشارع؟ || Seit vier Jahren ;; *Seit vierzig Jahren ;; Seit letztem Herbst || «seit vierzig Jahren».
+q: Woraus ist Falafel? || مِمّ يُصنع الفلافل؟ || Aus Linsen ;; *Aus Kichererbsen ;; Aus Kartoffeln || «aus Kichererbsen».
+q: Was machen die Nachbarn in Khaleds Heimat abends? || ماذا يفعل الجيران في بلد خالد مساءً؟ || Sie grillen ;; *Sie sitzen vor dem Haus und trinken Tee ;; Sie spielen Fußball || هذا ما قاله.
+q: Wer ist Frau Becker? || من السيدة بيكر؟ || Die Vermieterin ;; *Die Organisatorin des Festes ;; Herr Schultes Tochter || «Sie organisiert das Fest jedes Jahr».
+t: Ergänzen Sie: „Kommen Sie, ich stelle Ihnen Frau Becker …“ || أكمل || vor || vor || «jemandem jemanden vorstellen» = يعرّف شخصاً على شخص.
+
+=== top53 | 2 | smalltalk | Der Kollege bietet das Du an | الزميل يعرض التخاطب بـ«du»
+@ نهاية الدوام في مستودع شركة لوجستية في هامينكلن. السيد عمر صالح يعمل هنا منذ شهرين. زميله الأكبر سنّاً توماس يعرض عليه أن يتخاطبا بـ«du».
+A = Thomas Krüger | زميل أكبر سنّاً | m
+B = Omar | موظف جديد منذ شهرين | m
+A: Na, Herr Saleh, endlich Feierabend? || ها يا سيد صالح، أخيراً انتهى الدوام؟
+B: Ja, zum Glück. | Heute war viel los im Lager. || نعم، لحسن الحظ. | اليوم كان هناك ضغط كبير في المستودع.
+A: Das stimmt. | Aber Sie haben das heute super gemacht mit der großen Lieferung. || هذا صحيح. | لكنك قمت بعمل رائع اليوم مع الشحنة الكبيرة.
+B: Danke, Herr Krüger. | Ohne Ihre Hilfe hätte ich das nicht so schnell geschafft. || شكراً يا سيد كروغر. | لولا مساعدتك لما أنجزت ذلك بهذه السرعة.
+A: Sagen Sie mal, wir arbeiten jetzt schon zwei Monate zusammen. | Wollen wir nicht Du sagen? | Ich bin Thomas. || قل لي، نحن نعمل معاً منذ شهرين. | ألا نتخاطب بـ«du»؟ | أنا توماس.
+B: Sehr gern! | Ich bin Omar. | Ich war mir nicht sicher, ob man sich hier im Team duzt. || بكل سرور! | أنا عمر. | لم أكن متأكداً إن كان الزملاء هنا في الفريق يتخاطبون بـ«du».
+A: Unter Kollegen im Lager duzen sich fast alle. | Nur den Chef siezen wir, außer er bietet das Du selbst an. || بين الزملاء في المستودع يتخاطب الجميع تقريباً بـ«du». | فقط المدير نخاطبه بـ«Sie»، إلا إذا عرض هو بنفسه «du».
+B: Gut zu wissen. | In meiner Heimat ist das ein bisschen anders. | Da sagt man zu Älteren oft „Onkel“ oder „Tante“, als Zeichen von Respekt. || من الجيد معرفة ذلك. | في بلدي الأمر مختلف قليلاً. | هناك يقول المرء للأكبر سنّاً غالباً «عمّي» أو «خالتي» علامةً على الاحترام.
+A: Ach, wie nett! | Aber „Onkel Thomas“ musst du mich nicht nennen. || آه، كم هذا لطيف! | لكن لا داعي أن تناديني «عمّو توماس».
+B: Keine Sorge, Thomas! | Was machst du am Wochenende? || لا تقلق يا توماس! | ماذا ستفعل في نهاية الأسبوع؟
+A: Am Samstag gehe ich mit meinem Enkel ins Stadion, Schalke spielt. | Interessierst du dich für Fußball? || يوم السبت أذهب مع حفيدي إلى الملعب، شالكه يلعب. | هل تهتم بكرة القدم؟
+B: Und wie! | Aber ich bin eher für Borussia Dortmund. | Hoffentlich ist das kein Problem. || وكيف لا! | لكنني أشجّع بوروسيا دورتموند أكثر. | أرجو ألّا تكون هذه مشكلة.
+A: Oh je, ein BVB-Fan! | Na gut, das verzeihe ich dir, weil du so fleißig bist. || يا إلهي، مشجّع لدورتموند! | حسناً، سأسامحك على ذلك لأنك مجتهد جداً.
+B: Danke! | Dann viel Spaß im Stadion und bis Montag! || شكراً! | إذن استمتع في الملعب، وإلى اللقاء يوم الإثنين!
+A: Danke, dir auch ein schönes Wochenende, Omar! || شكراً، ولك أيضاً عطلة نهاية أسبوع جميلة يا عمر!
+p: Endlich Feierabend? = أخيراً انتهى الدوام؟
+p: Heute war viel los = اليوم كان هناك ضغط / حركة كبيرة
+p: Ohne Ihre Hilfe hätte ich das nicht geschafft = لولا مساعدتك لما أنجزت ذلك
+p: Wollen wir nicht Du sagen? = ألا نتخاطب بـ«du»؟
+p: Ich war mir nicht sicher, ob … = لم أكن متأكداً إن كان …
+p: das Du anbieten = يعرض التخاطب بـ«du»
+p: Gut zu wissen = من الجيد معرفة ذلك
+p: Interessierst du dich für …? = هل تهتم بـ…؟
+p: Ich bin eher für … = أنا أشجّع / أميل إلى … أكثر
+v: der Feierabend = نهاية الدوام / وقت الراحة بعد العمل
+v: das Lager, - = المستودع
+v: die Lieferung, -en = الشحنة / التوريد
+v: duzen / siezen = يخاطب بـ«du» / يخاطب بـ«Sie»
+v: der Respekt = الاحترام
+v: der Enkel, - = الحفيد
+v: verzeihen = يسامح
+v: fleißig = مجتهد
+tip: القاعدة: الأكبر سنّاً أو الأعلى منصباً هو من يعرض «du» عادةً، وليس العكس. لا تعرض «du» على مديرك بنفسك. إذا عُرض عليك قل ببساطة: «Sehr gern, ich bin …». وفي منطقة الرور يكون الحديث عن كرة القدم (شالكه ودورتموند) مدخلاً ممتازاً للحديث الودّي — والمنافسة بين الناديين مزاح لطيف.
+q: Wie lange arbeitet Omar schon in der Firma? || منذ متى يعمل عمر في الشركة؟ || Zwei Wochen ;; *Zwei Monate ;; Zwei Jahre || «schon zwei Monate».
+q: Wer bietet das Du an? || من يعرض «du»؟ || Omar ;; *Thomas ;; Der Chef || Thomas هو الأكبر سنّاً، فهو يعرض «du».
+q: Wen siezen die Kollegen im Lager? || من يخاطب الزملاء بـ«Sie»؟ || Alle Kollegen ;; *Den Chef ;; Die neuen Kollegen || «Nur den Chef siezen wir».
+q: Für welchen Verein ist Omar? || أيّ نادٍ يشجّع عمر؟ || Schalke ;; *Borussia Dortmund ;; Bayern München || «Ich bin eher für Borussia Dortmund».
+t: Ergänzen Sie: „Wollen wir nicht … sagen?“ || أكمل || du || Du || «Wollen wir nicht Du sagen?» = ألا نتخاطب بـ«du»؟
+
+=== top54 | 2 | kennenlernen | Auf der Einweihungsparty: Neue Leute kennenlernen | في حفلة افتتاح البيت: التعرّف على أشخاص جدد
+@ زميل يوسف في العمل انتقل إلى شقة جديدة في فيزل ودعا أصدقاءه إلى حفلة افتتاح البيت. يوسف لا يعرف أحداً تقريباً، فيبدأ الحديث مع ضيفة في المطبخ.
+A = Lena | ضيفة في الحفلة | f
+B = Yousef | ضيف، زميل صاحب البيت | m
+B: Hallo! | Ist hier noch Platz? || مرحباً! | هل يوجد هنا مكان بعد؟
+A: Klar, komm rein! | In der Küche ist es immer am gemütlichsten. | Ich bin Lena. || طبعاً، تفضّل! | المطبخ دائماً أكثر مكان مريح. | أنا لينا.
+B: Ich bin Yousef. | Woher kennst du Markus? || أنا يوسف. | من أين تعرفين ماركوس؟
+A: Wir haben zusammen studiert, in Duisburg. | Und du? || درسنا معاً في دويسبورغ. | وأنت؟
+B: Wir arbeiten zusammen im Krankenhaus. | Ich mache dort eine Ausbildung zum Pflegefachmann, im zweiten Jahr. || نعمل معاً في المستشفى. | أقوم هناك بتدريب مهني كممرّض، في السنة الثانية.
+A: Respekt, das ist bestimmt anstrengend! | Ich könnte das nicht, ich arbeite lieber am Computer. || احترامي، هذا بالتأكيد متعب! | أنا لا أستطيع ذلك، أفضّل العمل على الكمبيوتر.
+B: Ja, die Schichten sind manchmal hart. | Aber die Arbeit mit Menschen macht mir Spaß. | Was machst du genau? || نعم، المناوبات صعبة أحياناً. | لكن العمل مع الناس يمتعني. | ماذا تعملين بالضبط؟
+A: Ich bin Grafikdesignerin. | Möchtest du übrigens was trinken? | Es gibt Bier, Wein und Sekt. || أنا مصمّمة غرافيك. | بالمناسبة، هل تريد أن تشرب شيئاً؟ | يوجد بيرة ونبيذ ونبيذ فوّار.
+B: Danke, ich trinke keinen Alkohol. | Aber eine Apfelschorle nehme ich gern. || شكراً، أنا لا أشرب الكحول. | لكن عصير تفاح مع ماء غازي آخذه بكل سرور.
+A: Kein Problem, hier, bitte. | Und was machst du so in deiner Freizeit? || لا مشكلة، تفضّل. | وماذا تفعل عادةً في وقت فراغك؟
+B: Ich spiele Fußball in einem Verein in Wesel und ich koche gern. | Und du? || ألعب كرة القدم في نادٍ في فيزل وأحبّ الطبخ. | وأنتِ؟
+A: Ich gehe klettern, in der Kletterhalle in Duisburg. | Hast du das schon mal ausprobiert? || أمارس التسلّق في صالة التسلّق في دويسبورغ. | هل جرّبت ذلك من قبل؟
+B: Nein, noch nie. | Aber das wollte ich schon immer mal machen! || لا، أبداً. | لكنني أردت دائماً أن أجرّب ذلك!
+A: Dann komm doch mal mit! | Wir gehen immer mittwochs als Gruppe, Anfänger sind willkommen. || إذن تعال معنا مرةً! | نذهب دائماً أيام الأربعاء كمجموعة، والمبتدئون مرحَّب بهم.
+B: Gern, wenn ich keine Spätschicht habe. | Wie kann ich dich erreichen? || بكل سرور، إذا لم تكن عندي مناوبة مسائية. | كيف أستطيع التواصل معك؟
+A: Ich schicke dir unseren Gruppenchat, Markus hat ja deine Nummer. || سأرسل لك رابط مجموعة المحادثة، فماركوس عنده رقمك.
+B: Super! | Ich hole mir jetzt mal was zu essen. | War schön, dich kennenzulernen, Lena! || رائع! | سأحضر لنفسي الآن شيئاً لآكله. | سعدت بالتعرّف عليكِ يا لينا!
+A: Fand ich auch. | Bis später! || وأنا أيضاً. | إلى اللقاء لاحقاً!
+p: Ist hier noch Platz? = هل يوجد هنا مكان بعد؟
+p: Woher kennst du …? = من أين تعرف …؟
+p: Ich mache eine Ausbildung zum/zur … = أقوم بتدريب مهني كـ…
+p: Respekt! = احترامي! (تقدير وإعجاب)
+p: Danke, ich trinke keinen Alkohol = شكراً، أنا لا أشرب الكحول
+p: Was machst du so in deiner Freizeit? = ماذا تفعل عادةً في وقت فراغك؟
+p: Das wollte ich schon immer mal machen = أردت دائماً أن أجرّب ذلك
+p: Komm doch mal mit! = تعال معنا مرةً!
+p: Ich hole mir mal was zu essen = سأحضر لنفسي شيئاً لآكله
+p: War schön, dich kennenzulernen = سعدت بالتعرّف عليك
+v: die Einweihungsparty, -s = حفلة افتتاح البيت الجديد
+v: der Pflegefachmann / die Pflegefachfrau = الممرّض / الممرّضة
+v: die Schicht, -en / die Spätschicht = المناوبة / المناوبة المسائية
+v: anstrengend = متعب / مُرهِق
+v: die Apfelschorle = عصير تفاح ممزوج بماء غازي
+v: klettern / die Kletterhalle = يتسلّق / صالة التسلّق
+v: der Anfänger, - = المبتدئ
+v: der Gruppenchat, -s = مجموعة المحادثة
+tip: في الحفلات الألمانية يتعرّف الضيوف بأنفسهم على بعض دون انتظار من يعرّفهم. أسهل بداية: «Woher kennst du …?» (صاحب البيت). إذا لم تكن تشرب الكحول قل ببساطة ودون شرح طويل: «Danke, ich trinke keinen Alkohol» — هذا مقبول تماماً. ولإنهاء الحديث بلطف: «Ich hole mir mal was zu essen. War schön, dich kennenzulernen!».
+q: Woher kennt Lena Markus? || من أين تعرف لينا ماركوس؟ || Von der Arbeit ;; *Vom Studium ;; Aus dem Sportverein || «Wir haben zusammen studiert».
+q: Was macht Yousef beruflich? || ماذا يعمل يوسف؟ || Er ist Grafikdesigner ;; *Er macht eine Ausbildung zum Pflegefachmann ;; Er ist Koch || هذا ما قاله.
+q: Was trinkt Yousef? || ماذا يشرب يوسف؟ || Bier ;; *Apfelschorle ;; Sekt || «eine Apfelschorle nehme ich gern».
+q: Wann geht Lenas Gruppe klettern? || متى تذهب مجموعة لينا للتسلّق؟ || Montags ;; *Mittwochs ;; Am Wochenende || «immer mittwochs».
+t: Ergänzen Sie: „War schön, dich …“ || أكمل || kennenzulernen || kennenzulernen || «War schön, dich kennenzulernen» = سعدت بالتعرّف عليك.
+
+=== top55 | 2 | kennenlernen | Aus Bekannten werden Freunde | من معارف إلى أصدقاء
+@ مريم وأنكه تلتقيان كل أسبوع في دورة خياطة في مركز العائلة في فيزل. مريم تريد أن تتعرّف على أنكه أكثر، فتدعوها إلى القهوة في بيتها.
+A = Maryam | مشاركة في دورة الخياطة | f
+B = Anke | مشاركة في دورة الخياطة | f
+A: Anke, hast du kurz Zeit? | Ich wollte dich etwas fragen. || أنكه، هل عندكِ وقت قصير؟ | أردت أن أسألكِ شيئاً.
+B: Klar, was gibt's? || طبعاً، ما الأمر؟
+A: Wir sehen uns jetzt schon seit Monaten jeden Dienstag hier. | Hättest du Lust, mal bei mir zu Hause einen Kaffee zu trinken? || نحن نلتقي هنا كل ثلاثاء منذ أشهر. | هل تحبّين أن تشربي القهوة عندي في البيت مرةً؟
+B: Oh, das ist aber lieb von dir! | Sehr gern. | Wann passt es dir denn? || أوه، هذا لطيف منكِ! | بكل سرور. | متى يناسبكِ إذن؟
+A: Bei mir passt es eigentlich immer. | Komm doch einfach morgen vorbei! || عندي يناسب في الحقيقة دائماً. | تعالي ببساطة غداً!
+B: Morgen schaffe ich leider nicht, da habe ich schon was vor. | Wie wäre es mit Samstag in zwei Wochen, so um drei? || غداً لا أستطيع للأسف، عندي موعد مسبق. | ما رأيك بيوم السبت بعد أسبوعين، حوالي الساعة الثالثة؟
+A: In zwei Wochen? | Bei uns in Syrien besucht man sich oft ganz spontan. || بعد أسبوعين؟ | عندنا في سوريا يزور الناس بعضهم غالباً بشكل عفوي تماماً.
+B: Ja, ich weiß, wir Deutschen planen sehr viel. | Mein Kalender ist leider immer voll. | Aber wenn ich einen Termin habe, dann komme ich auch sicher. || نعم، أعرف، نحن الألمان نخطّط كثيراً. | تقويمي للأسف ممتلئ دائماً. | لكن إذا كان عندي موعد، فإنني آتي بالتأكيد.
+A: Das ist auch gut. | Dann also Samstag in zwei Wochen um drei. | Ich schreibe es mir gleich auf. || هذا جيد أيضاً. | إذن السبت بعد أسبوعين الساعة الثالثة. | سأسجّله فوراً.
+B: Soll ich etwas mitbringen? | Vielleicht einen Kuchen? || هل أُحضر شيئاً معي؟ | ربما كعكة؟
+A: Nein, nein, du bist mein Gast! | Ich mache Ma'amoul, das sind Kekse mit Datteln. || لا، لا، أنتِ ضيفتي! | سأصنع معمولاً، وهو كعك بالتمر.
+B: Da bin ich gespannt! | Darf ich meine Tochter mitbringen? | Sie ist sieben. || أنا متشوّقة لذلك! | هل أستطيع أن أُحضر ابنتي معي؟ | عمرها سبع سنوات.
+A: Natürlich! | Meine Kinder freuen sich bestimmt. || طبعاً! | أطفالي سيفرحون بالتأكيد.
+B: Weißt du, Maryam, ich bin am Anfang oft etwas zurückhaltend. | Aber ich freue mich wirklich, dass du mich eingeladen hast. || تعرفين يا مريم، أنا في البداية غالباً متحفّظة قليلاً. | لكنني سعيدة حقاً أنكِ دعوتني.
+A: Ich mich auch. | Man sagt ja, Freundschaften in Deutschland dauern länger, aber sie halten dann auch lange. || وأنا أيضاً. | يقولون إن الصداقات في ألمانيا تحتاج وقتاً أطول، لكنها تدوم طويلاً بعد ذلك.
+B: Da ist was dran! | Schickst du mir noch deine Adresse? || في هذا شيء من الصحة! | هل ترسلين لي عنوانكِ؟
+A: Mache ich, heute Abend per WhatsApp. || سأفعل، هذا المساء عبر واتساب.
+p: Hast du kurz Zeit? = هل عندك وقت قصير؟
+p: Hättest du Lust, …? = هل تحبّ أن …؟
+p: Das ist aber lieb von dir! = هذا لطيف منك!
+p: Wann passt es dir? = متى يناسبك؟
+p: Da habe ich schon was vor = عندي موعد / مشغول في ذلك الوقت
+p: Wie wäre es mit …? = ما رأيك بـ…؟
+p: Soll ich etwas mitbringen? = هل أُحضر شيئاً معي؟
+p: Da bin ich gespannt! = أنا متشوّق لذلك!
+p: Da ist was dran = في هذا شيء من الصحة
+v: der/die Bekannte, -n = أحد المعارف
+v: die Freundschaft, -en = الصداقة
+v: spontan = عفوي / دون تخطيط مسبق
+v: der Kalender, - = التقويم / المفكّرة
+v: der Gast, -¨e = الضيف
+v: die Dattel, -n = التمرة
+v: zurückhaltend = متحفّظ
+v: vorbeikommen = يمرّ / يزور زيارة قصيرة
+tip: كثير من الألمان يحدّدون المواعيد حتى مع الأصدقاء قبل أيام أو أسابيع، وهذا ليس برودة بل تنظيم. الزيارة المفاجئة دون اتصال غير معتادة. عندما يقول الضيف «Soll ich etwas mitbringen?» يمكنك أن تقبل أو ترفض بلطف. والصداقة مع الألمان تبدأ ببطء غالباً، لكنها تكون وفيّة ودائمة.
+q: Wo sehen sich Maryam und Anke jede Woche? || أين تلتقيان كل أسبوع؟ || Im Deutschkurs ;; *Im Nähkurs im Familienzentrum ;; Auf dem Spielplatz || الدورة في مركز العائلة.
+q: Wann kommt Anke zu Besuch? || متى تأتي أنكه للزيارة؟ || Morgen ;; *Samstag in zwei Wochen um drei ;; Nächsten Dienstag || هذا ما اتفقتا عليه.
+q: Was macht Maryam für den Besuch? || ماذا تحضّر مريم للزيارة؟ || Einen Kuchen ;; *Ma'amoul mit Datteln ;; Falafel || «Ich mache Ma'amoul».
+q: Wie ist Anke am Anfang oft? || كيف تكون أنكه في البداية غالباً؟ || Sehr laut ;; *Etwas zurückhaltend ;; Unfreundlich || «etwas zurückhaltend».
+t: Ergänzen Sie: „Wie wäre es mit Samstag in zwei …?“ || أكمل || wochen || Wochen || «in zwei Wochen» = بعد أسبوعين.

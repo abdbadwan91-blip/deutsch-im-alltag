@@ -1,0 +1,241 @@
+# Neue Dialoge (importiert aus deutsch-app-new-dialogues/new_06.txt)
+=== int56 | 2 | fuehrerschein | Rempler auf dem Parkplatz | اصطدام خفيف في موقف السيارات
+@ في موقف سوبرماركت في فيزل يخرج السيد سامي بسيارته إلى الخلف، وفي نفس اللحظة يخرج رجل آخر من الجهة المقابلة. تصطدم السيارتان بخفّة. لا أحد مصاب.
+A = Herr Krause | السائق الآخر | m
+B = Herr Sami | سائق | m
+A: Mensch, haben Sie nicht geguckt? | Jetzt ist meine Stoßstange kaputt! || يا رجل، ألم تنظر؟ | الآن صدّامي تالف!
+B: Ganz ruhig, bitte. | Wir sind beide gleichzeitig rückwärts gefahren. | Ist bei Ihnen alles in Ordnung, sind Sie verletzt? || اهدأ من فضلك. | كلانا رجعنا إلى الخلف في نفس الوقت. | هل كل شيء على ما يرام عندك، هل أنت مصاب؟
+A: Nein, verletzt bin ich nicht. || لا، لست مصاباً.
+B: Gut, ich auch nicht. | Ich schalte die Warnblinkanlage ein und mache Fotos von beiden Autos, bevor wir sie wegfahren. || جيد، وأنا أيضاً لا. | سأشغّل أضواء التحذير وألتقط صوراً للسيارتين قبل أن نحرّكهما.
+A: Hören Sie, wir brauchen doch keine Versicherung. | Geben Sie mir zweihundert Euro bar, dann ist die Sache erledigt. || اسمع، لا نحتاج إلى التأمين. | أعطني مئتي يورو نقداً، وتنتهي القصة.
+B: Nein, das möchte ich nicht. | Wir wissen noch gar nicht, wie hoch der Schaden ist. | Lassen Sie uns das über die Versicherungen regeln. || لا، لا أريد ذلك. | لا نعرف بعد كم حجم الضرر. | دعنا نسوّي الأمر عن طريق شركات التأمين.
+A: Na gut. | Und jetzt? || حسناً. | والآن؟
+B: Ich habe einen Europäischen Unfallbericht im Handschuhfach. | Den füllen wir zusammen aus: Datum, Ort, unsere Namen, Adressen, Kennzeichen und Versicherungen. || عندي تقرير الحادث الأوروبي في صندوق القفازات. | نملؤه معاً: التاريخ، المكان، أسماؤنا، عناويننا، أرقام اللوحات، وشركات التأمين.
+A: Aber ich unterschreibe nicht, dass ich schuld bin! || لكنني لن أوقّع أنني المذنب!
+B: Das müssen Sie auch nicht. | Wir schreiben nur auf, was passiert ist. | Wer schuld ist, klären die Versicherungen. || ولا يجب عليك ذلك. | نكتب فقط ما حدث. | من المذنب، تحدّده شركات التأمين.
+A: In Ordnung. | Hier ist meine Versicherungskarte. || حسناً. | هذه بطاقة تأميني.
+B: Danke. | Darf ich bitte auch Ihren Führerschein oder Ausweis sehen, damit der Name stimmt? || شكراً. | هل أستطيع من فضلك أن أرى رخصة قيادتك أو بطاقة هويتك، لكي يكون الاسم صحيحاً؟
+A: Muss das sein? || هل هذا ضروري؟
+B: Ja, sonst müssen wir die Polizei rufen. | Das dauert dann aber länger. || نعم، وإلا يجب أن نتصل بالشرطة. | لكن ذلك سيستغرق وقتاً أطول عندها.
+A: Schon gut, hier ist mein Führerschein. || حسناً، هذه رخصة قيادتي.
+B: Danke. | Da drüben hat eine Frau alles gesehen. | Ich frage sie, ob sie uns ihre Telefonnummer als Zeugin gibt. || شكراً. | هناك امرأة رأت كل شيء. | سأسألها إن كانت تعطينا رقم هاتفها كشاهدة.
+A: Meinetwegen. | Dann unterschreiben wir jetzt beide den Bericht. || لا مانع عندي. | إذن نوقّع الآن كلانا التقرير.
+B: Genau, und jeder bekommt eine Kopie. | Ich melde den Unfall heute noch bei meiner Versicherung. || بالضبط، وكل واحد يأخذ نسخة. | سأبلغ عن الحادث اليوم لشركة تأميني.
+p: Ganz ruhig, bitte = اهدأ من فضلك
+p: Sind Sie verletzt? = هل أنت مصاب؟
+p: Die Sache ist erledigt = انتهت القصة
+p: Wie hoch ist der Schaden? = كم حجم الضرر؟
+p: über die Versicherungen regeln = يسوّي الأمر عن طريق شركات التأمين
+p: Wer schuld ist, klären die Versicherungen = من المذنب، تحدّده شركات التأمين
+p: Muss das sein? = هل هذا ضروري؟
+p: Meinetwegen = لا مانع عندي
+v: der Rempler, - = الاصطدام الخفيف
+v: die Stoßstange, -n = الصدّام
+v: rückwärts fahren = يرجع بالسيارة إلى الخلف
+v: die Warnblinkanlage = أضواء التحذير (الفلاشر)
+v: der Europäische Unfallbericht = تقرير الحادث الأوروبي
+v: das Handschuhfach, -¨er = صندوق القفازات (التابلوه)
+v: das Kennzeichen, - = رقم اللوحة
+v: schuld sein = يكون مذنباً
+tip: بعد حادث بسيط دون مصابين: شغّل أضواء التحذير، وارتدِ السترة العاكسة، وضع مثلث التحذير إذا لزم الأمر، وصوّر السيارات قبل تحريكها. تبادلوا البيانات واملؤوا «تقرير الحادث الأوروبي». لا تكتب ولا تقل «أنا المذنب» — اكتب الوقائع فقط. لا تدفع نقداً في المكان. وإذا رفض الطرف الآخر إعطاء بياناته أو كان هناك خلاف أو مصاب، اتصل بالشرطة على 110.
+q: Ist jemand verletzt? || هل أحد مصاب؟ || Ja, Herr Krause ;; *Nein, niemand ;; Ja, Herr Sami || «Nein, verletzt bin ich nicht» — «ich auch nicht».
+q: Was will Herr Krause zuerst? || ماذا يريد كراوزه أولاً؟ || Die Polizei rufen ;; *Zweihundert Euro bar ;; Einen Gutachter || «Geben Sie mir zweihundert Euro bar».
+q: Was füllen die beiden zusammen aus? || ماذا يملأ الاثنان معاً؟ || Einen Kaufvertrag ;; *Einen Europäischen Unfallbericht ;; Eine Anzeige || هذا ما اقترحه سامي.
+q: Warum zeigt Herr Krause am Ende seinen Führerschein? || لماذا يُظهر كراوزه رخصته في النهاية؟ || Weil er Sami mag ;; *Weil Sami sonst die Polizei rufen würde ;; Weil er ihn verkaufen will || «sonst müssen wir die Polizei rufen».
+t: Ergänzen Sie: „Wer … ist, klären die Versicherungen.“ || أكمل || schuld || schuld || «schuld sein» = يكون مذنباً.
+
+=== int57 | 3 | fuehrerschein | Auffahrunfall: Die Polizei nimmt den Unfall auf | اصطدام من الخلف: الشرطة تسجّل الحادث
+@ السيدة رشا كانت واقفة عند إشارة حمراء في فيزل، فاصطدمت بها سيارة من الخلف. رقبتها تؤلمها قليلاً. الشرطة وصلت إلى مكان الحادث.
+A = Polizeikommissarin Jansen | شرطية | f
+B = Frau Rasha | سائقة متضرّرة | f
+C = Herr Peters | السائق المتسبّب | m
+A: Guten Tag, Polizei Wesel. | Ist jemand verletzt? || نهاركم سعيد، شرطة فيزل. | هل أحد مصاب؟
+B: Mein Nacken tut ein bisschen weh. | Sonst geht es mir gut. || رقبتي تؤلمني قليلاً. | ما عدا ذلك أنا بخير.
+A: Sollen wir einen Rettungswagen rufen? || هل نطلب سيارة إسعاف؟
+B: Nein, danke, das ist nicht nötig. | Aber ich gehe heute noch zum Arzt. || لا، شكراً، ليس ضرورياً. | لكنني سأذهب اليوم إلى الطبيب.
+A: Das ist sehr vernünftig. | Solche Beschwerden kommen manchmal erst später. | Erzählen Sie mir bitte, was passiert ist. || هذا تصرّف حكيم جداً. | مثل هذه الآلام تظهر أحياناً لاحقاً. | احكي لي من فضلك ماذا حدث.
+B: Die Ampel war rot, und ich habe gewartet. | Plötzlich hat es hinten geknallt. | Der Herr ist mir hinten draufgefahren. || الإشارة كانت حمراء، وكنت أنتظر. | فجأة سُمع صوت ارتطام من الخلف. | السيد اصطدم بسيارتي من الخلف.
+A: Herr Peters, stimmt das so? || سيد بيترس، هل هذا صحيح؟
+C: Ja, leider. | Ich war einen Moment abgelenkt und habe zu spät gebremst. || نعم، للأسف. | كنت مشتّت الانتباه للحظة وفرملت متأخّراً.
+A: Waren Sie am Handy? || هل كنت تستعمل الهاتف؟
+C: Ich habe nur kurz auf das Navi geschaut. || نظرت فقط لحظة إلى جهاز الملاحة.
+A: Ich brauche jetzt von Ihnen beiden Führerschein, Fahrzeugschein und Personalausweis. || أحتاج الآن منكما رخصة القيادة، ووثيقة تسجيل السيارة، وبطاقة الهوية.
+B: Hier, bitte. | Mein Fahrzeugschein ist im Handschuhfach, ich hole ihn. || تفضّلي. | وثيقة التسجيل في صندوق القفازات، سأحضرها.
+A: Danke. | Gibt es Zeugen? || شكراً. | هل يوجد شهود؟
+B: Ja, der Fahrer vom Lieferwagen neben mir hat alles gesehen. | Er wartet dort drüben. || نعم، سائق شاحنة التوصيل بجانبي رأى كل شيء. | إنه ينتظر هناك.
+A: Sehr gut, mit ihm spreche ich gleich. | Herr Peters, gegen Sie wird ein Verfahren wegen einer Ordnungswidrigkeit eingeleitet. | Sie bekommen Post von der Bußgeldstelle. || ممتاز، سأتحدث معه بعد قليل. | سيد بيترس، ستُفتح ضدّك إجراءات بسبب مخالفة. | ستصلك رسالة من مكتب الغرامات.
+C: Verstehe. | Frau Rasha, es tut mir wirklich leid. || فهمت. | سيدة رشا، أنا آسف حقاً.
+B: Danke. | Die Hauptsache ist, dass niemand schwer verletzt ist. | Frau Kommissarin, was muss ich jetzt noch machen? || شكراً. | الأهمّ أن لا أحد مصاب بشكل خطير. | حضرة الضابطة، ماذا يجب أن أفعل الآن؟
+A: Hier ist meine Karte mit der Vorgangsnummer. | Melden Sie den Schaden bei der Versicherung von Herrn Peters, er gibt Ihnen gleich die Daten. | Seine Kfz-Haftpflicht muss Ihren Schaden bezahlen. || هذه بطاقتي مع رقم المعاملة. | أبلغي عن الضرر لدى شركة تأمين السيد بيترس، سيعطيكِ البيانات حالاً. | تأمين المسؤولية لسيارته ملزَم بدفع تعويض ضرركِ.
+B: Kann ich selbst einen Gutachter beauftragen? || هل أستطيع أن أكلّف خبيراً بنفسي؟
+A: Wenn Sie nicht schuld sind und der Schaden nicht ganz klein ist, ja. | Viele lassen sich dabei auch von einem Anwalt für Verkehrsrecht helfen. | Und bewahren Sie den Arztbericht gut auf. || إذا لم تكوني المذنبة ولم يكن الضرر صغيراً جداً، نعم. | كثيرون يستعينون أيضاً بمحامٍ مختصّ بقانون السير. | واحتفظي جيداً بتقرير الطبيب.
+B: Vielen Dank für Ihre Hilfe. || شكراً جزيلاً على مساعدتكِ.
+p: Ist jemand verletzt? = هل أحد مصاب؟
+p: Das ist sehr vernünftig = هذا تصرّف حكيم جداً
+p: Er ist mir hinten draufgefahren = اصطدم بسيارتي من الخلف
+p: Ich war abgelenkt = كنت مشتّت الانتباه
+p: zu spät bremsen = يفرمل متأخّراً
+p: ein Verfahren einleiten = يفتح إجراءات
+p: Die Hauptsache ist, dass … = الأهمّ أن …
+p: den Schaden bei der Versicherung melden = يبلغ عن الضرر لشركة التأمين
+p: einen Gutachter beauftragen = يكلّف خبيراً
+v: der Auffahrunfall, -¨e = الاصطدام من الخلف
+v: der Nacken = الرقبة (من الخلف)
+v: der Rettungswagen, - = سيارة الإسعاف
+v: die Beschwerden (Pl.) = الآلام / الأعراض
+v: abgelenkt = مشتّت الانتباه
+v: der Fahrzeugschein = وثيقة تسجيل السيارة (الجزء الأول)
+v: die Ordnungswidrigkeit, -en = المخالفة
+v: die Bußgeldstelle = مكتب الغرامات
+v: die Vorgangsnummer, -n = رقم المعاملة
+v: der Gutachter, - = الخبير المقيِّم
+tip: بعد اصطدام من الخلف، اذهب إلى الطبيب في نفس اليوم حتى لو كان الألم خفيفاً — إصابات الرقبة تظهر أحياناً لاحقاً، والتقرير الطبي مهمّ للتأمين. إذا لم تكن مذنباً، فتأمين المسؤولية للطرف الآخر يدفع تعويض الضرر، وعادةً أيضاً تكاليف الخبير (إذا لم يكن الضرر بسيطاً جداً) والمحامي. ومركز «Zentralruf der Autoversicherer» يساعدك في معرفة شركة تأمين الطرف الآخر عن طريق رقم اللوحة.
+q: Was tut Frau Rasha weh? || ماذا يؤلم رشا؟ || Der Kopf ;; *Der Nacken ;; Das Knie || «Mein Nacken tut ein bisschen weh».
+q: Warum ist Herr Peters aufgefahren? || لماذا اصطدم بيترس؟ || Die Ampel war kaputt ;; *Er war abgelenkt und hat zu spät gebremst ;; Es war glatt || هذا ما اعترف به.
+q: Wer bezahlt Frau Rashas Schaden? || من يدفع ضرر رشا؟ || Ihre eigene Versicherung ;; *Die Kfz-Haftpflicht von Herrn Peters ;; Die Polizei || «Seine Kfz-Haftpflicht muss Ihren Schaden bezahlen».
+q: Was soll Frau Rasha gut aufbewahren? || ماذا يجب أن تحتفظ به رشا جيداً؟ || Die Fotos vom Navi ;; *Den Arztbericht ;; Den Führerschein von Herrn Peters || «bewahren Sie den Arztbericht gut auf».
+t: Ergänzen Sie: „Ich war einen Moment … und habe zu spät gebremst.“ || أكمل || abgelenkt || abgelenkt || «abgelenkt» = مشتّت الانتباه.
+
+=== int58 | 2 | fuehrerschein | Den Unfall der eigenen Versicherung melden | الإبلاغ عن الحادث لشركة التأمين الخاصّة بك
+@ أثناء الركن في وسط فيزل خدش السيد محمود سيارة واقفة. انتظر نصف ساعة، ولم يأتِ صاحبها، فاتصل بالشرطة التي سجّلت الحادث. في اليوم التالي يتصل بشركة تأمين سيارته.
+A = Herr Busch | موظف في خط الأضرار لتأمين السيارات | m
+B = Herr Mahmoud | مؤمَّن عليه | m
+A: Kfz-Schadenservice, Busch, guten Tag. | Wie kann ich Ihnen helfen? || خدمة أضرار السيارات، بوش، نهارك سعيد. | كيف أستطيع مساعدتك؟
+B: Guten Tag, Mahmoud Saleh. | Ich hatte gestern einen kleinen Unfall und möchte ihn melden. | Meine Versicherungsnummer ist KF-2093-771. || نهارك سعيد، محمود صالح. | تعرّضت أمس لحادث صغير وأريد الإبلاغ عنه. | رقم تأميني KF-2093-771.
+A: Danke. | Was ist passiert? || شكراً. | ماذا حدث؟
+B: Beim Einparken habe ich ein parkendes Auto an der Tür gestreift. | Das war allein mein Fehler. || أثناء الركن احتككت بباب سيارة واقفة. | كان ذلك خطئي وحدي.
+A: Haben Sie den Halter des anderen Autos erreicht? || هل وصلت إلى صاحب السيارة الأخرى؟
+B: Nein. | Ich habe eine halbe Stunde gewartet, und dann habe ich die Polizei gerufen. | Die Polizei hat alles aufgenommen. || لا. | انتظرت نصف ساعة، ثم اتصلت بالشرطة. | الشرطة سجّلت كل شيء.
+A: Das haben Sie genau richtig gemacht. | Nur einen Zettel hinter die Scheibe zu klemmen, reicht nämlich nicht. | Haben Sie das Aktenzeichen der Polizei? || تصرّفت تماماً بشكل صحيح. | فوضع ورقة على الزجاج فقط لا يكفي. | هل عندك رقم ملف الشرطة؟
+B: Ja, hier: 2026-0412-WES. | Und ich habe Fotos von beiden Autos. || نعم، تفضّل: 2026-0412-WES. | وعندي صور للسيارتين.
+A: Sehr gut. | Den Schaden am anderen Auto bezahlt Ihre Kfz-Haftpflicht. | Die Polizei hat ja das Kennzeichen, der Halter wird sich bei uns melden. || ممتاز. | الضرر في السيارة الأخرى يدفعه تأمين المسؤولية لسيارتك. | فالشرطة عندها رقم اللوحة، وصاحب السيارة سيتواصل معنا.
+B: Und mein eigenes Auto? | Meine Stoßstange hat auch einen Kratzer. || وسيارتي أنا؟ | صدّامي فيه أيضاً خدش.
+A: Sie haben bei uns Haftpflicht und Teilkasko. | Den eigenen Schaden bei einem selbst verursachten Unfall würde nur die Vollkasko zahlen. | Den Kratzer müssen Sie also selbst bezahlen. || عندك لدينا تأمين المسؤولية والكاسكو الجزئي. | الضرر في سيارتك عند حادث تسبّبت به أنت لا يدفعه إلا الكاسكو الكامل. | إذن عليك أن تدفع ثمن الخدش بنفسك.
+B: Schade, aber verständlich. | Wird meine Versicherung jetzt teurer? || للأسف، لكن هذا مفهوم. | هل سيصبح تأميني الآن أغلى؟
+A: Ja, Ihre Schadenfreiheitsklasse wird im nächsten Jahr zurückgestuft. | Wenn der Schaden klein ist, können Sie ihn uns aber später selbst erstatten. | Dann bleibt Ihre Klasse gleich. || نعم، ستنخفض درجة خلوّك من الحوادث في السنة القادمة. | لكن إذا كان الضرر صغيراً، تستطيع لاحقاً أن تعيد لنا المبلغ بنفسك. | عندها تبقى درجتك كما هي.
+B: Das ist eine gute Möglichkeit. | Woher weiß ich, ob sich das lohnt? || هذا خيار جيد. | كيف أعرف إن كان ذلك مجدياً؟
+A: Wenn der Schaden bezahlt ist, schicken wir Ihnen einen Brief mit dem Betrag. | Dann können Sie in Ruhe rechnen und entscheiden. || عندما يُدفع الضرر، نرسل لك رسالة بالمبلغ. | عندها تستطيع أن تحسب وتقرّر بهدوء.
+B: Prima. | Muss ich noch ein Formular ausfüllen? || ممتاز. | هل يجب أن أملأ نموذجاً بعد؟
+A: Ja, ich schicke Ihnen die Schadenmeldung per E-Mail. | Bitte senden Sie sie innerhalb einer Woche mit den Fotos zurück. | Ihre Schadennummer ist KS-558120. || نعم، سأرسل لك نموذج الإبلاغ عن الضرر بالبريد الإلكتروني. | أرسله من فضلك خلال أسبوع مع الصور. | رقم ملفّ الضرر KS-558120.
+B: Danke, Herr Busch, das mache ich heute Abend. || شكراً يا سيد بوش، سأفعل ذلك هذا المساء.
+p: Ich möchte einen Unfall melden = أريد الإبلاغ عن حادث
+p: Das war allein mein Fehler = كان ذلك خطئي وحدي
+p: Das haben Sie genau richtig gemacht = تصرّفت تماماً بشكل صحيح
+p: Ein Zettel hinter der Scheibe reicht nicht = ورقة على الزجاج لا تكفي
+p: Schade, aber verständlich = للأسف، لكن هذا مفهوم
+p: Die Klasse wird zurückgestuft = تنخفض الدرجة
+p: den Schaden selbst erstatten = يعيد مبلغ الضرر بنفسه
+p: in Ruhe rechnen und entscheiden = يحسب ويقرّر بهدوء
+v: einparken = يركن السيارة
+v: streifen = يحتكّ بـ / يخدش أثناء المرور
+v: der Halter, - = صاحب السيارة (المسجّلة باسمه)
+v: das Aktenzeichen, - = رقم الملف
+v: der Zettel, - = الورقة الصغيرة
+v: die Scheibe, -n = الزجاج (النافذة)
+v: zurückstufen = يخفّض الدرجة
+v: erstatten = يعيد المبلغ / يسدّد
+v: die Schadenmeldung, -en = الإبلاغ عن الضرر
+tip: إذا خدشت سيارة واقفة: انتظر مدّة معقولة، وإذا لم يأتِ صاحبها اتصل بالشرطة. الرحيل مع ترك ورقة فقط قد يُعتبر «هروباً من مكان الحادث» وهي جريمة. أبلغ شركة تأمينك بسرعة — عادةً خلال أسبوع. تأمين المسؤولية يدفع ضرر الآخرين، أمّا ضرر سيارتك عندما تكون أنت المتسبّب فلا يدفعه إلا الكاسكو الكامل. في الأضرار الصغيرة قد يكون من الأوفر أن تعيد المبلغ للتأمين بنفسك حتى لا تنخفض درجة SF.
+q: Was hat Herr Mahmoud beschädigt? || ماذا أتلف محمود؟ || Einen Laternenmast ;; *Die Tür eines parkenden Autos ;; Ein Fahrrad || «ein parkendes Auto an der Tür gestreift».
+q: Was hat er gemacht, als der Halter nicht kam? || ماذا فعل عندما لم يأتِ صاحب السيارة؟ || Einen Zettel hinterlassen ;; *Die Polizei gerufen ;; Ist weggefahren || «dann habe ich die Polizei gerufen».
+q: Wer bezahlt den Kratzer an seiner eigenen Stoßstange? || من يدفع خدش صدّامه؟ || Die Teilkasko ;; *Er selbst ;; Der andere Halter || لأن عنده كاسكو جزئي فقط.
+q: Bis wann soll er die Schadenmeldung zurückschicken? || حتى متى يجب أن يعيد النموذج؟ || Innerhalb eines Monats ;; *Innerhalb einer Woche ;; Heute bis 12 Uhr || «innerhalb einer Woche».
+t: Ergänzen Sie: „Das war allein mein …“ || أكمل || fehler || Fehler || «Das war allein mein Fehler» = كان ذلك خطئي وحدي.
+
+=== int59 | 2 | fuehrerschein | Gebrauchtwagen von privat: Besichtigung und Probefahrt | سيارة مستعملة من شخص: المعاينة وتجربة القيادة
+@ السيد نزار وجد على الإنترنت إعلان سيارة تويوتا كورولا مستعملة بسعر 6.500 يورو من بائع خاص في هامينكلن. يذهب لمعاينتها.
+A = Herr Scholz | بائع خاص | m
+B = Herr Nizar | مشترٍ مهتمّ | m
+A: Hallo, Sie sind Herr Nizar? | Das ist der Corolla aus der Anzeige. || مرحباً، أنت السيد نزار؟ | هذه الكورولا من الإعلان.
+B: Ja, guten Tag. | Er sieht gepflegt aus. | Wie viele Kilometer hat er gelaufen? || نعم، نهارك سعيد. | تبدو بحالة جيدة. | كم كيلومتراً قطعت؟
+A: 128.000 Kilometer. | Ich bin der zweite Besitzer. || 128.000 كيلومتر. | أنا المالك الثاني.
+B: Gibt es ein Scheckheft? | Wurden alle Inspektionen in der Werkstatt gemacht? || هل يوجد دفتر الصيانة؟ | هل أُجريت كل الصيانات الدورية في الورشة؟
+A: Ja, hier ist das Scheckheft, alles mit Stempel. | Den letzten Ölwechsel habe ich vor zwei Monaten gemacht. || نعم، هذا دفتر الصيانة، وكل شيء مختوم. | آخر تغيير للزيت أجريته قبل شهرين.
+B: Hatte das Auto schon einmal einen Unfall? || هل تعرّضت السيارة لحادث من قبل؟
+A: Nein, es ist unfallfrei, soweit ich weiß. | Nur hinten links ist ein kleiner Kratzer vom Parken. || لا، هي خالية من الحوادث، حسب علمي. | فقط في الخلف يسار يوجد خدش صغير من الركن.
+B: Und bis wann ist der TÜV? || وحتى متى الفحص الفني (TÜV)؟
+A: Die nächste Hauptuntersuchung ist erst in anderthalb Jahren fällig. || الفحص الفني القادم لا يحين إلا بعد سنة ونصف.
+B: Darf ich eine Probefahrt machen? | Hier ist mein Führerschein. || هل أستطيع أن أقوم بتجربة قيادة؟ | هذه رخصة قيادتي.
+A: Natürlich, ich fahre mit. || طبعاً، سأركب معك.
+B: Die Kupplung ist gut, und die Bremsen auch. | Aber hören Sie das Geräusch beim Bremsen? || القابض جيد، والفرامل أيضاً. | لكن هل تسمع هذا الصوت عند الفرملة؟
+A: Ja, die Bremsbeläge vorne müssten bald gewechselt werden. || نعم، تيل الفرامل الأمامي يجب أن يُغيَّر قريباً.
+B: Das kostet ja auch Geld. | Wären Sie mit 6.000 Euro einverstanden? || وهذا يكلّف مالاً أيضاً. | هل توافق على 6.000 يورو؟
+A: Hm, sagen wir 6.200, und ich gebe Ihnen die Winterreifen dazu. || همم، لنقل 6.200، وأعطيك الإطارات الشتوية معها.
+B: Einverstanden. | Wir machen aber einen schriftlichen Kaufvertrag, zum Beispiel den vom ADAC. | Und bitte schreiben Sie hinein, dass das Auto unfallfrei ist. || موافق. | لكن نعمل عقد بيع مكتوباً، مثلاً نموذج نادي السيارات ADAC. | ومن فضلك اكتب فيه أن السيارة خالية من الحوادث.
+A: Das ist kein Problem. | Ich verkaufe als Privatperson unter Ausschluss der Gewährleistung, das steht auch im Vertrag. || لا مشكلة. | أبيع كشخص عادي مع استثناء الضمان، وهذا مكتوب أيضاً في العقد.
+B: Das ist in Ordnung. | Bekomme ich beide Zulassungsbescheinigungen und beide Schlüssel? || هذا مقبول. | هل أحصل على وثيقتي التسجيل كلتيهما والمفتاحين كليهما؟
+A: Ja, Teil I und Teil II, zwei Schlüssel und das Scheckheft. | Wie möchten Sie bezahlen? || نعم، الجزء الأول والجزء الثاني، ومفتاحان، ودفتر الصيانة. | كيف تريد أن تدفع؟
+B: Ich überweise Ihnen das Geld heute, und morgen hole ich das Auto mit allen Papieren ab. || سأحوّل لك المال اليوم، وغداً آخذ السيارة مع كل الأوراق.
+A: Abgemacht. | Ich melde den Verkauf dann auch meiner Versicherung. || اتفقنا. | وسأبلغ شركة تأميني أيضاً بالبيع.
+p: Er sieht gepflegt aus = تبدو بحالة جيدة
+p: Wie viele Kilometer hat er gelaufen? = كم كيلومتراً قطعت؟
+p: soweit ich weiß = حسب علمي
+p: Die Hauptuntersuchung ist fällig = الفحص الفني يحين موعده
+p: Darf ich eine Probefahrt machen? = هل أستطيع أن أقوم بتجربة قيادة؟
+p: Wären Sie mit … einverstanden? = هل توافق على …؟
+p: Sagen wir … = لنقل …
+p: unter Ausschluss der Gewährleistung = مع استثناء الضمان
+p: Abgemacht! = اتفقنا!
+v: der Gebrauchtwagen, - = السيارة المستعملة
+v: der Besitzer, - = المالك
+v: das Scheckheft, -e = دفتر الصيانة
+v: die Inspektion, -en = الصيانة الدورية
+v: unfallfrei = خالية من الحوادث
+v: die Probefahrt, -en = تجربة القيادة
+v: die Kupplung = القابض (الدبرياج)
+v: die Bremsbeläge (Pl.) = تيل / فحمات الفرامل
+v: die Gewährleistung = الضمان القانوني للعيوب
+v: die Zulassungsbescheinigung Teil I / Teil II = وثيقة التسجيل الجزء الأول / الجزء الثاني
+tip: عند شراء سيارة من شخص عادي يجوز له أن يستثني الضمان («gekauft wie gesehen»)، لذلك افحص جيداً أو اطلب فحصاً من ورشة أو من ADAC/TÜV. ما يُكتب في العقد (مثل «unfallfrei») يكون ملزِماً، والعيوب المخفيّة عمداً لا يحميها استثناء الضمان. لا تشترِ دون وثيقة التسجيل الجزء الثاني (Teil II) — هي دليل الملكية. بعد الشراء يجب عليك تسجيل السيارة باسمك، وتحتاج لذلك إلى رقم eVB من شركة التأمين.
+q: Wie viele Kilometer hat das Auto? || كم كيلومتراً قطعت السيارة؟ || 82.000 ;; *128.000 ;; 218.000 || «128.000 Kilometer».
+q: Was muss bald gewechselt werden? || ما الذي يجب تغييره قريباً؟ || Die Reifen ;; *Die Bremsbeläge vorne ;; Das Öl || «die Bremsbeläge vorne».
+q: Wie viel kostet das Auto am Ende? || كم ثمن السيارة في النهاية؟ || 6.000 Euro ;; *6.200 Euro mit Winterreifen ;; 6.500 Euro || «sagen wir 6.200 … die Winterreifen dazu» — «Einverstanden».
+q: Was soll im Kaufvertrag stehen? || ماذا يجب أن يُكتب في عقد البيع؟ || Dass das Auto neu ist ;; *Dass das Auto unfallfrei ist ;; Dass es zwei Jahre Garantie gibt || هذا ما طلبه نزار.
+t: Ergänzen Sie: „Darf ich eine … machen?“ || أكمل || probefahrt || Probefahrt || «eine Probefahrt machen» = يقوم بتجربة قيادة.
+
+=== int60 | 2 | fuehrerschein | Bei der Hauptuntersuchung (TÜV) | في الفحص الفني الدوري (TÜV)
+@ السيد جمال أحضر سيارته إلى محطة الفحص الفني في فيزل للفحص الدوري (Hauptuntersuchung). بعد نصف ساعة يتحدث معه مهندس الفحص عن النتيجة.
+A = Herr Klein | مهندس الفحص | m
+B = Herr Jamal | صاحب السيارة | m
+A: Herr Jamal? | Ich bin fertig mit Ihrem Auto. | Kommen Sie bitte kurz mit in die Halle. || السيد جمال؟ | انتهيت من سيارتك. | تعال معي من فضلك قليلاً إلى الصالة.
+B: Ja, natürlich. | Ist alles in Ordnung? || نعم، طبعاً. | هل كل شيء على ما يرام؟
+A: Leider nicht ganz. | Die Abgasuntersuchung ist in Ordnung, das Licht und die Lenkung auch. | Aber hier hinten links ist die Bremsscheibe stark verschlissen. || للأسف ليس تماماً. | فحص العادم سليم، والأضواء والمقود أيضاً. | لكن هنا في الخلف يسار قرص الفرامل متآكل بشدّة.
+B: Oh. | Ist das schlimm? || أوه. | هل هذا خطير؟
+A: Das ist ein erheblicher Mangel. | Deshalb kann ich Ihnen heute leider keine neue Plakette geben. || هذا عيب جسيم. | لذلك لا أستطيع للأسف أن أعطيك اليوم ملصقاً جديداً.
+B: Darf ich denn überhaupt noch mit dem Auto fahren? || وهل يُسمح لي أصلاً أن أقود السيارة بعد؟
+A: Sie dürfen damit zur Werkstatt fahren, aber bitte vorsichtig. | Die Reparatur sollte so schnell wie möglich gemacht werden. || تستطيع أن تقود بها إلى الورشة، لكن بحذر من فضلك. | يجب أن يُجرى الإصلاح بأسرع ما يمكن.
+B: Und dann? | Muss ich die ganze Prüfung noch einmal machen? || وبعد ذلك؟ | هل يجب أن أعيد الفحص كله مرة أخرى؟
+A: Nein, nur eine Nachprüfung. | Die müssen Sie innerhalb eines Monats machen lassen. | Dann prüfen wir nur die Bremsen, und das kostet weniger. || لا، فقط فحص متابعة. | يجب أن تقوم به خلال شهر. | عندها نفحص الفرامل فقط، وهذا يكلّف أقلّ.
+B: Und wenn ich es nicht in einem Monat schaffe? || وإذا لم أتمكّن من ذلك خلال شهر؟
+A: Dann müssen Sie die komplette Hauptuntersuchung wiederholen. || عندها يجب أن تعيد الفحص الدوري الكامل.
+B: Verstehe. | Gab es sonst noch etwas? || فهمت. | هل كان هناك شيء آخر؟
+A: Ja, zwei geringe Mängel: | Die Scheibenwischer sind abgenutzt, und das Kennzeichenlicht ist kaputt. | Das sollten Sie gleich mitreparieren lassen. || نعم، عيبان بسيطان: | مسّاحات الزجاج متآكلة، وضوء لوحة الأرقام معطّل. | يجب أن تُصلحهما في نفس الوقت.
+B: Mache ich. | Hier gegenüber ist eine Werkstatt, vielleicht haben sie heute noch Zeit. || سأفعل. | مقابل هنا توجد ورشة، ربما عندهم وقت اليوم.
+A: Gute Idee. | Hier ist Ihr Prüfbericht. | Bringen Sie ihn zur Nachprüfung bitte wieder mit. || فكرة جيدة. | هذا تقرير الفحص. | أحضره معك من فضلك إلى فحص المتابعة.
+B: Danke. | Wie lange gilt die neue Plakette dann? || شكراً. | وكم يسري الملصق الجديد بعد ذلك؟
+A: Zwei Jahre. | Die Zahl oben auf der Plakette zeigt den Monat, die Farbe und die Zahl in der Mitte zeigen das Jahr. || سنتين. | الرقم في الأعلى على الملصق يُظهر الشهر، واللون والرقم في الوسط يُظهران السنة.
+B: Vielen Dank für die Erklärung. | Dann bis bald zur Nachprüfung! || شكراً جزيلاً على الشرح. | إذن إلى اللقاء قريباً في فحص المتابعة!
+p: Ist alles in Ordnung? = هل كل شيء على ما يرام؟
+p: Leider nicht ganz = للأسف ليس تماماً
+p: Das ist ein erheblicher Mangel = هذا عيب جسيم
+p: keine neue Plakette geben = لا يعطي ملصقاً جديداً
+p: so schnell wie möglich = بأسرع ما يمكن
+p: eine Nachprüfung machen lassen = يقوم بفحص متابعة
+p: Gab es sonst noch etwas? = هل كان هناك شيء آخر؟
+p: gleich mitreparieren lassen = يُصلحه في نفس الوقت
+v: die Hauptuntersuchung (HU) = الفحص الفني الدوري
+v: die Abgasuntersuchung (AU) = فحص العادم
+v: die Lenkung = المقود / نظام التوجيه
+v: die Bremsscheibe, -n = قرص الفرامل
+v: verschlissen = متآكل
+v: der Mangel, -¨ = العيب
+v: die Plakette, -n = الملصق (على لوحة السيارة)
+v: die Nachprüfung, -en = فحص المتابعة
+v: der Scheibenwischer, - = مسّاحة الزجاج
+v: der Prüfbericht, -e = تقرير الفحص
+tip: الفحص الفني الدوري (HU، ويسمّيه الناس «TÜV») يجب كل سنتين للسيارات الخاصة، وللسيارة الجديدة أول مرة بعد ثلاث سنوات. عند العيوب البسيطة تحصل على الملصق ويجب أن تُصلحها. عند العيب الجسيم لا تحصل على ملصق، ويجب أن تُصلحه وتعود لفحص المتابعة خلال شهر. إذا تجاوزت موعد الفحص بأكثر من شهرين قد تدفع غرامة. ويقوم بالفحص TÜV أو DEKRA أو GTÜ أو KÜS — كلها رسمية.
+q: Was ist das Problem an Jamals Auto? || ما مشكلة سيارة جمال؟ || Der Motor ;; *Eine Bremsscheibe ist stark verschlissen ;; Die Reifen sind falsch || «die Bremsscheibe stark verschlissen».
+q: Bekommt Jamal heute eine neue Plakette? || هل يحصل جمال اليوم على ملصق جديد؟ || Ja ;; *Nein, wegen eines erheblichen Mangels ;; Ja, aber nur für ein Jahr || «keine neue Plakette».
+q: Bis wann muss die Nachprüfung sein? || حتى متى يجب أن يكون فحص المتابعة؟ || Innerhalb einer Woche ;; *Innerhalb eines Monats ;; Innerhalb eines Jahres || «innerhalb eines Monats».
+q: Welche geringen Mängel gibt es? || ما العيوب البسيطة؟ || Licht und Lenkung ;; *Scheibenwischer und Kennzeichenlicht ;; Abgase || هذا ما قاله المهندس.
+t: Ergänzen Sie: „Das ist ein erheblicher …“ || أكمل || mangel || Mangel || «ein erheblicher Mangel» = عيب جسيم.

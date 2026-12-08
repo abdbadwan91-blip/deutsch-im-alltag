@@ -1,12 +1,12 @@
 {
-  "contentVersion": 7,
+  "contentVersion": 8,
   "minNativeVersion": 8,
-  "notes": "حذف أيقونة الطبقات من القوائم مع الإبقاء على النصوص. زر «بدّك حوار عن موضوع معيّن؟» في المتصفح، وفي تطبيق الهاتف من النسخة 10. اسم الواجهة: Sprich einfach.",
+  "notes": "٤٠ حواراً جديداً موزّعة على الأقسام الحالية: التعارف والمجاملات، العنصرية والتمييز، السكن والمؤجّر، العقود والتأمينات (في «أكثر المحادثات طلباً» → ٧٥ حواراً)، ومشاكل العمل والسيارة وامتحان telc B1 الشفهي (في «المقابلات والمراجعات الرسمية» → ٦٥ حواراً). موضوعان جديدان: العقود والتأمينات، الامتحان. الصوت يُحمَّل عند الحاجة.",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "9328f5dadcc57b39df93024fe85ecdb17cbdfa391a12199bcbea4d78dca950fd",
+      "sha256": "4a7c7c09ae7d2014a37ccccc873d03711d95617460ff6bd4c79754f54dde1e34",
       "size": 2220
     },
     {
@@ -31,13 +31,13 @@
     },
     {
       "path": "data/audio.js",
-      "sha256": "f574e041e742d75662605ba125aaeca7e4de41802dcfc2d999df6cf97a51490f",
-      "size": 3823
+      "sha256": "f4ba0b86ccf2939e579be54dc1e7faaf951b206eee92b5de774635b4ae737cd2",
+      "size": 4343
     },
     {
       "path": "data/catalog.js",
-      "sha256": "08251af91530f987296718834f15d2863a68d0a398da860b9cab2b8da431a865",
-      "size": 82604
+      "sha256": "e55ed305f7533c26a29926bfa3a85340d5d9abee97eafb0621f30fd488a08543",
+      "size": 102352
     },
     {
       "path": "data/chunks.js",
@@ -46,8 +46,8 @@
     },
     {
       "path": "data/int.js",
-      "sha256": "c67a9d7709f3fcedd4c4083bb55ee0e1ca755d789fcae61192dd369e556e0355",
-      "size": 246767
+      "sha256": "be6abaef3cb0624a194215fa03eefcf64069cba5c86a2cea21da4fca2cae22b9",
+      "size": 368563
     },
     {
       "path": "data/isl.js",
@@ -76,8 +76,8 @@
     },
     {
       "path": "data/lexicon2.js",
-      "sha256": "818fe7c282ad3e49875183a67d30f549980583efe73e84f7eaad528b69cb70ca",
-      "size": 152234
+      "sha256": "0b1dc2e619f4dac3c073f8020960b8e56838c3a1b4254695b8a2a9cec4e2a8f2",
+      "size": 182286
     },
     {
       "path": "data/list_fahrschule.js",
@@ -101,8 +101,8 @@
     },
     {
       "path": "data/meta.js",
-      "sha256": "98420c04ed53d05de787640237ceb1afdd944fa4e8d74337f2d9280626645753",
-      "size": 9402
+      "sha256": "ea4925cdd769c2ac676578b6cd9111b4e8883ad7ae7515cc2f353d007551d066",
+      "size": 9743
     },
     {
       "path": "data/phrases.js",
@@ -111,13 +111,13 @@
     },
     {
       "path": "data/top.js",
-      "sha256": "ef14e22e8e3345db36a81ab0f301bb1db6daf6c0ff501e3edc5ec390d6dd7ff8",
-      "size": 258498
+      "sha256": "32838ba90f1c9e8e87c3732d49eaa7cc70052114146a4c838a3c4f3519622b14",
+      "size": 445003
     },
     {
       "path": "data/wordaudio.js",
-      "sha256": "7111af26681b5769a11895e977eb08ea80e8fc94d41a3347825d85f68f24a81f",
-      "size": 119178
+      "sha256": "ff064073a113dc7ed63960413902eff08f0aed89777d1916c637fea6eeaa1083",
+      "size": 134341
     },
     {
       "path": "assets/icons/sprite.js",

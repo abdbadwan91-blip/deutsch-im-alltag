@@ -1,0 +1,638 @@
+# Wortformen für die neuen Dialoge top51–top75 und int51–int65 (Kennenlernen, Rassismus, Wohnung, Verträge, Komplimente, Arbeit, Auto, telc B1)
+2026-0412-WES|رقم الملف / رقم المرجع|name|
+2026-HV-58813|رقم الحادث / رقم المرجع|name|
+4471-0932|رقم المرجع / الحساب|name|
+abbauen|يخفّض / يفكّك / يستنفد|v|
+Abfindung|تعويض نهاية الخدمة|f|die Abfindung
+Abgasuntersuchung|فحص العادم|f|die Abgasuntersuchung
+abgebucht|سُحب من الحساب|v|abbuchen
+abgegolten|مسدَّد / مغطّى|v|abgelten
+abgelenkt|مشتّت الانتباه|v|ablenken
+abgenutzt|مستهلَك / بالٍ|adj|
+abgesichert|مؤمَّن / محميّ|v|absichern
+Abnutzung|الاهتراء / البلى|f|die Abnutzung
+Absage-E-Mail|رسالة رفض بالبريد الإلكتروني|f|die Absage-E-Mail
+Abschiedsfest|حفلة وداع|n|das Abschiedsfest
+Abschlag|دفعة مقدّمة (شهرية)|m|der Abschlag
+Absprache|اتفاق / تنسيق مسبق|f|die Absprache
+Abteilung|قسم|f|die Abteilung
+abwechselnd|بالتناوب|adv|
+ADAC|النادي الألماني للسيارات|abbr|
+AGG|قانون المساواة في المعاملة|abbr|Allgemeines Gleichbehandlungsgesetz
+Aktenzeichen|رقم الملف / المرجع|n|das Aktenzeichen
+Al-Ali|العلي (اسم عائلة)|name|
+alleine|وحده / بمفرده|adv|
+allgemein|عام / عموماً|adj|
+anerkennen|يعترف بـ / يقرّ|v|
+Anfänger|مبتدئ|m|der Anfänger
+angefasst|لُمِس / مسّه|v|anfassen
+angehalten|أوقف / مُوقَف|v|anhalten
+angehört|استمع إلى / سُمع|v|anhören
+Anke|أنكه (اسم)|name|
+ankommt|يصل|v|ankommen
+anmeldet|يسجّل|v|anmelden
+annehmen|يقبل / يفترض|v|
+Anruf|مكالمة هاتفية|m|der Anruf
+Antidiskriminierungsstelle|مكتب مكافحة التمييز|f|die Antidiskriminierungsstelle
+Anwältin|محامية|f|die Anwältin
+Arbeitgebern|أصحاب العمل|pl|der Arbeitgeber
+Arbeitsgericht|محكمة العمل|n|das Arbeitsgericht
+Arbeitsleben|الحياة المهنية|n|das Arbeitsleben
+Arbeitspreis|سعر الاستهلاك (للكيلوواط ساعة)|m|der Arbeitspreis
+Arbeitsrecht|قانون العمل|n|das Arbeitsrecht
+Arbeitstagen|أيام العمل|pl|der Arbeitstag
+Arbeitszeugnis|شهادة الخبرة / شهادة العمل|n|das Arbeitszeugnis
+Arztbericht|تقرير طبي|m|der Arztbericht
+Ärzte|أطباء|pl|der Arzt
+aufbauen|يبني / ينصب|v|
+aufgehört|توقّف عن|v|aufhören
+aufgenommen|سجّل / دوّن / استقبل|v|aufnehmen
+Aufhebungsvertrag|عقد إنهاء العمل بالتراضي|m|der Aufhebungsvertrag
+Aufträge|طلبات / مهام|pl|der Auftrag
+aufzuschreiben|أن يدوّن|v|aufschreiben
+ausgeliehen|مستعار|v|ausleihen
+Ausländerin|أجنبية|f|die Ausländerin
+ausprobiert|جرّب|v|ausprobieren
+Ausrede|عذر / حجّة|f|die Ausrede
+Ausschluss|استثناء / إقصاء|m|der Ausschluss
+Außenwand|الجدار الخارجي|f|die Außenwand
+aussieht|يبدو|v|aussehen
+Aussprache|النطق|f|die Aussprache
+ausziehe|أنتقل من (السكن)|v|ausziehen
+automatischen|تلقائي|adj|automatisch
+Bagdad|بغداد|name|
+Bahnhofstraße|شارع المحطة|f|die Bahnhofstraße
+Bankverbindung|بيانات الحساب البنكي|f|die Bankverbindung
+Basel|بازل (مدينة)|name|
+Baujahr|سنة الصنع|n|das Baujahr
+beauftragen|يكلّف|v|
+befragen|يستجوب / يسأل|v|
+begleite|أرافق|v|begleiten
+begleitet|يرافق|v|begleiten
+behalte|أحتفظ بـ|v|behalten
+Beiträge|اشتراكات / مساهمات|pl|der Beitrag
+Beitragserhöhung|زيادة قسط الاشتراك|f|die Beitragserhöhung
+Bekannter|معرفة / شخص أعرفه|m|der Bekannte
+belastend|مرهِق|adj|
+beleidigt|أُهين / مهان|v|beleidigen
+Ben|بن (اسم)|name|
+berechtigten|مشروعة / مستحَقّة|adj|berechtigt
+bereiten|يُعدّ / يسبّب|v|
+bereits|سبق / بالفعل|adv|
+Berger|بيرغر (اسم عائلة)|name|
+Bericht|تقرير|m|der Bericht
+Berufsunfähigkeitsversicherung|تأمين العجز عن العمل|f|die Berufsunfähigkeitsversicherung
+beschädigt|تالف / ضُرر|adj|
+Beschädigung|تلف / ضرر|f|die Beschädigung
+Bescheidenheit|التواضع|f|die Bescheidenheit
+beschimpfen|يشتم|v|
+beschimpft|شُتم / شتمه|v|beschimpfen
+beschreiben|يصف|v|
+Beschwerde|شكوى|f|die Beschwerde
+Besitzer|المالك|m|der Besitzer
+besorge|أحضر / أؤمّن|v|besorgen
+bestimmen|يحدّد / يقرّر|v|
+bestimmte|معيّن / حدّد|adj|bestimmt
+bestreiten|ينكر / يعترض / يموّل|v|
+betriebsbedingt|لأسباب تتعلق بالمنشأة|adj|
+betriebsbedingten|لأسباب تتعلق بالمنشأة|adj|betriebsbedingt
+Betriebskosten|التكاليف الإضافية (مياه، تدفئة…)|pl|die Betriebskosten
+Betriebskostenabrechnung|كشف حساب التكاليف الإضافية|f|die Betriebskostenabrechnung
+Betriebszugehörigkeit|مدّة العمل في المنشأة|f|die Betriebszugehörigkeit
+bewahren|يحافظ على|v|
+bezahle|أدفع|v|bezahlen
+beziehe|أتقاضى / أحصل على|v|beziehen
+Blumenstrauß|باقة ورد|m|der Blumenstrauß
+Börek|بورك (معجنات)|m|der Börek
+Borussia|بوروسيا (نادٍ لكرة القدم)|name|
+Bremsbeläge|فحمات الفرامل|pl|der Bremsbelag
+Bremsscheibe|قرص الفرامل|f|die Bremsscheibe
+Briefkastenschlüssel|مفتاح صندوق البريد|m|der Briefkastenschlüssel
+bringst|تحضر|v|bringen
+Brinkmann|برينكمان (اسم عائلة)|name|
+Bundes|الاتحاد (الدولة الاتحادية)|n|der Bund
+Bußgeldstelle|دائرة الغرامات|f|die Bußgeldstelle
+BVB-Fan|مشجّع بوروسيا دورتموند|m|der BVB-Fan
+Çelik|تشيليك (اسم عائلة)|name|
+chaotisch|فوضوي|adj|
+Computer|حاسوب|m|der Computer
+Computergeschäft|محل حواسيب|n|das Computergeschäft
+Corolla|كورولا (سيارة تويوتا)|name|
+Dalia|داليا (اسم)|name|
+Damaskus|دمشق|name|
+Dämmung|العزل|f|die Dämmung
+Datteln|تمر|pl|die Dattel
+dauern|يستغرق|v|
+dazwischen|بينهما / في الوسط|adv|
+deinem|لك / الخاص بك|pron|dein
+denkst|تفكّر / تظن|v|denken
+denkt|يفكّر / يظنّ|v|denken
+Diebstahl|سرقة|m|der Diebstahl
+diskriminierend|تمييزي|adj|
+Disponent|منسّق نقل / مخطّط|m|der Disponent
+Dortmund|دورتموند|name|
+draufgefahren|اصطدم بالمؤخرة|v|drauffahren
+dreihundert|ثلاثمئة|num|
+drüben|هناك / على الجانب الآخر|adv|
+Dübellöcher|ثقوب المسامير (الدبابيس)|pl|das Dübelloch
+dunkle|داكن|adj|dunkel
+duzt|يخاطب بـ «du»|v|duzen
+einfaches|بسيط|adj|einfach
+eingeleitet|بدأ / فُعّل (إجراء)|v|einleiten
+einigt|يتّفق|v|sich einigen
+einkaufen|يتسوّق|v|
+Einpacken|التغليف / وضع في الكيس|v|einpacken
+einschalte|أشغّل|v|einschalten
+Einschätzung|تقدير / تقييم|f|die Einschätzung
+Einverständnis|موافقة|n|das Einverständnis
+Einwurf-Einschreiben|رسالة مسجّلة تُلقى في الصندوق|n|das Einwurf-Einschreiben
+einzeln|فردياً / كلٌّ على حدة|adv|
+Einzug|الانتقال إلى السكن|m|der Einzug
+Einzugstag|يوم الانتقال|m|der Einzugstag
+elektronische|إلكتروني|adj|elektronisch
+Elif|إليف (اسم)|name|
+Elternabend|اجتماع أولياء الأمور|m|der Elternabend
+Energie|طاقة|f|die Energie
+Enkel|حفيد|m|der Enkel
+enthält|يحتوي على|v|enthalten
+entstehen|ينشأ / يتولّد|v|
+enttäuscht|مخيّب الأمل / محبَط|adj|
+erfahre|أعرف / أعلم|v|erfahren
+erfüllt|يستوفي / تحقّق|v|erfüllen
+Erhalt|استلام|m|der Erhalt
+erheben|يرفع / يفرض (رسوماً)|v|
+erheblicher|كبير / جوهري|adj|erheblich
+Erhöhung|زيادة|f|die Erhöhung
+erinnern|يتذكّر / يذكّر|v|
+erlebt|عاش / مرّ بـ|v|erleben
+erledigt|أُنجز|v|erledigen
+ermitteln|يحقّق / يتحرّى|v|
+erster|أول|num|erste
+Erzieherin|مربّية (روضة)|f|die Erzieherin
+eurer|الخاص بكم|pron|euer
+Europäischen|أوروبي|adj|europäisch
+eventuellen|محتمَل|adj|eventuell
+Existenz|الوجود / مصدر العيش|f|die Existenz
+Fachangestellte|مساعدة متخصصة|f|die Fachangestellte
+Fachmann|خبير / مختص|m|der Fachmann
+Fadi|فادي (اسم)|name|
+Fahranfänger|سائق مبتدئ|m|der Fahranfänger
+fährst|تقود / تسافر|v|fahren
+faire|عادل|adj|fair
+Familienvater|ربّ أسرة|m|der Familienvater
+fand|وجد / رأى|v|finden
+fängst|تبدأ|v|anfangen
+Farbe|لون|f|die Farbe
+Fenster|نافذة|n|das Fenster
+festschreiben|يثبّت كتابياً|v|
+Finanzberater|مستشار مالي|m|der Finanzberater
+findet|يجد / يقام|v|finden
+Fläche|مساحة|f|die Fläche
+Fladenbrot|خبز مسطّح (خبز عربي)|n|das Fladenbrot
+Fleck|بقعة|m|der Fleck
+Flecken|بقع|pl|der Fleck
+Flyer|منشور / مطوية|m|der Flyer
+Freizeitausgleich|تعويض بإجازة بدل الساعات الإضافية|m|der Freizeitausgleich
+fremden|غريب / أجنبي|adj|fremd
+Freundschaften|صداقات|pl|die Freundschaft
+frühestens|في أقرب وقت|adv|
+Frühschicht|مناوبة صباحية|f|die Frühschicht
+Gast|ضيف|m|der Gast
+gebeten|طلب|v|bitten
+Gebrauchsspuren|آثار الاستعمال|pl|die Gebrauchsspur
+gefeiert|احتفل|v|feiern
+gegenseitig|متبادل|adj|
+gekostet|كلّف / ذاق|v|kosten
+gelaufen|جرى / مشى|v|laufen
+geltend|ساري / مُطالَب به|adj|
+gemütlichsten|الأكثر راحة وألفة|adj|gemütlich
+geöffnetem|مفتوح|adj|geöffnet
+geputzt|نظّف|v|putzen
+Geräusch|صوت / ضجيج|n|das Geräusch
+geringe|قليل / منخفض|adj|gering
+gerufen|نادى / صرخ|v|rufen
+geschafft|أنجز / نجح|v|schaffen
+Geschäfte|محلات / أعمال|pl|das Geschäft
+Geschäftsführer|المدير التنفيذي|m|der Geschäftsführer
+Gesetzen|قوانين|pl|das Gesetz
+gesetzliche|قانوني|adj|gesetzlich
+gespannt|متشوّق|adj|
+gestreift|مخطّط|adj|
+Gewährleistung|الضمان القانوني|f|die Gewährleistung
+gewartet|انتظر / صان|v|warten
+Gewicht|وزن|n|das Gewicht
+gewogen|وزن|v|wiegen
+gewohnt|معتاد|adj|
+gezahlte|مدفوع|adj|gezahlt
+Glasbruch|كسر الزجاج|m|der Glasbruch
+glücklich|سعيد|adj|
+Golf|غولف (سيارة فولكسفاغن)|name|
+Grafikdesignerin|مصمّمة غرافيك|f|die Grafikdesignerin
+Gramm|غرام|n|das Gramm
+graue|رمادي|adj|grau
+Grundschulkinder|أطفال المرحلة الابتدائية|pl|das Grundschulkind
+Gruppe|مجموعة|f|die Gruppe
+Gruppenchat|دردشة جماعية|m|der Gruppenchat
+günstigeren|أرخص / أفضل سعراً|adj|günstiger
+Gutachter|خبير تقييم / مُقدِّر|m|der Gutachter
+gütliche|ودّي|adj|gütlich
+Haftpflicht|المسؤولية المدنية|f|die Haftpflicht
+Hagel|برد (جليد)|m|der Hagel
+Halle|صالة / قاعة / ورشة|f|die Halle
+Halter|مالك (السيارة المسجّل)|m|der Halter
+Handyversicherung|تأمين الهاتف|f|die Handyversicherung
+hattet|كان لديكم|v|haben
+Hauptsache|الأهم|f|die Hauptsache
+heißen|يُسمّى|v|
+heizen|يدفّئ|v|
+Heizungszähler|عدّاد التدفئة|m|der Heizungszähler
+Helferin|مساعدة|f|die Helferin
+herangekommen|اقترب|v|herankommen
+Herbstferien|عطلة الخريف|pl|die Herbstferien
+heruntergerissen|مُزِّق / انتُزع|v|herunterreißen
+hinnehmen|يتقبّل / يسكت على|v|
+hinzugehen|يذهب إلى هناك|v|hingehen
+Hobbys|هوايات|pl|das Hobby
+Hochzeiten|أعراس|pl|die Hochzeit
+Hochzeitsreise|شهر العسل / رحلة الزواج|f|die Hochzeitsreise
+hoffentlich|آمل / نأمل|adv|
+höhere|أعلى|adj|höher
+Hummus|حمّص|m|der Hummus
+Hygrometer|مقياس الرطوبة|n|das Hygrometer
+I|الأول (جزء I)|num|
+II|الثاني (جزء II)|num|
+Infos|معلومات|pl|die Info
+Inspektionen|فحوصات الصيانة الدورية|pl|die Inspektion
+Izmir|إزمير|name|
+Jacke|سترة / جاكيت|f|die Jacke
+jährlich|سنوياً|adj|
+Jana|يانا (اسم)|name|
+jung|شاب / صغير السن|adj|
+junge|شاب / صغير السن|adj|jung
+Kabel|كابل|n|das Kabel
+Kaiser|كايزر (اسم عائلة)|name|
+Kappungsgrenze|الحد الأقصى لرفع الإيجار|f|die Kappungsgrenze
+Kasko|تأمين شامل (كاسكو)|f|die Kasko
+Kekse|بسكويت|pl|der Keks
+Kellerschlüssel|مفتاح القبو|m|der Kellerschlüssel
+kennst|تعرف|v|kennen
+Kennzeichenlicht|إضاءة لوحة الأرقام|n|das Kennzeichenlicht
+KF-2093-771|رقم الحادث / المرجع|name|
+Kfz-Haftpflicht|تأمين المسؤولية للسيارة|f|die Kfz-Haftpflicht
+Kfz-Schadenservice|خدمة أضرار السيارات|m|der Kfz-Schadenservice
+Kfz-Versicherung|تأمين السيارة|f|die Kfz-Versicherung
+Kilowattstunde|كيلوواط ساعة|f|die Kilowattstunde
+Kilowattstunden|كيلوواط ساعة|pl|die Kilowattstunde
+Kinderschutz|حماية الأطفال|m|der Kinderschutz
+Kinderzimmer|غرفة الأطفال|n|das Kinderzimmer
+Klage|دعوى قضائية|f|die Klage
+klären|يوضّح / يحسم|v|
+Klassenchats|دردشات الصف|pl|der Klassenchat
+Kleid|فستان|n|das Kleid
+Kleiderschrank|خزانة الملابس|m|der Kleiderschrank
+kleineren|أصغر|adj|kleiner
+klemmen|يعلق / يتعطّل|v|
+Kletterhalle|صالة تسلّق|f|die Kletterhalle
+klettern|يتسلّق|v|
+Koch|طبّاخ / كوخ (اسم عائلة)|m|der Koch
+Kommentare|تعليقات|pl|der Kommentar
+Kommissarin|مفتّشة شرطة|f|die Kommissarin
+komplette|كامل|adj|komplett
+Kompliment|مجاملة / إطراء|n|das Kompliment
+Komplimente|مجاملات / إطراءات|pl|das Kompliment
+konkreten|ملموس / محدّد|adj|konkret
+Konsequenzen|عواقب / نتائج|pl|die Konsequenz
+kontrolliert|يفحص / يراقب|v|kontrollieren
+Kopftuchs|الحجاب (غطاء الرأس)|n|das Kopftuch
+Kopftuchverbot|حظر الحجاب|n|das Kopftuchverbot
+kräftigen|قوي|adj|kräftig
+Kratzer|خدش|m|der Kratzer
+KS-558120|رقم الملف / المرجع|name|
+Kultur|ثقافة|f|die Kultur
+kümmern|يهتم بـ / يعتني بـ|v|sich kümmern
+kümmerst|تهتم بـ|v|sich kümmern
+kümmert|يهتم بـ|v|sich kümmern
+kündige|أفسخ العقد / أستقيل|v|kündigen
+Kündigungsbestätigung|تأكيد الإلغاء|f|die Kündigungsbestätigung
+Kündigungsschutzgesetz|قانون الحماية من الفصل|n|das Kündigungsschutzgesetz
+Kurfürstenstraße|شارع كورفورستن|f|die Kurfürstenstraße
+Kursleiterin|معلّمة الدورة|f|die Kursleiterin
+Kurssprecher|ممثّل الدورة|m|der Kurssprecher
+Ladenschluss|إغلاق المحلات|m|der Ladenschluss
+lädt|يدعو / يحمّل|v|laden
+Laptop|حاسوب محمول|m|der Laptop
+Laune|مزاج|f|die Laune
+lauter|أعلى صوتاً / أصوات أعلى|adj|laut
+Lea|ليا (اسم)|name|
+Lebensphase|مرحلة من الحياة|f|die Lebensphase
+leckeres|لذيذ|adj|lecker
+ledig|أعزب|adj|
+Lenkung|التوجيه (المقود)|f|die Lenkung
+lernt|يتعلّم|v|lernen
+letztem|الأخير / الماضي|adj|letzter
+lobe|أمدح|v|loben
+loben|يمدح|v|
+lohnen|يستحق العناء|v|sich lohnen
+loswerden|يتخلّص من|v|
+Luftfeuchtigkeit|رطوبة الهواء|f|die Luftfeuchtigkeit
+lustig|مضحك|adj|
+Ma'amoul|معمول (حلوى)|n|das Ma'amoul
+Mahmoud|محمود (اسم)|name|
+Mangel|عيب / نقص|m|der Mangel
+Mängel|عيوب / نقائص|pl|der Mangel
+Mängelanzeige|إشعار بالعيوب|f|die Mängelanzeige
+Markt|سوق|m|der Markt
+Marktleiter|مدير السوبرماركت|m|der Marktleiter
+maximal|بحد أقصى|adv|
+Meinetwegen|لا مانع عندي / من أجلي|adv|
+Meisterprüfung|امتحان المعلّم الحِرَفي|f|die Meisterprüfung
+Mertens|مرتنس (اسم عائلة)|name|
+Mia|ميا (اسم)|name|
+Mietbeginn|بداية الإيجار|m|der Mietbeginn
+mieten|يستأجر|v|
+Mieter|مستأجر|m|der Mieter
+Mieterhöhung|زيادة الإيجار|f|die Mieterhöhung
+Mieterin|مستأجرة|f|die Mieterin
+Mieterverein|جمعية المستأجرين|m|der Mieterverein
+mindern|يخفّض / ينقص|v|
+Mitarbeiterin|موظفة|f|die Mitarbeiterin
+Mitglied|عضو|n|das Mitglied
+mitreparieren|يصلح معه|v|
+Mittelpunkt|المركز / محور الاهتمام|m|der Mittelpunkt
+mittlere|متوسط|adj|mittler
+Mobbing-Tagebuch|مفكّرة التنمّر (توثيق)|n|das Mobbing-Tagebuch
+möglicherweise|ربما / من الممكن|adv|
+Möller|ميلر (اسم عائلة)|name|
+Monatsende|نهاية الشهر|n|das Monatsende
+Monatsgehälter|رواتب شهرية|pl|das Monatsgehalt
+Monatsgehältern|رواتب شهرية|pl|das Monatsgehalt
+Monatsraten|أقساط شهرية|pl|die Monatsrate
+mündlichen|شفهي|adj|mündlich
+müssten|يجب أن (احتمال)|v|müssen
+mutig|شجاع|adj|
+mutwillig|متعمَّد / عن قصد|adj|
+Nabil|نبيل (اسم)|name|
+Nachbarkindern|أطفال الجيران|pl|das Nachbarkind
+Nachmieter|المستأجر اللاحق|m|der Nachmieter
+Nachprüfung|إعادة فحص|f|die Nachprüfung
+Nachteil|عيب / ضرر|m|der Nachteil
+Nachteile|عيوب / مساوئ|pl|der Nachteil
+Nadias|لنادية|name|Nadia
+nämlich|أي / وذلك لأن|adv|
+Neffe|ابن الأخ / ابن الأخت|m|der Neffe
+Neuigkeiten|أخبار جديدة|pl|die Neuigkeit
+Neupreis|سعر الشراء الجديد|m|der Neupreis
+neutral|محايد|adj|
+niedlich|لطيف / ظريف|adj|
+niedrigen|منخفض|adj|niedrig
+Nizar|نزار (اسم)|name|
+offiziell|رسمي / رسمياً|adj|
+Olga|أولغا (اسم)|name|
+Online-Tarif|تعرفة عبر الإنترنت|m|der Online-Tarif
+Opferberatungsstellen|مراكز استشارة الضحايا|pl|die Opferberatungsstelle
+Ordnungswidrigkeit|مخالفة إدارية|f|die Ordnungswidrigkeit
+organisiert|يُنظَّم / منظَّم|v|organisieren
+Ort|مكان / بلدة|m|der Ort
+ortsüblich|معتاد في المنطقة|adj|
+ortsübliche|معتاد في المنطقة|adj|ortsüblich
+Papieren|أوراق / وثائق|pl|das Papier
+parkendes|متوقّف (سيارة)|adj|parkend
+Parkett|أرضية خشبية (باركيه)|n|das Parkett
+Parks|حدائق عامة|pl|der Park
+Patientenkontakt|الاحتكاك بالمرضى|m|der Patientenkontakt
+Pausenbrot|سندويش المدرسة / وجبة الاستراحة|n|das Pausenbrot
+Personalabteilung|قسم شؤون الموظفين|f|die Personalabteilung
+Personalausweis|بطاقة الهوية|m|der Personalausweis
+Personalleitung|إدارة شؤون الموظفين|f|die Personalleitung
+persönliche|شخصي|adj|persönlich
+Petra|بيترا (اسم)|name|
+Petrović|بيتروفيتش (اسم عائلة)|name|
+Pizza|بيتزا|f|die Pizza
+Plakette|ملصق (فحص / بيئة)|f|die Plakette
+Planung|تخطيط|f|die Planung
+Portugal|البرتغال|name|
+praktischer|أكثر عملية|adj|praktisch
+Präsentation|عرض تقديمي|f|die Präsentation
+Preiserhöhung|زيادة الأسعار|f|die Preiserhöhung
+privaten|خاص|adj|privat
+Privathaftpflicht|تأمين المسؤولية الشخصية|f|die Privathaftpflicht
+Privathaftpflichtversicherung|تأمين المسؤولية الشخصية|f|die Privathaftpflichtversicherung
+Privatperson|شخص عادي (غير تاجر)|f|die Privatperson
+Probefahrt|تجربة قيادة|f|die Probefahrt
+Projekt|مشروع|n|das Projekt
+Prüfbericht|تقرير الفحص|m|der Prüfbericht
+Rana|رنا (اسم)|name|
+Rasha|رشا (اسم)|name|
+Raums|الغرفة / القاعة|m|der Raum
+rechnen|يحسب / يتوقّع|v|
+rechtlich|قانوني|adj|
+rechtliche|قانوني|adj|rechtlich
+Rechtsschutz|تأمين الحماية القانونية|m|der Rechtsschutz
+Reh|ظبي / غزال صغير|n|das Reh
+renovieren|يجدّد / يرمّم|v|
+renoviert|مجدَّد / مرمَّم|adj|
+Resturlaub|الإجازة المتبقية|m|der Resturlaub
+Rheinblick|إطلالة على نهر الراين|m|der Rheinblick
+Ring|حلقة / خاتم|m|der Ring
+Risikolebensversicherung|تأمين الحياة ضد المخاطر|f|die Risikolebensversicherung
+Rucksack|حقيبة ظهر|m|der Rucksack
+Ruhezeit|وقت الراحة / ساعات الهدوء|f|die Ruhezeit
+sammle|أجمع|v|sammeln
+Samstagabend|مساء السبت|m|der Samstagabend
+Sandkasten|صندوق الرمل|m|der Sandkasten
+Sarah|سارة (اسم)|name|
+Sätze|جمل|pl|der Satz
+Schaden|ضرر|m|der Schaden
+Schäden|أضرار|pl|der Schaden
+Schadenfreiheitsklasse|فئة عدم وجود حوادث (خصم التأمين)|f|die Schadenfreiheitsklasse
+Schadenmeldung|إبلاغ عن الضرر|f|die Schadenmeldung
+Schadennummer|رقم الضرر / الحادث|f|die Schadennummer
+Schadenservice|خدمة الأضرار|m|der Schadenservice
+Schalke|شالكه (نادٍ لكرة القدم)|name|
+schämt|يخجل|v|sich schämen
+Scheckheft|دفتر الصيانة (للسيارة)|n|das Scheckheft
+schenken|يهدي|v|
+Schichtleiter|رئيس المناوبة|m|der Schichtleiter
+schickst|ترسل|v|schicken
+Schilderung|وصف / سرد|f|die Schilderung
+Schillerstraße|شارع شيلر|f|die Schillerstraße
+Schimmel|عفن|m|der Schimmel
+schlimmere|أسوأ|adj|schlimmer
+Schlüsselübergabe|تسليم المفاتيح|f|die Schlüsselübergabe
+Schlussrechnung|الفاتورة الختامية|f|die Schlussrechnung
+schmutzigsten|الأكثر اتساخاً|adj|schmutzig
+Schönheitsreparaturen|إصلاحات تجميلية (دهان وطلاء)|pl|die Schönheitsreparatur
+Schränke|خزائن|pl|der Schrank
+Schreibens|الرسالة / الخطاب|n|das Schreiben
+schriftlichen|كتابي|adj|schriftlich
+schuld|مذنب / المسؤول|adj|
+Schulsozialarbeiterin|أخصائية اجتماعية في المدرسة|f|die Schulsozialarbeiterin
+Schulte|شولته (اسم عائلة)|name|
+seht|انظروا|v|sehen
+seinen|له / الخاص به|pron|sein
+Selbstbeteiligung|المساهمة الذاتية (تحمّل جزء من الضرر)|f|die Selbstbeteiligung
+senden|يرسل|v|
+siezen|يخاطب بـ «Sie» (بصيغة الاحترام)|v|
+Smartphone|هاتف ذكي|n|das Smartphone
+solange|ما دام / طالما|konj|
+solchem|مثل هذا|pron|solch
+Sozialauswahl|الاختيار الاجتماعي (عند الفصل)|f|die Sozialauswahl
+spare|أوفّر|v|sparen
+spontan|عفوي / بشكل مفاجئ|adj|
+Sprachkurse|دورات لغة|pl|der Sprachkurs
+Sprachschule|معهد لغات|f|die Sprachschule
+Staatsanwaltschaft|النيابة العامة|f|die Staatsanwaltschaft
+Stadion|ملعب|n|das Stadion
+Städten|مدن|pl|die Stadt
+Stadtwerke|شركة المرافق البلدية|pl|die Stadtwerke
+stehlen|يسرق|v|
+steigt|يرتفع / يصعد|v|steigen
+Stellenanzeige|إعلان وظيفة|f|die Stellenanzeige
+Stellungnahme|بيان / موقف مكتوب|f|die Stellungnahme
+Stempel|ختم|m|der Stempel
+Stoßstange|المصدّ (الصدّام)|f|die Stoßstange
+Strafantrag|طلب ملاحقة جزائية|m|der Strafantrag
+Strampler|بدلة نوم للرضيع|m|der Strampler
+Straßenfest|حفلة الشارع / مهرجان الحي|n|das Straßenfest
+streichen|يدهن / يشطب|v|
+Stromanbieter|مزوّد الكهرباء|m|der Stromanbieter
+Stromfirma|شركة الكهرباء|f|die Stromfirma
+Strompreis|سعر الكهرباء|m|der Strompreis
+Stromverträgen|عقود الكهرباء|pl|der Stromvertrag
+Stromzähler|عدّاد الكهرباء|m|der Stromzähler
+stundenlang|لساعات طويلة|adj|
+Sturm|عاصفة|m|der Sturm
+sucht|يبحث عن|v|suchen
+Summe|مبلغ / مجموع|f|die Summe
+tabu|محرَّم / ممنوع الحديث عنه|adj|
+Tagebuch|مفكّرة / يوميات|n|das Tagebuch
+Tante|عمّة / خالة|f|die Tante
+Teambesprechung|اجتماع الفريق|f|die Teambesprechung
+Teilkasko|تأمين جزئي شامل|f|die Teilkasko
+Teilzustimmung|الموافقة الجزئية|f|die Teilzustimmung
+telefonieren|يتحدّث بالهاتف|v|
+Text|نص|m|der Text
+Textform|الشكل النصي (بريد إلكتروني أو رسالة)|f|die Textform
+Töchter|بنات|pl|die Tochter
+Tonnen|أطنان|pl|die Tonne
+Tradition|تقليد|f|die Tradition
+transportieren|ينقل|v|
+traurig|حزين|adj|
+trennen|يفصل / يفرز|v|
+Treuebonus|مكافأة الولاء|m|der Treuebonus
+Türkisch|اللغة التركية|n|das Türkisch
+überflüssig|زائد / غير ضروري|adj|
+Übergabe|تسليم|f|die Übergabe
+Übergabeprotokoll|محضر التسليم|n|das Übergabeprotokoll
+überlegen|يفكّر / يتأمّل|v|
+überrascht|مندهش / متفاجئ|adj|
+überstreichen|يدهن فوق|v|
+Ukraine|أوكرانيا|name|
+umzugehen|يتعامل مع|v|umgehen
+Umzugsfirma|شركة نقل أثاث|f|die Umzugsfirma
+Umzugskartons|صناديق الانتقال|pl|der Umzugskarton
+unabhängig|مستقل|adj|
+unfallfrei|بلا حوادث|adj|
+Unfallversicherung|تأمين الحوادث الشخصية|f|die Unfallversicherung
+ungeschickt|غير بارع / أخرق|adj|
+unterhalten|يتحدّث / يعيل|v|sich unterhalten
+Unterhaltspflichten|واجبات النفقة|pl|die Unterhaltspflicht
+unternehmen|يقوم بـ / يفعل شيئاً|v|
+Unterrichts|الدرس / التعليم|m|der Unterricht
+Unterstellung|اتهام بلا دليل|f|die Unterstellung
+unwirksam|غير ساري / باطل|adj|
+Ursache|سبب|f|die Ursache
+verabreden|يتّفق على موعد|v|sich verabreden
+verbergen|يخفي|v|
+verbrauche|أستهلك|v|verbrauchen
+verbringen|يقضي (وقتاً)|v|
+Verdacht|اشتباه|m|der Verdacht
+Vergleich|مقارنة|m|der Vergleich
+vergleichbar|قابل للمقارنة|adj|
+vergleiche|أقارن|v|vergleichen
+Vergleichsmiete|الإيجار المرجعي في المنطقة|f|die Vergleichsmiete
+Vergleichswohnungen|شقق للمقارنة|pl|die Vergleichswohnung
+verglichen|قارن|v|vergleichen
+Verhalten|سلوك|n|das Verhalten
+Verkauf|بيع|m|der Verkauf
+verkaufe|أبيع|v|verkaufen
+Verkehrsrecht|قانون المرور|n|das Verkehrsrecht
+verklagen|يرفع دعوى على|v|
+Vermieters|المؤجّر|m|der Vermieter
+vermisse|أشتاق إلى / أفتقد|v|vermissen
+verpasse|أفوّت|v|verpassen
+verschlissen|مهترئ|adj|
+Versicherungen|تأمينات|pl|die Versicherung
+Versicherungsbestätigung|تأكيد التأمين|f|die Versicherungsbestätigung
+Versicherungskarte|بطاقة التأمين|f|die Versicherungskarte
+Versicherungsnummer|رقم التأمين|f|die Versicherungsnummer
+Versicherungsunterlagen|وثائق التأمين|pl|die Versicherungsunterlagen
+Vertrags|العقد|m|der Vertrag
+verursachen|يتسبّب في|v|
+verursachten|تسبّبوا في|v|verursachen
+Verwaltung|الإدارة|f|die Verwaltung
+verzeihe|أسامح|v|verzeihen
+Videoaufnahmen|تسجيلات فيديو|pl|die Videoaufnahme
+Vielfalt|التنوّع|f|die Vielfalt
+viermal|أربع مرات|adv|
+Vollkasko|تأمين شامل كامل|f|die Vollkasko
+Vorauszahlung|دفعة مسبقة|f|die Vorauszahlung
+Vorbesichtigung|معاينة مسبقة|f|die Vorbesichtigung
+Vorbild|قدوة|n|das Vorbild
+vorschlagen|يقترح|v|
+vorstellen|يقدّم / يتخيّل|v|sich vorstellen
+Vorurteil|حكم مسبق|n|das Vorurteil
+Wände|جدران|pl|die Wand
+Warmwasser|ماء ساخن|n|das Warmwasser
+wartet|ينتظر|v|warten
+wasche|أغسل|v|waschen
+Webseite|موقع إلكتروني|f|die Webseite
+Wechsel|تغيير / تبديل|m|der Wechsel
+wegfahren|يسافر / ينطلق بعيداً|v|
+wegmachen|يزيل / يرفع|v|
+wehren|يدافع عن نفسه|v|sich wehren
+Weißen|الأبيض|adj|weiß
+Werkzeug|أداة / عدّة|n|das Werkzeug
+Werner|فيرنر (اسم)|name|
+WhatsApp-Gruppe|مجموعة واتساب|f|die WhatsApp-Gruppe
+widerrufen|يلغي (قراراً) / يتراجع عن|v|
+Widerrufsbelehrung|إشعار بحق الرجوع|f|die Widerrufsbelehrung
+Widerrufsfrist|مهلة الرجوع|f|die Widerrufsfrist
+wiedergutmachen|يعوّض / يصلح|v|
+wirksam|ساري / فعّال|adj|
+Wohngeldamt|مكتب بدل السكن|n|das Wohngeldamt
+Wohnungen|شقق|pl|die Wohnung
+Wohnungsschlüssel|مفتاح الشقة|m|der Wohnungsschlüssel
+Wohnungsübergabe|تسليم الشقة|f|die Wohnungsübergabe
+Wolff|فولف (اسم عائلة)|name|
+wunderbare|رائع|adj|wunderbar
+wunderschön|جميل جداً|adj|
+wunderschöne|جميل جداً|adj|wunderschön
+Wüste|صحراء|f|die Wüste
+Yasin|ياسين (اسم)|name|
+Yousef|يوسف (اسم)|name|
+Zahl|رقم / عدد|f|die Zahl
+zahle|أدفع|v|zahlen
+Zähler|عدّاد|m|der Zähler
+Zählern|عدّادات|pl|der Zähler
+Zählernummer|رقم العدّاد|f|die Zählernummer
+Zählerstand|قراءة العدّاد|m|der Zählerstand
+Zählerstände|قراءات العدّاد|pl|der Zählerstand
+Zählerständen|قراءات العدّاد|pl|der Zählerstand
+Zahnarztpraxis|عيادة أسنان|f|die Zahnarztpraxis
+Zahnmedizinische|طب الأسنان (مختص بـ)|adj|zahnmedizinisch
+Zehnte|العاشر|num|der Zehnte
+zehnten|العاشر|num|zehnte
+Zeitdruck|ضغط الوقت|m|der Zeitdruck
+Zeiterfassung|تسجيل ساعات العمل|f|die Zeiterfassung
+Zeitwert|القيمة الحالية (بعد الاستهلاك)|m|der Zeitwert
+Zeugin|شاهدة|f|die Zeugin
+zugespachtelt|مسدود بالمعجون (سبّاكة)|v|zuspachteln
+Zulassungsbescheinigungen|وثائق تسجيل المركبة|pl|die Zulassungsbescheinigung
+Zulassungsstelle|دائرة تسجيل المركبات|f|die Zulassungsstelle
+zurückgestuft|أُعيد إلى فئة أدنى|v|zurückstufen
+zurückhaltend|متحفّظ / متحفظ|adj|
+zusammengelegt|جُمع / دُمج|v|zusammenlegen
+Zustand|حالة|m|der Zustand
+zustimmen|يوافق|v|
+zuzustimmen|أن يوافق|v|zustimmen

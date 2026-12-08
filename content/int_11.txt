@@ -1,0 +1,227 @@
+# Neue Dialoge (importiert aus deutsch-app-new-dialogues/new_03.txt)
+=== int51 | 2 | arbeit | Der Lohn ist nicht gekommen | الراتب لم يصل
+@ السيد أحمد يعمل منذ ثلاثة أشهر في شركة تنظيف في فيزل. حسب عقده يجب أن يصل الراتب حتى ثالث يوم عمل من الشهر التالي، لكن اليوم هو العاشر من نوفمبر وراتب أكتوبر لم يصل. يتحدث مع مديره.
+A = Herr Lorenz | مدير شركة التنظيف | m
+B = Herr Ahmad | عامل تنظيف | m
+B: Guten Morgen, Herr Lorenz. | Haben Sie kurz Zeit? | Es geht um meinen Lohn. || صباح الخير يا سيد لورنتس. | هل عندك وقت قصير؟ | الأمر يتعلّق براتبي.
+A: Morgen, Herr Ahmad. | Was ist denn damit? || صباح الخير يا سيد أحمد. | ما به؟
+B: Mein Lohn für Oktober ist noch nicht auf meinem Konto. | Laut Arbeitsvertrag hätte er spätestens am dritten Werktag im November kommen müssen. | Heute ist schon der Zehnte. || راتبي عن شهر أكتوبر لم يصل بعد إلى حسابي. | حسب عقد العمل كان يجب أن يصل على أبعد تقدير في ثالث يوم عمل من نوفمبر. | واليوم هو العاشر.
+A: Ja, ich weiß. | Wir haben gerade ein kleines Problem, ein großer Kunde hat noch nicht bezahlt. | Das Geld kommt bestimmt nächste Woche. || نعم، أعرف. | عندنا حالياً مشكلة صغيرة، زبون كبير لم يدفع بعد. | المال سيأتي بالتأكيد الأسبوع القادم.
+B: Ich verstehe, dass das für die Firma schwierig ist. | Aber ich muss meine Miete zahlen, und mein Vermieter wartet schon. || أفهم أن هذا صعب على الشركة. | لكن يجب أن أدفع إيجاري، ومؤجّري ينتظر منذ أيام.
+A: Können Sie nicht noch ein paar Tage warten? | Die anderen beschweren sich auch nicht. || ألا تستطيع أن تنتظر بضعة أيام أخرى؟ | الآخرون أيضاً لا يشتكون.
+B: Ich habe meine Arbeit im Oktober vollständig gemacht. | Deshalb habe ich ein Recht auf meinen Lohn, egal ob ein Kunde bezahlt hat oder nicht. || قمت بعملي في أكتوبر كاملاً. | لذلك لي الحقّ في راتبي، سواء دفع زبون أم لا.
+A: Na ja, rechtlich haben Sie natürlich recht. || حسناً، من الناحية القانونية معك حقّ طبعاً.
+B: Können Sie mir bitte ein festes Datum nennen? || هل تستطيع من فضلك أن تحدّد لي تاريخاً ثابتاً؟
+A: Spätestens am Freitag nächster Woche. || على أبعد تقدير يوم الجمعة من الأسبوع القادم.
+B: Gut. | Dann bitte ich Sie, mir das kurz schriftlich zu bestätigen, eine E-Mail reicht. | Und ich brauche noch meine Lohnabrechnung für Oktober. || جيد. | إذن أرجو أن تؤكّد لي ذلك كتابياً باختصار، رسالة بريد إلكتروني تكفي. | وأحتاج أيضاً إلى كشف راتبي عن أكتوبر.
+A: Die Abrechnung schicke ich Ihnen heute, die E-Mail auch. || سأرسل لك الكشف اليوم، والرسالة أيضاً.
+B: Danke. | Ich möchte ehrlich sein: | Wenn das Geld bis Freitag nicht da ist, lasse ich mich beraten, wie es weitergeht. || شكراً. | أريد أن أكون صريحاً: | إذا لم يصل المال حتى الجمعة، سأطلب استشارة لأعرف كيف أتابع.
+A: Das verstehe ich. | Es tut mir leid, dass es so gelaufen ist. || أفهم ذلك. | يؤسفني أن الأمور جرت هكذا.
+B: Danke für das Gespräch. | Ich arbeite gern hier und hoffe, dass so etwas nicht wieder passiert. || شكراً على الحديث. | أحبّ العمل هنا وآمل ألّا يتكرّر مثل هذا الأمر.
+p: Es geht um meinen Lohn = الأمر يتعلّق براتبي
+p: laut Arbeitsvertrag = حسب عقد العمل
+p: Er hätte spätestens … kommen müssen = كان يجب أن يصل على أبعد تقدير …
+p: Ich habe ein Recht auf … = لي الحقّ في …
+p: egal ob … oder nicht = سواء … أم لا
+p: ein festes Datum nennen = يحدّد تاريخاً ثابتاً
+p: schriftlich bestätigen = يؤكّد كتابياً
+p: Ich möchte ehrlich sein = أريد أن أكون صريحاً
+p: Ich lasse mich beraten = سأطلب استشارة
+v: der Lohn, -¨e = الأجر / الراتب
+v: das Konto, Konten = الحساب البنكي
+v: der Werktag, -e = يوم العمل
+v: die Lohnabrechnung, -en = كشف الراتب
+v: vollständig = كاملاً
+v: rechtlich = من الناحية القانونية
+v: sich beschweren = يشتكي
+tip: الراتب يجب دفعه في الموعد المكتوب في العقد أو في الاتفاقية الجماعية، حتى لو كانت الشركة في ضائقة. من حقّك أيضاً الحصول على كشف راتب مكتوب. انتبه: كثير من العقود فيها «مهلة سقوط» (Ausschlussfrist) — غالباً ثلاثة أشهر — يجب خلالها المطالبة بالمال كتابياً وإلا قد يضيع الحق (لا ينطبق ذلك على الحدّ الأدنى للأجور). الحدّ الأدنى للأجور في 2026: ‏13,90 يورو إجمالاً للساعة، ومن 1/1/2027 ‏14,60 يورو. للمساعدة: النقابة (Gewerkschaft)، مشروع «Faire Integration» للمهاجرين، أو مكتب تسجيل الدعاوى (Rechtsantragstelle) في محكمة العمل — في الدرجة الأولى لا تحتاج إلى محامٍ.
+q: Für welchen Monat fehlt Ahmads Lohn? || عن أيّ شهر ينقص راتب أحمد؟ || September ;; *Oktober ;; November || «Mein Lohn für Oktober …».
+q: Warum hat der Chef nicht gezahlt? || لماذا لم يدفع المدير؟ || Ahmad war krank ;; *Ein großer Kunde hat noch nicht bezahlt ;; Die Bank hatte einen Fehler || هذا ما قاله المدير.
+q: Was verlangt Ahmad außer dem Datum? || ماذا يطلب أحمد بالإضافة إلى التاريخ؟ || Eine Gehaltserhöhung ;; *Eine schriftliche Bestätigung und die Lohnabrechnung ;; Einen neuen Vertrag || هذا ما طلبه.
+q: Was macht Ahmad, wenn das Geld bis Freitag nicht da ist? || ماذا يفعل أحمد إذا لم يصل المال حتى الجمعة؟ || Er kündigt sofort ;; *Er lässt sich beraten ;; Er wartet einfach weiter || «lasse ich mich beraten».
+t: Ergänzen Sie: „Ich habe ein … auf meinen Lohn.“ || أكمل || recht || Recht || «ein Recht auf etwas haben» = له الحقّ في شيء.
+
+=== int52 | 2 | arbeit | Überstunden: Wer bezahlt die Stunden? | الساعات الإضافية: من يدفع ثمنها؟
+@ السيدة لينا تعمل بائعة في متجر أدوية ومستحضرات تجميل في فيزل، بعقد 30 ساعة في الأسبوع. منذ ستة أسابيع تعمل تقريباً 38 ساعة. تتحدث مع مديرة الفرع.
+A = Frau Becker | مديرة الفرع | f
+B = Frau Lina | بائعة | f
+B: Frau Becker, kann ich Sie nach Ladenschluss kurz sprechen? || سيدة بيكر، هل أستطيع أن أتحدث معكِ قليلاً بعد إغلاق المحل؟
+A: Natürlich, worum geht es? || طبعاً، عن أيّ شيء يدور الأمر؟
+B: Um meine Arbeitszeit. | In meinem Vertrag stehen 30 Stunden pro Woche. | Seit sechs Wochen arbeite ich aber fast jede Woche 38 Stunden. || عن ساعات عملي. | في عقدي مكتوب 30 ساعة في الأسبوع. | لكنني منذ ستة أسابيع أعمل تقريباً كل أسبوع 38 ساعة.
+A: Ja, weil zwei Kolleginnen krank sind. | Ich bin froh, dass Sie so flexibel sind. || نعم، لأن زميلتين مريضتان. | أنا سعيدة لأنكِ مرنة إلى هذا الحد.
+B: Ich helfe gern, wenn es nötig ist. | Aber auf meiner Gehaltsabrechnung sehe ich die Überstunden nicht. || أساعد بكل سرور عندما يكون ذلك ضرورياً. | لكنني لا أرى الساعات الإضافية في كشف راتبي.
+A: Hm, ehrlich gesagt dachte ich, das ist mit dem Gehalt abgegolten. || همم، بصراحة ظننت أن ذلك مشمول بالراتب.
+B: Ich habe mir jeden Tag aufgeschrieben, wann ich angefangen und aufgehört habe. | Insgesamt sind es 46 Stunden. | Und Sie haben mich ja jedes Mal gebeten, länger zu bleiben. || كتبت كل يوم متى بدأت ومتى انتهيت. | المجموع 46 ساعة. | وأنتِ طلبتِ منّي في كل مرة أن أبقى أطول.
+A: Das stimmt, das kann ich nicht bestreiten. | Was schlagen Sie vor? || هذا صحيح، لا أستطيع إنكار ذلك. | ماذا تقترحين؟
+B: Entweder bekomme ich die Stunden bezahlt oder ich bekomme dafür frei. | Am liebsten wäre mir ein Teil Freizeitausgleich in den Herbstferien, wegen meiner Kinder. || إمّا أن تُدفع لي الساعات أو أحصل مقابلها على أيام راحة. | أكثر ما يناسبني جزء منها كأيام راحة في عطلة الخريف، بسبب أطفالي.
+A: Das klingt fair. | Ich vergleiche Ihre Liste mit unserer Zeiterfassung und spreche mit der Personalabteilung. || هذا يبدو عادلاً. | سأقارن قائمتكِ مع سجلّ تسجيل الوقت عندنا وأتحدث مع قسم الموظفين.
+B: Danke. | Noch etwas: | Letzte Woche hatte ich zweimal Spätschicht bis 21 Uhr und am nächsten Morgen Frühschicht um sieben. || شكراً. | وشيء آخر: | الأسبوع الماضي كانت عندي مرتين مناوبة مسائية حتى الساعة التاسعة ليلاً، وفي الصباح التالي مناوبة صباحية في السابعة.
+A: Oh, das sind nur zehn Stunden Pause dazwischen. || أوه، هذه عشر ساعات راحة فقط بينهما.
+B: Genau. | Ich habe gelesen, dass man zwischen zwei Arbeitstagen in der Regel elf Stunden Ruhezeit haben muss. || بالضبط. | قرأت أنه يجب أن تكون بين يومي عمل عادةً إحدى عشرة ساعة راحة.
+A: Da haben Sie recht, das war mein Fehler bei der Planung. | Das passiert nicht wieder. || معكِ حقّ، كان هذا خطئي في التخطيط. | لن يتكرّر ذلك.
+B: Danke, dass Sie so offen sind. | Ich arbeite gern hier, aber ich muss auch auf meine Gesundheit und meine Familie achten. || شكراً لأنكِ صريحة إلى هذا الحد. | أحبّ العمل هنا، لكن يجب أن أنتبه أيضاً لصحّتي وعائلتي.
+A: Das verstehe ich gut. | Ich gebe Ihnen bis Ende der Woche Bescheid. || أفهم ذلك جيداً. | سأخبركِ حتى نهاية الأسبوع.
+p: Kann ich Sie kurz sprechen? = هل أستطيع أن أتحدث معك قليلاً؟
+p: Worum geht es? = عن أيّ شيء يدور الأمر؟
+p: Das ist mit dem Gehalt abgegolten = هذا مشمول بالراتب
+p: Das kann ich nicht bestreiten = لا أستطيع إنكار ذلك
+p: Was schlagen Sie vor? = ماذا تقترح؟
+p: Entweder … oder … = إمّا … أو …
+p: Am liebsten wäre mir … = أكثر ما يناسبني …
+p: Das klingt fair = هذا يبدو عادلاً
+p: Ich gebe Ihnen Bescheid = سأخبرك
+v: die Überstunde, -n = الساعة الإضافية
+v: die Arbeitszeit, -en = ساعات العمل
+v: der Freizeitausgleich = التعويض بأيام / ساعات راحة
+v: die Zeiterfassung = تسجيل وقت العمل
+v: die Personalabteilung = قسم الموظفين
+v: die Ruhezeit, -en = فترة الراحة (بين يومي عمل)
+v: der Ladenschluss = إغلاق المحل
+v: flexibel = مرن
+tip: حسب قانون ساعات العمل (ArbZG): الحدّ عادةً 8 ساعات يومياً، ويمكن حتى 10 ساعات إذا كان المعدّل 8 ساعات على مدى ستة أشهر. وبين يومي عمل يجب عادةً 11 ساعة راحة متواصلة. الساعات الإضافية تُدفع أو تُعوَّض براحة عندما يطلبها صاحب العمل أو يقبلها. سجّل دائماً بنفسك بداية ونهاية عملك. العبارات العامة في العقد مثل «كل الساعات الإضافية مشمولة بالراتب» تكون غالباً غير صالحة قانونياً — اسأل مجلس العمال أو النقابة.
+q: Wie viele Stunden steht in Linas Vertrag? || كم ساعة مكتوبة في عقد لينا؟ || 38 Stunden ;; *30 Stunden ;; 40 Stunden || «In meinem Vertrag stehen 30 Stunden pro Woche».
+q: Wie viele Überstunden hat Lina insgesamt? || كم ساعة إضافية عند لينا بالمجموع؟ || 38 ;; *46 ;; 30 || «Insgesamt sind es 46 Stunden».
+q: Was wünscht sich Lina am liebsten? || ماذا تفضّل لينا؟ || Nur Geld ;; *Einen Teil Freizeitausgleich in den Herbstferien ;; Eine neue Stelle || هذا ما قالته.
+q: Welches Problem gab es letzte Woche? || ما المشكلة التي حدثت الأسبوع الماضي؟ || Lina war krank ;; *Zwischen zwei Schichten waren nur zehn Stunden Pause ;; Der Laden war zu || الراحة يجب أن تكون عادةً 11 ساعة.
+t: Ergänzen Sie: „Ich gebe Ihnen bis Ende der Woche …“ || أكمل || bescheid || Bescheid || «Bescheid geben» = يُخبر.
+
+=== int53 | 3 | arbeit | Mobbing: Gespräch mit dem Betriebsrat | التنمّر في العمل: حديث مع مجلس العمال
+@ السيد كريم يعمل على آلة في مصنع في فيزل. منذ ثلاثة أشهر يسخر منه رئيس الوردية ويعطيه دائماً أسوأ المهام ولا يدعوه إلى اجتماعات الفريق. كريم يذهب إلى عضوة في مجلس العمال (Betriebsrat).
+A = Frau Neumann | عضوة في مجلس العمال | f
+B = Herr Karim | عامل على آلة | m
+A: Kommen Sie rein, Herr Karim. | Setzen Sie sich. | Alles, was Sie mir erzählen, bleibt vertraulich. | Wir unternehmen nichts ohne Ihr Einverständnis. || تفضّل يا سيد كريم. | اجلس. | كل ما تحكيه لي يبقى سرّياً. | لن نقوم بأي شيء دون موافقتك.
+B: Danke, das ist mir wichtig. | Es fällt mir nicht leicht, darüber zu sprechen. || شكراً، هذا مهمّ بالنسبة لي. | ليس من السهل عليّ أن أتحدث عن ذلك.
+A: Lassen Sie sich Zeit. | Was ist passiert? || خذ وقتك. | ماذا حدث؟
+B: Seit etwa drei Monaten macht sich mein Schichtleiter vor allen über mich lustig. | Er macht meine Aussprache nach, und die anderen lachen. || منذ حوالي ثلاثة أشهر يسخر منّي رئيس الوردية أمام الجميع. | يقلّد طريقة نطقي، والآخرون يضحكون.
+A: Ist das einmal passiert oder regelmäßig? || هل حدث ذلك مرة واحدة أم بشكل متكرّر؟
+B: Fast jeden Tag. | Außerdem gibt er mir immer die schmutzigsten Arbeiten. | Und zur Teambesprechung am Montag lädt er mich nicht mehr ein. | Ich erfahre wichtige Informationen erst danach. || تقريباً كل يوم. | بالإضافة إلى ذلك يعطيني دائماً أوسخ الأعمال. | ولم يعد يدعوني إلى اجتماع الفريق يوم الإثنين. | أعرف المعلومات المهمة بعده فقط.
+A: Das klingt sehr belastend. | Wie geht es Ihnen damit? || هذا يبدو مرهقاً جداً. | كيف حالك مع هذا الوضع؟
+B: Ehrlich gesagt nicht gut. | Ich schlafe schlecht und habe Bauchschmerzen, wenn ich zur Arbeit fahre. || بصراحة لست بخير. | أنام بشكل سيّئ وتؤلمني بطني عندما أذهب إلى العمل.
+A: Das sollten Sie bitte auch Ihrem Hausarzt sagen. | Ihre Gesundheit geht vor. | Haben Sie aufgeschrieben, was passiert ist? || يجب أن تقول ذلك أيضاً لطبيب العائلة من فضلك. | صحّتك تأتي أولاً. | هل كتبت ما حدث؟
+B: Nur ein paar Sachen im Handy. || فقط بعض الأشياء في الهاتف.
+A: Ich empfehle Ihnen ein Mobbing-Tagebuch. | Schreiben Sie jeden Vorfall auf: Datum, Uhrzeit, was genau gesagt oder gemacht wurde und wer dabei war. | Das ist später sehr wichtig als Beweis. || أنصحك بدفتر يوميات للتنمّر. | اكتب كل حادثة: التاريخ، الوقت، ماذا قيل أو فُعل بالضبط، ومن كان حاضراً. | هذا مهمّ جداً لاحقاً كدليل.
+B: Gibt es Kollegen, die das bestätigen könnten? | Ich glaube, Herr Petrović hat einiges gesehen. || هل يوجد زملاء يستطيعون تأكيد ذلك؟ | أعتقد أن السيد بتروفيتش رأى أشياء كثيرة.
+A: Gut, das notieren wir. | Sie haben das Recht, sich offiziell zu beschweren, beim Arbeitgeber oder bei uns, dem Betriebsrat. | Der Arbeitgeber muss Sie vor solchem Verhalten schützen. || جيد، سنسجّل ذلك. | لديك الحقّ في تقديم شكوى رسمية، لدى صاحب العمل أو لدينا، أي مجلس العمال. | صاحب العمل ملزَم بحمايتك من مثل هذا السلوك.
+B: Ich habe Angst, dass es dann noch schlimmer wird. || أخاف أن يصبح الوضع أسوأ بعد ذلك.
+A: Das verstehe ich. | Wegen einer berechtigten Beschwerde dürfen Ihnen keine Nachteile entstehen. | Wenn Sie möchten, begleite ich Sie zu einem Gespräch mit der Personalleitung. || أفهم ذلك. | لا يجوز أن تتضرّر بسبب شكوى مشروعة. | إذا أردت، أرافقك إلى حديث مع إدارة الموظفين.
+B: Ja, das wäre mir lieber, als allein hinzugehen. || نعم، هذا أفضل لي من الذهاب وحدي.
+A: Dann machen wir es so: | Sie führen zwei Wochen das Tagebuch, und dann treffen wir uns wieder und bereiten das Gespräch vor. || إذن نفعل هكذا: | تكتب اليوميات لمدّة أسبوعين، ثم نلتقي مرة أخرى ونحضّر للحديث.
+B: Vielen Dank, Frau Neumann. | Es tut gut, dass mir jemand zuhört. || شكراً جزيلاً يا سيدة نويمان. | من المريح أن يستمع إليّ أحد.
+p: Alles bleibt vertraulich = كل شيء يبقى سرّياً
+p: ohne Ihr Einverständnis = دون موافقتك
+p: Es fällt mir nicht leicht, … = ليس من السهل عليّ أن …
+p: Lassen Sie sich Zeit = خذ وقتك
+p: sich über jemanden lustig machen = يسخر من شخص
+p: Das klingt sehr belastend = هذا يبدو مرهقاً جداً
+p: Ihre Gesundheit geht vor = صحّتك تأتي أولاً
+p: sich offiziell beschweren = يقدّم شكوى رسمية
+p: Es dürfen Ihnen keine Nachteile entstehen = لا يجوز أن تتضرّر
+p: Es tut gut, dass mir jemand zuhört = من المريح أن يستمع إليّ أحد
+v: das Mobbing = التنمّر / المضايقة الممنهجة
+v: der Betriebsrat, -¨e = مجلس العمال (ممثّلو الموظفين)
+v: der Schichtleiter, - = رئيس الوردية
+v: die Aussprache = طريقة النطق
+v: vertraulich = سرّي
+v: belastend = مرهِق نفسياً
+v: das Tagebuch, -¨er = دفتر اليوميات
+v: der Beweis, -e = الدليل
+v: der Nachteil, -e = الضرر / العيب
+v: die Personalleitung = إدارة الموظفين
+tip: مجلس العمال (Betriebsrat) يمثّل الموظفين ويمكن أن يُنتخب في الشركات التي فيها خمسة موظفين دائمين على الأقل. كل موظف يحقّ له تقديم شكوى لدى صاحب العمل أو لدى مجلس العمال، ولا يجوز معاقبته بسبب ذلك. صاحب العمل ملزَم بحماية موظّفيه. أهم أداة: دفتر يوميات التنمّر بالتواريخ والشهود. إذا كانت المضايقة بسبب الأصل أو الدين، يحميك أيضاً قانون المساواة (AGG). وإذا تأثّرت صحّتك، اذهب إلى طبيب العائلة.
+q: Was macht der Schichtleiter? || ماذا يفعل رئيس الوردية؟ || Er lobt Karim ;; *Er macht Karims Aussprache nach ;; Er gibt ihm mehr Lohn || «Er macht meine Aussprache nach».
+q: Welche Gesundheitsprobleme hat Karim? || ما المشاكل الصحية التي عند كريم؟ || Kopfschmerzen und Fieber ;; *Schlafprobleme und Bauchschmerzen ;; Rückenschmerzen || هذا ما قاله.
+q: Was soll Karim in ein Mobbing-Tagebuch schreiben? || ماذا يكتب كريم في يوميات التنمّر؟ || Nur seine Gefühle ;; *Datum, Uhrzeit, was passiert ist und wer dabei war ;; Seine Arbeitszeiten || هذا ما نصحت به.
+q: Was bietet Frau Neumann an? || ماذا تعرض السيدة نويمان؟ || Den Schichtleiter zu kündigen ;; *Ihn zum Gespräch mit der Personalleitung zu begleiten ;; Ihm eine neue Stelle zu suchen || «begleite ich Sie zu einem Gespräch».
+t: Ergänzen Sie: „Alles, was Sie mir erzählen, bleibt …“ || أكمل || vertraulich || vertraulich || «vertraulich» = سرّي.
+
+=== int54 | 3 | arbeit | Die Kündigung ist da: Was jetzt? | وصل إشعار الفصل: ماذا الآن؟
+@ السيد فادي يعمل منذ ثلاث سنوات في المستودع لدى شركة شحن فيها 80 موظفاً. يوم 20 نوفمبر وصلته رسالة فصل موقّعة. هو عضو في نقابة، فيذهب بعد يومين إلى مستشارة قانونية في النقابة.
+A = Frau Yılmaz | مستشارة قانونية في النقابة | f
+B = Herr Fadi | عامل مستودع | m
+A: Guten Tag, Herr Fadi. | Sie haben am Telefon gesagt, dass Sie eine Kündigung bekommen haben. | Haben Sie den Brief dabei? || نهارك سعيد يا سيد فادي. | قلت على الهاتف إنك تلقّيت إشعار فصل. | هل الرسالة معك؟
+B: Ja, hier. | Er kam am 20. November mit der Post. || نعم، تفضّلي. | وصلت يوم 20 نوفمبر بالبريد.
+A: Danke. | Gut, die Kündigung ist schriftlich und vom Geschäftsführer unterschrieben, das ist Pflicht. | Als Grund steht hier: betriebsbedingt, wegen weniger Aufträge. || شكراً. | جيد، الإشعار مكتوب وموقّع من المدير العام، وهذا إلزامي. | السبب المكتوب هنا: لأسباب تشغيلية، بسبب قلّة الطلبيات.
+B: Aber mein Kollege ist erst seit einem Jahr da, ist ledig und darf bleiben. | Ich bin verheiratet und habe zwei Kinder. || لكن زميلي موجود منذ سنة فقط، وهو أعزب ويُسمح له بالبقاء. | أنا متزوّج وعندي طفلان.
+A: Das ist ein wichtiger Punkt. | In Ihrer Firma gilt das Kündigungsschutzgesetz, weil Sie länger als sechs Monate dort arbeiten und es mehr als zehn Mitarbeiter gibt. | Bei einer betriebsbedingten Kündigung muss der Arbeitgeber eine Sozialauswahl machen. | Dabei zählen zum Beispiel Betriebszugehörigkeit, Alter und Unterhaltspflichten. || هذه نقطة مهمّة. | في شركتك ينطبق قانون الحماية من الفصل، لأنك تعمل هناك منذ أكثر من ستة أشهر ويوجد أكثر من عشرة موظفين. | في الفصل لأسباب تشغيلية يجب على صاحب العمل أن يقوم باختيار اجتماعي. | ويُؤخذ في الاعتبار مثلاً مدّة العمل في الشركة والعمر والالتزام بالنفقة.
+B: Das heißt, die Kündigung ist vielleicht nicht wirksam? || هذا يعني أن الفصل ربما غير صالح قانونياً؟
+A: Möglicherweise. | Aber Achtung, das Wichtigste ist die Frist: | Wenn Sie sich wehren wollen, müssen Sie innerhalb von drei Wochen nach Erhalt Klage beim Arbeitsgericht erheben. | Für Sie heißt das: bis spätestens 11. Dezember. || ربما. | لكن انتبه، الأهمّ هو المهلة: | إذا أردت أن تدافع عن نفسك، يجب أن ترفع دعوى أمام محكمة العمل خلال ثلاثة أسابيع من الاستلام. | وهذا يعني بالنسبة لك: حتى 11 ديسمبر على أبعد تقدير.
+B: Und wenn ich die Frist verpasse? || وإذا فاتتني المهلة؟
+A: Dann gilt die Kündigung als wirksam, auch wenn sie eigentlich falsch war. | Deshalb übernehmen wir das für Sie. | Als Mitglied haben Sie Rechtsschutz, die Klage kostet Sie nichts. || عندها يُعتبر الفصل صالحاً، حتى لو كان في الأصل خاطئاً. | لذلك سنتولّى نحن الأمر عنك. | بصفتك عضواً لديك حماية قانونية، والدعوى لن تكلّفك شيئاً.
+B: Wann ist mein letzter Arbeitstag? || متى آخر يوم عمل لي؟
+A: Bei drei Jahren im Betrieb beträgt die gesetzliche Kündigungsfrist einen Monat zum Monatsende. | Also endet Ihr Arbeitsverhältnis am 31. Dezember, wenn die Kündigung wirksam ist. | Gibt es bei Ihnen einen Betriebsrat? || عند ثلاث سنوات في الشركة تكون مهلة الفصل القانونية شهراً واحداً حتى نهاية الشهر. | إذن تنتهي علاقة العمل في 31 ديسمبر، إذا كان الفصل صالحاً. | هل يوجد عندكم مجلس عمال؟
+B: Ja. || نعم.
+A: Dann prüfen wir, ob der Betriebsrat vor der Kündigung richtig angehört wurde. | Ohne Anhörung ist eine Kündigung unwirksam. || إذن سنتحقّق إن كان مجلس العمال قد استُشير بشكل صحيح قبل الفصل. | الفصل دون استشارته غير صالح.
+B: Muss ich sonst noch etwas tun? || هل يجب أن أفعل شيئاً آخر؟
+A: Ja, und zwar sofort: | Melden Sie sich innerhalb von drei Tagen bei der Agentur für Arbeit arbeitsuchend, das geht auch online. | Sonst kann es eine Sperrzeit beim Arbeitslosengeld geben. || نعم، وفوراً: | سجّل نفسك كباحث عن عمل لدى وكالة العمل خلال ثلاثة أيام، وهذا ممكن أيضاً عبر الإنترنت. | وإلا فقد تُفرض فترة حرمان مؤقّت من إعانة البطالة.
+B: Bekomme ich eigentlich eine Abfindung? || وهل أحصل في الحقيقة على تعويض نهاية الخدمة؟
+A: Einen automatischen Anspruch gibt es in der Regel nicht. | Aber oft einigt man sich vor dem Arbeitsgericht auf eine Abfindung. | Und vergessen Sie nicht: Sie haben Anspruch auf Ihren Resturlaub und ein Arbeitszeugnis. || لا يوجد عادةً حقّ تلقائي. | لكن غالباً يتّفق الطرفان أمام محكمة العمل على تعويض. | ولا تنسَ: لك الحقّ في بقية إجازتك وفي شهادة عمل.
+B: Vielen Dank. | Ich gehe heute noch zur Agentur für Arbeit. || شكراً جزيلاً. | سأذهب اليوم إلى وكالة العمل.
+p: Die Kündigung ist schriftlich = الفصل مكتوب
+p: betriebsbedingt kündigen = يفصل لأسباب تشغيلية
+p: Das ist ein wichtiger Punkt = هذه نقطة مهمّة
+p: Die Kündigung ist nicht wirksam = الفصل غير صالح قانونياً
+p: Klage beim Arbeitsgericht erheben = يرفع دعوى أمام محكمة العمل
+p: innerhalb von drei Wochen nach Erhalt = خلال ثلاثة أسابيع من الاستلام
+p: einen Monat zum Monatsende = شهر واحد حتى نهاية الشهر
+p: sich arbeitsuchend melden = يسجّل نفسه كباحث عن عمل
+p: sich auf eine Abfindung einigen = يتّفقان على تعويض
+v: die Kündigung, -en = الفصل / إنهاء العقد
+v: das Kündigungsschutzgesetz = قانون الحماية من الفصل
+v: die Sozialauswahl = الاختيار الاجتماعي (من يُفصل أولاً)
+v: die Betriebszugehörigkeit = مدّة العمل في الشركة
+v: die Unterhaltspflicht, -en = الالتزام بالنفقة
+v: die Klage, -n = الدعوى
+v: der Rechtsschutz = الحماية القانونية (تغطية تكاليف القضية)
+v: die Sperrzeit, -en = فترة الحرمان المؤقّت من الإعانة
+v: die Abfindung, -en = تعويض نهاية الخدمة
+v: das Arbeitszeugnis, -se = شهادة العمل
+tip: أهم القواعد بعد الفصل: 1) الفصل يجب أن يكون ورقياً بتوقيع أصلي — رسالة واتساب أو بريد إلكتروني غير صالحة. 2) دعوى الحماية من الفصل خلال ثلاثة أسابيع من استلام الرسالة، وإلا يصبح الفصل نافذاً. 3) سجّل كباحث عن عمل لدى وكالة العمل خلال ثلاثة أيام من علمك بالفصل (أو قبل ثلاثة أشهر من النهاية إذا كانت المهلة أطول). في محكمة العمل يدفع كل طرف في الدرجة الأولى تكاليف محاميه بنفسه، لذلك تفيد عضوية النقابة أو تأمين الحماية القانونية. هذا الحوار للتدرّب على اللغة وليس استشارة قانونية.
+q: Wann hat Fadi die Kündigung bekommen? || متى تلقّى فادي إشعار الفصل؟ || Am 11. Dezember ;; *Am 20. November ;; Am 31. Dezember || «Er kam am 20. November mit der Post».
+q: Bis wann muss die Klage beim Arbeitsgericht sein? || حتى متى يجب رفع الدعوى؟ || Bis Ende Januar ;; *Bis spätestens 11. Dezember ;; Es gibt keine Frist || ثلاثة أسابيع من الاستلام.
+q: Was muss Fadi innerhalb von drei Tagen machen? || ماذا يجب على فادي خلال ثلاثة أيام؟ || Einen Anwalt bezahlen ;; *Sich bei der Agentur für Arbeit arbeitsuchend melden ;; Mit dem Chef sprechen || وإلا قد تُفرض فترة حرمان.
+q: Hat Fadi automatisch Anspruch auf eine Abfindung? || هل لفادي حقّ تلقائي في تعويض؟ || Ja, immer ;; *Nein, in der Regel nicht ;; Nur bei Krankheit || «Einen automatischen Anspruch gibt es in der Regel nicht».
+t: Wie viele Wochen hat man Zeit für die Kündigungsschutzklage? || كم أسبوعاً للمهلة؟ || drei ;; 3 ;; drei wochen || drei Wochen || «innerhalb von drei Wochen nach Erhalt».
+
+=== int55 | 3 | arbeit | Ein Aufhebungsvertrag? Erst einmal nicht unterschreiben | عقد إنهاء بالتراضي؟ لا توقّعي فوراً
+@ السيدة نادية تعمل منذ خمس سنوات موظفة مكتب في شركة في مورس. فجأة يستدعيها رئيس قسم الموظفين ويضع أمامها «عقد إنهاء بالتراضي» ويريد توقيعها اليوم.
+A = Herr Vogel | رئيس قسم الموظفين | m
+B = Frau Nadia | موظفة مكتب | f
+A: Frau Nadia, danke, dass Sie gekommen sind. | Ich komme gleich zur Sache: | Wir müssen in der Verwaltung leider Stellen abbauen. || سيدة نادية، شكراً لأنكِ جئتِ. | سأدخل في الموضوع مباشرة: | للأسف يجب أن نقلّص الوظائف في الإدارة.
+B: Das überrascht mich. | Was bedeutet das für mich? || هذا يفاجئني. | ماذا يعني ذلك بالنسبة لي؟
+A: Wir möchten uns im Guten von Ihnen trennen. | Hier ist ein Aufhebungsvertrag. | Ihr Arbeitsverhältnis endet in vier Wochen, und Sie bekommen eine Abfindung von zwei Monatsgehältern. || نريد أن ننفصل عنكِ بشكل ودّي. | هذا عقد إنهاء بالتراضي. | تنتهي علاقة العمل بعد أربعة أسابيع، وتحصلين على تعويض قدره راتب شهرين.
+B: Darf ich den Vertrag in Ruhe lesen? | Ich möchte ihn mitnehmen und prüfen lassen. || هل أستطيع أن أقرأ العقد بهدوء؟ | أريد أن آخذه معي وأجعل أحداً يراجعه.
+A: Ehrlich gesagt gilt das Angebot nur heute. | Wenn Sie heute unterschreiben, ist es für alle am einfachsten. || بصراحة العرض صالح اليوم فقط. | إذا وقّعتِ اليوم، فهذا أسهل للجميع.
+B: Das verstehe ich, aber ich unterschreibe nichts unter Zeitdruck. | Nach fünf Jahren in der Firma brauche ich ein paar Tage, um das zu überlegen. || أفهم ذلك، لكنني لا أوقّع على شيء تحت ضغط الوقت. | بعد خمس سنوات في الشركة أحتاج إلى بضعة أيام للتفكير في ذلك.
+A: Was gibt es da zu überlegen? | Zwei Monatsgehälter sind ein gutes Angebot. || وما الذي يحتاج إلى تفكير؟ | راتب شهرين عرض جيد.
+B: Vielleicht. | Aber meine normale Kündigungsfrist wäre länger als vier Wochen. | Außerdem habe ich gehört, dass man nach einem Aufhebungsvertrag eine Sperrzeit beim Arbeitslosengeld bekommen kann. || ربما. | لكن مهلة الفصل العادية عندي أطول من أربعة أسابيع. | بالإضافة إلى ذلك سمعت أن المرء قد يُحرم مؤقّتاً من إعانة البطالة بعد عقد إنهاء بالتراضي.
+A: Das kann sein, das müssen Sie selbst klären. || قد يكون ذلك، وعليكِ أن توضّحي ذلك بنفسكِ.
+B: Genau deshalb möchte ich mich beraten lassen. | Und noch eine Frage: | Warum betrifft es gerade mich? || ولهذا السبب بالضبط أريد أن أطلب استشارة. | وسؤال آخر: | لماذا يخصّني أنا بالذات؟
+A: Es ist keine persönliche Entscheidung. | Ihre Abteilung wird mit einer anderen zusammengelegt. || ليس قراراً شخصياً. | قسمكِ سيُدمج مع قسم آخر.
+B: Gut. | Dann hätte ich gern eine Kopie des Vertrags. | Ich gebe Ihnen bis Montag eine Antwort. || حسناً. | إذن أريد نسخة من العقد. | سأعطيك جواباً حتى يوم الإثنين.
+A: Hm, na gut, Montag 12 Uhr. | Aber länger kann ich das Angebot nicht halten. || همم، حسناً، الإثنين الساعة الثانية عشرة ظهراً. | لكنني لا أستطيع إبقاء العرض أطول من ذلك.
+B: Das ist in Ordnung. | Ich möchte außerdem ein gutes Arbeitszeugnis, falls ich gehe. | Könnte das in den Vertrag mit aufgenommen werden? || هذا مقبول. | وأريد أيضاً شهادة عمل جيدة، إذا غادرت. | هل يمكن إضافة ذلك إلى العقد؟
+A: Darüber können wir sprechen. || يمكننا أن نتحدث عن ذلك.
+B: Danke. | Dann melde ich mich spätestens am Montag. || شكراً. | إذن سأتواصل معك يوم الإثنين على أبعد تقدير.
+p: Ich komme gleich zur Sache = سأدخل في الموضوع مباشرة
+p: sich im Guten trennen = ينفصلان بشكل ودّي
+p: in Ruhe lesen = يقرأ بهدوء
+p: prüfen lassen = يجعل أحداً يراجعه
+p: Ich unterschreibe nichts unter Zeitdruck = لا أوقّع شيئاً تحت ضغط الوقت
+p: Warum betrifft es gerade mich? = لماذا يخصّني أنا بالذات؟
+p: Ich hätte gern eine Kopie = أريد نسخة
+p: in den Vertrag aufnehmen = يضيف إلى العقد
+p: Darüber können wir sprechen = يمكننا أن نتحدث عن ذلك
+v: der Aufhebungsvertrag, -¨e = عقد إنهاء علاقة العمل بالتراضي
+v: Stellen abbauen = يقلّص الوظائف
+v: das Arbeitsverhältnis, -se = علاقة العمل
+v: das Monatsgehalt, -¨er = الراتب الشهري
+v: der Zeitdruck = ضغط الوقت
+v: die Kündigungsfrist, -en = مهلة الفصل / الإشعار
+v: das Arbeitslosengeld = إعانة البطالة
+v: zusammenlegen = يدمج
+tip: لا توقّع عقد إنهاء بالتراضي (Aufhebungsvertrag) في نفس الجلسة. بعد التوقيع لا يوجد عادةً حقّ تراجع. وقد تفرض وكالة العمل فترة حرمان من إعانة البطالة تصل إلى 12 أسبوعاً، لأنك وافقت بنفسك على إنهاء العمل. خذ نسخة، واطلب مهلة، واستشر النقابة أو محامياً مختصاً بقانون العمل أو اسأل وكالة العمل قبل التوقيع. تحقّق من: تاريخ الانتهاء مقارنةً بمهلة الفصل العادية، والتعويض، وشهادة العمل، وبقية الإجازة.
+q: Was bietet Herr Vogel an? || ماذا يعرض السيد فوغل؟ || Eine Beförderung ;; *Einen Aufhebungsvertrag mit Abfindung ;; Mehr Urlaub || هذا ما قدّمه.
+q: Wie hoch ist die Abfindung? || كم التعويض؟ || Ein Monatsgehalt ;; *Zwei Monatsgehälter ;; Fünf Monatsgehälter || «zwei Monatsgehältern».
+q: Warum unterschreibt Nadia nicht sofort? || لماذا لا توقّع نادية فوراً؟ || Sie hat keinen Stift ;; *Sie will den Vertrag prüfen lassen und nicht unter Zeitdruck entscheiden ;; Sie will mehr Geld || هذا ما قالته.
+q: Was kann nach einem Aufhebungsvertrag beim Arbeitslosengeld passieren? || ماذا قد يحدث لإعانة البطالة بعد هذا العقد؟ || Es gibt doppelt so viel ;; *Es kann eine Sperrzeit geben ;; Nichts || «eine Sperrzeit beim Arbeitslosengeld».
+t: Ergänzen Sie: „Ich unterschreibe nichts unter …“ || أكمل || zeitdruck || Zeitdruck || «unter Zeitdruck» = تحت ضغط الوقت.

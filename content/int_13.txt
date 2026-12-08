@@ -1,0 +1,239 @@
+# Neue Dialoge (importiert aus deutsch-app-new-dialogues/new_07.txt)
+=== int61 | 1 | pruefung | telc B1, Teil 1: Einander kennenlernen | امتحان telc B1، الجزء 1: التعارف
+@ امتحان المحادثة في telc Deutsch B1 يجري عادةً لشخصين أمام فاحصَين ويستمرّ حوالي 15 دقيقة. الجزء 1 (حوالي 3 دقائق): يتعرّف المشاركان على بعضهما بمساعدة نقاط على ورقة المهمة: الاسم، البلد، السكن، العائلة، العمل، اللغات، الهوايات.
+A = Frau Dr. Wendt | فاحصة | f
+B = Herr Basel | مشارك في الامتحان | m
+C = Frau Elif | مشاركة في الامتحان | f
+A: Guten Tag und herzlich willkommen zur mündlichen Prüfung. | Wir beginnen mit Teil 1. | Bitte unterhalten Sie sich und lernen Sie sich ein bisschen kennen. || نهاركما سعيد وأهلاً وسهلاً بكما في امتحان المحادثة. | نبدأ بالجزء 1. | تحدّثا من فضلكما وتعرّفا على بعضكما قليلاً.
+B: Hallo, ich heiße Basel. | Darf ich fragen, wie Sie heißen? || مرحباً، اسمي باسل. | هل أستطيع أن أسأل ما اسمكِ؟
+C: Ich heiße Elif. | Sollen wir uns duzen? || اسمي إليف. | هل نتخاطب بـ«du»؟
+B: Gern. | Woher kommst du, Elif? || بكل سرور. | من أين أنتِ يا إليف؟
+C: Ich komme aus der Türkei, aus Izmir. | Ich wohne seit drei Jahren in Dinslaken. | Und du? || أنا من تركيا، من إزمير. | أسكن منذ ثلاث سنوات في دينسلاكن. | وأنت؟
+B: Ich komme aus Syrien, aus Damaskus. | Seit fünf Jahren lebe ich mit meiner Familie in Wesel. || أنا من سوريا، من دمشق. | منذ خمس سنوات أعيش مع عائلتي في فيزل.
+C: Ah, Wesel kenne ich, da ist es schön am Rhein. | Hast du Kinder? || آه، أعرف فيزل، الجوّ جميل هناك على نهر الراين. | هل عندك أطفال؟
+B: Ja, zwei Töchter, sie sind sechs und neun Jahre alt. | Was machst du beruflich? || نعم، ابنتان، عمرهما ستّ وتسع سنوات. | ماذا تعملين؟
+C: In der Türkei war ich Erzieherin. | Hier arbeite ich im Moment als Helferin in einer Kita, und ich möchte meinen Abschluss anerkennen lassen. | Und du? || في تركيا كنت مربّية أطفال. | هنا أعمل حالياً مساعدة في روضة، وأريد معادلة شهادتي. | وأنت؟
+B: Ich bin Elektriker. | Ich arbeite bei einer Firma für Solaranlagen. | Für meine Arbeit brauche ich das B1-Zertifikat. || أنا كهربائي. | أعمل في شركة لأنظمة الطاقة الشمسية. | لعملي أحتاج إلى شهادة B1.
+C: Welche Sprachen sprichst du? || ما اللغات التي تتكلّمها؟
+B: Arabisch ist meine Muttersprache, und ich spreche ein bisschen Englisch. | Deutsch lerne ich seit vier Jahren. || العربية لغتي الأم، وأتكلّم قليلاً من الإنجليزية. | وأتعلّم الألمانية منذ أربع سنوات.
+C: Ich spreche Türkisch, Deutsch und auch etwas Englisch. | Was machst du gern in deiner Freizeit? || أتكلّم التركية والألمانية وأيضاً قليلاً من الإنجليزية. | ماذا تحبّ أن تفعل في وقت فراغك؟
+B: Ich fahre gern Fahrrad am Rhein, und am Wochenende grillen wir oft mit Freunden. | Und was sind deine Hobbys? || أحبّ ركوب الدراجة على ضفاف الراين، وفي نهاية الأسبوع نشوي غالباً مع الأصدقاء. | وما هواياتكِ؟
+C: Ich lese gern und ich gehe zweimal pro Woche schwimmen. || أحبّ القراءة وأذهب للسباحة مرتين في الأسبوع.
+A: Danke. | Herr Basel, eine Frage noch an Sie: | Was möchten Sie in fünf Jahren beruflich machen? || شكراً. | سيد باسل، سؤال آخر لك: | ماذا تريد أن تعمل مهنياً بعد خمس سنوات؟
+B: Ich möchte gern die Meisterprüfung machen. | Vielleicht habe ich dann eine eigene kleine Firma. || أودّ أن أجتاز امتحان الماستر المهني (Meister). | ربما تكون عندي عندها شركة صغيرة خاصّة بي.
+A: Vielen Dank. | Das war Teil 1. || شكراً جزيلاً. | كان هذا الجزء 1.
+p: Darf ich fragen, wie Sie heißen? = هل أستطيع أن أسأل ما اسمك؟
+p: Sollen wir uns duzen? = هل نتخاطب بـ«du»؟
+p: Ich wohne seit … in … = أسكن منذ … في …
+p: Was machst du beruflich? = ماذا تعمل؟
+p: meinen Abschluss anerkennen lassen = معادلة شهادتي
+p: … ist meine Muttersprache = … لغتي الأم
+p: Was machst du gern in deiner Freizeit? = ماذا تحبّ أن تفعل في وقت فراغك؟
+p: Und du? = وأنت؟
+v: die mündliche Prüfung = امتحان المحادثة
+v: die Erzieherin, -nen = المربّية
+v: die Kita, -s = الروضة
+v: anerkennen = يعادل / يعترف بـ
+v: der Elektriker, - = الكهربائي
+v: die Solaranlage, -n = نظام الطاقة الشمسية
+v: die Muttersprache, -n = اللغة الأم
+v: die Meisterprüfung = امتحان الماستر المهني
+tip: في الجزء 1 لا تتكلّم وحدك فقط: أجب، ثم اسأل شريكك («Und du?»). استعمل نقاط الورقة كدليل، لكن تكلّم بحرّية. يجوز أن تسأل شريكك إن كنتما تتخاطبان بـ«du». الفاحص قد يطرح سؤالاً إضافياً — مثلاً عن خططك المستقبلية — فحضّر جواباً قصيراً. مدّة هذا الجزء حوالي 3 دقائق.
+q: Woher kommt Elif? || من أين إليف؟ || Aus Syrien ;; *Aus der Türkei ;; Aus dem Irak || «aus der Türkei, aus Izmir».
+q: Wie viele Kinder hat Basel? || كم طفلاً عند باسل؟ || Einen Sohn ;; *Zwei Töchter ;; Drei Kinder || «zwei Töchter».
+q: Was möchte Elif anerkennen lassen? || ماذا تريد إليف أن تعادل؟ || Ihren Führerschein ;; *Ihren Abschluss als Erzieherin ;; Ihr Abitur || «meinen Abschluss anerkennen lassen».
+q: Was möchte Basel in fünf Jahren machen? || ماذا يريد باسل بعد خمس سنوات؟ || In Rente gehen ;; *Die Meisterprüfung machen ;; Nach Syrien zurückgehen || هذا ما قاله للفاحصة.
+t: Ergänzen Sie: „Arabisch ist meine …“ || أكمل || muttersprache || Muttersprache || «die Muttersprache» = اللغة الأم.
+
+=== int62 | 3 | pruefung | telc B1, Teil 2: Ein Smartphone für Grundschulkinder? | الجزء 2: هاتف ذكي لأطفال المرحلة الابتدائية؟
+@ الجزء 2 (حوالي 6 دقائق): كل مشارك قرأ في وقت التحضير نصاً قصيراً مختلفاً فيه رأي شخص حول نفس الموضوع. أولاً يعرض كل واحد رأي نصّه، ثم يتناقشان ويتحدثان عن تجاربهما وآرائهما.
+A = Frau Dr. Wendt | فاحصة | f
+B = Herr Basel | مشارك في الامتحان | m
+C = Frau Elif | مشاركة في الامتحان | f
+A: Wir kommen zu Teil 2. | Sie haben beide einen Text zum Thema „Brauchen Grundschulkinder ein Smartphone?“ gelesen. | Bitte informieren Sie sich zuerst gegenseitig und sprechen Sie dann über Ihre Meinung. || ننتقل إلى الجزء 2. | قرأ كلٌّ منكما نصاً عن موضوع «هل يحتاج أطفال المرحلة الابتدائية إلى هاتف ذكي؟». | أعلِما بعضكما أولاً من فضلكما، ثم تحدّثا عن رأيكما.
+B: In meinem Text geht es um einen Vater, Herrn Wagner. | Er findet, dass Kinder schon ab acht Jahren ein Smartphone haben sollten. | Er sagt, so kann er seinen Sohn immer erreichen, zum Beispiel wenn der Bus ausfällt. | Außerdem meint er, dass Kinder früh lernen müssen, mit Technik umzugehen. || في نصّي يدور الحديث عن أب، السيد فاغنر. | هو يرى أن الأطفال يجب أن يكون لديهم هاتف ذكي ابتداءً من ثماني سنوات. | يقول إنه بذلك يستطيع الوصول إلى ابنه دائماً، مثلاً عندما تتعطّل رحلة الحافلة. | بالإضافة إلى ذلك يرى أن الأطفال يجب أن يتعلّموا مبكّراً التعامل مع التكنولوجيا.
+C: In meinem Text ist die Meinung ganz anders. | Frau Möller ist Lehrerin an einer Grundschule. | Sie ist der Meinung, dass Kinder erst mit zwölf Jahren ein eigenes Smartphone bekommen sollten. | Sie erlebt, dass Kinder sich schlechter konzentrieren und dass es in Klassenchats manchmal Mobbing gibt. || في نصّي الرأي مختلف تماماً. | السيدة مولر معلّمة في مدرسة ابتدائية. | هي ترى أن الأطفال يجب ألّا يحصلوا على هاتف ذكي خاصّ بهم إلا في سنّ الثانية عشرة. | تلاحظ أن الأطفال يركّزون بشكل أسوأ، وأنه يحدث أحياناً تنمّر في مجموعات محادثة الصف.
+B: Das ist ein wichtiger Punkt. | Ich habe selbst eine Tochter, sie ist neun. | Sie möchte unbedingt ein Smartphone, weil viele in ihrer Klasse eins haben. || هذه نقطة مهمّة. | عندي أنا ابنة عمرها تسع سنوات. | تريد بشدّة هاتفاً ذكياً، لأن كثيرين في صفّها عندهم واحد.
+C: Und, hat sie schon eins? || وهل عندها واحد؟
+B: Nein, noch nicht. | Wir haben ihr ein einfaches Handy gegeben, nur zum Telefonieren und für SMS. | So kann sie uns anrufen, aber sie ist nicht die ganze Zeit im Internet. || لا، ليس بعد. | أعطيناها هاتفاً بسيطاً، فقط للاتصال والرسائل القصيرة. | هكذا تستطيع أن تتصل بنا، لكنها لا تكون على الإنترنت طوال الوقت.
+C: Das finde ich eine gute Lösung. | Mein Neffe ist zehn und hat ein Smartphone. | Er spielt jeden Abend stundenlang, und seine Noten sind schlechter geworden. || أرى أن هذا حلّ جيد. | ابن أختي عمره عشر سنوات وعنده هاتف ذكي. | يلعب كل مساء ساعات طويلة، وصارت علاماته أسوأ.
+B: Da gebe ich Frau Möller recht. | Aber ich verstehe auch Herrn Wagner. | Für die Sicherheit ist es gut, wenn man das Kind erreichen kann. || هنا أوافق السيدة مولر. | لكنني أفهم أيضاً السيد فاغنر. | من أجل الأمان من الجيد أن يستطيع المرء الوصول إلى طفله.
+C: Das stimmt, aber dafür braucht man kein Smartphone. | Ich denke, wichtiger sind klare Regeln, zum Beispiel kein Handy beim Essen und nicht im Schlafzimmer. || هذا صحيح، لكن لذلك لا يحتاج المرء إلى هاتف ذكي. | أعتقد أن الأهمّ هو قواعد واضحة، مثلاً لا هاتف أثناء الأكل ولا في غرفة النوم.
+B: Da bin ich ganz deiner Meinung. | Und die Eltern müssen auch ein Vorbild sein. | Ich selbst schaue leider auch zu oft aufs Handy. || أنا متّفق معكِ تماماً. | والأهل يجب أن يكونوا أيضاً قدوة. | أنا نفسي للأسف أنظر إلى الهاتف كثيراً أيضاً.
+C: Ich auch! | Wie ist das eigentlich in Syrien? | Haben Kinder dort auch so früh ein Handy? || وأنا أيضاً! | كيف هو الأمر في سوريا في الحقيقة؟ | هل يكون للأطفال هناك أيضاً هاتف بهذا الوقت المبكّر؟
+B: In den Städten bekommen viele Kinder heute auch früh ein Handy. | Aber die Kinder spielen dort mehr draußen auf der Straße mit den Nachbarkindern. || في المدن يحصل كثير من الأطفال اليوم أيضاً على هاتف مبكّراً. | لكن الأطفال هناك يلعبون أكثر في الخارج في الشارع مع أطفال الجيران.
+A: Danke. | Frau Elif, was würden Sie Eltern raten? || شكراً. | سيدة إليف، بماذا تنصحين الأهل؟
+C: Ich würde sagen: erst ein einfaches Handy und später ein Smartphone mit Kinderschutz und festen Zeiten. | Und vor allem viel mit dem Kind sprechen. || أقول: أولاً هاتف بسيط، ولاحقاً هاتف ذكي مع حماية للأطفال وأوقات محدّدة. | وقبل كل شيء التحدّث كثيراً مع الطفل.
+A: Vielen Dank, das war Teil 2. || شكراً جزيلاً، كان هذا الجزء 2.
+p: In meinem Text geht es um … = في نصّي يدور الحديث عن …
+p: Er findet, dass … = هو يرى أن …
+p: Sie ist der Meinung, dass … = هي ترى أن …
+p: Die Meinung ist ganz anders = الرأي مختلف تماماً
+p: Das ist ein wichtiger Punkt = هذه نقطة مهمّة
+p: Da gebe ich … recht = هنا أوافق …
+p: Das stimmt, aber … = هذا صحيح، لكن …
+p: Da bin ich ganz deiner Meinung = أنا متّفق معك تماماً
+p: Wie ist das eigentlich in …? = كيف هو الأمر في …؟
+p: Ich würde sagen: … = أقول: …
+v: das Smartphone, -s = الهاتف الذكي
+v: die Grundschule, -n = المدرسة الابتدائية
+v: erreichen = يصل إلى (شخص بالهاتف)
+v: mit Technik umgehen = يتعامل مع التكنولوجيا
+v: sich konzentrieren = يركّز
+v: der Klassenchat, -s = مجموعة محادثة الصف
+v: der Neffe, -n = ابن الأخ / ابن الأخت
+v: die Note, -n = العلامة (الدرجة)
+v: das Vorbild, -er = القدوة
+v: der Kinderschutz = حماية الأطفال (إعدادات)
+tip: بنية الجزء 2: 1) لخّص رأي نصّك بجُمل قصيرة («In meinem Text geht es um … Er/Sie meint, dass …») دون قراءة الملاحظات حرفياً. 2) استمع لتلخيص شريكك وتفاعل معه. 3) احكِ عن تجربة شخصية (طفلك، أقاربك، بلدك). 4) عبّر عن رأيك ووافق أو اعترض بأدب. اطرح أيضاً أسئلة على شريكك، فالحوار يُقيَّم وليس الخطاب الفردي. المدّة حوالي 6 دقائق.
+q: Was meint Herr Wagner? || ماذا يرى السيد فاغنر؟ || Kinder brauchen kein Handy ;; *Kinder sollten ab acht ein Smartphone haben ;; Nur Lehrer brauchen Smartphones || هذا ما في نصّ باسل.
+q: Warum ist Frau Möller dagegen? || لماذا السيدة مولر ضدّ ذلك؟ || Smartphones sind zu teuer ;; *Kinder konzentrieren sich schlechter und es gibt Mobbing in Chats ;; Die Schule verbietet es || هذا ما في نصّ إليف.
+q: Was hat Basels Tochter? || ماذا عند ابنة باسل؟ || Ein Smartphone ;; *Ein einfaches Handy zum Telefonieren ;; Ein Tablet || «ein einfaches Handy … nur zum Telefonieren und für SMS».
+q: Was ist laut Elif wichtiger als das Gerät? || ما الأهمّ من الجهاز حسب إليف؟ || Ein teurer Vertrag ;; *Klare Regeln ;; Viele Spiele || «wichtiger sind klare Regeln».
+t: Ergänzen Sie: „In meinem Text geht es … einen Vater.“ || أكمل || um || um || «es geht um …» = يدور الحديث عن …
+
+=== int63 | 3 | pruefung | telc B1, Teil 2: Lieber auf dem Land oder in der Stadt? | الجزء 2: الريف أفضل أم المدينة؟
+@ الجزء 2 من امتحان telc B1 بموضوع آخر. المشاركان طارق (من العراق) وأولغا (من أوكرانيا) قرأ كلٌّ منهما رأياً مختلفاً حول السؤال: هل العيش في الريف أفضل أم في المدينة الكبيرة؟
+A = Herr Lindner | فاحص | m
+B = Herr Tarek | مشارك في الامتحان | m
+C = Frau Olga | مشاركة في الامتحان | f
+A: Kommen wir zu Teil 2. | Ihr Thema ist: „Wo lebt man besser – auf dem Land oder in der Stadt?“ | Frau Olga, möchten Sie anfangen? || ننتقل إلى الجزء 2. | موضوعكما هو: «أين يعيش المرء بشكل أفضل — في الريف أم في المدينة؟» | سيدة أولغا، هل تريدين أن تبدئي؟
+C: Gern. | Mein Text ist von Herrn Brinkmann. | Er ist mit seiner Familie von Düsseldorf in ein Dorf am Niederrhein gezogen. | Er sagt, auf dem Land ist es ruhiger, die Mieten sind günstiger und die Kinder können im Garten spielen. | Ein Nachteil ist aber, dass man ohne Auto kaum etwas machen kann. || بكل سرور. | نصّي للسيد برينكمان. | انتقل مع عائلته من دوسلدورف إلى قرية في منطقة نيدرراين. | يقول إن الريف أهدأ، والإيجارات أرخص، والأطفال يستطيعون اللعب في الحديقة. | لكن العيب أن المرء لا يستطيع فعل شيء تقريباً دون سيارة.
+B: Danke. | In meinem Text spricht Frau Çelik, sie wohnt in Köln. | Sie möchte nie auf dem Land wohnen. | Für sie ist wichtig, dass alles in der Nähe ist: Arbeit, Ärzte, Geschäfte und Kultur. | Sie gibt aber zu, dass die Stadt laut und teuer ist. || شكراً. | في نصّي تتحدث السيدة تشيليك، وهي تسكن في كولونيا. | لا تريد أبداً أن تسكن في الريف. | المهمّ بالنسبة لها أن يكون كل شيء قريباً: العمل، والأطباء، والمحلات، والثقافة. | لكنها تعترف بأن المدينة صاخبة وغالية.
+C: Und was denkst du? | Wo möchtest du lieber leben? || وما رأيك؟ | أين تفضّل أن تعيش؟
+B: Ich komme aus Bagdad, also aus einer sehr großen Stadt. | Am Anfang war Wesel für mich fast zu klein und zu ruhig. | Aber heute gefällt es mir, weil es nicht so stressig ist. || أنا من بغداد، أي من مدينة كبيرة جداً. | في البداية كانت فيزل بالنسبة لي صغيرة وهادئة أكثر من اللازم تقريباً. | لكنها اليوم تعجبني، لأنها ليست مرهقة إلى هذا الحد.
+C: Bei mir ist es umgekehrt. | Ich komme aus einem kleinen Dorf in der Ukraine. | Hier wohne ich in Duisburg, und ich finde die vielen Möglichkeiten toll. || عندي الأمر بالعكس. | أنا من قرية صغيرة في أوكرانيا. | هنا أسكن في دويسبورغ، وأجد الإمكانيات الكثيرة رائعة.
+B: Welche Möglichkeiten meinst du genau? || أيّ إمكانيات تقصدين بالضبط؟
+C: Zum Beispiel gibt es viele Sprachkurse, und ich finde leichter Arbeit. | Und mit Bus und Bahn komme ich überall hin, ich brauche kein Auto. || مثلاً توجد دورات لغة كثيرة، وأجد عملاً بسهولة أكبر. | وبالحافلة والقطار أصل إلى كل مكان، ولا أحتاج إلى سيارة.
+B: Das ist ein großer Vorteil, da hast du recht. | Auf dem Land fährt der Bus manchmal nur einmal pro Stunde. | Aber für Familien finde ich das Land besser, weil die Kinder mehr Natur haben. || هذه ميزة كبيرة، معكِ حقّ. | في الريف تمرّ الحافلة أحياناً مرة واحدة فقط في الساعة. | لكن للعائلات أرى أن الريف أفضل، لأن الأطفال يحظون بطبيعة أكثر.
+C: Das kann ich verstehen. | Aber in der Stadt gibt es auch Parks und Spielplätze. | Ich glaube, es kommt auf die Lebensphase an. || أستطيع أن أفهم ذلك. | لكن في المدينة توجد أيضاً حدائق وساحات لعب. | أعتقد أن الأمر يعتمد على مرحلة الحياة.
+B: Wie meinst du das? || ماذا تقصدين بذلك؟
+C: Wenn man jung ist und Arbeit sucht, ist die Stadt praktischer. | Mit kleinen Kindern oder im Alter ist vielleicht das Land schöner. || عندما يكون المرء شاباً ويبحث عن عمل، تكون المدينة أكثر عملية. | ومع أطفال صغار أو في الشيخوخة ربما يكون الريف أجمل.
+B: Das ist ein guter Kompromiss. | Eine mittlere Stadt wie Wesel ist dann vielleicht die beste Lösung für alle! || هذا حلّ وسط جيد. | مدينة متوسطة مثل فيزل ربما تكون عندها أفضل حلّ للجميع!
+A: Herr Tarek, wie ist das Leben in der Stadt in Ihrem Heimatland im Vergleich zu Deutschland? || سيد طارق، كيف هي الحياة في المدينة في بلدك مقارنةً بألمانيا؟
+B: In Bagdad ist das Leben viel lauter und der Verkehr ist sehr chaotisch. | Dafür sind die Geschäfte bis spät in die Nacht offen, auch am Sonntag. | Das vermisse ich hier manchmal. || في بغداد الحياة أكثر صخباً بكثير، والمرور فوضوي جداً. | في المقابل تكون المحلات مفتوحة حتى وقت متأخّر من الليل، حتى يوم الأحد. | وهذا ما أفتقده هنا أحياناً.
+A: Vielen Dank, das war Teil 2. || شكراً جزيلاً، كان هذا الجزء 2.
+p: Mein Text ist von … = نصّي لـ…
+p: Ein Nachteil ist aber, dass … = لكن العيب أن …
+p: Sie gibt aber zu, dass … = لكنها تعترف بأن …
+p: Bei mir ist es umgekehrt = عندي الأمر بالعكس
+p: Welche … meinst du genau? = أيّ … تقصد بالضبط؟
+p: Das ist ein großer Vorteil = هذه ميزة كبيرة
+p: Das kann ich verstehen, aber … = أستطيع أن أفهم ذلك، لكن …
+p: Es kommt auf … an = الأمر يعتمد على …
+p: Das ist ein guter Kompromiss = هذا حلّ وسط جيد
+p: Das vermisse ich = أفتقد ذلك
+v: das Dorf, -¨er = القرية
+v: auf dem Land = في الريف
+v: die Miete, -n = الإيجار
+v: der Nachteil, -e / der Vorteil, -e = العيب / الميزة
+v: stressig = مرهق / مُجهِد
+v: umgekehrt = بالعكس
+v: die Möglichkeit, -en = الإمكانية / الفرصة
+v: die Lebensphase, -n = مرحلة الحياة
+v: der Kompromiss, -e = الحلّ الوسط
+v: chaotisch = فوضوي
+tip: في الجزء 2 استعمل عبارات المقارنة: «Ein Vorteil ist …, ein Nachteil ist …»، «Bei mir ist es umgekehrt»، «Es kommt darauf an …». اسأل شريكك عن التفاصيل («Wie meinst du das?»)، فهذا يُظهر أنك تستمع وتتفاعل. والفاحص يسأل أحياناً في النهاية عن بلدك — حضّر جملتين أو ثلاثاً للمقارنة بين بلدك وألمانيا.
+q: Wohin ist Herr Brinkmann gezogen? || إلى أين انتقل السيد برينكمان؟ || Nach Köln ;; *In ein Dorf am Niederrhein ;; Nach Düsseldorf || هذا ما في نصّ أولغا.
+q: Was ist für Frau Çelik wichtig? || ما المهمّ بالنسبة للسيدة تشيليك؟ || Ein großer Garten ;; *Dass alles in der Nähe ist ;; Ruhe || «dass alles in der Nähe ist».
+q: Woher kommt Olga? || من أين أولغا؟ || Aus einer Großstadt ;; *Aus einem kleinen Dorf in der Ukraine ;; Aus Bagdad || «aus einem kleinen Dorf in der Ukraine».
+q: Was vermisst Tarek manchmal? || ماذا يفتقد طارق أحياناً؟ || Den Verkehr ;; *Dass die Geschäfte bis spät und am Sonntag offen sind ;; Den Regen || هذا ما قاله.
+t: Ergänzen Sie: „Ich glaube, es kommt auf die Lebensphase …“ || أكمل || an || an || «es kommt auf etwas an» = يعتمد على شيء.
+
+=== int64 | 2 | pruefung | telc B1, Teil 3: Ein Abschiedsfest für die Kursleiterin planen | الجزء 3: التخطيط لحفلة وداع لمعلّمة الدورة
+@ الجزء 3 (حوالي 6 دقائق): المشاركان يخطّطان معاً لشيء ما بمساعدة نقاط على ورقة المهمة. المهمة هنا: دورة الألمانية تنتهي، والمعلّمة السيدة كوخ ستنتقل إلى مدينة أخرى. يريدان تنظيم حفلة وداع لها: متى؟ أين؟ الطعام والشراب؟ هدية؟ من يفعل ماذا؟
+A = Frau Dr. Wendt | فاحصة | f
+B = Herr Basel | مشارك في الامتحان | m
+C = Frau Elif | مشاركة في الامتحان | f
+A: Wir kommen jetzt zu Teil 3. | Ihr Deutschkurs ist bald zu Ende, und Ihre Kursleiterin Frau Koch zieht in eine andere Stadt. | Sie möchten zusammen ein Abschiedsfest für sie organisieren. | Bitte beginnen Sie. || ننتقل الآن إلى الجزء 3. | دورة الألمانية ستنتهي قريباً، ومعلّمتكما السيدة كوخ ستنتقل إلى مدينة أخرى. | تريدان أن تنظّما معاً حفلة وداع لها. | تفضّلا وابدآ.
+C: Basel, was meinst du, wann sollen wir das Fest machen? || باسل، ما رأيك، متى نقيم الحفلة؟
+B: Ich schlage vor, am letzten Kurstag, das ist der Freitag nach der Prüfung. | Dann sind alle noch da. || أقترح في آخر يوم من الدورة، وهو يوم الجمعة بعد الامتحان. | عندها يكون الجميع ما زالوا موجودين.
+C: Gute Idee. | Aber nicht während des Unterrichts, sondern danach, so um 12 Uhr? || فكرة جيدة. | لكن ليس أثناء الدرس، بل بعده، حوالي الساعة الثانية عشرة؟
+B: Einverstanden. | Und wo? | Wir könnten in ein Restaurant gehen. || موافق. | وأين؟ | يمكننا أن نذهب إلى مطعم.
+C: Hm, ein Restaurant ist für viele zu teuer. | Wie wäre es, wenn wir im Kursraum feiern? | Wir fragen die Sprachschule, ob das erlaubt ist. || همم، المطعم غالٍ على كثيرين. | ما رأيك أن نحتفل في قاعة الدورة؟ | نسأل مدرسة اللغة إن كان ذلك مسموحاً.
+B: Das ist besser, da hast du recht. | Wenn das Wetter schön ist, können wir auch in den Park gegenüber gehen. || هذا أفضل، معكِ حقّ. | وإذا كان الطقس جميلاً، نستطيع أيضاً أن نذهب إلى الحديقة المقابلة.
+C: Super. | Und was ist mit dem Essen? || رائع. | وماذا عن الطعام؟
+B: Jeder bringt etwas aus seinem Heimatland mit. | Ich bringe zum Beispiel Hummus und Fladenbrot mit. || كل واحد يُحضر شيئاً من بلده. | أنا مثلاً أُحضر حمّصاً وخبزاً عربياً.
+C: Das gefällt mir, dann haben wir ein internationales Buffet! | Ich mache Börek. | Wir sollten aber eine Liste machen, damit nicht alle Kuchen mitbringen. | Und wir schreiben dazu, ob etwas vegetarisch ist oder Schweinefleisch enthält. || هذا يعجبني، فيكون عندنا بوفيه دولي! | أنا سأصنع بورك. | لكن يجب أن نعمل قائمة، حتى لا يُحضر الجميع كعكاً. | ونكتب بجانبه إن كان الطبق نباتياً أو فيه لحم خنزير.
+B: Sehr gut, daran habe ich nicht gedacht. | Getränke kaufe ich, Wasser, Saft und Tee. | Was schenken wir Frau Koch? || ممتاز، لم أفكّر في ذلك. | المشروبات أشتريها أنا: ماء، وعصير، وشاي. | ماذا نهدي السيدة كوخ؟
+C: Vielleicht sammeln wir Geld, jeder fünf Euro. | Davon kaufen wir einen Blumenstrauß und einen Gutschein für eine Buchhandlung, sie liest doch so gern. || ربما نجمع مالاً، خمسة يورو من كل واحد. | ونشتري بها باقة ورد وقسيمة لمكتبة لبيع الكتب، فهي تحبّ القراءة كثيراً.
+B: Und dazu eine große Karte, auf die alle etwas auf Deutsch schreiben! || وبطاقة كبيرة معها، يكتب فيها الجميع شيئاً بالألمانية!
+C: Das ist eine schöne Idee, darüber freut sie sich bestimmt. | Wer sammelt das Geld? || هذه فكرة جميلة، ستفرح بها بالتأكيد. | من يجمع المال؟
+B: Das kann ich machen. | Ich bin ja auch Kurssprecher. | Kannst du die Blumen und den Gutschein kaufen? || أستطيع أن أفعل ذلك. | فأنا أيضاً ممثّل الدورة. | هل تستطيعين شراء الورد والقسيمة؟
+C: Ja, klar. | Und ich frage morgen die Schulleitung wegen des Raums. | Dann schreibe ich in unsere WhatsApp-Gruppe, aber heimlich, ohne Frau Koch! || نعم، طبعاً. | وأنا أسأل غداً إدارة المدرسة بخصوص القاعة. | ثم أكتب في مجموعة الواتساب لدينا، لكن سرّاً، دون السيدة كوخ!
+B: Perfekt. | Also: Freitag um 12 Uhr im Kursraum, internationales Buffet, ich sammle das Geld und kaufe die Getränke, du kümmerst dich um das Geschenk und den Raum. || ممتاز. | إذن: يوم الجمعة الساعة الثانية عشرة في قاعة الدورة، بوفيه دولي، أنا أجمع المال وأشتري المشروبات، وأنتِ تتولّين الهدية والقاعة.
+A: Vielen Dank. | Das war Teil 3, und damit ist die Prüfung zu Ende. || شكراً جزيلاً. | كان هذا الجزء 3، وبذلك انتهى الامتحان.
+p: Was meinst du, wann …? = ما رأيك، متى …؟
+p: Ich schlage vor, … = أقترح …
+p: Wir könnten … = يمكننا أن …
+p: Wie wäre es, wenn wir …? = ما رأيك أن …؟
+p: Das ist besser, da hast du recht = هذا أفضل، معك حقّ
+p: Daran habe ich nicht gedacht = لم أفكّر في ذلك
+p: Das kann ich machen = أستطيع أن أفعل ذلك
+p: Kannst du … übernehmen / kaufen? = هل تستطيع أن تتولّى / تشتري …؟
+p: Du kümmerst dich um … = أنت تتولّى أمر …
+p: Also: … = إذن (للتلخيص): …
+v: das Abschiedsfest, -e = حفلة الوداع
+v: die Kursleiterin, -nen = معلّمة الدورة
+v: der Kursraum, -¨e = قاعة الدورة
+v: das Buffet, -s = البوفيه
+v: vegetarisch = نباتي
+v: der Blumenstrauß, -¨e = باقة الورد
+v: der Gutschein, -e = القسيمة / بطاقة الهدية
+v: die Buchhandlung, -en = مكتبة لبيع الكتب
+v: der Kurssprecher, - = ممثّل الدورة
+v: heimlich = سرّاً
+tip: في الجزء 3 يُقيَّم التعاون: اقترح («Ich schlage vor …»، «Wie wäre es, wenn …?»)، وتفاعل مع اقتراحات شريكك بالموافقة أو بالرفض المهذّب مع بديل («Hm, das ist zu teuer. Wie wäre es …?»). وزّعا المهام («Wer macht was?»)، وفي النهاية لخّص الخطة بجملة «Also: …». لا يجب أن يكون الحلّ مثالياً، المهمّ أن تتحدّثا معاً بشكل طبيعي.
+q: Wann soll das Fest sein? || متى ستكون الحفلة؟ || Am Montag ;; *Am letzten Kurstag um 12 Uhr ;; Am Abend vor der Prüfung || هذا ما اتفقا عليه.
+q: Warum feiern sie nicht im Restaurant? || لماذا لا يحتفلان في مطعم؟ || Es ist zu weit ;; *Es ist für viele zu teuer ;; Frau Koch mag keine Restaurants || «ein Restaurant ist für viele zu teuer».
+q: Was schenken sie Frau Koch? || ماذا يهديان السيدة كوخ؟ || Ein Buch über Syrien ;; *Blumen, einen Gutschein für eine Buchhandlung und eine Karte ;; Nur Geld || هذا ما اقترحاه.
+q: Was macht Basel? || ماذا يفعل باسل؟ || Er kauft die Blumen ;; *Er sammelt das Geld und kauft die Getränke ;; Er fragt die Schulleitung || هذا ما لخّصه.
+t: Ergänzen Sie: „Ich … vor, am letzten Kurstag zu feiern.“ || أكمل || schlage || schlage || «Ich schlage vor …» = أقترح …
+
+=== int65 | 2 | pruefung | telc B1, Teil 3: Einer Freundin beim Umzug helfen | الجزء 3: مساعدة صديقة في الانتقال
+@ الجزء 3 من امتحان telc B1 بمهمّة أخرى: صديقتكما ناديا تنتقل بعد ثلاثة أسابيع إلى شقة جديدة، وليس عندها مال لشركة نقل. تريدان مساعدتها: متى؟ السيارة؟ الكراتين؟ الطعام؟ الأطفال؟ من يفعل ماذا؟
+A = Herr Lindner | فاحص | m
+B = Herr Tarek | مشارك في الامتحان | m
+C = Frau Olga | مشاركة في الامتحان | f
+A: Kommen wir zu Teil 3. | Ihre Freundin Nadia zieht in drei Wochen um und hat kein Geld für eine Umzugsfirma. | Planen Sie zusammen, wie Sie ihr helfen können. || ننتقل إلى الجزء 3. | صديقتكما ناديا ستنتقل بعد ثلاثة أسابيع وليس عندها مال لشركة نقل. | خطّطا معاً كيف تستطيعان مساعدتها.
+B: Olga, wollen wir zuerst über den Termin sprechen? | Ich finde, ein Samstag ist am besten, da haben die meisten frei. || أولغا، هل نتحدث أولاً عن الموعد؟ | أرى أن يوم السبت هو الأفضل، ففيه يكون معظم الناس في إجازة.
+C: Ja, Samstag passt mir gut. | Wir sollten aber früh anfangen, vielleicht um acht Uhr, dann sind wir am Nachmittag fertig. || نعم، السبت يناسبني جيداً. | لكن يجب أن نبدأ مبكّراً، ربما الساعة الثامنة، فننتهي بعد الظهر.
+B: Um acht ist ein bisschen früh, aber okay. | Wie transportieren wir die Möbel? | Nadia hat ja kein Auto. || الثامنة مبكّرة قليلاً، لكن لا بأس. | كيف ننقل الأثاث؟ | ناديا ليس عندها سيارة.
+C: Wir könnten einen Transporter mieten. | Ich habe aber nur einen Führerschein für das Auto. | Darf man mit dem normalen Führerschein einen Transporter fahren? || يمكننا أن نستأجر شاحنة صغيرة. | لكن عندي رخصة للسيارة فقط. | هل يُسمح بقيادة شاحنة صغيرة برخصة القيادة العادية؟
+B: Ja, bis 3,5 Tonnen geht das mit Klasse B. | Ich kann den Transporter fahren, ich habe das schon oft gemacht. | Ich reserviere ihn auch. || نعم، حتى 3,5 طن ممكن برخصة الفئة B. | أستطيع أنا أن أقود الشاحنة، فعلت ذلك كثيراً. | وسأحجزها أيضاً.
+C: Super, das ist sehr wichtig. | Und Nadia braucht Umzugskartons. | Im Supermarkt bekommt man manchmal kostenlos Kartons. || رائع، هذا مهمّ جداً. | وناديا تحتاج إلى كراتين للنقل. | في السوبرماركت يحصل المرء أحياناً على كراتين مجاناً.
+B: Gute Idee. | Kannst du dich darum kümmern und ihr beim Einpacken helfen? || فكرة جيدة. | هل تستطيعين أن تتولّي ذلك وتساعديها في التغليف؟
+C: Ja, das mache ich in der Woche vorher. | Wie viele Leute brauchen wir zum Tragen? | Nadia wohnt im dritten Stock ohne Aufzug. || نعم، سأفعل ذلك في الأسبوع الذي يسبقه. | كم شخصاً نحتاج للحمل؟ | ناديا تسكن في الطابق الثالث دون مصعد.
+B: Oh, das ist anstrengend. | Ich denke, wir brauchen mindestens sechs Personen. | Ich frage zwei Kollegen und meinen Bruder. || أوه، هذا متعب. | أعتقد أننا نحتاج إلى ستة أشخاص على الأقل. | سأسأل زميلين وأخي.
+C: Und ich frage die Leute aus unserem Deutschkurs. | Was ist mit Nadias Kindern? | Beim Umzug ist es für kleine Kinder zu gefährlich. || وأنا أسأل الناس من دورة الألمانية. | وماذا عن أطفال ناديا؟ | أثناء النقل الوضع خطير جداً على الأطفال الصغار.
+B: Vielleicht können sie den Tag bei ihrer Oma oder bei einer Nachbarin verbringen. | Das soll Nadia selbst organisieren. || ربما يستطيعون قضاء اليوم عند جدّتهم أو عند جارة. | ناديا نفسها تنظّم ذلك.
+C: Einverstanden. | Und wer hilft, braucht Essen und Getränke. | Ich koche am Freitag eine große Suppe, und wir bestellen mittags Pizza. || موافقة. | ومن يساعد يحتاج إلى طعام ومشروبات. | أنا أطبخ يوم الجمعة شوربة كبيرة، وفي الظهر نطلب بيتزا.
+B: Lecker! | Ich bringe Wasser und Werkzeug mit, für die Schränke und die Lampen. | Wir müssen die Möbel ja auch wieder aufbauen. || لذيذ! | أنا أُحضر الماء والأدوات، للخزائن والمصابيح. | فيجب أن نركّب الأثاث مرة أخرى أيضاً.
+C: Stimmt. | Also, fassen wir zusammen: Samstag um acht, du fährst den Transporter und bringst Werkzeug mit, ich besorge die Kartons und das Essen, und wir beide suchen Helfer. || صحيح. | إذن، لنلخّص: السبت الساعة الثامنة، أنت تقود الشاحنة وتُحضر الأدوات، وأنا أؤمّن الكراتين والطعام، وكلانا نبحث عن مساعدين.
+B: Genau. | Ich rufe Nadia heute Abend an und erzähle ihr alles. || بالضبط. | سأتصل بناديا هذا المساء وأحكي لها كل شيء.
+A: Vielen Dank, das war Teil 3. || شكراً جزيلاً، كان هذا الجزء 3.
+p: Wollen wir zuerst über … sprechen? = هل نتحدث أولاً عن …؟
+p: Samstag passt mir gut = السبت يناسبني جيداً
+p: Wir sollten früh anfangen = يجب أن نبدأ مبكّراً
+p: Wir könnten … mieten = يمكننا أن نستأجر …
+p: Kannst du dich darum kümmern? = هل تستطيع أن تتولّى ذلك؟
+p: Das mache ich = سأفعل ذلك
+p: Ich denke, wir brauchen mindestens … = أعتقد أننا نحتاج على الأقل …
+p: Das soll … selbst organisieren = … نفسه ينظّم ذلك
+p: Fassen wir zusammen: … = لنلخّص: …
+v: der Umzug, -¨e = الانتقال (من سكن إلى آخر)
+v: die Umzugsfirma, -firmen = شركة النقل
+v: der Transporter, - = الشاحنة الصغيرة (فان)
+v: der Umzugskarton, -s = كرتونة النقل
+v: einpacken = يغلّف / يحزم
+v: der Aufzug, -¨e = المصعد
+v: tragen = يحمل
+v: das Werkzeug, -e = الأداة / العُدّة
+v: aufbauen = يركّب
+v: besorgen = يؤمّن / يحضر
+tip: في الجزء 3 ابدأ بنقطة من الورقة («Wollen wir zuerst über den Termin sprechen?») وانتقل من نقطة إلى أخرى. أضف أفكاراً من عندك (مثل الأطفال أو الأدوات)، فهذا يرفع العلامة. ولا تنسَ التلخيص في النهاية: «Fassen wir zusammen: …». معلومة مفيدة: برخصة القيادة من الفئة B يُسمح بقيادة مركبات حتى 3,5 طن.
+q: An welchem Tag ist der Umzug? || في أيّ يوم الانتقال؟ || Am Freitag ;; *Am Samstag ;; Am Sonntag || «ein Samstag ist am besten».
+q: Wer fährt den Transporter? || من يقود الشاحنة؟ || Olga ;; *Tarek ;; Nadia || «Ich kann den Transporter fahren».
+q: Warum braucht man viele Helfer? || لماذا يحتاجون إلى مساعدين كثيرين؟ || Nadia hat viele Möbel aus Glas ;; *Nadia wohnt im dritten Stock ohne Aufzug ;; Der Transporter ist sehr klein || «im dritten Stock ohne Aufzug».
+q: Was macht Olga? || ماذا تفعل أولغا؟ || Sie fährt den Transporter ;; *Sie besorgt die Kartons und das Essen ;; Sie passt auf die Kinder auf || هذا ما لخّصته.
+t: Ergänzen Sie: „Kannst du dich … kümmern?“ || أكمل || darum || darum || «sich um etwas kümmern» = يتولّى أمر شيء.

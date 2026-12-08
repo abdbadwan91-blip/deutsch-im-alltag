@@ -33,14 +33,16 @@ DA.setMeta({
     service: { ar: "البريد والبنك والخدمات", de: "Post, Bank & Service", icon: "mail", color: "#9333ea" },
     telefon: { ar: "المكالمات الهاتفية", de: "Telefonieren", icon: "phone-call", color: "#0369a1" },
     freizeit: { ar: "الدعوات ووقت الفراغ", de: "Freizeit & Einladungen", icon: "party-popper", color: "#e11d48" },
+    vertraege: { ar: "العقود والتأمينات", de: "Verträge & Versicherungen", icon: "list-checks", color: "#4d7c0f" },
+    pruefung: { ar: "الامتحان", de: "Prüfung", icon: "badge-check", color: "#a21caf" },
     religion: { ar: "الإسلام في الحياة اليومية", de: "Islam im Alltag", icon: "moon-star", color: "#0f766e" }
   },
   /* Die großen Dialoglisten (Feld col in den Dialogen) */
   collections: [
     { id: "med", ar: "عند الطبيب", de: "Beim Arzt", icon: "stethoscope", color: "#059669", sub: "50 حواراً: ألم الظهر، طبيب الأسنان، الأطفال، الطوارئ، الصيدلية…" },
     { id: "amt", ar: "الجوب سنتر والمساعدات والدوائر", de: "Jobcenter, Sozialamt & Beratung", icon: "building-2", color: "#1d4ed8", sub: "50 حواراً: Grundsicherungsgeld، الاعتراض، بدل السكن، مكتب الأجانب، الاستشارات…" },
-    { id: "int", ar: "المقابلات والمراجعات الرسمية", de: "Vorstellungsgespräche & Behörden", icon: "briefcase-business", color: "#7c3aed", sub: "50 حواراً: مقابلات عمل، عقد العمل، الشرطة، المدرسة، الأحوال المدنية…" },
-    { id: "top", ar: "أكثر المحادثات طلباً", de: "Die gefragtesten Alltagsgespräche", icon: "star", color: "#d97706", sub: "50 حواراً: المطعم والمخبز، السوبرماركت والملابس، السؤال عن الطريق، التذاكر والفندق، البريد والبنك، المكالمات، الدعوات، الحياة في العمل…" },
+    { id: "int", ar: "المقابلات والمراجعات الرسمية", de: "Vorstellungsgespräche & Behörden", icon: "briefcase-business", color: "#7c3aed", sub: "65 حواراً: مقابلات عمل، عقد العمل، مشاكل العمل، الشرطة، المدرسة، السيارة، امتحان telc B1 الشفهي…" },
+    { id: "top", ar: "أكثر المحادثات طلباً", de: "Die gefragtesten Alltagsgespräche", icon: "star", color: "#d97706", sub: "75 حواراً: المطعم والمخبز، السوبرماركت والملابس، الطريق والفندق، البريد والبنك، التعارف والمجاملات، العنصرية والتمييز، السكن والمؤجّر، العقود والتأمينات…" },
     { id: "isl", ar: "أسئلة عن الإسلام", de: "Fragen zum Islam im Alltag", icon: "moon-star", color: "#0f766e", sub: "18 حواراً: رمضان، الطعام الحلال، الصلاة والجمعة، العيد، الحجاب، المسجد، التعزية، معنى الجهاد، التوكّل، دعوة عيد الميلاد، الحج، عيسى ومريم، الكعبة والقبلة… (للتدرّب على اللغة فقط)" }
   ],
   /* Wort- und Satzlisten (data/list_*.js) */
@@ -53,7 +55,7 @@ DA.setMeta({
   groups: [
     { id: "everyday", ar: "اليوميات والأساسيات", de: "Alltag & Grundlagen", icon: "house", color: "#c45c26", bg: "#fdf0e6", ink: "#7a3410", bgDark: "#2a1a12", inkDark: "#fed7aa", core: true, cols: ["top"], sub: "الحوارات الأساسية وأكثر المحادثات طلباً في الحياة اليومية" },
     { id: "amt", ar: "الدوائر والجوب سنتر", de: "Amt & Jobcenter", icon: "landmark", color: "#4338ca", bg: "#eef0f8", ink: "#1e1b4b", bgDark: "#1a1830", inkDark: "#c7d2fe", cols: ["amt"], sub: "الجوب سنتر، المساعدات الاجتماعية، مكتب الأجانب والاستشارات" },
-    { id: "work", ar: "العمل والمقابلات", de: "Arbeit & Bewerbung", icon: "briefcase-business", color: "#d97706", bg: "#fff7e6", ink: "#7c2d12", bgDark: "#2a1c0a", inkDark: "#fde68a", cols: ["int"], sub: "مقابلات العمل، العقود، الشرطة، المدرسة والأحوال المدنية" },
+    { id: "work", ar: "العمل والمقابلات", de: "Arbeit & Bewerbung", icon: "briefcase-business", color: "#d97706", bg: "#fff7e6", ink: "#7c2d12", bgDark: "#2a1c0a", inkDark: "#fde68a", cols: ["int"], sub: "مقابلات العمل، مشاكل العمل، الشرطة، المدرسة، السيارة وامتحان telc B1 الشفهي" },
     { id: "health", ar: "الصحة والطبيب", de: "Gesundheit & Arzt", icon: "stethoscope", color: "#0369a1", bg: "#e8f2fb", ink: "#0c4a6e", bgDark: "#0b1c28", inkDark: "#bae6fd", cols: ["med"], sub: "العيادة، الصيدلية، الأطفال، الأسنان والطوارئ" },
     { id: "fahrschule", ar: "تعليم السياقة", de: "Fahrschule", icon: "car-front", color: "#dc4a1d", bg: "#fff0eb", ink: "#7f1d1d", bgDark: "#2a120c", inkDark: "#fed7aa", lists: ["fahrschule"], sub: "ما يقوله المدرّب والفاحص، الإشارات، الأولوية والامتحان" },
     { id: "umgang", ar: "لغة الشارع", de: "Umgangssprache", icon: "messages-square", color: "#7e22ce", bg: "#f5eef9", ink: "#581c87", bgDark: "#1e1230", inkDark: "#e9d5ff", lists: ["umgang"], sub: "العامية الألمانية: ردود فعل، لغة الشباب ولهجة الرور" },
