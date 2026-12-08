@@ -14,6 +14,7 @@ const PACKS = [
   { id: "fahrschule", src: "data/list_fahrschule.js", kind: "list" },
   { id: "umgang", src: "data/list_umgang.js", kind: "list" },
   { id: "islam", src: "data/list_islam.js", kind: "list" },
+  { id: "abk", src: "data/list_abk.js", kind: "list" },
   { id: "lexicon2", src: "data/lexicon2.js", kind: "lex" },
   { id: "wordaudio", src: "data/wordaudio.js", kind: "wordaudio" },
 ];

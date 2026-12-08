@@ -1457,6 +1457,200 @@ Schlitzohr|ماكر ظريف|n|das Schlitzohr
 tanzen|يرقص|v|tanzte, hat getanzt
 Westentasche|جيب الصدرية|f|die Westentasche
 Zähnen|أسنان|pl|der Zahn
+Abbildung|صورة / رسم توضيحي (في كتاب أو نص)|f|die Abbildung
+Absatz|فقرة (في نص أو قانون)|m|der Absatz
+Absender|المرسِل|m|der Absender
+Abstellraum|غرفة تخزين صغيرة|m|der Abstellraum
+Account|حساب (على الإنترنت أو البنك)||من الإنجليزية
+ähnlich|مشابه، شبيه|adj|ähnlich
+Akten|ملفات، أوراق رسمية|pl|die Akte
+Aktiengesellschaft|شركة مساهمة|f|die Aktiengesellschaft
+Allgemeiner|العام (تصريف: allgemein)|adj|allgemein
+Altbau|مبنى قديم|m|der Altbau
+anderem|آخر (في: unter anderem = من بين أمور أخرى)|adj|ander-
+Angabe|معلومة، بيان|f|die Angabe
+Angestellten-Krankenkasse|صندوق تأمين صحي للموظفين|f|die Krankenkasse
+Anhang|مرفق (ملف ملحق)|m|der Anhang
+Anmerkung|ملاحظة|f|die Anmerkung
+annum|سنة (من اللاتينية: per annum = في السنة)||لاتينية
+Appartement|شقة صغيرة|n|das Appartement
+Arbeitnehmer|العامل (الموظف)|m|der Arbeitnehmer
+Area|منطقة||من الإنجليزية
+Artikel|مادة (في قانون)؛ مقال؛ أداة تعريف؛ منتج|m|der Artikel
+Artikelnummer|رقم المنتج|f|die Artikelnummer
+Arts|آداب (علوم إنسانية)||من الإنجليزية
+Aufenthaltsgesetz|قانون الإقامة|n|das Aufenthaltsgesetz
+Auflage|طبعة (الكتاب)|f|die Auflage
+Auftrag|تكليف، طلب عمل، مهمة|m|der Auftrag
+Auszubildende|المتدرّب / المتدرّبة (في مهنة)|m|der/die Auszubildende
+Auszubildender|المتدرّب في مهنة (مذكر)|m|der Auszubildende
+Automobil-Club|نادي السيارات|m|der Automobil-Club
+Bachelor|بكالوريوس (الدرجة الجامعية الأولى)|m|der Bachelor
+back|رجوع، عودة||من الإنجليزية
+Bankleitzahl|رمز البنك (القديم)|f|die Bankleitzahl
+Be|يكون (من الإنجليزية: be)||من الإنجليزية
+beispielsweise|على سبيل المثال|adv|beispielsweise
+beschränkter|محدود (تصريف: beschränkt)|adj|beschränkt
+Betreff|الموضوع (سطر الموضوع)|m|der Betreff
+Betriebskrankenkasse|صندوق تأمين صحي تابع لشركة|f|die Betriebskrankenkasse
+Betriebswirtschaftslehre|إدارة الأعمال|f|die Betriebswirtschaftslehre
+beziehungsweise|أو بالأحرى، وبالتحديد|konj|beziehungsweise
+bezüglich|بخصوص|prep|bezüglich + Genitiv
+Blindkopie|نسخة مخفية (لا يراها بقية المستلمين)|f|die Blindkopie
+Bundesagentur|الوكالة الاتحادية|f|die Bundesagentur
+Bundesamt|المكتب الاتحادي|n|das Bundesamt
+Bundesausbildungsförderungsgesetz|قانون دعم التعليم والتدريب (BAföG)|n|das Bundesausbildungsförderungsgesetz
+Bundesrepublik|الجمهورية الاتحادية|f|die Bundesrepublik
+bürgerlichen|مدني (تصريف: bürgerlich)|adj|bürgerlich
+Bürgerliches|مدني (تصريف: bürgerlich)|adj|bürgerlich
+Business|أعمال، تجارة||من الإنجليزية
+By|بواسطة، عن طريق||من الإنجليزية
+care|عناية، رعاية||من الإنجليزية
+cetera|وبقية (من اللاتينية: et cetera)||لاتينية
+circa|حوالي، تقريباً|adv|circa
+Curriculum|منهج (من اللاتينية)||لاتينية
+Dachgeschoss|الطابق تحت السقف|n|das Dachgeschoss
+Datenschutz-Grundverordnung|اللائحة الأوروبية لحماية البيانات|f|die Datenschutz-Grundverordnung
+Datenverarbeitung|معالجة البيانات|f|die Datenverarbeitung
+Deutscher|ألماني (تصريف: deutsch)|adj|deutsch
+Diplom-Ingenieur|مهندس بدرجة ديبلوم|m|der Diplom-Ingenieur
+divers|متنوّع (الجنس الثالث في الأوراق الرسمية)|adj|divers
+doll|جداً، كثيراً (عامية)|adv|doll
+ebenda|في المصدر نفسه، في المكان نفسه|adv|ebenda
+ehemalig|سابق|adj|ehemalig
+Eigentumswohnung|شقة تمليك|f|die Eigentumswohnung
+eingetragener|مسجّل (تصريف: eingetragen)|adj|eingetragen
+Erstbezug|السكن الأول (شقة جديدة لم يسكنها أحد)|m|der Erstbezug
+exklusive|غير شامل|prep|exklusive
+Fachhochschule|جامعة العلوم التطبيقية|f|die Fachhochschule
+folgende|التالي، التالية (جمع)|adj|folgend
+Freiwilliges|تطوعي (تصريف: freiwillig)|adj|freiwillig
+Fußbodenheizung|تدفئة أرضية|f|die Fußbodenheizung
+Gäste-WC|مرحاض الضيوف|n|das Gäste-WC
+geborene|المولودة باسم (اسم العائلة قبل الزواج)|adj|geboren
+gegebenenfalls|عند الحاجة، إذا لزم الأمر|adv|gegebenenfalls
+gemäß|وفقاً لـ، حسب|prep|gemäß + Dativ
+genannt|المذكور، المسمّى|adj|nennen – genannt
+Geschäftsbedingungen|الشروط والأحكام|pl|die Geschäftsbedingung
+geschieden|مطلّق|adj|geschieden
+Geschirrspüler|غسّالة الصحون|m|der Geschirrspüler
+Gesetzbuch|مدوّنة قوانين|n|das Gesetzbuch
+gezeichnet|موقَّع (بتوقيع)|adj|zeichnen – gezeichnet
+Grundgesetz|القانون الأساسي (دستور ألمانيا)|n|das Grundgesetz
+Grüße|تحيّات|pl|der Gruß
+Haftung|مسؤولية (قانونية)|f|die Haftung
+haftungsbeschränkt|محدود المسؤولية|adj|haftungsbeschränkt
+Handelsgesellschaft|شركة تجارية|f|die Handelsgesellschaft
+Handelskammer|غرفة التجارة|f|die Handelskammer
+Handelsregister|السجلّ التجاري|n|das Handelsregister
+Haustiere|حيوانات أليفة|pl|das Haustier
+Heizkosten|تكاليف التدفئة|pl|die Heizkosten
+Herausgeber|المحرّر، الناشر|m|der Herausgeber
+Human|بشري||من الإنجليزية
+Identifier|معرّف||من الإنجليزية
+Identifikationsnummer|رقم التعريف|f|die Identifikationsnummer
+Industrie|الصناعة|f|die Industrie
+Inhaber|المالك|m|der Inhaber
+insbesondere|خصوصاً، بشكل خاص|adv|insbesondere
+Intercity|قطار بين المدن|m|der Intercity
+Intercity-Express|قطار سريع بين المدن الكبرى|m|der Intercity-Express
+International|دولي||من الإنجليزية
+Jahrhundert|قرن (مئة سنة)|n|das Jahrhundert
+Kalenderwoche|أسبوع التقويم (رقم الأسبوع في السنة)|f|die Kalenderwoche
+Kapitel|فصل (في كتاب)|n|das Kapitel
+Kaufmann|تاجر|m|der Kaufmann
+Kenntnisnahme|الاطّلاع، العلم|f|die Kenntnisnahme
+Kilogramm|كيلوغرام|n|das Kilogramm
+Kindertagesstätte|حضانة / روضة أطفال|f|die Kindertagesstätte
+Kommanditgesellschaft|شركة توصية بسيطة|f|die Kommanditgesellschaft
+Kraftfahrzeug|مركبة آلية (سيارة أو دراجة نارية)|n|das Kraftfahrzeug
+Lastkraftwagen|شاحنة|m|der Lastkraftwagen
+Laughing|يضحك||من الإنجليزية
+Lieferschein|إشعار التسليم|m|der Lieferschein
+loud|بصوت عالٍ||من الإنجليزية
+Maklercourtage|عمولة السمسار العقاري|f|die Maklercourtage
+männlich|ذكر، مذكّر|adj|männlich
+Master|ماجستير|m|der Master
+Medizin|الطب؛ دواء|f|die Medizin
+Mehrwertsteuer|ضريبة القيمة المضافة|f|die Mehrwertsteuer
+Migration|الهجرة|f|die Migration
+Milliarde|مليار|f|die Milliarde
+Milliarden|مليارات|pl|die Milliarde
+Milligramm|ملّيغرام|n|das Milligramm
+Million|مليون|f|die Million
+Millionen|ملايين|pl|die Million
+minimal|الحدّ الأدنى، أدنى|adj|minimal
+Minute|دقيقة|f|die Minute
+Mitteleuropäische|وسط أوروبا (تصريف: mitteleuropäisch)|adj|mitteleuropäisch
+Mobiltelefon|هاتف محمول|n|das Mobiltelefon
+Monatsmiete|إيجار شهري|f|die Monatsmiete
+Nettokaltmiete|الإيجار الصافي بدون تكاليف إضافية|f|die Nettokaltmiete
+Neubau|مبنى جديد|m|der Neubau
+Nichtraucher|غير مدخّن|m|der Nichtraucher
+Number|رقم||من الإنجليزية
+Obergeschoss|الطابق العلوي|n|das Obergeschoss
+of|من، لـ (إنجليزية: of)||من الإنجليزية
+öffentlicher|عام، حكومي (تصريف: öffentlich)|adj|öffentlich
+Ortskrankenkasse|صندوق التأمين الصحي المحلي|f|die Ortskrankenkasse
+out|خارج||من الإنجليزية
+Paragraph|مادة قانونية (§)|m|der Paragraph
+Payments|مدفوعات||من الإنجليزية
+Personenkraftwagen|سيارة ركّاب|m|der Personenkraftwagen
+Personennahverkehr|النقل العام القريب (داخل المدينة والمنطقة)|m|der Personennahverkehr
+Postleitzahl|الرمز البريدي|f|die Postleitzahl
+Postskriptum|ملاحظة إضافية بعد نهاية الرسالة|n|das Postskriptum
+procura|توكيل تجاري (من اللاتينية: per procura)||لاتينية
+Professor|بروفيسور، أستاذ جامعي|m|der Professor
+Regional-Express|قطار إقليمي سريع|m|der Regional-Express
+Regionalbahn|قطار إقليمي بطيء|f|die Regionalbahn
+Resources|موارد||من الإنجليزية
+right|الآن، تماماً (إنجليزية: right back = حالاً)||من الإنجليزية
+Science|علوم||من الإنجليزية
+Selbstbedienung|خدمة ذاتية|f|die Selbstbedienung
+siehe|انظر|v|sehen – siehe (أمر رسمي)
+Single|واحد، مفرد||من الإنجليزية
+sogenannt|ما يُسمّى|adj|sogenannt
+Soziales|اجتماعي (تصريف: sozial)|adj|sozial
+Sozialgesetzbuch|مدوّنة القانون الاجتماعي|n|das Sozialgesetzbuch
+Stadtschnellbahn|قطار المدينة السريع|f|die Stadtschnellbahn
+Stellplatz|موقف سيارة|m|der Stellplatz
+Steuerliche|ضريبي (تصريف: steuerlich)|adj|steuerlich
+Steuernummer|الرقم الضريبي|f|die Steuernummer
+Strafgesetzbuch|قانون العقوبات|n|das Strafgesetzbuch
+Straßenverkehrs-Ordnung|قانون السير على الطرق|f|die Straßenverkehrs-Ordnung
+Tausend|ألف|num|tausend
+Technischer|تقني (تصريف: technisch)|adj|technisch
+Telefax|فاكس|n|das Telefax
+Thanks|شكراً||من الإنجليزية
+the|أداة تعريف (إنجليزية)||من الإنجليزية
+Tiefgarage|مرآب تحت الأرض|f|die Tiefgarage
+Transaktionsnummer|رقم العملية (رمز تأكيد لمرة واحدة)|f|die Transaktionsnummer
+Überwachungsverein|جمعية الرقابة الفنّية|m|der Überwachungsverein
+umgangssprachlich|عامّي (في الكلام اليومي)|adj|umgangssprachlich
+Umsatzsteuer|ضريبة المبيعات|f|die Umsatzsteuer
+Umsatzsteuer-Identifikationsnummer|رقم التعريف الضريبي للمبيعات|f|die Umsatzsteuer-Identifikationsnummer
+Union|اتحاد|f|die Union
+Universität|جامعة|f|die Universität
+Untergeschoss|الطابق السفلي (تحت الأرض)|n|das Untergeschoss
+Untergrundbahn|مترو الأنفاق|f|die Untergrundbahn
+Unternehmergesellschaft|شركة رجل الأعمال (محدودة المسؤولية)|f|die Unternehmergesellschaft
+Vereinbarung|اتفاق|f|die Vereinbarung
+Verfasser|المؤلّف|m|der Verfasser
+Verhandlungsbasis|أساس التفاوض (السعر قابل للتفاوض)|f|die Verhandlungsbasis
+Vertretung|النيابة، التمثيل|f|die Vertretung
+verwitwet|أرمل / أرملة|adj|verwitwet
+vieles|أشياء كثيرة|pron|viel
+Vitae|حياة (من اللاتينية: Curriculum Vitae)||لاتينية
+Volkswirtschaftslehre|علم الاقتصاد|f|die Volkswirtschaftslehre
+Warmmiete|الإيجار الكامل مع التدفئة|f|die Warmmiete
+way|طريق||من الإنجليزية
+weiblich|أنثى، مؤنّث|adj|weiblich
+Wohnfläche|مساحة السكن|f|die Wohnfläche
+Wohngemeinschaft|سكن مشترك|f|die Wohngemeinschaft
+Zahnmedizin|طب الأسنان|f|die Zahnmedizin
+Zentralheizung|تدفئة مركزية|f|die Zentralheizung
+zurzeit|حالياً، في الوقت الحالي|adv|zurzeit
+zuzüglich|يُضاف إليه|prep|zuzüglich + Genitiv
 Schei|(بداية كلمة Scheibenkleister/Scheiße)|int|
 Cybermobbing|تنمّر إلكتروني|n|
 falsch|خطأ|adj|

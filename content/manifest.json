@@ -1,28 +1,28 @@
 {
-  "contentVersion": 11,
+  "contentVersion": 12,
   "minNativeVersion": 8,
-  "notes": "41 تعبيراً ألمانياً جديداً لا يُترجم حرفياً (من سلسلة منشور تعليمي، بعد التحقق من المعاني) مع مثال صوتي، في قسم لغة الشارع",
+  "notes": "قائمة جديدة «اختصارات الكتابة»: 276 اختصاراً ألمانياً حقيقياً في الشات والإيميل والرسائل الرسمية والفواتير والدوائر وإعلانات السكن والوظائف (بعد التحقق من Duden وويكيبيديا وويكشنري) مع المعنى والمثال والصوت",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "30390c54de21a266b19eff67bc593844577097703e23ad84dda7ad24a1878caf",
+      "sha256": "f4683e9fc6df9dc0ba795d4fa0f9b12960be798904255fa909f946a76436e015",
       "size": 2220
     },
     {
       "path": "css/app.css",
-      "sha256": "843f3da52963818ff1e7f38a8860dbecaed510507a8543f19d21cd318ea5eb3e",
-      "size": 50624
+      "sha256": "3f534b7af991f6e02372207f6e6162c8582cee5f208a1a7d907f9cbac9345e5f",
+      "size": 52145
     },
     {
       "path": "js/core.js",
-      "sha256": "d90e9e80a7abb124b4a706ab3a17df0668b94a03130cf4a16b62a05955476ce1",
+      "sha256": "0ff2f4dd3fe1c486a227a42750fcfb194e016ad3549abeb7bbbaba8fe6bd963a",
       "size": 12474
     },
     {
       "path": "js/app.js",
-      "sha256": "785e1af1f5512bb9193bdcbfc8022e1361f2ee628cd73423db5b44aca1074349",
-      "size": 170306
+      "sha256": "d403869f1119ed2788174f6561fb755e748243c845392e72831fa29e2dc0861b",
+      "size": 172456
     },
     {
       "path": "data/amt.js",
@@ -31,13 +31,13 @@
     },
     {
       "path": "data/audio.js",
-      "sha256": "8cde4c2c3b02b153788e5c3a08a038937ff3212cfc4d5caf9ede411add92f7f5",
-      "size": 4356
+      "sha256": "da843889e80f8ba9bd31be24466d1c4884db8d6e22b7d5d40136affba806e43d",
+      "size": 4368
     },
     {
       "path": "data/catalog.js",
-      "sha256": "ef85348a67da270f058d8c5228a8d943d7431f274a55f61a85994adeddda2e38",
-      "size": 102772
+      "sha256": "3de3af58ccdd6d37a7eb40c860518af9a9641e51cb884dfbd197f63a2a9f98f7",
+      "size": 102862
     },
     {
       "path": "data/chunks.js",
@@ -76,8 +76,13 @@
     },
     {
       "path": "data/lexicon2.js",
-      "sha256": "2e3df9359af11c56a176145879f8fb7c583ea14875276b9ca094388aaa5e2c12",
-      "size": 189428
+      "sha256": "7169535b83de3f41bef52b0d0c49c230935da5af7bf76e433a406d346b170fff",
+      "size": 201641
+    },
+    {
+      "path": "data/list_abk.js",
+      "sha256": "94cf4a2e22fec20e2d445dc4782ae3cee87b504b4cc75b56b15a4a278d8895dd",
+      "size": 92580
     },
     {
       "path": "data/list_fahrschule.js",
@@ -101,8 +106,8 @@
     },
     {
       "path": "data/meta.js",
-      "sha256": "a8bfae940e33e6e2c4cbd89a479d10e50004316f664e892901249324fe98828e",
-      "size": 9787
+      "sha256": "d79477f396640e2d84c107375289d107fae297330c64a1d3766fb72462eb8cd7",
+      "size": 10530
     },
     {
       "path": "data/phrases.js",
@@ -116,8 +121,8 @@
     },
     {
       "path": "data/wordaudio.js",
-      "sha256": "a35e9542fd70d944b1b54bed58380d39d37d8e0d6aafb94b8ff2fd3595a9b969",
-      "size": 136882
+      "sha256": "7d230b48122398c83afce8398db2595421ca04770ece4d791c98c5fff881aa86",
+      "size": 141746
     },
     {
       "path": "assets/icons/sprite.js",

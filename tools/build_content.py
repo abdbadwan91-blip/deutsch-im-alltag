@@ -76,6 +76,46 @@ def emit_dialogue(d, col):
     s += [',\n'.join(qs), '  ]', '}']
     return '\n'.join(s)
 
+ORD = ['', 'ersten', 'zweiten', 'dritten', 'vierten', 'fünften', 'sechsten', 'siebten', 'achten', 'neunten', 'zehnten', 'elften', 'zwölften', 'dreizehnten', 'vierzehnten', 'fünfzehnten', 'sechzehnten', 'siebzehnten', 'achtzehnten', 'neunzehnten', 'zwanzigsten', 'einundzwanzigsten', 'zweiundzwanzigsten', 'dreiundzwanzigsten', 'vierundzwanzigsten', 'fünfundzwanzigsten', 'sechsundzwanzigsten', 'siebenundzwanzigsten', 'achtundzwanzigsten', 'neunundzwanzigsten', 'dreißigsten', 'einunddreißigsten']
+def post_speech(t, orig):
+    """Sprechtext glätten: Ordinalzahlen, §, Bis-Striche, à, fehlender Schlusspunkt."""
+    t = re.sub(r'(?<![\d,.])(\d{1,2})\. (?=[A-ZÄÖÜ])', lambda m: ORD[int(m.group(1))] + ' ' if 1 <= int(m.group(1)) <= 31 else m.group(0), t)
+    t = t.replace('§', 'Paragraph').replace(' à ', ' zu ')
+    t = re.sub(r'(?<=\d)–(?=\d)', ' bis ', t)
+    if orig.rstrip().endswith('.') and not re.search(r'[.!?“]$', t.rstrip()): t = t.rstrip() + '.'
+    return t
+
+def spoken_abk(cats):
+    """Sprechtexte für TTS: Vollform lesen (say), Abkürzungen im Beispielsatz durch die Vollform ersetzen (sx)."""
+    items = [it for c in cats for it in c['items']]
+    first = lambda s: re.sub(r'\s*\(.*?\)', '', s.split(' / ')[0]).strip()
+    cnt = {}
+    for it in items:
+        for v in it['ab'].split(' / '): cnt[v.strip()] = cnt.get(v.strip(), 0) + 1
+    table = {}
+    for it in items:
+        vs = [v.strip() for v in it['ab'].split(' / ')]; alts = [re.sub(r'\s*\(.*?\)', '', a).strip() for a in it['de'].split(' / ')]
+        for vi, v in enumerate(vs):
+            sp = it.get('_sp') or it.get('_say') or (alts[vi] if len(alts) == len(vs) else first(it['de']))
+            if cnt[v] > 1 or v in ('€', '%', 'S-Bahn', 'U-Bahn', 'Fax') or v.startswith('-') or len(v) < 2: continue
+            table[v] = sp
+    for k in list(table):
+        K = k[0].upper() + k[1:]
+        if K not in table and k[0].islower(): table[K] = table[k]
+    keys = sorted(table, key=len, reverse=True)
+    pat = re.compile(r'(?<![\w.])(' + '|'.join(re.escape(k) for k in keys) + r')(?!\w)(?:\.(?= [a-zäöü]))?')
+    sub = lambda m: table[m.group(1)]
+    for it in items:
+        ex = it.get('ex', ''); sx = it.pop('_exsay', None)
+        if sx is None and ex: sx = pat.sub(sub, ex)
+        base = sx if sx else ex
+        if base:
+            base = post_speech(base, ex)
+            if base != ex: it['sx'] = base
+        sd = it.pop('_say', None)
+        if sd: it['sd'] = sd
+        it.pop('_sp', None)
+
 SPK = {'L': 'المدرّب', 'S': 'المتعلّم', 'P': 'الفاحص'}
 def parse_list(path, kind):
     cats = []; c = None
@@ -89,6 +129,22 @@ def parse_list(path, kind):
             c = dict(id=f[0], icon=f[1], title=f[2], title_ar=f[3], intro_ar=f[4] if len(f) > 4 else '', items=[]); cats.append(c); continue
         if c is None: err(f'{where} item before category'); continue
         f = [x.strip() for x in line.split(' || ')]
+        if kind == 'abk':  # Abkürzung || Vollform || Arabisch || use: .. || fm: i|n|f || ex: .. || exar: .. [|| note: ..|say: ..|sp: ..|exsay: ..]
+            if len(f) < 7: err(f'{where} abk item needs ab || de || ar || use || fm || ex || exar'); continue
+            it = dict(ab=f[0], de=f[1], ar=f[2]); kv = {}
+            for x in f[3:]:
+                m = re.match(r'^(use|fm|ex|exar|note|say|sp|exsay): (.+)$', x)
+                if not m: err(f'{where} bad field {x[:30]}'); continue
+                kv[m.group(1)] = m.group(2)
+            for k in ('use', 'fm', 'ex', 'exar'):
+                if k not in kv: err(f'{where} missing {k}')
+            if kv.get('fm') not in ('i', 'n', 'f'): err(f'{where} fm must be i|n|f')
+            for k in ('use', 'fm', 'ex', 'exar', 'note'):
+                if k in kv and kv[k] != '—': it[k] = kv[k]
+            for k in ('say', 'sp', 'exsay'):
+                if k in kv: it['_' + k] = kv[k]
+            if '|' in it['de'] or '|' in it['ar'] or '|' in it['ab']: err(f'{where} stray pipe')
+            c['items'].append(it); continue
         extra = {}
         if kind == 'umgang':  # optionale Zusatzfelder: lit: / ex: / exar: (Redewendungen)
             rest = []
@@ -138,10 +194,11 @@ def main():
             open(os.path.join(D, f'{col}.js'), 'w', encoding='utf-8').write(
                 f'/* {hdr}\n   automatisch erzeugt aus content/{col}_*.txt mit tools/build_content.py – bitte dort bearbeiten.\n   Format: siehe data/README.md */\nDA.addDialogues([\n' + ',\n'.join(emit_dialogue(d, col) for d in ds) + '\n]);\n')
         stats[col] = len(ds)
-    for kind in ('fahrschule', 'umgang', 'islam'):
+    for kind in ('fahrschule', 'umgang', 'islam', 'abk'):
         p = os.path.join(C, f'list_{kind}.txt')
         if not os.path.exists(p): continue
         cats = parse_list(p, kind)
+        if kind == 'abk': spoken_abk(cats)
         # stabile IDs: Index in der flachen Liste
         i = 0
         for c in cats:

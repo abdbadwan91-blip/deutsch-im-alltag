@@ -771,7 +771,7 @@
     const q = filter.q.trim().toLowerCase();
     if (q && !filter.topic) {
       (DA.listMeta || []).forEach((l) => {
-        const hits = listItems(l.id).filter((it) => [it.de, it.std || "", it.ar, it.note || "", it.lit || "", it.ex || "", it.exar || ""].join(" ").toLowerCase().includes(q));
+        const hits = listItems(l.id).filter((it) => [it.ab || "", it.de, it.std || "", it.ar, it.note || "", it.lit || "", it.ex || "", it.exar || "", it.use || ""].join(" ").toLowerCase().includes(q));
         if (hits.length) out += `<section class="level"><div class="level-h"><div class="tico" style="background:${l.color}">${ic(l.icon)}</div><div><h2>${esc(l.ar)}</h2><p>${hits.length} نتيجة</p></div></div>
           <div class="plist">${hits.slice(0, 12).map((it) => `<a class="pitem hit" href="#/list/${l.id}/${it.i}"><span class="ib">${ic(it.cat.icon || l.icon)}</span><div class="txt"><div class="g" lang="de">${esc(it.de)}</div>${it.std && it.std !== it.de ? `<div class="std" lang="de">= ${esc(it.std)}</div>` : ""}<div class="a">${esc(it.ar)}</div></div></a>`).join("")}</div>
           ${hits.length > 12 ? `<p class="more">… و${hits.length - 12} نتائج أخرى — <a href="#/list/${l.id}?q=${encodeURIComponent(filter.q.trim())}">اعرضها كلها في القائمة</a></p>` : ""}</section>`;
@@ -810,6 +810,7 @@
 
   // ---------- Wortlisten (Fahrschule / Umgangssprache) ----------
   const FLAGS = { r: ["إقليمي (NRW/الرور/الراين)", "reg"], j: ["لغة الشباب", "yth"], x: ["خشن", "rgh"], o: ["للفهم فقط", "off"] };
+  const FM = { i: ["غير رسمي", "fmi"], n: ["عادي", "fmn"], f: ["رسمي", "fmf"] };
   const WHO = { L: ["المدرّب", "#b45309"], S: ["المتعلّم", "#2563eb"], P: ["الفاحص", "#7c3aed"] };
   function listPseudo(id) {
     const items = listItems(id);
@@ -825,13 +826,15 @@
     const de = tk.parts.map((p) => (p.t === "w" ? `<span class="w" data-l="${it.i}" data-w="${wi++}">${esc(p.text)}</span>` : esc(p.text))).join("");
     const flags = Object.keys(FLAGS).filter((f) => it[f]).map((f) => `<span class="flag ${FLAGS[f][1]}">${FLAGS[f][0]}</span>`).join("");
     const who = it.who ? `<span class="who-b" style="background:${WHO[it.who][1]}">${WHO[it.who][0]}</span>` : "";
-    return `<div class="ln litem ${it.o ? "off" : ""}" data-i="${it.i}" id="it-${it.i}">
-      <div class="bub">
+    const ab = it.ab ? `<div class="abrow"><span class="abtag" lang="de" dir="ltr">${esc(it.ab)}</span>${it.fm ? `<span class="fmchip ${FM[it.fm][1]}">${FM[it.fm][0]}</span>` : ""}</div>` : "";
+    return `<div class="ln litem ${it.o ? "off" : ""} ${it.ab ? "abk" : ""}" data-i="${it.i}" id="it-${it.i}">
+      <div class="bub">${ab}
         <div class="lrow"><p class="de" lang="de" dir="ltr">${who}${de}</p>
           <span class="tools"><button class="ib play" title="استمع">${ic("volume-2")}</button><button class="ib sv" title="احفظ في كلماتي">${ic(isSaved(it.de) ? "bookmark-check" : "bookmark")}</button>${starBtn(id, it.i)}</span></div>
         ${it.std && it.std !== it.de ? `<div class="std" lang="de" dir="ltr"><small>Standard:</small> ${esc(it.std)}</div>` : ""}
         ${it.lit ? `<div class="lit"><b>حرفياً:</b> ${esc(it.lit)}</div>` : ""}
         <div class="ar-m">${it.lit ? "<b>المعنى الحقيقي:</b> " : ""}${esc(it.ar)}</div>
+        ${it.use ? `<div class="abuse"><b>أين تُستعمل:</b> ${esc(it.use)}</div>` : ""}
         ${it.ex ? `<div class="exrow"><button class="ib playx" title="استمع إلى المثال">${ic("volume-2")}</button><div class="exb"><p class="exde" lang="de" dir="ltr">${esc(it.ex)}</p><p class="exar">${esc(it.exar || "")}</p></div></div>` : ""}
         ${it.note || flags ? `<div class="note">${flags}${it.note ? `<span>${esc(it.note)}</span>` : ""}</div>` : ""}
       </div></div>`;
@@ -843,13 +846,15 @@
     const gL = groupOfList(id); setGroupTheme(gL);
     const qs = new URLSearchParams((location.hash.split("?")[1]) || "");
     const st = { cat: "", flag: "", q: qs.get("q") || "" };
-    const isU = id === "umgang", isI = id === "islam";
+    const isU = id === "umgang", isI = id === "islam", isA = id === "abk";
+    const okF = (it) => !st.flag || (isA ? it.fm === st.flag : st.flag === "-" ? !Object.keys(FLAGS).some((f) => it[f]) : it[st.flag]);
     view.innerHTML = `<section class="dhead">
       <button type="button" class="back" id="l-back">${ic("arrow-right")} ${gL && gL.cols && gL.cols.length && gL.lists && gL.lists.length ? esc(gL.ar) : "الرئيسية"}</button>
       <div class="row"><div class="tico" style="background:${m.color};width:52px;height:52px">${ic(m.icon)}</div>
       <div style="flex:1"><h1>${esc(m.ar)}</h1><div class="de-t" lang="de">${esc(m.de)}</div><p class="tsub">${esc(m.sub)}</p>
-      <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${ic("book-open")} ${d.items.length} عبارة وكلمة</span><span class="tag">${cats.length} قسماً</span></div></div></div>
+      <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${ic("book-open")} ${d.items.length} ${isA ? "اختصاراً" : "عبارة وكلمة"}</span><span class="tag">${cats.length} قسماً</span></div></div></div>
       ${isU ? `<div class="alert soft">${ic("triangle-alert")}<div>هذه القائمة لكي <b>تفهم</b> ما يقوله الناس في الشارع. العبارات المعلَّمة <span class="flag rgh">خشن</span> لا تستخدمها في الدوائر أو المقابلات أو مع المدير، والمعلَّمة <span class="flag off">للفهم فقط</span> إهانات أو تهديدات — لا تقلها أبداً. <span class="flag reg">إقليمي</span> = لهجة الرور/النيدرراين/الراين (فيزل وما حولها).</div></div>`
+        : isA ? `<div class="alert soft">${ic("info")}<div>كل بطاقة تبدأ بـ<b>الاختصار</b> كما يُكتب، ثم <b>الصيغة الكاملة بالألمانية</b> (هذه التي يقرؤها الصوت) ومعناها بالعربية وأين تُستعمل ومثال مع ترجمته. الدرجة: <span class="fmchip fmi">غير رسمي</span> للأصدقاء والشات، <span class="fmchip fmn">عادي</span> لكل الناس، <span class="fmchip fmf">رسمي</span> للإيميل والدوائر والعقود. اكتب الاختصارات بنقاطها ومسافاتها كما هي. المصادر: Duden وWiktionary وويكيبيديا — مذكورة في docs/abkuerzungen-quellen.md.</div></div>`
         : isI ? `<div class="alert soft">${ic("book-open")}<div><b>المصادر:</b> القرآن الكريم (السورة:الآية) وصحيحا البخاري ومسلم برقم الحديث، وأركان الإسلام والإيمان المتفق عليها. الآيات بالألمانية <b>«Sinngemäß»</b> = ترجمة للمعنى وليست حرفية. هذه القائمة لتعلّم اللغة فقط: ليست فتوى، ومسائل الخلاف الفقهي تُذكر بحياد أو تُترك. عبارات العمل للتدرّب على اللغة وليست استشارة قانونية.</div></div>`
         : `<div class="alert soft">${ic("info")}<div><span class="who-b" style="background:${WHO.L[1]}">المدرّب</span> ما يقوله معلم القيادة، <span class="who-b" style="background:${WHO.S[1]}">المتعلّم</span> ما تقوله أنت، <span class="who-b" style="background:${WHO.P[1]}">الفاحص</span> ما يقوله الفاحص في الامتحان. القواعد قد تتغير — المرجع النهائي هو مدرسة القيادة.</div></div>`}
     </section>
@@ -862,13 +867,14 @@
     <div class="filters"><label class="search">${ic("search")}<input id="lq" placeholder="ابحث بالألمانية أو العربية…" value="${esc(st.q)}"></label></div>
     <div class="pickrow">
       <button class="picker" id="pk-cat" aria-haspopup="dialog"><span class="pv"><b id="cat-lbl">كل الأقسام</b><small id="cat-sub">${cats.length} قسماً · اضغط لاختيار قسم</small></span>${ic("chevron-down", "chev")}</button>
+      ${isA ? `<button class="picker sm" id="pk-flag" aria-haspopup="dialog">${ic("list-filter")}<span class="pv"><b id="flag-lbl">كل الدرجات</b><small>درجة الرسمية</small></span>${ic("chevron-down", "chev")}</button>` : ""}
       ${isU ? `<button class="picker sm" id="pk-flag" aria-haspopup="dialog">${ic("list-filter")}<span class="pv"><b id="flag-lbl">كل العبارات</b><small>نوع العبارة</small></span>${ic("chevron-down", "chev")}</button>` : ""}
     </div>
     <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ${ic("hand")} اضغط مطوّلاً على كلمة ثم اسحب إصبعك على الكلمات التالية لترجمة العبارة • ${ic("volume-2")} للاستماع</div>
     <div id="lbody" class="selzone"></div>`;
     const draw = () => {
       const q = st.q.trim().toLowerCase();
-      const ok = (it) => (!q || [it.de, it.std || "", it.ar, it.note || ""].join(" ").toLowerCase().includes(q)) && (!st.flag || (st.flag === "-" ? !Object.keys(FLAGS).some((f) => it[f]) : it[st.flag]));
+      const ok = (it) => (!q || [it.ab || "", it.de, it.std || "", it.ar, it.note || "", it.use || ""].join(" ").toLowerCase().includes(q)) && okF(it);
       let n = 0;
       const html = cats.filter((c) => !st.cat || c.id === st.cat).map((c) => {
         const its = c.items.filter(ok); n += its.length; if (!its.length) return "";
@@ -880,7 +886,7 @@
         $(".play", el).onclick = (e) => { e.stopPropagation(); Player.playing = false; Player.playLine(d, i); };
         bindStar(el, d, i);
         const px = $(".playx", el); if (px) px.onclick = (e) => { e.stopPropagation(); Speech.stop(); Player.playing = false; Player.playFile(`assets/audio/${d.id}/e${i}.mp3?${AUDIO_V}`, (ok) => { if (!ok) speakText2(it.ex, d, i); }); };
-        $(".sv", el).onclick = (e) => { e.stopPropagation(); toggleSave({ de: it.de, key: it.de, ar: it.ar, info: it.std && it.std !== it.de ? "= " + it.std : "" }); $(".sv", el).innerHTML = ic(isSaved(it.de) ? "bookmark-check" : "bookmark"); };
+        $(".sv", el).onclick = (e) => { e.stopPropagation(); toggleSave({ de: it.de, key: it.de, ar: it.ar, info: it.ab ? "اختصار: " + it.ab : it.std && it.std !== it.de ? "= " + it.std : "" }); $(".sv", el).innerHTML = ic(isSaved(it.de) ? "bookmark-check" : "bookmark"); };
       });
       $$("#lbody .w").forEach((w) => w.addEventListener("click", onWordClick));
       return n;
@@ -891,14 +897,17 @@
     $("#btn-voice").onclick = openVoiceDialog;
     $("#btn-print").onclick = () => openListPrint(id, st);
     $("#lq").oninput = (e) => { st.q = e.target.value; draw(); };
-    const okF = (it) => !st.flag || (st.flag === "-" ? !Object.keys(FLAGS).some((f) => it[f]) : it[st.flag]);
     $("#pk-cat").onclick = () => openSheet({ title: "أقسام القائمة", icon: "", current: st.cat, search: true, onPick: (v) => {
         st.cat = v; const c = cats.find((x) => x.id === v);
         $("#cat-lbl").textContent = c ? c.title_ar : "كل الأقسام"; $("#cat-sub").textContent = c ? c.title + " · " + c.items.length : cats.length + " قسماً · اضغط لاختيار قسم";
         draw(); const top = $("#lbody").getBoundingClientRect().top + window.scrollY - 140; window.scrollTo({ top: Math.max(0, top), behavior: "smooth" }); },
       groups: [{ items: [{ value: "", icon: "", noIcon: true, ar: "كل الأقسام", de: m.de, count: d.items.filter(okF).length }, ...cats.map((c) => ({ value: c.id, icon: c.icon, ar: c.title_ar, de: c.title, count: c.items.filter(okF).length }))] }] });
     const fp = $("#pk-flag");
-    if (fp) fp.onclick = () => openSheet({ title: "نوع العبارة", icon: "list-filter", current: st.flag, onPick: (v) => {
+    if (fp && isA) fp.onclick = () => openSheet({ title: "درجة الرسمية", icon: "list-filter", current: st.flag, onPick: (v) => {
+        st.flag = v; $("#flag-lbl").textContent = v === "" ? "كل الدرجات" : FM[v][0]; draw(); },
+      groups: [{ items: [{ value: "", icon: "list-filter", ar: "كل الدرجات", count: d.items.length },
+        ...Object.entries(FM).map(([f, v]) => ({ value: f, html: `<span class="fmchip ${v[1]}" style="font-size:10px;padding:0 5px">${f.toUpperCase()}</span>`, ar: v[0], count: d.items.filter((it) => it.fm === f).length }))] }] });
+    else if (fp) fp.onclick = () => openSheet({ title: "نوع العبارة", icon: "list-filter", current: st.flag, onPick: (v) => {
         st.flag = v; $("#flag-lbl").textContent = v === "" ? "كل العبارات" : v === "-" ? "عادية (بدون علامة)" : FLAGS[v][0]; draw(); },
       groups: [{ items: [{ value: "", icon: "list-filter", ar: "كل العبارات", count: d.items.length },
         ...Object.entries(FLAGS).map(([f, v]) => ({ value: f, html: `<span class="flag ${v[1]}" style="font-size:10px;padding:0 5px">${f.toUpperCase()}</span>`, ar: v[0], count: d.items.filter((it) => it[f]).length })),
@@ -924,7 +933,7 @@
     $("#lp-go", box).onclick = () => {
       const c = $("#lp-cat", box).value, ar = $("#lp-ar", box).checked, nt = $("#lp-n", box).checked; box.remove();
       $("#print-root").innerHTML = `<div class="brand"><span>Sprich einfach · ${esc(m.de)}</span><span>${esc(m.ar)}</span></div><h1>${esc(m.ar)}</h1><div class="sub">${esc(m.de)}</div>` +
-        cats.filter((x) => !c || x.id === c).map((x) => `<h2>${esc(x.title)} – ${esc(x.title_ar)}</h2><table>${x.items.map((it) => `<tr><td class="g">${it.who ? "[" + WHO[it.who][0] + "] " : ""}${esc(it.de)}${it.std && it.std !== it.de ? `<br><small>= ${esc(it.std)}</small>` : ""}</td>${ar ? `<td>${esc(it.ar)}</td>` : ""}${nt ? `<td><small>${esc([Object.keys(FLAGS).filter((f) => it[f]).map((f) => FLAGS[f][0]).join("، "), it.note || ""].filter(Boolean).join(" — "))}</small></td>` : ""}</tr>`).join("")}</table>`).join("");
+        cats.filter((x) => !c || x.id === c).map((x) => `<h2>${esc(x.title)} – ${esc(x.title_ar)}</h2><table>${x.items.map((it) => `<tr><td class="g">${it.ab ? "<b>" + esc(it.ab) + "</b> = " : ""}${it.who ? "[" + WHO[it.who][0] + "] " : ""}${esc(it.de)}${it.std && it.std !== it.de ? `<br><small>= ${esc(it.std)}</small>` : ""}</td>${ar ? `<td>${esc(it.ar)}</td>` : ""}${nt ? `<td><small>${esc([Object.keys(FLAGS).filter((f) => it[f]).map((f) => FLAGS[f][0]).join("، "), it.note || ""].filter(Boolean).join(" — "))}</small></td>` : ""}</tr>`).join("")}</table>`).join("");
       setTimeout(() => window.print(), 60);
     };
   }

@@ -756,3 +756,27 @@ html.dark .req-btn{background:linear-gradient(180deg,#1e293b,#172033);border-col
 html.dark .req-sheet textarea{background:#0f172a;color:var(--ink);border-color:var(--line)}
 html.dark .req-thanks{color:#e5e7eb}
 .sh-ic-empty{background:transparent}
+
+/* ===== 1.8.1 Abkürzungen (list_abk) ===== */
+.litem .abrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.litem .abtag{direction:ltr;unicode-bidi:isolate;font-family:var(--de);font-weight:800;font-size:19px;line-height:1.3;color:#365314;background:#ecf6d4;border:1px solid #bfdc8a;border-radius:10px;padding:1px 10px}
+.fmchip{display:inline-block;border-radius:99px;padding:0 8px;font-size:12px;font-weight:600;line-height:20px}
+.fmchip.fmi{background:#fce7f3;color:#9d174d}
+.fmchip.fmn{background:#e2e8f0;color:#334155}
+.fmchip.fmf{background:#e0e7ff;color:#3730a3}
+.litem .abuse{font-size:13.5px;color:var(--muted);margin-top:4px}
+.litem .abuse b{color:#4d7c0f}
+.litem.abk .lrow .de{font-size:16px;font-weight:600}
+html.dark .litem .abtag{color:#d9f99d;background:#243314;border-color:#3f6212}
+html.dark .fmchip.fmi{background:#4a1d33;color:#fbcfe8}
+html.dark .fmchip.fmn{background:#334155;color:#e2e8f0}
+html.dark .fmchip.fmf{background:#23275a;color:#c7d2fe}
+html.dark .litem .abuse b{color:#bef264}
+.litem .lrow .de{min-width:0;overflow-wrap:anywhere}
+.litem .exb,.litem .abuse,.litem .ar-m{min-width:0;overflow-wrap:anywhere}
+html.dark .ln.litem .bub{background:#18222e;border-color:#2a3544}
+html.dark .ln.litem.off .bub{background:#2a1a1c;border-color:#7f1d1d}
+html.dark .litem .lrow .de,html.dark .litem .exde{color:#e2e8f0}
+html.dark .litem .ar-m{color:#cbd5e1}
+html.dark .litem .ar-m b{color:#e2e8f0}
+html.dark .litem .lit{background:#2a2012;color:#fed7aa;border-color:#92400e}

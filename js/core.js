@@ -24,7 +24,7 @@
       for (let i = 0; i < list.length; i++) this.catById[list[i].id] = list[i];
     },
   });
-  DA.CACHE = "v11";
+  DA.CACHE = "v12";
   DA.loadedPacks = {};
   DA.loadingPacks = {};
   DA.packById = function (id) {

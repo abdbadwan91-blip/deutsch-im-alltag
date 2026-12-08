@@ -49,7 +49,8 @@ DA.setMeta({
   lists: [
     { id: "fahrschule", ar: "تعليم السياقة", de: "Fahrschule", icon: "car-front", color: "#b45309", sub: "ما يقوله المدرّب والفاحص، الإشارات، الأولوية، الركن، الامتحان، الأعطال…" },
     { id: "umgang", ar: "لغة الشارع", de: "Umgangssprache", icon: "messages-square", color: "#db2777", sub: "العامية الألمانية: كلمات مختصرة، ردود فعل، لغة الشباب، لهجة الرور والنيدرراين، مزاح…" },
-    { id: "islam", ar: "الإسلام بالألماني", de: "Der Islam auf Deutsch", icon: "moon", color: "#0f766e", sub: "المصطلحات الإسلامية بالألمانية، الأركان، الصلاة ورمضان والأعياد، أهم العبارات، معنى الجهاد، الحج والعمرة، عيسى ومريم، التوكّل، أسئلة الألمان — بمصادر موثّقة" }
+    { id: "islam", ar: "الإسلام بالألماني", de: "Der Islam auf Deutsch", icon: "moon", color: "#0f766e", sub: "المصطلحات الإسلامية بالألمانية، الأركان، الصلاة ورمضان والأعياد، أهم العبارات، معنى الجهاد، الحج والعمرة، عيسى ومريم، التوكّل، أسئلة الألمان — بمصادر موثّقة" },
+    { id: "abk", ar: "اختصارات الكتابة", de: "Abkürzungen im Chat, in E-Mails und Briefen", icon: "mail", color: "#4d7c0f", sub: "276 اختصاراً حقيقياً: الشات والواتساب، الإيميل والرسائل الرسمية، الفواتير والدوائر، إعلانات السكن والوظائف — مع المعنى والمثال والصوت" },
   ],
   /* Hauptgruppen der Startseite (Farbwelt + Informationsarchitektur 1.5) */
   groups: [
@@ -60,6 +61,7 @@ DA.setMeta({
     { id: "fahrschule", ar: "تعليم السياقة", de: "Fahrschule", icon: "car-front", color: "#dc4a1d", bg: "#fff0eb", ink: "#7f1d1d", bgDark: "#2a120c", inkDark: "#fed7aa", lists: ["fahrschule"], sub: "ما يقوله المدرّب والفاحص، الإشارات، الأولوية والامتحان" },
     { id: "umgang", ar: "لغة الشارع", de: "Umgangssprache", icon: "messages-square", color: "#7e22ce", bg: "#f5eef9", ink: "#581c87", bgDark: "#1e1230", inkDark: "#e9d5ff", lists: ["umgang"], sub: "العامية الألمانية: ردود فعل، لغة الشباب ولهجة الرور" },
     { id: "islam", ar: "الإسلام بالألماني", de: "Islam auf Deutsch", icon: "moon-star", color: "#0f766e", bg: "#e8f5f1", ink: "#134e4a", bgDark: "#0c2422", inkDark: "#99f6e4", cols: ["isl"], lists: ["islam"], sub: "قائمة المصطلحات وحوارات الأسئلة اليومية (للتدرّب على اللغة فقط)" },
+    { id: "abk", ar: "اختصارات الكتابة", de: "Abkürzungen", icon: "mail", color: "#4d7c0f", bg: "#f2f7e4", ink: "#365314", bgDark: "#18220d", inkDark: "#d9f99d", lists: ["abk"], sub: "اختصارات الشات والإيميل والرسائل الرسمية والفواتير وإعلانات السكن والوظائف" },
     { id: "mine", ar: "قوائمي", de: "Meine Listen", icon: "bookmark", color: "#0f2a5f", bg: "#eef2ff", ink: "#0f2a5f", bgDark: "#121826", inkDark: "#c7d2fe", mine: true, sub: "قائمة المراجعة والجمل المفضلة" }
   ]
 });
