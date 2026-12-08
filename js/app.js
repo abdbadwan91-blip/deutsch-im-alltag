@@ -662,6 +662,111 @@
     bindGBack("#/");
     $$(".card[data-id]").forEach((c) => (c.onclick = () => (location.hash = "#/d/" + c.dataset.id)));
   }
+  // ---------- فحص تحديث المحتوى يدوياً (زر «افحص التحديثات هلق») ----------
+  // التطبيق 1.8.0: AndroidApp.checkContent("1") يتجاوز مهلة الـ 6 ساعات، وAndroidApp.contentStatus() يعطي رقم المحتوى.
+  // ملاحظة: قراءة contentStatus تستهلك علامة «تم تحديث المحتوى» (toast)، لذلك نقرأ الحالة مرة واحدة عند الإقلاع ونحفظها.
+  const CONTENT_MANIFEST_URL = "https://abdbadwan91-blip.github.io/deutsch-im-alltag/content/manifest.json";
+  const CC_WAIT_MS = 10000;   // ننتظر رد التطبيق كل هالمدة
+  const CC_NET_MS = 8000;     // مهلة طلب manifest من المتصفح
+  let ccNative = null;        // آخر حالة معروفة من التطبيق {v, toast}
+  let ccBusy = false;
+  function ccHasBridge() {
+    return !!(window.AndroidApp && typeof window.AndroidApp.checkContent === "function" && typeof window.AndroidApp.contentStatus === "function");
+  }
+  function ccReadNative(boot) {
+    if (!window.AndroidApp || typeof window.AndroidApp.contentStatus !== "function") return null;
+    try {
+      const s = JSON.parse(window.AndroidApp.contentStatus() || "{}");
+      const n = Number(s.contentVersion) || 0;
+      // علامة toast تُمسح عند القراءة: نحفظها فقط عند الإقلاع ليعرضها initContentToast
+      ccNative = { v: Math.max(n, ccNative ? ccNative.v : 0), toast: !!boot && (!!s.toast || !!(ccNative && ccNative.toast)) };
+      return ccNative;
+    } catch (e) { return ccNative; }
+  }
+  function ccVersion() {
+    const web = Number(DA.CONTENT_VERSION) || 0;
+    // داخل التطبيق: رقم المحتوى المثبّت كما يعرفه التطبيق (مرة واحدة عند الإقلاع، ثم من الذاكرة)
+    if (ccHasBridge()) { const st = ccNative || ccReadNative(); if (st && st.v) return st.v; }
+    return web;
+  }
+  function ccRowHTML() {
+    const n = ccVersion();
+    return `<button type="button" class="trow cc-row" id="content-check">${ic("rotate-ccw")}<span class="pv"><b class="cc-title">افحص التحديثات هلق</b><small class="cc-sub">${n ? "المحتوى الحالي: رقم " + n : ""}</small></span>${ic("chevron-left", "chev")}</button>`;
+  }
+  function ccPaint(busy) {
+    $$("#content-check").forEach(function (b) {
+      b.classList.toggle("cc-busy", !!busy);
+      b.disabled = !!busy;
+      const t = b.querySelector(".cc-title"), sub = b.querySelector(".cc-sub");
+      if (t) t.textContent = busy ? "عم يفحص…" : "افحص التحديثات هلق";
+      if (sub && !busy) { const n = ccVersion(); sub.textContent = n ? "المحتوى الحالي: رقم " + n : ""; }
+    });
+  }
+  function ccFetchRemote(cb) {
+    let done = false;
+    const finish = function (err, v, minN) { if (done) return; done = true; cb(err, v, minN); };
+    const timer = setTimeout(function () { finish("timeout"); }, CC_NET_MS);
+    if (typeof fetch !== "function") { clearTimeout(timer); finish("nofetch"); return; }
+    try {
+      fetch(CONTENT_MANIFEST_URL + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
+        if (!r.ok) throw new Error("http " + r.status);
+        return r.json();
+      }).then(function (m) {
+        clearTimeout(timer);
+        finish(null, Number(m && m.contentVersion) || 0, Number(m && m.minNativeVersion) || 0);
+      }).catch(function () { clearTimeout(timer); finish("net"); });
+    } catch (e) { clearTimeout(timer); finish("net"); }
+  }
+  function ccEnd(msg) {
+    ccBusy = false;
+    ccPaint(false);
+    if (msg) toast(msg);
+  }
+  function ccLatestMsg() {
+    const n = ccVersion();
+    return n ? "عندك آخر تحديث ✓ (المحتوى رقم " + n + ")" : "عندك آخر تحديث ✓";
+  }
+  function onContentCheckTap() {
+    if (ccBusy) return;
+    if (!ccHasBridge()) {
+      // متصفح عادي: إعادة تحميل من الخادم
+      try {
+        const u = new URL(location.href);
+        u.searchParams.set("_r", String(Date.now()));
+        location.replace(u.toString());
+      } catch (e) { location.reload(); }
+      return;
+    }
+    if (navigator.onLine === false) { toast("ما في نت، جرّب بعدين"); return; }
+    ccBusy = true;
+    ccPaint(true);
+    const before = ccVersion();
+    try { window.AndroidApp.checkContent("1"); } catch (e) { ccEnd("ما في نت، جرّب بعدين"); return; }
+    // التطبيق لا يخبر الصفحة إذا كان المحتوى حالياً أو فشل: نسأل الخادم بأنفسنا
+    ccFetchRemote(function (err, remote, minNative) {
+      if (!ccBusy) return;
+      if (err) { ccEnd("ما في نت، جرّب بعدين"); return; }
+      let nativeCode = 0;
+      try { nativeCode = window.AndroidApp.versionCode ? Number(window.AndroidApp.versionCode()) || 0 : 0; } catch (e) {}
+      const needsApk = minNative > 0 && nativeCode > 0 && minNative > nativeCode;
+      if (remote <= before || needsApk) { ccEnd(ccLatestMsg()); return; }
+      // في تحديث أحدث: ننتظر حتى يطبّقه التطبيق ويعيد تحميل الصفحة
+      const started = Date.now();
+      const poll = function () {
+        if (!ccBusy) return;
+        const st = ccReadNative(false); // contentStatus(): ارتفع رقم المحتوى = طُبّق التحديث والصفحة ستُعاد
+        if (st && st.v > before) return;
+        if (Date.now() - started >= CC_WAIT_MS) { ccEnd("ما في نت، جرّب بعدين"); return; }
+        setTimeout(poll, 500);
+      };
+      setTimeout(poll, 500);
+    });
+  }
+  function bindContentCheck() {
+    const b = $("#content-check");
+    if (b) b.onclick = onContentCheckTap;
+  }
+
   function renderMore() {
     document.title = "المزيد – Sprich einfach";
     setGroupTheme(null);
@@ -677,6 +782,7 @@
         <button type="button" class="trow" id="more-voice">${ic("volume-2")}<span class="pv"><b>إعدادات الصوت</b><small>الصوت المدمج وسرعة القراءة</small></span>${ic("chevron-left", "chev")}</button>
         ${window.AndroidApp ? `<button type="button" class="trow" id="more-phone">${ic("smartphone")}<span class="pv"><b>إعدادات الهاتف</b><small>بطاقة القفل ومنبّه الدراسة</small></span>${ic("chevron-left", "chev")}</button>` : `<a class="trow app-dl-row" href="app/deutsch-im-alltag.apk" download="deutsch-im-alltag.apk">${ic("download")}<span class="pv"><b>حمّل تطبيق الهاتف (أندرويد)</b><small>APK، يعمل دون إنترنت، ثم اسمح بالتثبيت من مصادر غير معروفة</small></span>${ic("chevron-left", "chev")}</a>`}
         ${window.AndroidApp && window.AndroidApp.checkUpdate ? `<button type="button" class="trow upd-entry" id="pk-update">${ic("download")}<span class="pv"><b>آخر التحديثات</b><small>${cur ? "النسخة " + cur : ""}</small></span>${ic("chevron-left", "chev")}</button>` : ""}
+        ${ccRowHTML()}
       </div>
       ${requestDialogButtonHTML()}
       <h2 class="grp-h">${ic("moon")} المظهر</h2>
@@ -691,6 +797,7 @@
     const vo = $("#more-voice"); if (vo) vo.onclick = openVoiceDialog;
     const ph = $("#more-phone"); if (ph) ph.onclick = function () { window.AndroidApp.openSettings(); };
     const up = $("#pk-update"); if (up) { up.onclick = onUpdateTap; paintUpdate(); }
+    bindContentCheck();
     $$(".theme-seg button").forEach(function (b) {
       b.onclick = function () {
         store.settings.theme = b.dataset.th; save(); applyTheme(); renderMore();
@@ -2383,17 +2490,15 @@
   function initContentToast() {
     window.onAndroidContent = function (kind) { if (kind === "updated") toast("تم تحديث المحتوى"); };
     if (!window.AndroidApp || !window.AndroidApp.contentStatus) return;
-    try {
-      const s = JSON.parse(window.AndroidApp.contentStatus() || "{}");
-      if (s.toast) toast("تم تحديث المحتوى");
-    } catch (e) {}
+    const st = ccReadNative(true);
+    if (st && st.toast) { st.toast = false; toast("تم تحديث المحتوى"); }
   }
   function boot() {
     migrateSrs();
     ensureStats();
+    initContentToast(); // قبل route حتى لا تستهلك صفحة «المزيد» علامة «تم تحديث المحتوى»
     route();
     if (DA.prefetchIdle) DA.prefetchIdle();
-    initContentToast();
     startStudyClock();
   }
   updateWordCount();

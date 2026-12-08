@@ -1,28 +1,28 @@
 {
-  "contentVersion": 13,
+  "contentVersion": 14,
   "minNativeVersion": 8,
-  "notes": "مراجعة دقيقة لقائمة «اختصارات الكتابة»: تصحيحات في المعنى العربي والأمثلة وترجمتها، وتصحيح نطق بعض الأمثلة الصوتية",
+  "notes": "زر جديد في صفحة «المزيد»: «افحص التحديثات هلق» لفحص تحديث المحتوى فوراً دون انتظار الفحص التلقائي",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "029c684620c8b27a047640e3d8383d9797dcbfe58bf4f2d332310484380adcfd",
+      "sha256": "c7f639a8b11c5cc04fd0a9017e00e6f1321b3a74ce1d2c52844146de6bf2baf8",
       "size": 2220
     },
     {
       "path": "css/app.css",
-      "sha256": "3f534b7af991f6e02372207f6e6162c8582cee5f208a1a7d907f9cbac9345e5f",
-      "size": 52145
+      "sha256": "f979284ef63955c4f371908ef735a1a735bcb5d52932d8b350688be64b23a46e",
+      "size": 52660
     },
     {
       "path": "js/core.js",
-      "sha256": "5b1459615aa1cc2c4e83ce21330c8f00de0e7ea07f8eaac83ca20988838eb0d2",
-      "size": 12474
+      "sha256": "04f5121484523b1fac117bd00ad18e277e600d8ba279a16c7493a2a91da461af",
+      "size": 12553
     },
     {
       "path": "js/app.js",
-      "sha256": "d403869f1119ed2788174f6561fb755e748243c845392e72831fa29e2dc0861b",
-      "size": 172456
+      "sha256": "fba18658b83a49f3e868c897fc141dddb8979962783363a1f6baa6e4a188295b",
+      "size": 178381
     },
     {
       "path": "data/amt.js",

@@ -780,3 +780,12 @@ html.dark .litem .lrow .de,html.dark .litem .exde{color:#e2e8f0}
 html.dark .litem .ar-m{color:#cbd5e1}
 html.dark .litem .ar-m b{color:#e2e8f0}
 html.dark .litem .lit{background:#2a2012;color:#fed7aa;border-color:#92400e}
+
+/* زر «افحص التحديثات هلق» (صفحة المزيد) */
+.cc-row>.ico:first-child{color:var(--blue)}
+.cc-row.cc-busy{cursor:progress}
+.cc-row.cc-busy>.ico:first-child{animation:cc-spin 1s linear infinite}
+.cc-row:disabled{opacity:1}
+@keyframes cc-spin{to{transform:rotate(360deg)}}
+html.dark .toast{background:#334155;color:#f8fafc;border:1px solid #475569}
+.toast{left:4vw;right:4vw;width:-webkit-max-content;width:max-content;margin-left:auto;margin-right:auto;transform:none;text-align:center}
