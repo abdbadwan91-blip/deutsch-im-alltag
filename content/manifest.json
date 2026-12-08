@@ -1,12 +1,12 @@
 {
-  "contentVersion": 10,
+  "contentVersion": 11,
   "minNativeVersion": 8,
-  "notes": "تعابير ألمانية جديدة لا تُترجم حرفياً (81 تعبيراً مع المعنى الحرفي والحقيقي ومثال صوتي) في قسم لغة الشارع",
+  "notes": "41 تعبيراً ألمانياً جديداً لا يُترجم حرفياً (من سلسلة منشور تعليمي، بعد التحقق من المعاني) مع مثال صوتي، في قسم لغة الشارع",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "160bedf86a35d0cf413510b3c5f66d7c95730d3d0a581cd9b1f5ee9fcfee9f86",
+      "sha256": "30390c54de21a266b19eff67bc593844577097703e23ad84dda7ad24a1878caf",
       "size": 2220
     },
     {
@@ -31,12 +31,12 @@
     },
     {
       "path": "data/audio.js",
-      "sha256": "461435c02711e599fffc5d55765c17b8fa5a2f4a67bada1de9a8b651c664db0a",
+      "sha256": "8cde4c2c3b02b153788e5c3a08a038937ff3212cfc4d5caf9ede411add92f7f5",
       "size": 4356
     },
     {
       "path": "data/catalog.js",
-      "sha256": "4e0a2664dc837c39e1a1fb63eedad3e3cdbcf7237a2b1f84a0edc3e2bbcdc77e",
+      "sha256": "ef85348a67da270f058d8c5228a8d943d7431f274a55f61a85994adeddda2e38",
       "size": 102772
     },
     {
@@ -76,8 +76,8 @@
     },
     {
       "path": "data/lexicon2.js",
-      "sha256": "d5ac285705dd015a9e5e3b4d43b887de203fa1398c53d35a4a5a190b16c9328e",
-      "size": 187948
+      "sha256": "2e3df9359af11c56a176145879f8fb7c583ea14875276b9ca094388aaa5e2c12",
+      "size": 189428
     },
     {
       "path": "data/list_fahrschule.js",
@@ -91,8 +91,8 @@
     },
     {
       "path": "data/list_umgang.js",
-      "sha256": "26b9cc7b99e4049738a2d7d82274cd8bf24b3f2995cfe7e25fce6f0a78c78375",
-      "size": 120831
+      "sha256": "8084b32557b0fcb9d71576b60e0df998106f044c191ebff1634379705841f00d",
+      "size": 136771
     },
     {
       "path": "data/med.js",
@@ -116,8 +116,8 @@
     },
     {
       "path": "data/wordaudio.js",
-      "sha256": "dafe10b449f709b8483748a7f883bc61079a41c8ae99a24f0363246aee3e06d7",
-      "size": 136219
+      "sha256": "a35e9542fd70d944b1b54bed58380d39d37d8e0d6aafb94b8ff2fd3595a9b969",
+      "size": 136882
     },
     {
       "path": "assets/icons/sprite.js",

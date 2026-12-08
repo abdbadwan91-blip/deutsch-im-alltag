@@ -1426,6 +1426,37 @@ zudrücken|يُغلق بالضغط|v|drückte zu, hat zugedrückt
 zulegen|يُضيف / يقتني|v|legte zu, hat zugelegt
 Zunge|لسان|f|die Zunge
 zusammenbeißen|يشدّ على أسنانه|v|biss zusammen, hat zusammengebissen
+aller|كلّ (aller Kanone = أسوأ ما يمكن)|adj|all
+Angsthase|الجبان (حرفياً: أرنب الخوف)|m|der Angsthase
+bauen|يبني|v|baute, hat gebaut
+Beinen|أرجل / سيقان|pl|das Bein
+beleidigte|الغاضبة / المُهانة|adj|beleidigt
+Bohnen|فول / حبوب الفاصوليا|pl|die Bohne
+Boot|قارب|n|das Boot
+Brett|لوح خشبي|n|das Brett
+bunt|ملوّن / (zu bunt = أكثر من اللازم)|adj|
+Eisenbahn|سكّة حديد / قطار|f|die Eisenbahn
+Fass|برميل|n|das Fass
+Glückspilz|شخص محظوظ|m|der Glückspilz
+Gold|ذهب|n|das Gold
+höchste|الأعلى|adj|hoch
+Hühnchen|دجاجة صغيرة|n|das Hühnchen
+Hundemüde|متعب جداً (كالكلب)|adj|hundemüde
+Kanone|مدفع|f|die Kanone
+Lampenfieber|رهبة المسرح / توتر قبل الظهور|n|das Lampenfieber
+Leberwurst|نقانق الكبد|f|die Leberwurst
+Morgenstund|ساعة الصباح الباكر|f|die Morgenstunde
+Nesseln|نبات القرّاص|pl|die Nessel
+Ohren|آذان|pl|das Ohr
+Ohrwurm|لحن عالق في الرأس (وأيضاً: حشرة مقصّ الأذن)|m|der Ohrwurm
+Pechvogel|شخص سيّئ الحظ|m|der Pechvogel
+Rede|كلام / خطاب|f|die Rede
+rosarote|وردية|adj|rosarot
+rupfen|ينتف (الريش)|v|rupfte, hat gerupft
+Schlitzohr|ماكر ظريف|n|das Schlitzohr
+tanzen|يرقص|v|tanzte, hat getanzt
+Westentasche|جيب الصدرية|f|die Westentasche
+Zähnen|أسنان|pl|der Zahn
 Schei|(بداية كلمة Scheibenkleister/Scheiße)|int|
 Cybermobbing|تنمّر إلكتروني|n|
 falsch|خطأ|adj|
