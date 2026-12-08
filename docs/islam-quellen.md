@@ -121,3 +121,24 @@ apokalyptische Zeichenlisten, Wunder-Listen, Aischas Alter, Streitfragen zum mod
 | 3, 4953 | 160 | Beginn der Offenbarung in der Höhle Hira; «اقرأ» |
 | 4986, 4987 | – | Sammlung unter Abu Bakr, Abschriften unter Uthman |
 
+# Ergänzung 8. Dezember 2026 (isl19 „Eid Mubarak“ – Glückwünsche zum Fest nach dem Ramadan)
+
+Der Dialog entstand aus dem zurückgezogenen Entwurf „Frohe Feiertage! Grüße unter Kollegen“. Auf Wunsch des Nutzers blieb nur der
+Ramadan-/Eid-Teil; Weihnachts-, Silvester- und Neujahrsgrüße sowie der Satz „Jesus ist im Islam auch ein Prophet“ wurden gestrichen
+(Jesus/Maria: weiter in isl17, geprüft). Belege erneut geprüft am 8. Dezember 2026
+(api.alquran.cloud: quran-simple-clean + Sahih International; Hadith-API mit Nummern wie auf sunnah.com; Muslim 1081 und 984
+zusätzlich direkt auf sunnah.com gegengelesen).
+
+| Stelle | Inhalt (geprüft) | verwendet für |
+|---|---|---|
+| Koran 2:183 | كتب عليكم الصيام | Fasten im Ramadan |
+| Koran 2:185 | شهر رمضان…، فمن شهد منكم الشهر فليصمه، ولتكملوا العدة ولتكبروا الله على ما هداكم | Ramadan, Fest, Vollendung der Tage |
+| Koran 2:189 | يسألونك عن الأهلة قل هي مواقيت للناس والحج | Mondmonate als Zeitmaß |
+| Buchari 1909 (Abu Huraira) | صوموا لرؤيته وأفطروا لرؤيته، فإن غبي عليكم فأكملوا… | Beginn und Ende nach der Mondsichel |
+| Muslim 1081 | إذا رأيتم الهلال فصوموا وإذا رأيتموه فأفطروا… | dieselbe Aussage, andere Fassung |
+| Buchari 1907 (Ibn Umar) | الشهر تسع وعشرون ليلة…، فأكملوا العدة ثلاثين | Monat hat 29 oder 30 Tage |
+| Buchari 1503 / Muslim 984 | فرض زكاة الفطر… وأمر بها أن تؤدى قبل خروج الناس إلى الصلاة (Buchari: Festgebet) | Zakat al-Fitr vor dem Festgebet |
+
+Ausdrücklich als Brauch markiert (ohne Beleg in Koran/Buchari/Muslim): „Ramadan Mubarak“, „Eid Mubarak“; „Frohes Fest“ ist nur die deutsche Entsprechung.
+Bewusst neutral: ob der Monat nach Sichtung oder Berechnung beginnt, wird nicht entschieden („je nach Gemeinde einen Tag früher oder später“).
+Nicht übernommen: Fatwas, Detailregeln zum Festgebet und zu den Empfängern der Zakat al-Fitr.

@@ -1,0 +1,12 @@
+# Wortformen für den Islam-Dialog isl19 (Glückwünsche zum Fest nach dem Ramadan)
+Brauch|العادة / التقليد|m|der Brauch
+Davor|قبل ذلك|adv|
+Festtag|يوم العيد (يوم الاحتفال)|m|der Festtag
+frohes|سعيد (frohes Fest = عيد سعيد)|adj|froh
+Gesegneter|مبارك (Gesegneter Ramadan = رمضان مبارك)|adj|gesegnet
+gratulieren|يهنّئ|v|
+Mondkalender|التقويم القمري|m|der Mondkalender
+Mondsichel|الهلال|f|die Mondsichel
+Muslimen|المسلمين|pl|der Muslim
+Sichtung|الرؤية (رؤية الهلال)|f|die Sichtung
+Vorabend|الليلة السابقة / عشية|m|der Vorabend

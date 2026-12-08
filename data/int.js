@@ -2920,7 +2920,7 @@ DA.addDialogues([
     ["B", "Ich fahre gern Fahrrad am Rhein, und am Wochenende grillen wir oft mit Freunden. | Und was sind deine Hobbys?", "أحبّ ركوب الدراجة على ضفاف الراين، وفي نهاية الأسبوع نشوي غالباً مع الأصدقاء. | وما هواياتكِ؟"],
     ["C", "Ich lese gern und ich gehe zweimal pro Woche schwimmen.", "أحبّ القراءة وأذهب للسباحة مرتين في الأسبوع."],
     ["A", "Danke. | Herr Basel, eine Frage noch an Sie: | Was möchten Sie in fünf Jahren beruflich machen?", "شكراً. | سيد باسل، سؤال آخر لك: | ماذا تريد أن تعمل مهنياً بعد خمس سنوات؟"],
-    ["B", "Ich möchte gern die Meisterprüfung machen. | Vielleicht habe ich dann eine eigene kleine Firma.", "أودّ أن أجتاز امتحان الماستر المهني (Meister). | ربما تكون عندي عندها شركة صغيرة خاصّة بي."],
+    ["B", "Ich möchte gern die Meisterprüfung machen. | Vielleicht habe ich dann eine eigene kleine Firma.", "أودّ أن أجتاز امتحان المعلّم الحِرَفي (Meister). | ربما تكون عندي عندها شركة صغيرة خاصّة بي."],
     ["A", "Vielen Dank. | Das war Teil 1.", "شكراً جزيلاً. | كان هذا الجزء 1."]
   ],
   phrases: [
@@ -2941,7 +2941,7 @@ DA.addDialogues([
     ["der Elektriker, -", "الكهربائي"],
     ["die Solaranlage, -n", "نظام الطاقة الشمسية"],
     ["die Muttersprache, -n", "اللغة الأم"],
-    ["die Meisterprüfung", "امتحان الماستر المهني"]
+    ["die Meisterprüfung", "امتحان المعلّم الحِرَفي (Meister)"]
   ],
   tip: "في الجزء 1 لا تتكلّم وحدك فقط: أجب، ثم اسأل شريكك («Und du?»). استعمل نقاط الورقة كدليل، لكن تكلّم بحرّية. يجوز أن تسأل شريكك إن كنتما تتخاطبان بـ«du». الفاحص قد يطرح سؤالاً إضافياً — مثلاً عن خططك المستقبلية — فحضّر جواباً قصيراً. مدّة هذا الجزء حوالي 3 دقائق.",
   quiz: [
@@ -2959,7 +2959,7 @@ DA.addDialogues([
   speakers: { A: { name: "Frau Dr. Wendt", role: "فاحصة", g: "f" }, B: { name: "Herr Basel", role: "مشارك في الامتحان", g: "m" }, C: { name: "Frau Elif", role: "مشاركة في الامتحان", g: "f" } },
   lines: [
     ["A", "Wir kommen zu Teil 2. | Sie haben beide einen Text zum Thema „Brauchen Grundschulkinder ein Smartphone?“ gelesen. | Bitte informieren Sie sich zuerst gegenseitig und sprechen Sie dann über Ihre Meinung.", "ننتقل إلى الجزء 2. | قرأ كلٌّ منكما نصاً عن موضوع «هل يحتاج أطفال المرحلة الابتدائية إلى هاتف ذكي؟». | أعلِما بعضكما أولاً من فضلكما، ثم تحدّثا عن رأيكما."],
-    ["B", "In meinem Text geht es um einen Vater, Herrn Wagner. | Er findet, dass Kinder schon ab acht Jahren ein Smartphone haben sollten. | Er sagt, so kann er seinen Sohn immer erreichen, zum Beispiel wenn der Bus ausfällt. | Außerdem meint er, dass Kinder früh lernen müssen, mit Technik umzugehen.", "في نصّي يدور الحديث عن أب، السيد فاغنر. | هو يرى أن الأطفال يجب أن يكون لديهم هاتف ذكي ابتداءً من ثماني سنوات. | يقول إنه بذلك يستطيع الوصول إلى ابنه دائماً، مثلاً عندما تتعطّل رحلة الحافلة. | بالإضافة إلى ذلك يرى أن الأطفال يجب أن يتعلّموا مبكّراً التعامل مع التكنولوجيا."],
+    ["B", "In meinem Text geht es um einen Vater, Herrn Wagner. | Er findet, dass Kinder schon ab acht Jahren ein Smartphone haben sollten. | Er sagt, so kann er seinen Sohn immer erreichen, zum Beispiel wenn der Bus ausfällt. | Außerdem meint er, dass Kinder früh lernen müssen, mit Technik umzugehen.", "في نصّي يدور الحديث عن أب، السيد فاغنر. | هو يرى أن الأطفال يجب أن يكون لديهم هاتف ذكي ابتداءً من ثماني سنوات. | يقول إنه بذلك يستطيع الوصول إلى ابنه دائماً، مثلاً عندما تُلغى رحلة الحافلة. | بالإضافة إلى ذلك يرى أن الأطفال يجب أن يتعلّموا مبكّراً التعامل مع التكنولوجيا."],
     ["C", "In meinem Text ist die Meinung ganz anders. | Frau Möller ist Lehrerin an einer Grundschule. | Sie ist der Meinung, dass Kinder erst mit zwölf Jahren ein eigenes Smartphone bekommen sollten. | Sie erlebt, dass Kinder sich schlechter konzentrieren und dass es in Klassenchats manchmal Mobbing gibt.", "في نصّي الرأي مختلف تماماً. | السيدة مولر معلّمة في مدرسة ابتدائية. | هي ترى أن الأطفال يجب ألّا يحصلوا على هاتف ذكي خاصّ بهم إلا في سنّ الثانية عشرة. | تلاحظ أن الأطفال يركّزون بشكل أسوأ، وأنه يحدث أحياناً تنمّر في مجموعات محادثة الصف."],
     ["B", "Das ist ein wichtiger Punkt. | Ich habe selbst eine Tochter, sie ist neun. | Sie möchte unbedingt ein Smartphone, weil viele in ihrer Klasse eins haben.", "هذه نقطة مهمّة. | عندي أنا ابنة عمرها تسع سنوات. | تريد بشدّة هاتفاً ذكياً، لأن كثيرين في صفّها عندهم واحد."],
     ["C", "Und, hat sie schon eins?", "وهل عندها واحد؟"],

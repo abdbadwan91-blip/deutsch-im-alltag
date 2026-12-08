@@ -58,7 +58,7 @@ euren|لوالديكم / لكم (ملكية)|pron|euer
 Fadschr|الفجر|name|
 faste|أصوم|v|fasten
 fasten|يصوم|v|fasten
-Fastenbrechen|الإفطار|n|das Fastenbrechen
+Fastenbrechen|الإفطار / كسر الصيام|n|das Fastenbrechen
 Fastenbrechens|الإفطار (حالة الملكية)|n|das Fastenbrechen
 Fastenmonat|شهر الصيام|m|der Fastenmonat
 fastest|تصوم|v|fasten

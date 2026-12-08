@@ -1,12 +1,12 @@
 {
-  "contentVersion": 8,
+  "contentVersion": 9,
   "minNativeVersion": 8,
-  "notes": "٤٠ حواراً جديداً موزّعة على الأقسام الحالية: التعارف والمجاملات، العنصرية والتمييز، السكن والمؤجّر، العقود والتأمينات (في «أكثر المحادثات طلباً» → ٧٥ حواراً)، ومشاكل العمل والسيارة وامتحان telc B1 الشفهي (في «المقابلات والمراجعات الرسمية» → ٦٥ حواراً). موضوعان جديدان: العقود والتأمينات، الامتحان. الصوت يُحمَّل عند الحاجة.",
+  "notes": "حوار جديد في قسم الدين: عيد مبارك وتهنئة العيد بعد رمضان (مع المصادر)، وتدقيق ترجمات الكلمات والجمل في الحوارات الجديدة وتصحيح عدد منها",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "4a7c7c09ae7d2014a37ccccc873d03711d95617460ff6bd4c79754f54dde1e34",
+      "sha256": "d1d6fd6781a56cf2bf6d1f1109da350c408734e72a6b9a5a35a2c5d603237683",
       "size": 2220
     },
     {
@@ -31,13 +31,13 @@
     },
     {
       "path": "data/audio.js",
-      "sha256": "f4ba0b86ccf2939e579be54dc1e7faaf951b206eee92b5de774635b4ae737cd2",
-      "size": 4343
+      "sha256": "1052b98a46c34c699b99d7f3b00d1b1a477174d62e5b9dfdeed8ab7e039a4215",
+      "size": 4356
     },
     {
       "path": "data/catalog.js",
-      "sha256": "e55ed305f7533c26a29926bfa3a85340d5d9abee97eafb0621f30fd488a08543",
-      "size": 102352
+      "sha256": "ad4da7b975fdf2529b319d468798ee6a898a34d741498955da1967cc1d041c6b",
+      "size": 102772
     },
     {
       "path": "data/chunks.js",
@@ -46,13 +46,13 @@
     },
     {
       "path": "data/int.js",
-      "sha256": "be6abaef3cb0624a194215fa03eefcf64069cba5c86a2cea21da4fca2cae22b9",
-      "size": 368563
+      "sha256": "405c838ea66d0d417fe4546292f90504060d978980b96097afaf473539a37cb1",
+      "size": 368579
     },
     {
       "path": "data/isl.js",
-      "sha256": "9a8ca97078cb743b3ddf77657b644ed8ab69655cc20487fab215a9528743a3ec",
-      "size": 84264
+      "sha256": "70a71fe9f9168b712bec4514ec30e9126f55231c216cb31365a84e1b0800db5c",
+      "size": 91832
     },
     {
       "path": "data/level1.js",
@@ -76,8 +76,8 @@
     },
     {
       "path": "data/lexicon2.js",
-      "sha256": "0b1dc2e619f4dac3c073f8020960b8e56838c3a1b4254695b8a2a9cec4e2a8f2",
-      "size": 182286
+      "sha256": "ad57c2d872352606f461e375031aabb3a291f6dc504b3721de9f6dd4c0a08ecf",
+      "size": 184491
     },
     {
       "path": "data/list_fahrschule.js",
@@ -101,8 +101,8 @@
     },
     {
       "path": "data/meta.js",
-      "sha256": "ea4925cdd769c2ac676578b6cd9111b4e8883ad7ae7515cc2f353d007551d066",
-      "size": 9743
+      "sha256": "a8bfae940e33e6e2c4cbd89a479d10e50004316f664e892901249324fe98828e",
+      "size": 9787
     },
     {
       "path": "data/phrases.js",
@@ -111,13 +111,13 @@
     },
     {
       "path": "data/top.js",
-      "sha256": "32838ba90f1c9e8e87c3732d49eaa7cc70052114146a4c838a3c4f3519622b14",
-      "size": 445003
+      "sha256": "079b893e4461370a69da6fe57b5ec4fb7680a02458a33e8bbb58ac222c3f7fb7",
+      "size": 444968
     },
     {
       "path": "data/wordaudio.js",
-      "sha256": "ff064073a113dc7ed63960413902eff08f0aed89777d1916c637fea6eeaa1083",
-      "size": 134341
+      "sha256": "74a4eb20cfc2eb1a02fab4e3d00ca6a329294764c393e17b2c9743fc3540b231",
+      "size": 134586
     },
     {
       "path": "assets/icons/sprite.js",

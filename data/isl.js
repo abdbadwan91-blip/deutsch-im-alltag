@@ -758,5 +758,60 @@ DA.addDialogues([
     { q: "Wozu dient die gemeinsame Richtung?", qa: "لأي شيء تُفيد الجهة المشتركة؟", o: ["Zum Laufen", "Sie eint die Muslime weltweit", "Zur Dekoration"], a: 1, e: "«So beten Muslime auf der ganzen Welt zur gleichen Seite.»" },
     { q: "Ergänzen Sie: „Jetzt verstehe ich den …“", qa: "أكمل الجملة", t: 1, a: ["unterschied"], s: "Jetzt verstehe ich den Unterschied.", e: "der Unterschied = الفرق." }
   ]
+},
+{
+  id: "isl19", col: "isl", level: 2, topic: "religion",
+  title: "Eid Mubarak: Glückwünsche zum Fest nach dem Ramadan", title_ar: "عيد مبارك: التهنئة بالعيد بعد رمضان",
+  setting_ar: "في مكتب في فيزل، قبل نهاية رمضان بيومين. الزميلة زابينه تسأل زميلها المسلم يوسف كيف تهنّئه بالعيد.",
+  speakers: { A: { name: "Sabine", role: "زميلة في المكتب", g: "f" }, B: { name: "Yousef", role: "زميل مسلم", g: "m" } },
+  lines: [
+    ["A", "Guten Morgen, Yousef! | Ich habe gehört, der Ramadan ist bald zu Ende.", "صباح الخير يا يوسف! | سمعت أن رمضان سينتهي قريباً."],
+    ["B", "Ja, vielleicht schon in zwei Tagen. | Danach feiern wir Eid al-Fitr, das Fest des Fastenbrechens.", "نعم، ربما بعد يومين فقط. | بعد ذلك نحتفل بعيد الفطر، أي «Fest des Fastenbrechens»."],
+    ["A", "Warum sagst du „vielleicht“? | Weißt du das Datum nicht genau?", "لماذا تقول «ربما»؟ | ألا تعرف التاريخ بالضبط؟"],
+    ["B", "Der Ramadan ist ein Monat im Mondkalender. | Er endet mit der Sichtung der Mondsichel, deshalb weiß ich es erst am Vorabend.", "رمضان شهر في التقويم القمري. | وهو ينتهي برؤية الهلال، لذلك لا أعرف التاريخ إلا في الليلة السابقة."],
+    ["A", "Ist das in Deutschland überall gleich?", "هل هذا متشابه في كل ألمانيا؟"],
+    ["B", "Nicht immer. | Je nach Gemeinde kann das Fest einen Tag früher oder später sein.", "ليس دائماً. | حسب الجماعة قد يكون العيد قبل يوم أو بعد يوم."],
+    ["A", "Und was sagt man zum Fest? | Ich möchte dir gern gratulieren.", "وماذا يقول الناس في العيد؟ | أريد أن أهنّئك."],
+    ["B", "Das ist nett von dir! | Wir sagen „Eid Mubarak“, das heißt „Gesegnetes Fest“.", "هذا لطف منك! | نقول «عيد مبارك»، ومعناها «Gesegnetes Fest»."],
+    ["A", "Und am Anfang vom Ramadan?", "وفي بداية رمضان؟"],
+    ["B", "Da sagt man „Ramadan Mubarak“, also „Gesegneter Ramadan“. | Das ist ein schöner Brauch unter Muslimen.", "هناك يقول الناس «رمضان مبارك»، أي «Gesegneter Ramadan». | وهذه عادة جميلة بين المسلمين."],
+    ["A", "Dann sage ich dir „Eid Mubarak“, wenn es so weit ist. | Ist „Frohes Fest“ auf Deutsch auch in Ordnung?", "إذن سأقول لك «عيد مبارك» عندما يحين الوقت. | وهل «Frohes Fest» بالألمانية مناسب أيضاً؟"],
+    ["B", "Ja, sehr gern! | Beide Wünsche freuen mich.", "نعم، بكل سرور! | كلا التمنيّين يسعدانني."],
+    ["A", "Was machst du am Festtag?", "ماذا ستفعل في يوم العيد؟"],
+    ["B", "Morgens gehen wir zum Festgebet in die Moschee. | Davor zahlen wir noch die Zakat al-Fitr.", "في الصباح نذهب إلى صلاة العيد في المسجد. | وقبل ذلك ندفع زكاة الفطر."],
+    ["A", "Und danach?", "وبعد ذلك؟"],
+    ["B", "Danach besuchen wir Familie und Freunde und essen Süßes. | Ich bringe dir auch etwas ins Büro mit.", "بعد ذلك نزور العائلة والأصدقاء ونأكل الحلويات. | وسأحضر لك شيئاً إلى المكتب أيضاً."],
+    ["A", "Wie schön, danke! | Dann wünsche ich dir und deiner Familie schon jetzt ein frohes Fest.", "ما أجمل ذلك، شكراً! | إذن أتمنى لك ولعائلتك منذ الآن عيداً سعيداً."],
+    ["B", "Danke, Sabine! | Dir wünsche ich auch eine schöne Zeit.", "شكراً يا زابينه! | وأتمنى لك أنت أيضاً وقتاً جميلاً."]
+  ],
+  phrases: [
+    ["Eid Mubarak!", "عيد مبارك!"],
+    ["Ramadan Mubarak!", "رمضان مبارك!"],
+    ["Frohes Fest!", "عيد سعيد!"],
+    ["Ich möchte dir gern gratulieren.", "أريد أن أهنّئك."],
+    ["Ich weiß es erst am Vorabend.", "لا أعرف إلا في الليلة السابقة."],
+    ["Je nach Gemeinde", "حسب الجماعة"],
+    ["einen Tag früher oder später", "قبل يوم أو بعد يوم"],
+    ["Wenn es so weit ist", "عندما يحين الوقت"]
+  ],
+  vocab: [
+    ["das Fest, -e", "العيد / الحفل"],
+    ["das Fastenbrechen", "كسر الصيام / الفطر"],
+    ["der Mondkalender", "التقويم القمري"],
+    ["die Mondsichel", "الهلال"],
+    ["der Vorabend", "الليلة السابقة"],
+    ["gratulieren", "يهنّئ"],
+    ["das Festgebet", "صلاة العيد"],
+    ["die Zakat al-Fitr", "زكاة الفطر"],
+    ["der Brauch, -¨e", "العادة / التقليد"]
+  ],
+  tip: "رمضان هو الشهر الذي فُرض فيه الصيام: البقرة 2:183 و2:185 («فمن شهد منكم الشهر فليصمه… ولتكملوا العدة ولتكبروا الله على ما هداكم ولعلكم تشكرون»). والأهلّة مواقيت للناس: البقرة 2:189. ويبدأ الشهر وينتهي برؤية الهلال: «صوموا لرؤيته وأفطروا لرؤيته» (البخاري 1909، وبمعناه مسلم 1081)، فإن غُمّ فتُكمل العدّة ثلاثين (البخاري 1907). لذلك يُعرف يوم العيد في الليلة السابقة، وقد يختلف التاريخ يوماً بين جماعة وأخرى. وزكاة الفطر فرضها النبي ﷺ وأمر بأدائها قبل خروج الناس إلى صلاة العيد (البخاري 1503، مسلم 984). أمّا «رمضان مبارك» و«عيد مبارك» فهما من العادات الطيّبة وليس لهما نصّ في القرآن أو في البخاري ومسلم. هذا الحوار للتدرّب على اللغة فقط. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس فتوى ولا استشارة قانونية. المصادر: القرآن الكريم بالسورة والآية، وصحيحا البخاري ومسلم برقم الحديث.)",
+  quiz: [
+    { q: "Wie heißt das Fest nach dem Ramadan?", qa: "ما اسم العيد بعد رمضان؟", o: ["Das Opferfest", "Eid al-Fitr, das Fest des Fastenbrechens", "Das Frühlingsfest"], a: 1, e: "«Danach feiern wir Eid al-Fitr, das Fest des Fastenbrechens»." },
+    { q: "Warum weiß Yousef das Datum nicht genau?", qa: "لماذا لا يعرف يوسف التاريخ بالضبط؟", o: ["Weil er den Kalender vergessen hat", "Weil das Ende mit der Sichtung der Mondsichel zusammenhängt", "Weil das Fest immer am Montag ist"], a: 1, e: "«Er endet mit der Sichtung der Mondsichel»." },
+    { q: "Was sagt man zum Fest nach dem Ramadan?", qa: "ماذا يقول الناس في عيد الفطر؟", o: ["Ramadan Mubarak", "Eid Mubarak", "Guten Appetit"], a: 1, e: "«Wir sagen „Eid Mubarak“»." },
+    { q: "Was macht Yousef am Festtag morgens?", qa: "ماذا يفعل يوسف صباح يوم العيد؟", o: ["Er geht zur Arbeit", "Er geht zum Festgebet", "Er schläft lange"], a: 1, e: "«Morgens gehen wir zum Festgebet in die Moschee»." },
+    { q: "Ergänzen Sie: „Eid …“", qa: "أكمل العبارة", t: 1, a: ["mubarak"], s: "Eid Mubarak", e: "«Eid Mubarak» = عيد مبارك (بالألمانية: Gesegnetes Fest)." }
+  ]
 }
 ]);
