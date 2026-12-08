@@ -1,12 +1,12 @@
 {
-  "contentVersion": 15,
+  "contentVersion": 16,
   "minNativeVersion": 8,
-  "notes": "زر واحد «افحص آخر تحديث» في صفحة «المزيد» بدل زرَّي التحديث، مع توهّج أخضر نابض عند وجود تحديث",
+  "notes": "زر واحد «افحص آخر تحديث» مع توهّج أخضر عند وجود تحديث؛ الضغط يفحص دائماً بشكل إجباري وينزّل آخر تحديث إن وُجد",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "b1666e6a4b27a6d1c18432ef9adcff0a69f255c643bab15d6ea6db9efd1092c5",
+      "sha256": "3baf0203c309d05bc457dd3e557c7cca9cc661e79c0d6796cfea49820daa1b70",
       "size": 2220
     },
     {
@@ -16,13 +16,13 @@
     },
     {
       "path": "js/core.js",
-      "sha256": "bade1e56bb5471f188f05672d2c59c590ad1b3382dcca9da7e8007b61cb24371",
+      "sha256": "e14a1718e8686a2a29ced4a5920002f07c5ba404cdad74631db7303b443da0a6",
       "size": 12553
     },
     {
       "path": "js/app.js",
-      "sha256": "a558826d012f32030292f2ca7b5d0fc7db39717a4caed6194a34cd8448e92c46",
-      "size": 182385
+      "sha256": "fec33c1b6d19330fe9330fdaf4e94a9904fda7603221eb55c4931eb357af79ba",
+      "size": 185241
     },
     {
       "path": "data/amt.js",

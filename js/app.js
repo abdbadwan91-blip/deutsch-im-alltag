@@ -288,12 +288,12 @@
         if (payload === "fail") updState.fail = true;
       }
       paintUpdate();
-      if (avWaitApkTap && (kind === "info" || kind === "error")) {
+      if (avWaitApkTap && (kind === "info" || kind === "needPerm" || kind === "error")) {
         avWaitApkTap = false;
+        clearTimeout(avApkTapTimer);
+        if (updState.kind !== "needPerm") { try { window.AndroidApp.startUpdate(); } catch (e) {} }
         ccBusy = false;
         ccPaint(false);
-        if (updState.kind === "newer") { try { window.AndroidApp.startUpdate(); } catch (e) {} }
-        else if (updState.kind !== "needPerm") onContentCheckTap();
       }
       avPaint();
     };
@@ -843,28 +843,80 @@
     if (b) { b.onclick = onCombinedUpdateTap; avPaint(); }
     avCheck(); // بهدوء عند عرض صفحة «المزيد»
   }
-  // زر واحد «افحص آخر تحديث»: نسخة تطبيق أحدث ← مسار التحديث الأصلي، وإلا ← فحص المحتوى فوراً
-  let avWaitApkTap = false;
+  // زر واحد «افحص آخر تحديث»:
+  // - دائماً فحص محتوى إجباري حقيقي: AndroidApp.checkContent("1") + جلب content/manifest.json طازجاً (بلا تخزين مؤقت).
+  //   التوهّج مجرّد إشارة، ولا يعتمد عليه الضغط أبداً.
+  // - وبالتوازي نفحص نسخة التطبيق (APK) عند الخادم طازجةً: إن وُجدت نسخة أحدث نبدأ مسار التنزيل/التثبيت الأصلي
+  //   (نفس ما كان يفعله زر «آخر التحديثات»)، وإلا نكمل بنتيجة فحص المحتوى.
+  let avWaitApkTap = false, avApkTapTimer = null;
   function onCombinedUpdateTap() {
     if (ccBusy) return;
+    if (!ccHasBridge()) { onContentCheckTap(); return; } // متصفح عادي: إعادة تحميل من الخادم
+    if (navigator.onLine === false) { toast("ما في نت، جرّب بعدين"); return; }
     const k = updState.kind;
-    if (window.AndroidApp && (k === "newer" || k === "needPerm" || k === "progress")) { onUpdateTap(); return; }
-    if (window.AndroidApp && avApkNewer && window.AndroidApp.checkUpdate) {
-      // الخادم فيه APK أحدث لكن التطبيق لم يعرفه بعد: نفحص نسخة التطبيق أولاً ثم نبدأ التنزيل
-      ccBusy = true;
-      ccPaint(true);
-      avWaitApkTap = true;
-      try { window.AndroidApp.checkUpdate("1"); } catch (e) {}
-      setTimeout(function () {
-        if (!avWaitApkTap) return;
-        avWaitApkTap = false;
-        ccBusy = false;
-        ccPaint(false);
-        onContentCheckTap();
-      }, 6000);
-      return;
-    }
-    onContentCheckTap();
+    if (k === "needPerm" || k === "progress") { onUpdateTap(); onContentCheckTap(); return; }
+    ccBusy = true;
+    ccPaint(true);
+    avPaint();
+    const before = ccVersion();
+    try { window.AndroidApp.checkContent("1"); } catch (e) {}
+    // فحص نسخة التطبيق طازجاً من الخادم (لا نعتمد على حالة التوهّج)
+    let apk = { done: false, newer: false, name: "", notes: "" };
+    if (avInstalledCode() > 0) {
+      avFetchJson(APP_VERSION_URL, function (err, v) {
+        apk.done = true;
+        if (!err && v) {
+          apk.newer = (Number(v.versionCode) || 0) > avInstalledCode();
+          apk.name = v.versionName || "";
+          apk.notes = v.notes || "";
+          avApkNewer = apk.newer;
+        }
+      });
+    } else apk.done = true;
+    ccFetchRemote(function (err, remote, minNative) {
+      if (!ccBusy) return;
+      const started = Date.now();
+      const decide = function () {
+        if (!ccBusy) return;
+        if (!apk.done && Date.now() - started < CC_NET_MS + 500) { setTimeout(decide, 250); return; }
+        const nativeNewer = updState.kind === "newer";
+        if ((apk.newer || nativeNewer) && window.AndroidApp.checkUpdate) { ccStartApkFlow(apk); return; }
+        if (err) { ccEnd("ما في نت، جرّب بعدين"); return; }
+        let nativeCode = avInstalledCode();
+        const needsApk = minNative > 0 && nativeCode > 0 && minNative > nativeCode;
+        if (remote <= before || needsApk) { avContentNewer = false; ccEnd(ccLatestMsg()); return; }
+        avWaitForApply(before);
+      };
+      decide();
+    });
+  }
+  function avWaitForApply(before) {
+    // في تحديث محتوى أحدث: ننتظر حتى يطبّقه التطبيق ويعيد تحميل الصفحة
+    const started = Date.now();
+    const poll = function () {
+      if (!ccBusy) return;
+      const st = ccReadNative(false); // contentStatus(): ارتفع رقم المحتوى = طُبّق التحديث والصفحة ستُعاد
+      if (st && st.v > before) return;
+      if (Date.now() - started >= CC_WAIT_MS) { ccEnd("ما في نت، جرّب بعدين"); return; }
+      setTimeout(poll, 500);
+    };
+    setTimeout(poll, 500);
+  }
+  // نسخة تطبيق أحدث: نطلب من التطبيق تحديث معلوماته (checkUpdate "1") ثم نبدأ التنزيل عند وصول الرد
+  function ccStartApkFlow(apk) {
+    updState.kind = "newer";
+    if (apk.name) updState.versionName = apk.name;
+    if (apk.notes) updState.notes = apk.notes;
+    avWaitApkTap = true;
+    try { window.AndroidApp.checkUpdate("1"); } catch (e) {}
+    avApkTapTimer = setTimeout(function () {
+      if (!avWaitApkTap) return;
+      avWaitApkTap = false;
+      try { window.AndroidApp.startUpdate(); } catch (e) {}
+      ccBusy = false;
+      ccPaint(false);
+      avPaint();
+    }, 6000);
   }
 
   function renderMore() {
