@@ -1,28 +1,28 @@
 {
-  "contentVersion": 14,
+  "contentVersion": 15,
   "minNativeVersion": 8,
-  "notes": "زر جديد في صفحة «المزيد»: «افحص التحديثات هلق» لفحص تحديث المحتوى فوراً دون انتظار الفحص التلقائي",
+  "notes": "زر واحد «افحص آخر تحديث» في صفحة «المزيد» بدل زرَّي التحديث، مع توهّج أخضر نابض عند وجود تحديث",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "c7f639a8b11c5cc04fd0a9017e00e6f1321b3a74ce1d2c52844146de6bf2baf8",
+      "sha256": "b1666e6a4b27a6d1c18432ef9adcff0a69f255c643bab15d6ea6db9efd1092c5",
       "size": 2220
     },
     {
       "path": "css/app.css",
-      "sha256": "f979284ef63955c4f371908ef735a1a735bcb5d52932d8b350688be64b23a46e",
-      "size": 52660
+      "sha256": "09c7001fe1cb14d661adc7a645016a2c026826693e76e0469776db9ed9780648",
+      "size": 53420
     },
     {
       "path": "js/core.js",
-      "sha256": "04f5121484523b1fac117bd00ad18e277e600d8ba279a16c7493a2a91da461af",
+      "sha256": "bade1e56bb5471f188f05672d2c59c590ad1b3382dcca9da7e8007b61cb24371",
       "size": 12553
     },
     {
       "path": "js/app.js",
-      "sha256": "fba18658b83a49f3e868c897fc141dddb8979962783363a1f6baa6e4a188295b",
-      "size": 178381
+      "sha256": "a558826d012f32030292f2ca7b5d0fc7db39717a4caed6194a34cd8448e92c46",
+      "size": 182385
     },
     {
       "path": "data/amt.js",

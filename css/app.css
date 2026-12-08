@@ -789,3 +789,16 @@ html.dark .litem .lit{background:#2a2012;color:#fed7aa;border-color:#92400e}
 @keyframes cc-spin{to{transform:rotate(360deg)}}
 html.dark .toast{background:#334155;color:#f8fafc;border:1px solid #475569}
 .toast{left:4vw;right:4vw;width:-webkit-max-content;width:max-content;margin-left:auto;margin-right:auto;transform:none;text-align:center}
+
+/* توهّج أخضر نابض حول «افحص آخر تحديث» عند وجود تحديث */
+.cc-row.cc-avail{border-color:#10b981;animation:cc-avail-glow 2s ease-in-out infinite}
+@keyframes cc-avail-glow{
+  0%,100%{border-color:#a7f3d0;box-shadow:0 0 0 0 rgba(16,185,129,0),0 0 0 0 rgba(16,185,129,0)}
+  50%{border-color:#059669;box-shadow:0 0 0 3px rgba(16,185,129,.45),0 0 16px 3px rgba(16,185,129,.35)}
+}
+html.dark .cc-row.cc-avail{border-color:#34d399}
+html.dark .cc-row.cc-avail{animation-name:cc-avail-glow-dark}
+@keyframes cc-avail-glow-dark{
+  0%,100%{border-color:#065f46;box-shadow:0 0 0 0 rgba(52,211,153,0),0 0 0 0 rgba(52,211,153,0)}
+  50%{border-color:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.5),0 0 18px 4px rgba(52,211,153,.4)}
+}

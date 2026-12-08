@@ -288,6 +288,14 @@
         if (payload === "fail") updState.fail = true;
       }
       paintUpdate();
+      if (avWaitApkTap && (kind === "info" || kind === "error")) {
+        avWaitApkTap = false;
+        ccBusy = false;
+        ccPaint(false);
+        if (updState.kind === "newer") { try { window.AndroidApp.startUpdate(); } catch (e) {} }
+        else if (updState.kind !== "needPerm") onContentCheckTap();
+      }
+      avPaint();
     };
     try {
       const raw = window.AndroidApp.updateInfo ? window.AndroidApp.updateInfo() : "";
@@ -308,8 +316,7 @@
   }
   function paintUpdate() {
     const cur = updState.currentName || ((window.AndroidApp && window.AndroidApp.version && window.AndroidApp.version()) || "");
-    const newer = updState.kind === "newer" || updState.kind === "needPerm" || updState.kind === "progress";
-    $$(".upd-dot").forEach(function (d) { d.classList.toggle("hidden", !newer); d.classList.toggle("pulse", newer); });
+    avPaint(); // النقطة الخضراء على تبويب «المزيد»: نسخة تطبيق أو محتوى أحدث
     const banner = $("#upd-banner");
     if (banner) {
       banner.classList.remove("hidden", "upd-new", "upd-busy");
@@ -691,15 +698,20 @@
   }
   function ccRowHTML() {
     const n = ccVersion();
-    return `<button type="button" class="trow cc-row" id="content-check">${ic("rotate-ccw")}<span class="pv"><b class="cc-title">افحص التحديثات هلق</b><small class="cc-sub">${n ? "المحتوى الحالي: رقم " + n : ""}</small></span>${ic("chevron-left", "chev")}</button>`;
+    return `<button type="button" class="trow cc-row" id="content-check">${ic("rotate-ccw")}<span class="pv"><b class="cc-title">افحص آخر تحديث</b><small class="cc-sub">${ccSubText(n)}</small></span>${ic("chevron-left", "chev")}</button>`;
+  }
+  function ccSubText(n) {
+    const base = n ? "المحتوى الحالي: رقم " + n : "";
+    const app = (window.AndroidApp && window.AndroidApp.version && window.AndroidApp.version()) || "";
+    return base + (app ? (base ? " · " : "") + "التطبيق " + app : "");
   }
   function ccPaint(busy) {
     $$("#content-check").forEach(function (b) {
       b.classList.toggle("cc-busy", !!busy);
       b.disabled = !!busy;
       const t = b.querySelector(".cc-title"), sub = b.querySelector(".cc-sub");
-      if (t) t.textContent = busy ? "عم يفحص…" : "افحص التحديثات هلق";
-      if (sub && !busy) { const n = ccVersion(); sub.textContent = n ? "المحتوى الحالي: رقم " + n : ""; }
+      if (t) t.textContent = busy ? "عم يفحص…" : "افحص آخر تحديث";
+      if (sub && !busy) { sub.textContent = ccSubText(ccVersion()); }
     });
   }
   function ccFetchRemote(cb) {
@@ -720,6 +732,7 @@
   function ccEnd(msg) {
     ccBusy = false;
     ccPaint(false);
+    avPaint();
     if (msg) toast(msg);
   }
   function ccLatestMsg() {
@@ -740,6 +753,7 @@
     if (navigator.onLine === false) { toast("ما في نت، جرّب بعدين"); return; }
     ccBusy = true;
     ccPaint(true);
+    avPaint();
     const before = ccVersion();
     try { window.AndroidApp.checkContent("1"); } catch (e) { ccEnd("ما في نت، جرّب بعدين"); return; }
     // التطبيق لا يخبر الصفحة إذا كان المحتوى حالياً أو فشل: نسأل الخادم بأنفسنا
@@ -749,7 +763,7 @@
       let nativeCode = 0;
       try { nativeCode = window.AndroidApp.versionCode ? Number(window.AndroidApp.versionCode()) || 0 : 0; } catch (e) {}
       const needsApk = minNative > 0 && nativeCode > 0 && minNative > nativeCode;
-      if (remote <= before || needsApk) { ccEnd(ccLatestMsg()); return; }
+      if (remote <= before || needsApk) { avContentNewer = false; ccEnd(ccLatestMsg()); return; }
       // في تحديث أحدث: ننتظر حتى يطبّقه التطبيق ويعيد تحميل الصفحة
       const started = Date.now();
       const poll = function () {
@@ -762,15 +776,100 @@
       setTimeout(poll, 500);
     });
   }
+  // ---------- هل يوجد تحديث؟ (توهّج أخضر حول زر «افحص آخر تحديث») ----------
+  const APP_VERSION_URL = "https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/version.json";
+  let avContentNewer = false;   // محتوى أحدث على الخادم (يمكن للتطبيق تنزيله)
+  let avApkNewer = false;       // نسخة تطبيق (APK) أحدث
+  let avApkName = "";
+  let avBusy = false, avAgain = false;
+  function avInstalledCode() {
+    try { return window.AndroidApp && window.AndroidApp.versionCode ? Number(window.AndroidApp.versionCode()) || 0 : 0; } catch (e) { return 0; }
+  }
+  function avFetchJson(url, cb) {
+    let done = false;
+    const finish = function (err, o) { if (done) return; done = true; cb(err, o); };
+    const timer = setTimeout(function () { finish("timeout"); }, CC_NET_MS);
+    if (typeof fetch !== "function") { clearTimeout(timer); finish("nofetch"); return; }
+    try {
+      fetch(url + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
+        if (!r.ok) throw new Error("http " + r.status);
+        return r.json();
+      }).then(function (o) { clearTimeout(timer); finish(null, o); })
+        .catch(function () { clearTimeout(timer); finish("net"); });
+    } catch (e) { clearTimeout(timer); finish("net"); }
+  }
+  function avCheck() {
+    if (avBusy) { avAgain = true; return; }
+    avBusy = true;
+    let pending = 2;
+    const end = function () {
+      pending--;
+      if (pending > 0) return;
+      avBusy = false;
+      avPaint();
+      if (avAgain) { avAgain = false; avCheck(); }
+    };
+    avFetchJson(CONTENT_MANIFEST_URL, function (err, m) {
+      if (!err && m) {
+        const remote = Number(m.contentVersion) || 0;
+        const minN = Number(m.minNativeVersion) || 0;
+        const code = avInstalledCode();
+        const needsApk = minN > 0 && code > 0 && minN > code;
+        avContentNewer = remote > ccVersion() && !needsApk;
+      }
+      end(); // عند فشل الشبكة نُبقي الحالة السابقة
+    });
+    if (window.AndroidApp && avInstalledCode() > 0) {
+      avFetchJson(APP_VERSION_URL, function (err, v) {
+        if (!err && v) {
+          avApkNewer = (Number(v.versionCode) || 0) > avInstalledCode();
+          avApkName = v.versionName || "";
+        }
+        end();
+      });
+    } else end();
+  }
+  function avAny() {
+    const nativeApk = updState.kind === "newer" || updState.kind === "needPerm" || updState.kind === "progress";
+    return avContentNewer || avApkNewer || nativeApk;
+  }
+  function avPaint() {
+    const on = avAny();
+    $$("#content-check").forEach(function (b) { b.classList.toggle("cc-avail", on && !ccBusy); });
+    $$(".upd-dot").forEach(function (d) { d.classList.toggle("hidden", !on); d.classList.toggle("pulse", on); });
+  }
   function bindContentCheck() {
     const b = $("#content-check");
-    if (b) b.onclick = onContentCheckTap;
+    if (b) { b.onclick = onCombinedUpdateTap; avPaint(); }
+    avCheck(); // بهدوء عند عرض صفحة «المزيد»
+  }
+  // زر واحد «افحص آخر تحديث»: نسخة تطبيق أحدث ← مسار التحديث الأصلي، وإلا ← فحص المحتوى فوراً
+  let avWaitApkTap = false;
+  function onCombinedUpdateTap() {
+    if (ccBusy) return;
+    const k = updState.kind;
+    if (window.AndroidApp && (k === "newer" || k === "needPerm" || k === "progress")) { onUpdateTap(); return; }
+    if (window.AndroidApp && avApkNewer && window.AndroidApp.checkUpdate) {
+      // الخادم فيه APK أحدث لكن التطبيق لم يعرفه بعد: نفحص نسخة التطبيق أولاً ثم نبدأ التنزيل
+      ccBusy = true;
+      ccPaint(true);
+      avWaitApkTap = true;
+      try { window.AndroidApp.checkUpdate("1"); } catch (e) {}
+      setTimeout(function () {
+        if (!avWaitApkTap) return;
+        avWaitApkTap = false;
+        ccBusy = false;
+        ccPaint(false);
+        onContentCheckTap();
+      }, 6000);
+      return;
+    }
+    onContentCheckTap();
   }
 
   function renderMore() {
     document.title = "المزيد – Sprich einfach";
     setGroupTheme(null);
-    const cur = (window.AndroidApp && window.AndroidApp.version && window.AndroidApp.version()) || "";
     const theme = (store.settings && store.settings.theme) || "system";
     view.innerHTML = `<section class="page more-page">
       <h1>${ic("settings")} المزيد</h1>
@@ -781,7 +880,6 @@
         <a class="trow" href="#/words">${ic("bookmark")}<span class="pv"><b>كلماتي المحفوظة</b><small>${store.words.length ? store.words.length + " كلمة" : "احفظ كلمات من الحوارات"}</small></span>${ic("chevron-left", "chev")}</a>
         <button type="button" class="trow" id="more-voice">${ic("volume-2")}<span class="pv"><b>إعدادات الصوت</b><small>الصوت المدمج وسرعة القراءة</small></span>${ic("chevron-left", "chev")}</button>
         ${window.AndroidApp ? `<button type="button" class="trow" id="more-phone">${ic("smartphone")}<span class="pv"><b>إعدادات الهاتف</b><small>بطاقة القفل ومنبّه الدراسة</small></span>${ic("chevron-left", "chev")}</button>` : `<a class="trow app-dl-row" href="app/deutsch-im-alltag.apk" download="deutsch-im-alltag.apk">${ic("download")}<span class="pv"><b>حمّل تطبيق الهاتف (أندرويد)</b><small>APK، يعمل دون إنترنت، ثم اسمح بالتثبيت من مصادر غير معروفة</small></span>${ic("chevron-left", "chev")}</a>`}
-        ${window.AndroidApp && window.AndroidApp.checkUpdate ? `<button type="button" class="trow upd-entry" id="pk-update">${ic("download")}<span class="pv"><b>آخر التحديثات</b><small>${cur ? "النسخة " + cur : ""}</small></span>${ic("chevron-left", "chev")}</button>` : ""}
         ${ccRowHTML()}
       </div>
       ${requestDialogButtonHTML()}
@@ -796,7 +894,6 @@
     </section>`;
     const vo = $("#more-voice"); if (vo) vo.onclick = openVoiceDialog;
     const ph = $("#more-phone"); if (ph) ph.onclick = function () { window.AndroidApp.openSettings(); };
-    const up = $("#pk-update"); if (up) { up.onclick = onUpdateTap; paintUpdate(); }
     bindContentCheck();
     $$(".theme-seg button").forEach(function (b) {
       b.onclick = function () {
@@ -2500,6 +2597,7 @@
     route();
     if (DA.prefetchIdle) DA.prefetchIdle();
     startStudyClock();
+    avCheck(); // فحص هادئ عند فتح التطبيق: هل يوجد محتوى أو تطبيق أحدث؟
   }
   updateWordCount();
   document.addEventListener("DOMContentLoaded", boot);
