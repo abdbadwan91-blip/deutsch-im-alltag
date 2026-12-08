@@ -1,18 +1,18 @@
 {
-  "contentVersion": 5,
+  "contentVersion": 7,
   "minNativeVersion": 8,
-  "notes": "أيقونات أوضح ثلاثية الأبعاد في الحوار وشريط الأدوات.",
+  "notes": "حذف أيقونة الطبقات من القوائم مع الإبقاء على النصوص. زر «بدّك حوار عن موضوع معيّن؟» في المتصفح، وفي تطبيق الهاتف من النسخة 10. اسم الواجهة: Sprich einfach.",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "22857ec54443e33a4e848418956cea17808581e092e2ba490c1d17de03002057",
-      "size": 2229
+      "sha256": "9328f5dadcc57b39df93024fe85ecdb17cbdfa391a12199bcbea4d78dca950fd",
+      "size": 2220
     },
     {
       "path": "css/app.css",
-      "sha256": "e8059810c748bcabd8594a6edcc4822ad5c6e9b78243806c5db3f0b780394106",
-      "size": 48590
+      "sha256": "37dde2eb4b2579185863c31e20edb310a8091712e27e10fb51894f52facda5f7",
+      "size": 50144
     },
     {
       "path": "js/core.js",
@@ -21,8 +21,8 @@
     },
     {
       "path": "js/app.js",
-      "sha256": "1631b106739c744166a3e7f4e81426d2a4bf3c860ddd15a23eff3d4bbd222f76",
-      "size": 165545
+      "sha256": "96651b6b67cbb627b854486b4426fb1e04bfe8394a20a3cf60c3c028bb743919",
+      "size": 169626
     },
     {
       "path": "data/amt.js",

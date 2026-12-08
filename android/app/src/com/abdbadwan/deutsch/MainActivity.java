@@ -40,6 +40,10 @@ public class MainActivity extends Activity {
             @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
                 Uri u = r.getUrl();
                 if (u.toString().startsWith(ORIGIN)) return false;
+                if (u.getScheme() != null && u.getScheme().equalsIgnoreCase("mailto")) {
+                    launchMailto(u);
+                    return true;
+                }
                 try { startActivity(new Intent(Intent.ACTION_VIEW, u)); } catch (Exception ignored) {}
                 return true;
             }
@@ -203,10 +207,38 @@ public class MainActivity extends Activity {
         };
     }
 
-    /** Für die Web-App: Knopf „إعدادات الهاتف“ öffnet die nativen Einstellungen. */
+    /** يفتح تطبيق البريد فقط (ACTION_SENDTO). يرجع false إذا لم يوجد تطبيق بريد. */
+    boolean launchMailto(Uri u) {
+        Intent send = new Intent(Intent.ACTION_SENDTO);
+        send.setData(u);
+        if (send.resolveActivity(getPackageManager()) == null) return false;
+        try {
+            startActivity(send);
+            return true;
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
     class Bridge {
+        /** Für die Web-App: Knopf „إعدادات الهاتف“ öffnet die nativen Einstellungen. */
         @JavascriptInterface public void openSettings() { runOnUiThread(() -> startActivity(new Intent(MainActivity.this, SettingsActivity.class))); }
         @JavascriptInterface public String version() { return BuildConfig.VERSION; }
+        @JavascriptInterface public boolean openMailto(String url) {
+            if (url == null) return false;
+            final Uri u;
+            try { u = Uri.parse(url); } catch (Exception e) { return false; }
+            if (u.getScheme() == null || !u.getScheme().equalsIgnoreCase("mailto")) return false;
+            Intent send = new Intent(Intent.ACTION_SENDTO);
+            send.setData(u);
+            if (send.resolveActivity(getPackageManager()) == null) return false;
+            runOnUiThread(new Runnable() {
+                @Override public void run() {
+                    try { startActivity(send); } catch (Exception ignored) {}
+                }
+            });
+            return true;
+        }
         @JavascriptInterface public int versionCode() { return Update.installedCode(MainActivity.this); }
         @JavascriptInterface public String updateInfo() {
             JSONObject o = Update.cached(MainActivity.this);

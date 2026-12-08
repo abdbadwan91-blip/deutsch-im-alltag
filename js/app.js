@@ -1,4 +1,4 @@
-/* Deutsch im Alltag – Benutzeroberfläche */
+/* Sprich einfach – Benutzeroberfläche */
 (function () {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s);
@@ -370,7 +370,7 @@
   // ---------- Startseite ----------
   let filter = { topic: "", q: "" };
   function renderHome() {
-    document.title = "Deutsch im Alltag – محادثات ألمانية B1";
+    document.title = "Sprich einfach – محادثات ألمانية B1";
     setGroupTheme(null);
     const total = dialogs().length, done = dialogs().filter((d) => store.done[d.id]).length;
     const last = store.last && entryOf(store.last);
@@ -407,8 +407,10 @@
           <span class="pv"><b>${esc(g.ar)}</b><small class="de-t" lang="de">${esc(g.de)}</small><small>${esc(count)}</small></span>
         </a>`;
       }).join("")}
-    </div>`;
+    </div>
+    ${requestDialogButtonHTML()}`;
     $("#q").oninput = (e) => { filter.q = e.target.value; filter.topic = ""; drawHomeSearch(); };
+    bindRequestDialog();
     const upb = $("#upd-banner"); if (upb) upb.onclick = onUpdateTap;
     paintUpdate();
     if (filter.q.trim()) drawHomeSearch();
@@ -456,7 +458,7 @@
     let html = "";
     if (!filtering) html += sectionsHTML();
     else html += searchResultsHTML();
-    html += `<h2 class="grp-h">${ic("layers")} ${filtering ? "نتائج في الحوارات الأساسية" : "الحوارات الأساسية حسب المستوى"} <small>${dialogs().filter(base).length} حواراً</small></h2>`;
+    html += `<h2 class="grp-h">${filtering ? "نتائج في الحوارات الأساسية" : "الحوارات الأساسية حسب المستوى"} <small>${dialogs().filter(base).length} حواراً</small></h2>`;
     const lv = DA.levels.map((L) => {
       if (L.locked) return `<section class="level"><div class="level-h"><span class="lbadge" style="background:${L.color}">${L.badge}</span><div><h2>${L.title}</h2><p>${L.sub}</p></div></div>
         <div class="grid"><div class="card locked"><div class="top"><div class="tico" style="background:${L.color}">${ic("graduation-cap")}</div><div><h3>التحضير لامتحان B2</h3><div class="de-t">Prüfungsvorbereitung B2</div></div></div><div class="meta"><span class="tag">${ic("clock")} قريباً</span></div></div></div></section>`;
@@ -473,6 +475,93 @@
     $$(".card[data-go]").forEach((c) => (c.onclick = () => (location.hash = c.dataset.go)));
   }
 
+
+  // ---------- طلب حوار عن موضوع معيّن (mailto فقط) ----------
+  const WEB_APP_VERSION = "1.8.0";
+  function nativeVersionCode() {
+    try {
+      if (window.AndroidApp && typeof window.AndroidApp.versionCode === "function") {
+        return Number(window.AndroidApp.versionCode()) || 0;
+      }
+    } catch (e) {}
+    return 0;
+  }
+  // زر الطلب يعتمد على ACTION_SENDTO الموجود فقط من النسخة الأصلية 10. في المتصفح يظهر دائماً.
+  function requestDialogAvailable() {
+    if (!window.AndroidApp) return true;
+    return nativeVersionCode() >= 10;
+  }
+  function requestDialogButtonHTML() {
+    if (!requestDialogAvailable()) return "";
+    return `<button type="button" class="req-btn" data-req="1">${ic("mail")}<span>بدّك حوار عن موضوع معيّن؟</span></button>`;
+  }
+  function bindRequestDialog() {
+    $$("[data-req]").forEach(function (b) { b.onclick = openRequestDialog; });
+  }
+  function appVersionLabel() {
+    try {
+      if (window.AndroidApp && typeof window.AndroidApp.version === "function") {
+        const v = window.AndroidApp.version();
+        if (v) return String(v);
+      }
+    } catch (e) {}
+    return WEB_APP_VERSION;
+  }
+  function openRequestDialog() {
+    closeSheet();
+    const m = document.createElement("div"); m.className = "sheet-wrap"; m.id = "sheet";
+    m.innerHTML = `<div class="sheet req-sheet" role="dialog" aria-modal="true" aria-label="بدّك حوار عن موضوع معيّن؟">
+      <div class="sh-grab"></div>
+      <div class="sh-head"><h3>${ic("mail")} بدّك حوار عن موضوع معيّن؟</h3><button type="button" class="ib sh-x" title="إغلاق">${ic("x")}</button></div>
+      <div class="req-body">
+        <textarea id="req-text" rows="5" placeholder="اكتب الموضوع أو الموقف اللي بدك حوار عنه، مثلاً: فتح حساب بنكي"></textarea>
+        <button type="button" class="btn primary req-send" id="req-send" disabled>إرسال</button>
+        <p class="req-note" id="req-note" hidden></p>
+      </div>
+    </div>`;
+    document.body.appendChild(m); document.body.classList.add("noscroll");
+    requestAnimationFrame(function () { m.classList.add("open"); });
+    m.onclick = function (e) { if (e.target === m) closeSheet(); };
+    $(".sh-x", m).onclick = closeSheet;
+    const ta = $("#req-text", m);
+    const send = $("#req-send", m);
+    const note = $("#req-note", m);
+    function sync() { send.disabled = !ta.value.trim(); }
+    ta.oninput = sync;
+    sync();
+    send.onclick = function () {
+      const text = ta.value.trim();
+      if (!text) return;
+      const subject = "طلب حوار جديد – Sprich einfach";
+      const body = text + "\n\nنسخة التطبيق: " + appVersionLabel();
+      const url = "mailto:abdbadwan91@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      const opened = launchMailto(url);
+      if (!opened) {
+        note.hidden = false;
+        note.textContent = "لا يوجد تطبيق بريد على هذا الجهاز. يمكنك إرسال طلبك إلى abdbadwan91@gmail.com";
+        return;
+      }
+      $(".req-body", m).innerHTML = `<p class="req-thanks">شكراً لك! سيُفتح تطبيق البريد لإرسال طلبك.</p>`;
+    };
+    const onKey = function (e) { if (e.key === "Escape") closeSheet(); };
+    document.addEventListener("keydown", onKey); m._k = onKey;
+    setTimeout(function () { try { ta.focus(); } catch (e) {} }, 220);
+  }
+  function launchMailto(url) {
+    if (window.AndroidApp && typeof window.AndroidApp.openMailto === "function") {
+      try { return !!window.AndroidApp.openMailto(url); } catch (e) { return false; }
+    }
+    try {
+      const a = document.createElement("a");
+      a.href = url;
+      a.rel = "noopener";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      return true;
+    } catch (e) { return false; }
+  }
+
   // ---------- Auswahlliste (Bottom-Sheet, senkrecht) ----------
   // groups: [{title, items:[{value, icon, color, ar, de, count, href}]}]
   function openSheet({ title, icon, groups, current, onPick, search }) {
@@ -481,11 +570,11 @@
     const m = document.createElement("div"); m.className = "sheet-wrap"; m.id = "sheet";
     m.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(title)}">
       <div class="sh-grab"></div>
-      <div class="sh-head"><h3>${ic(icon || "layout-grid")} ${esc(title)}</h3><button class="ib sh-x" title="إغلاق">${ic("x")}</button></div>
+      <div class="sh-head"><h3>${icon ? ic(icon) : ""}${esc(title)}</h3><button class="ib sh-x" title="إغلاق">${ic("x")}</button></div>
       ${search || total > 8 ? `<label class="search sh-q">${ic("search")}<input placeholder="ابحث في القائمة…" autocomplete="off"></label>` : ""}
       <div class="sh-body">${groups.map((g) => `<div class="sh-grp">${g.title ? `<div class="sh-gt">${esc(g.title)}</div>` : ""}
         ${g.items.map((it) => `<button class="sh-opt ${it.value === current ? "on" : ""}" data-v="${esc(it.value)}" ${it.href ? `data-href="${esc(it.href)}"` : ""} data-s="${esc((it.ar + " " + (it.de || "")).toLowerCase())}">
-          <span class="sh-ic" style="${it.color ? `background:${it.color};color:#fff` : ""}">${it.html || ic(it.icon || "circle")}</span>
+          ${(it.noIcon || (!it.html && !it.icon)) ? `<span class="sh-ic sh-ic-empty" aria-hidden="true"></span>` : `<span class="sh-ic" style="${it.color ? `background:${it.color};color:#fff` : ""}">${it.html || ic(it.icon)}</span>`}
           <span class="sh-t"><b>${esc(it.ar)}</b>${it.de ? `<small lang="de" dir="ltr">${esc(it.de)}</small>` : ""}</span>
           ${it.count != null ? `<span class="sh-n">${it.count}</span>` : ""}${it.value === current ? ic("check", "sh-ok") : ic("chevron-left", "sh-go")}
         </button>`).join("")}</div>`).join("")}</div></div>`;
@@ -557,7 +646,7 @@
   }
   function renderGroup(g) {
     setGroupTheme(g);
-    document.title = g.ar + " – Deutsch im Alltag";
+    document.title = g.ar + " – Sprich einfach";
     if (g.mine) {
       const openRev = (store.review || []).filter((x) => !x.ok).length;
       const favN = (store.favs || []).length;
@@ -574,7 +663,7 @@
     $$(".card[data-id]").forEach((c) => (c.onclick = () => (location.hash = "#/d/" + c.dataset.id)));
   }
   function renderMore() {
-    document.title = "المزيد – Deutsch im Alltag";
+    document.title = "المزيد – Sprich einfach";
     setGroupTheme(null);
     const cur = (window.AndroidApp && window.AndroidApp.version && window.AndroidApp.version()) || "";
     const theme = (store.settings && store.settings.theme) || "system";
@@ -589,6 +678,7 @@
         ${window.AndroidApp ? `<button type="button" class="trow" id="more-phone">${ic("smartphone")}<span class="pv"><b>إعدادات الهاتف</b><small>بطاقة القفل ومنبّه الدراسة</small></span>${ic("chevron-left", "chev")}</button>` : `<a class="trow app-dl-row" href="app/deutsch-im-alltag.apk" download="deutsch-im-alltag.apk">${ic("download")}<span class="pv"><b>حمّل تطبيق الهاتف (أندرويد)</b><small>APK، يعمل دون إنترنت، ثم اسمح بالتثبيت من مصادر غير معروفة</small></span>${ic("chevron-left", "chev")}</a>`}
         ${window.AndroidApp && window.AndroidApp.checkUpdate ? `<button type="button" class="trow upd-entry" id="pk-update">${ic("download")}<span class="pv"><b>آخر التحديثات</b><small>${cur ? "النسخة " + cur : ""}</small></span>${ic("chevron-left", "chev")}</button>` : ""}
       </div>
+      ${requestDialogButtonHTML()}
       <h2 class="grp-h">${ic("moon")} المظهر</h2>
       <div class="seg theme-seg" role="radiogroup">
         <button type="button" data-th="system" class="${theme === "system" ? "on" : ""}">تلقائي</button>
@@ -606,16 +696,17 @@
         store.settings.theme = b.dataset.th; save(); applyTheme(); renderMore();
       };
     });
+    bindRequestDialog();
     const rst = $("#reset"); if (rst) rst.onclick = function () { if (confirm("هل تريد فعلاً مسح كل التقدّم؟")) { store.done = {}; store.scores = {}; store.words = []; store.review = []; store.favs = []; store.stats = { last: "", streak: 0, days: {} }; save(); toast("تم المسح."); } };
   }
 
   function renderTopic(t) {
-    const T = DA.topics[t]; document.title = (T.de || T.ar) + " – Deutsch im Alltag";
+    const T = DA.topics[t]; document.title = (T.de || T.ar) + " – Sprich einfach";
     const gT = groupList().find(function (g) { return dialoguesInGroup(g).some(function (d) { return d.topic === t; }); }) || groupOfDialogue(dialogs().filter(function (d) { return d.topic === t; })[0]);
     setGroupTheme(gT);
     const all = dialogs().filter((d) => d.topic === t), dn = all.filter((d) => store.done[d.id]).length;
     const st = { q: "", lv: 0 };
-    const groups = [{ id: "", ar: "الحوارات الأساسية", icon: "layers", color: "#0f172a" }, ...(DA.collections || [])];
+    const groups = [{ id: "", ar: "الحوارات الأساسية", icon: "", color: "#0f172a" }, ...(DA.collections || [])];
     view.innerHTML = `<section class="dhead">
       <button type="button" class="back" id="t-back">${ic("arrow-right")} ${gT ? esc(gT.ar) : "رجوع"}</button>
       <div class="row"><div class="tico" style="background:${T.color || "var(--blue)"};width:52px;height:52px">${ic(T.icon)}</div>
@@ -624,13 +715,13 @@
     </section>
     <div class="filters"><label class="search">${ic("search")}<input id="tq" placeholder="ابحث في هذا الموضوع…"></label></div>
     <div class="pickrow"><button class="picker" id="pk-topic2">${ic(T.icon)}<span class="pv"><b>${esc(T.ar)}</b><small>غيّر الموضوع</small></span>${ic("chevron-down", "chev")}</button>
-      <button class="picker sm" id="pk-lv">${ic("layers")}<span class="pv"><b id="lv-lbl">كل المستويات</b></span>${ic("chevron-down", "chev")}</button></div>
+      <button class="picker sm" id="pk-lv"><span class="pv"><b id="lv-lbl">كل المستويات</b></span>${ic("chevron-down", "chev")}</button></div>
     <div id="tbody"></div>`;
     const draw = () => {
       const q = st.q.trim().toLowerCase();
       const ok = (d) => (!st.lv || d.level === st.lv) && (!q || [d.title, d.title_ar, d.setting_ar, ...d.lines.map((l) => l[1] + " " + l[2])].join(" ").toLowerCase().includes(q));
       const html = groups.map((g) => { const ds = all.filter((d) => (d.col || "") === g.id && ok(d)); if (!ds.length) return "";
-        return `<section class="level"><div class="level-h"><div class="tico" style="background:${g.color}">${ic(g.icon)}</div><div><h2>${esc(g.ar)}</h2><p>${ds.length} حواراً</p></div></div><div class="grid">${ds.map(cardHTML).join("")}</div></section>`; }).join("");
+        return `<section class="level"><div class="level-h">${g.icon ? `<div class="tico" style="background:${g.color}">${ic(g.icon)}</div>` : ""}<div><h2>${esc(g.ar)}</h2><p>${ds.length} حواراً</p></div></div><div class="grid">${ds.map(cardHTML).join("")}</div></section>`; }).join("");
       $("#tbody").innerHTML = html || `<div class="empty">لا توجد نتائج.</div>`;
       $$("#tbody .card[data-id]").forEach((x) => (x.onclick = () => (location.hash = "#/d/" + x.dataset.id)));
     };
@@ -641,7 +732,7 @@
     draw();
   }
   function levelMenu(cur, pick) {
-    openSheet({ title: "المستوى", icon: "layers", current: String(cur || 0), onPick: pick, groups: [{ items: [{ value: "0", icon: "layers", ar: "كل المستويات" },
+    openSheet({ title: "المستوى", icon: "", current: String(cur || 0), onPick: pick, groups: [{ items: [{ value: "0", icon: "", ar: "كل المستويات" },
       ...DA.levels.filter((L) => !L.locked).map((L) => ({ value: String(L.id), html: `<b style="font-size:11px">${esc(L.badge)}</b>`, color: L.color, ar: L.title, de: L.badge }))] }] });
   }
 
@@ -667,7 +758,7 @@
     const lists = (DA.listMeta || []).map((l) => `<article class="card tile list" data-go="#/list/${l.id}" tabindex="0" style="--tc:${l.color}">
         <div class="top"><div class="tico" style="background:${l.color}">${ic(l.icon)}</div><div><h3>${esc(l.ar)}</h3><div class="de-t" lang="de">${esc(l.de)}</div></div></div>
         <p class="tsub">${esc(l.sub)}</p>
-        <div class="meta"><span class="tag">${ic("book-open")} ${listCount(l.id)} عبارة وكلمة</span><span class="tag">${ic("layers")} ${DA.lists[l.id].length} قسماً</span></div></article>`).join("");
+        <div class="meta"><span class="tag">${ic("book-open")} ${listCount(l.id)} عبارة وكلمة</span><span class="tag">${DA.lists[l.id].length} قسماً</span></div></article>`).join("");
     return `<h2 class="grp-h">${ic("layout-grid")} الأقسام <small>${dialogs().filter((d) => d.col).length} حواراً في ${(DA.collections || []).length} أقسام + ${(DA.listMeta || []).length} قوائم</small></h2>
       <div class="grid tiles">${tiles}</div><div class="grid tiles two">${lists}</div>`;
   }
@@ -689,7 +780,7 @@
     return out;
   }
   function renderCollection(c) {
-    document.title = c.de + " – Deutsch im Alltag";
+    document.title = c.de + " – Sprich einfach";
     const gC = groupList().find(function (g) { return (g.cols || []).indexOf(c.id) >= 0; });
     setGroupTheme(gC);
     const all = dialogs().filter((d) => d.col === c.id), dn = all.filter((d) => store.done[d.id]).length;
@@ -703,7 +794,7 @@
       ${c.id === "amt" ? `<div class="alert soft">${ic("info")}<div>تدريب لغوي: القوانين والمبالغ تتغير (مثلاً Grundsicherungsgeld منذ 1 تموز 2026). تحقق دائماً من الجهة المختصة أو من استشارة مجانية.</div></div>` : ""}
     </section>
     <div class="filters"><label class="search">${ic("search")}<input id="cq" placeholder="ابحث في هذا القسم…"></label></div>
-    <div class="chips" id="lvchips"><button class="chip on" data-l="0">${ic("layers")} كل المستويات</button>${DA.levels.filter((L) => !L.locked).map((L) => `<button class="chip" data-l="${L.id}"><span class="dot" style="background:${L.color}"></span> ${L.badge}</button>`).join("")}</div>
+    <div class="chips" id="lvchips"><button class="chip on" data-l="0">كل المستويات</button>${DA.levels.filter((L) => !L.locked).map((L) => `<button class="chip" data-l="${L.id}"><span class="dot" style="background:${L.color}"></span> ${L.badge}</button>`).join("")}</div>
     <div class="grid" id="cgrid"></div>`;
     const draw = () => {
       const q = st.q.trim().toLowerCase();
@@ -746,7 +837,7 @@
   function renderList(id, sub) {
     const m = listMeta(id); const cats = DA.lists[id]; const d = listPseudo(id);
     cur = d; selMode = false; anchor = null;
-    document.title = m.de + " – Deutsch im Alltag";
+    document.title = m.de + " – Sprich einfach";
     const gL = groupOfList(id); setGroupTheme(gL);
     const qs = new URLSearchParams((location.hash.split("?")[1]) || "");
     const st = { cat: "", flag: "", q: qs.get("q") || "" };
@@ -755,7 +846,7 @@
       <button type="button" class="back" id="l-back">${ic("arrow-right")} ${gL && gL.cols && gL.cols.length && gL.lists && gL.lists.length ? esc(gL.ar) : "الرئيسية"}</button>
       <div class="row"><div class="tico" style="background:${m.color};width:52px;height:52px">${ic(m.icon)}</div>
       <div style="flex:1"><h1>${esc(m.ar)}</h1><div class="de-t" lang="de">${esc(m.de)}</div><p class="tsub">${esc(m.sub)}</p>
-      <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${ic("book-open")} ${d.items.length} عبارة وكلمة</span><span class="tag">${ic("layers")} ${cats.length} قسماً</span></div></div></div>
+      <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${ic("book-open")} ${d.items.length} عبارة وكلمة</span><span class="tag">${cats.length} قسماً</span></div></div></div>
       ${isU ? `<div class="alert soft">${ic("triangle-alert")}<div>هذه القائمة لكي <b>تفهم</b> ما يقوله الناس في الشارع. العبارات المعلَّمة <span class="flag rgh">خشن</span> لا تستخدمها في الدوائر أو المقابلات أو مع المدير، والمعلَّمة <span class="flag off">للفهم فقط</span> إهانات أو تهديدات — لا تقلها أبداً. <span class="flag reg">إقليمي</span> = لهجة الرور/النيدرراين/الراين (فيزل وما حولها).</div></div>`
         : isI ? `<div class="alert soft">${ic("book-open")}<div><b>المصادر:</b> القرآن الكريم (السورة:الآية) وصحيحا البخاري ومسلم برقم الحديث، وأركان الإسلام والإيمان المتفق عليها. الآيات بالألمانية <b>«Sinngemäß»</b> = ترجمة للمعنى وليست حرفية. هذه القائمة لتعلّم اللغة فقط: ليست فتوى، ومسائل الخلاف الفقهي تُذكر بحياد أو تُترك. عبارات العمل للتدرّب على اللغة وليست استشارة قانونية.</div></div>`
         : `<div class="alert soft">${ic("info")}<div><span class="who-b" style="background:${WHO.L[1]}">المدرّب</span> ما يقوله معلم القيادة، <span class="who-b" style="background:${WHO.S[1]}">المتعلّم</span> ما تقوله أنت، <span class="who-b" style="background:${WHO.P[1]}">الفاحص</span> ما يقوله الفاحص في الامتحان. القواعد قد تتغير — المرجع النهائي هو مدرسة القيادة.</div></div>`}
@@ -768,7 +859,7 @@
     </div>
     <div class="filters"><label class="search">${ic("search")}<input id="lq" placeholder="ابحث بالألمانية أو العربية…" value="${esc(st.q)}"></label></div>
     <div class="pickrow">
-      <button class="picker" id="pk-cat" aria-haspopup="dialog">${ic("layers")}<span class="pv"><b id="cat-lbl">كل الأقسام</b><small id="cat-sub">${cats.length} قسماً · اضغط لاختيار قسم</small></span>${ic("chevron-down", "chev")}</button>
+      <button class="picker" id="pk-cat" aria-haspopup="dialog"><span class="pv"><b id="cat-lbl">كل الأقسام</b><small id="cat-sub">${cats.length} قسماً · اضغط لاختيار قسم</small></span>${ic("chevron-down", "chev")}</button>
       ${isU ? `<button class="picker sm" id="pk-flag" aria-haspopup="dialog">${ic("list-filter")}<span class="pv"><b id="flag-lbl">كل العبارات</b><small>نوع العبارة</small></span>${ic("chevron-down", "chev")}</button>` : ""}
     </div>
     <div class="hint">${ic("mouse-pointer-click")} انقر على أي كلمة لترجمتها • ${ic("hand")} اضغط مطوّلاً على كلمة ثم اسحب إصبعك على الكلمات التالية لترجمة العبارة • ${ic("volume-2")} للاستماع</div>
@@ -798,11 +889,11 @@
     $("#btn-print").onclick = () => openListPrint(id, st);
     $("#lq").oninput = (e) => { st.q = e.target.value; draw(); };
     const okF = (it) => !st.flag || (st.flag === "-" ? !Object.keys(FLAGS).some((f) => it[f]) : it[st.flag]);
-    $("#pk-cat").onclick = () => openSheet({ title: "أقسام القائمة", icon: "layers", current: st.cat, search: true, onPick: (v) => {
+    $("#pk-cat").onclick = () => openSheet({ title: "أقسام القائمة", icon: "", current: st.cat, search: true, onPick: (v) => {
         st.cat = v; const c = cats.find((x) => x.id === v);
         $("#cat-lbl").textContent = c ? c.title_ar : "كل الأقسام"; $("#cat-sub").textContent = c ? c.title + " · " + c.items.length : cats.length + " قسماً · اضغط لاختيار قسم";
         draw(); const top = $("#lbody").getBoundingClientRect().top + window.scrollY - 140; window.scrollTo({ top: Math.max(0, top), behavior: "smooth" }); },
-      groups: [{ items: [{ value: "", icon: "layers", ar: "كل الأقسام", de: m.de, count: d.items.filter(okF).length }, ...cats.map((c) => ({ value: c.id, icon: c.icon, ar: c.title_ar, de: c.title, count: c.items.filter(okF).length }))] }] });
+      groups: [{ items: [{ value: "", icon: "", noIcon: true, ar: "كل الأقسام", de: m.de, count: d.items.filter(okF).length }, ...cats.map((c) => ({ value: c.id, icon: c.icon, ar: c.title_ar, de: c.title, count: c.items.filter(okF).length }))] }] });
     const fp = $("#pk-flag");
     if (fp) fp.onclick = () => openSheet({ title: "نوع العبارة", icon: "list-filter", current: st.flag, onPick: (v) => {
         st.flag = v; $("#flag-lbl").textContent = v === "" ? "كل العبارات" : v === "-" ? "عادية (بدون علامة)" : FLAGS[v][0]; draw(); },
@@ -829,7 +920,7 @@
     $("#lp-x", box).onclick = () => box.remove();
     $("#lp-go", box).onclick = () => {
       const c = $("#lp-cat", box).value, ar = $("#lp-ar", box).checked, nt = $("#lp-n", box).checked; box.remove();
-      $("#print-root").innerHTML = `<div class="brand"><span>Deutsch im Alltag · ${esc(m.de)}</span><span>${esc(m.ar)}</span></div><h1>${esc(m.ar)}</h1><div class="sub">${esc(m.de)}</div>` +
+      $("#print-root").innerHTML = `<div class="brand"><span>Sprich einfach · ${esc(m.de)}</span><span>${esc(m.ar)}</span></div><h1>${esc(m.ar)}</h1><div class="sub">${esc(m.de)}</div>` +
         cats.filter((x) => !c || x.id === c).map((x) => `<h2>${esc(x.title)} – ${esc(x.title_ar)}</h2><table>${x.items.map((it) => `<tr><td class="g">${it.who ? "[" + WHO[it.who][0] + "] " : ""}${esc(it.de)}${it.std && it.std !== it.de ? `<br><small>= ${esc(it.std)}</small>` : ""}</td>${ar ? `<td>${esc(it.ar)}</td>` : ""}${nt ? `<td><small>${esc([Object.keys(FLAGS).filter((f) => it[f]).map((f) => FLAGS[f][0]).join("، "), it.note || ""].filter(Boolean).join(" — "))}</small></td>` : ""}</tr>`).join("")}</table>`).join("");
       setTimeout(() => window.print(), 60);
     };
@@ -849,7 +940,7 @@
   let cur = null, selMode = false, anchor = null;
   function renderDialogue(d) {
     cur = d; store.last = d.id; save();
-    document.title = d.title + " – Deutsch im Alltag";
+    document.title = d.title + " – Sprich einfach";
     const G = groupOfDialogue(d);
     setGroupTheme(G);
     const T = DA.topics[d.topic], L = DA.levels.find((l) => l.id === d.level);
@@ -1261,7 +1352,7 @@
   document.addEventListener("visibilitychange", () => { if (!document.hidden && applyNativeReviewOps()) { if (/^#\/review/.test(location.hash)) renderReview(); else if (/^#\/favs/.test(location.hash)) renderFavs(); } });
   let revFilter = "due";
   function renderReview() {
-    document.title = "قائمة المراجعة – Deutsch im Alltag";
+    document.title = "قائمة المراجعة – Sprich einfach";
     const all = sortDueFirst(store.review || []);
     const open = all.filter((x) => !x.ok), done = all.filter((x) => x.ok), due = all.filter(isDueItem);
     const list = revFilter === "due" ? due : revFilter === "open" ? open : revFilter === "ok" ? done : all;
@@ -1370,7 +1461,7 @@
     b.onclick = (e) => { e.stopPropagation(); const on = toggleFav(d, i); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); b.title = on ? "أزل من المفضلة" : "أضف إلى الجمل المفضلة"; toast(on ? "★ أُضيفت إلى «الجمل المفضلة»" : "أُزيلت من المفضلة."); };
   }
   function renderFavs() {
-    document.title = "الجمل المفضلة – Deutsch im Alltag";
+    document.title = "الجمل المفضلة – Sprich einfach";
     const all = sortDueFirst(store.favs || []);
     const due = all.filter(isDueItem);
     setGroupTheme(groupById("mine"));
@@ -1423,7 +1514,7 @@
     draw();
   }
   function renderWords() {
-    document.title = "كلماتي – Deutsch im Alltag";
+    document.title = "كلماتي – Sprich einfach";
     setGroupTheme(null);
     view.innerHTML = `<section class="page"><button type="button" class="back" id="w-back">${ic("arrow-right")} المزيد</button><h1>${ic("bookmark")} كلماتي المحفوظة</h1>
       ${store.words.length ? `<div class="plist">${store.words.map((w, i) => `<div class="pitem"><button class="ib" data-say="${esc(w.key || w.de)}">${ic("volume-2")}</button><div class="txt"><div class="g" lang="de">${artColor(w.de)}</div><div class="a">${esc(w.ar)}</div>${w.from && DA.byId[w.from] ? `<a href="#/d/${w.from}" style="font-size:12px;color:#64748b">من: ${esc(DA.byId[w.from].title_ar)}</a>` : "" + (w.from && DA.lists[w.from] && (DA.listMeta || []).find((x) => x.id === w.from) ? `<a href="#/list/${w.from}" style="font-size:12px;color:#64748b">من: ${esc((DA.listMeta || []).find((x) => x.id === w.from).ar)}</a>` : "")}</div><button class="ib" data-del="${i}" title="حذف">${ic("x")}</button></div>`).join("")}</div>
@@ -1431,12 +1522,12 @@
     const wb = $("#w-back"); if (wb) wb.onclick = function () { inAppBack("#/more"); };
     $$("[data-say]").forEach((b) => (b.onclick = () => speakText(b.dataset.say)));
     $$("[data-del]").forEach((b) => (b.onclick = () => { store.words.splice(+b.dataset.del, 1); save(); renderWords(); }));
-    const pw = $("#print-words"); if (pw) pw.onclick = () => { $("#print-root").innerHTML = `<div class="brand"><span>Deutsch im Alltag</span><span>كلماتي</span></div><h1>كلماتي المحفوظة</h1><table>${store.words.map((w) => `<tr><td class="g">${esc(w.de)}</td><td>${esc(w.ar)}</td></tr>`).join("")}</table>`; window.print(); };
+    const pw = $("#print-words"); if (pw) pw.onclick = () => { $("#print-root").innerHTML = `<div class="brand"><span>Sprich einfach</span><span>كلماتي</span></div><h1>كلماتي المحفوظة</h1><table>${store.words.map((w) => `<tr><td class="g">${esc(w.de)}</td><td>${esc(w.ar)}</td></tr>`).join("")}</table>`; window.print(); };
   }
 
   // ---------- Hilfe ----------
   function renderHelp() {
-    document.title = "مساعدة – Deutsch im Alltag";
+    document.title = "مساعدة – Sprich einfach";
     setGroupTheme(null);
     view.innerHTML = `<section class="page"><button type="button" class="back" id="h-back">${ic("arrow-right")} المزيد</button>
       <h1>${ic("info")} طريقة الاستخدام</h1>
@@ -1539,7 +1630,7 @@
     const L = DA.levels.find((l) => l.id === d.level), T = DA.topics[d.topic];
     const letters = "abcd";
     $("#print-root").innerHTML = `
-      <div class="brand"><span>Deutsch im Alltag · ${L.badge}</span><span>${esc(T.ar)}</span></div>
+      <div class="brand"><span>Sprich einfach · ${L.badge}</span><span>${esc(T.ar)}</span></div>
       <h1>${esc(d.title_ar)}</h1><div class="sub">${esc(d.title)}</div>
       <div class="set">${esc(d.setting_ar)}<br><span class="g">${Object.values(d.speakers).map((s) => esc(s.name)).join(" · ")}</span></div>
       ${d.warning ? `<div class="set">تنبيه: العبارات العدائية في هذا الحوار للفهم فقط ولا تُستخدم.</div>` : ""}
@@ -1680,7 +1771,7 @@
     </a>`;
   }
   function renderStats() {
-    document.title = "إحصاءاتي – Deutsch im Alltag";
+    document.title = "إحصاءاتي – Sprich einfach";
     setGroupTheme(null);
     const s = statsSummary();
     const t = todayStats();
@@ -2160,7 +2251,7 @@
     if (window.AndroidApp && window.AndroidApp.refreshWidget) try { window.AndroidApp.refreshWidget(); } catch (e) {}
   }
   function renderBackup() {
-    document.title = "نسخ احتياطي / نقل – Deutsch im Alltag";
+    document.title = "نسخ احتياطي / نقل – Sprich einfach";
     setGroupTheme(null);
     const payload = backupPayload();
     const code = encodeBackup(payload);
