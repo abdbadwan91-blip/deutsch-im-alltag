@@ -25,10 +25,10 @@ wd || Wieder da || عدتُ، أنا هنا من جديد || use: شات || fm: 
 brb || Be right back || سأعود حالاً (من الإنجليزية) || use: شات || fm: i || ex: Brb, das Telefon klingelt. || exar: سأعود حالاً، الهاتف يرنّ. || note: بالألمانية: «Bin gleich wieder da». || say: Bi reit bäk
 mMn || meiner Meinung nach || في رأيي || use: شات، منتديات || fm: i || ex: mMn ist das eine gute Idee. || exar: في رأيي هذه فكرة جيدة. || note: تُكتب mMn (M كبيرة في الوسط).
 ## mail | mail | E-Mail und Geschäftsbrief | الإيميل والرسائل الرسمية | تحيات الختام، التوقيع، المرفقات، وعبارات الإيميل والرسائل الرسمية.
-MfG / mfg || Mit freundlichen Grüßen || مع أطيب التحيات (خاتمة الرسائل الرسمية) || use: إيميل، رسالة رسمية || fm: f || ex: Mit freundlichen Grüßen, M. Weber || exar: مع أطيب التحيات، م. فيبر || note: تُكتب MfG (حرفا M وG كبيران). في الرسائل المهمة اكتب العبارة كاملة لأن الاختصار قد يبدو أقلّ احتراماً؛ وفي الشات تُكتب mfg.
+MfG / mfg || Mit freundlichen Grüßen || مع أطيب التحيات (خاتمة الرسائل الرسمية) || use: إيميل، رسالة رسمية || fm: f || ex: MfG, M. Weber || exar: مع أطيب التحيات، م. فيبر || note: تُكتب MfG (حرفا M وG كبيران). في الرسائل المهمة اكتب العبارة كاملة لأن الاختصار قد يبدو أقلّ احتراماً؛ وفي الشات تُكتب mfg.
 VG || Viele Grüße || تحيّات كثيرة (خاتمة ودّية في الإيميل) || use: إيميل || fm: n || ex: Vielen Dank! VG, Lisa || exar: شكراً جزيلاً! تحيّاتي، ليزا || note: مناسبة لزملاء العمل الذين تعرفهم.
-i. A. || im Auftrag || بتكليف من (يوقّع الموظف نيابةً عن الإدارة دون أن يكون هو صاحب القرار) || use: رسالة رسمية، إيميل || fm: f || ex: Im Auftrag Frau Klein || exar: بتكليف من السيدة كلاين || note: تُكتب مع مسافة: i. A. وتأتي قبل اسم الموقّع.
-i. V. || in Vertretung || نيابةً عن (عند غياب المسؤول) || use: رسالة رسمية || fm: f || ex: In Vertretung Dr. Braun || exar: نيابةً عن الدكتور براون || note: تُكتب مع مسافة: i. V.؛ يوقّع من ينوب عن المسؤول الغائب.
+i. A. || im Auftrag || بتكليف من (يوقّع الموظف نيابةً عن الإدارة دون أن يكون هو صاحب القرار) || use: رسالة رسمية، إيميل || fm: f || ex: i. A. Frau Klein || exar: بتكليف من السيدة كلاين || note: تُكتب مع مسافة: i. A. وتأتي قبل اسم الموقّع.
+i. V. || in Vertretung || نيابةً عن (عند غياب المسؤول) || use: رسالة رسمية || fm: f || ex: i. V. Dr. Braun || exar: نيابةً عن الدكتور براون || note: تُكتب مع مسافة: i. V.؛ يوقّع من ينوب عن المسؤول الغائب.
 ppa. || per procura || بتوكيل تجاري كامل (يحقّ للموقّع التوقيع باسم الشركة) || use: رسالة رسمية، عقود || fm: f || ex: ppa. Sabine Roth || exar: بتوكيل تجاري: سابينه روت || note: تُكتب بحروف صغيرة مع نقطة في النهاية: ppa.
 gez. || gezeichnet || وقّع (تُكتب قبل اسم الموقّع في نسخة منقولة من الأصل) || use: رسالة رسمية، قرارات || fm: f || ex: gez. Schmidt || exar: وقّع: شميت || note: تعني أن الأصل موقّع، والنسخة التي بين يديك بلا توقيع.
 z. Hd. || zu Händen || إلى عناية (توجيه الرسالة إلى شخص محدّد داخل الشركة) || use: رسالة رسمية، عنوان المرسل إليه || fm: f || ex: Firma Meyer, z. Hd. Frau Wolf || exar: شركة ماير، إلى عناية السيدة وولف || note: تُكتب مع مسافة: z. Hd. (وتُكتب أيضاً z. H.).
@@ -38,7 +38,7 @@ AW: || Antwort || ردّ (تظهر في سطر الموضوع عند الردّ 
 Anl. || Anlage || مرفق / مرفقات || use: رسالة رسمية || fm: f || ex: Anl.: Lebenslauf, Zeugnisse || exar: المرفقات: السيرة الذاتية والشهادات || note: الجمع Anlagen. تُكتب في أسفل الرسالة قبل قائمة الأوراق المرفقة.
 Anh. || Anhang || مرفق (ملف ملحق بالإيميل) || use: إيميل || fm: n || ex: Siehe Anh. für Details. || exar: انظر المرفق للتفاصيل.
 z. K. || zur Kenntnisnahme || للعلم والاطلاع (لا يُطلب منك ردّ) || use: إيميل، رسالة رسمية || fm: f || ex: Die Mail geht z. K. an die Leitung. || exar: الإيميل يُرسل للعلم إلى الإدارة. || note: تُكتب مع مسافة: z. K.
-z. d. A. || zu den Akten || للحفظ في الملف (يُوضع في الأرشيف دون إجراء إضافي) || use: دوائر، رسالة رسمية || fm: f || ex: Brief z. d. A. gelegt. || exar: وُضعت الرسالة في الملف للحفظ. || note: تُكتب مع مسافات: z. d. A.
+z. d. A. || zu den Akten || للحفظ في الملف (يُوضع في الأرشيف دون إجراء إضافي) || use: دوائر، رسالة رسمية || fm: f || ex: Der Brief wurde z. d. A. gelegt. || exar: وُضعت الرسالة في الملف للحفظ. || note: تُكتب مع مسافات: z. d. A.
 PS || Postskriptum || ملاحظة إضافية بعد نهاية الرسالة || use: إيميل، رسالة || fm: n || ex: PS: Vergiss den Ausweis nicht! || exar: ملاحظة: لا تنسَ بطاقة الهوية! || note: تُكتب أيضاً P. S.
 Cc / Bcc || Kopie / Blindkopie || Cc = نسخة يراها الجميع؛ Bcc = نسخة مخفية لا يراها بقية المستلمين || use: إيميل || fm: n || ex: Bitte setze den Chef in Cc. || exar: من فضلك ضع المدير في خانة النسخة (Cc). || note: اختصار إنجليزي (Carbon copy / Blind carbon copy) يظهر في برامج البريد.
 ASAP || So bald wie möglich || في أقرب وقت ممكن (من الإنجليزية) || use: إيميل عمل، شات || fm: n || ex: Bitte melde dich ASAP. || exar: من فضلك تواصل معي في أقرب وقت. || note: بالألمانية: «so bald wie möglich» أو «schnellstmöglich». || sp: so bald wie möglich
@@ -71,7 +71,7 @@ AG || Aktiengesellschaft || شركة مساهمة || use: أسماء شركات 
 KG || Kommanditgesellschaft || شركة توصية بسيطة || use: أسماء شركات || fm: f || ex: Die Firma ist eine KG. || exar: الشركة شركة توصية.
 OHG || Offene Handelsgesellschaft || شركة تضامن || use: أسماء شركات || fm: f || ex: Die zwei Brüder gründen eine OHG. || exar: الأخوان يؤسّسان شركة تضامن.
 GbR || Gesellschaft bürgerlichen Rechts || شركة مدنية (أبسط شكل لشراكة بين شخصين أو أكثر) || use: أسماء شركات، عقود || fm: f || ex: Wir gründen eine GbR. || exar: نؤسّس شركة مدنية.
-UG || Unternehmergesellschaft (haftungsbeschränkt) || شركة رجل الأعمال (محدودة المسؤولية، تُؤسَّس برأس مال صغير) || use: أسماء شركات || fm: f || ex: Sie gründet eine UG. || exar: هي تؤسّس شركة محدودة المسؤولية صغيرة. || note: في العناوين UG تعني أيضاً Untergeschoss (الطابق السفلي). || exsay: Die Garage ist im Untergeschoss.
+UG || Unternehmergesellschaft (haftungsbeschränkt) || شركة رجل الأعمال (محدودة المسؤولية، تُؤسَّس برأس مال صغير) || use: أسماء شركات || fm: f || ex: Sie gründet eine UG. || exar: هي تؤسّس شركة محدودة المسؤولية صغيرة. || note: في العناوين UG تعني أيضاً Untergeschoss (الطابق السفلي). || exsay: Sie gründet eine Unternehmergesellschaft.
 e. V. || eingetragener Verein || جمعية مسجّلة رسمياً || use: أسماء الجمعيات والأندية || fm: f || ex: Der Sportverein ist ein e. V. || exar: النادي الرياضي جمعية مسجّلة. || note: تُكتب مع مسافة بعد النقطة: e. V.
 e. K. || eingetragener Kaufmann || تاجر مسجّل (تاجر فرد مسجّل في السجلّ التجاري) || use: أسماء الشركات الفردية || fm: f || ex: Das Geschäft gehört einem e. K. || exar: المتجر يملكه تاجر مسجّل. || exsay: Das Geschäft gehört einem eingetragenen Kaufmann.
 Inh. || Inhaber || المالك || use: أسماء المحلات، أوراق رسمية || fm: f || ex: Bäckerei Maier, Inh. Hans Maier || exar: مخبز ماير، المالك هانس ماير || note: يكون مع الاسم: «Inh. Hans Maier».
@@ -85,7 +85,7 @@ Mob. / Mobil || Mobiltelefon || جوّال (رقم الهاتف المحمول) 
 Fax || Telefax || فاكس || use: عناوين، مكاتب || fm: n || ex: Bitte senden Sie es per Fax. || exar: من فضلك أرسله بالفاكس. || note: ما زال مستعملاً في بعض الدوائر والعيادات.
 Str. / -str. || Straße || شارع || use: عناوين || fm: n || ex: Hauptstr. 12, 50667 Köln || exar: شارع هاوبت 12، 50667 كولن || note: تُكتب Hauptstr. أو Hauptstraße (ملتصقة بالاسم). || exsay: Hauptstraße 12, 50667 Köln
 Pl. || Platz || ساحة || use: عناوين || fm: n || ex: Marienpl. 3, 80331 München || exar: ساحة ماريين 3، 80331 ميونخ || exsay: Marienplatz 3, 80331 München
-Nr. || Nummer || رقم || use: عناوين، استمارات، فواتير || fm: n || ex: Hausnummer: Nr. 7 || exar: رقم البيت: 7 || note: تُكتب Nr. بنقطة، والجمع Nrn.
+Nr. || Nummer || رقم || use: عناوين، استمارات، فواتير || fm: n || ex: Wohnung Nr. 7 || exar: الشقة رقم 7 || note: تُكتب Nr. بنقطة، والجمع Nrn.
 PLZ || Postleitzahl || الرمز البريدي (5 أرقام في ألمانيا) || use: عناوين، استمارات || fm: n || ex: Meine PLZ ist 10115. || exar: رمزي البريدي 10115. || note: بلا نقاط. || exsay: Meine Postleitzahl ist eins null eins eins fünf.
 Whg. || Wohnung || شقة || use: عناوين، إعلانات سكن || fm: n || ex: Berliner Str. 5, Whg. 12 || exar: شارع برلينر 5، شقة 12 || note: تُكتب Whg. بنقطة.
 EG || Erdgeschoss || الطابق الأرضي || use: عناوين، إعلانات سكن || fm: n || ex: Wir wohnen im EG. || exar: نسكن في الطابق الأرضي. || note: لا تُكتب بنقاط.
@@ -103,7 +103,7 @@ Dipl.-Ing. || Diplom-Ingenieur || مهندس خريج بدرجة «ديبلوم�
 Bhf. || Bahnhof || محطة قطار || use: جداول القطارات، عناوين || fm: n || ex: Wir treffen uns am Bhf. || exar: نلتقي في محطة القطار. || note: تُكتب أيضاً Bf.
 Hbf || Hauptbahnhof || المحطة الرئيسية للمدينة || use: جداول القطارات، تطبيقات || fm: n || ex: Der Zug fährt vom Hbf ab. || exar: القطار ينطلق من المحطة الرئيسية. || note: تُكتب غالباً Hbf بلا نقطة: Köln Hbf.
 DB || Deutsche Bahn || السكك الحديدية الألمانية || use: سفر، تطبيقات || fm: n || ex: Die DB hat Verspätung. || exar: قطار السكك الحديدية متأخر.
-ICE || Intercity-Express || قطار سريع بين المدن الكبرى || use: سفر، تذاكر || fm: n || ex: Der ICE nach Hamburg ist voll. || exar: القطار السريع إلى هامبورغ ممتلئ. || sp: I C E
+ICE || Intercity-Express || قطار سريع بين المدن الكبرى || use: سفر، تذاكر || fm: n || ex: Der ICE nach Hamburg ist voll. || exar: القطار السريع إلى هامبورغ ممتلئ.
 IC || Intercity || قطار بين المدن (أبطأ قليلاً من ICE) || use: سفر، تذاكر || fm: n || ex: Ich nehme den IC um acht. || exar: سآخذ قطار IC الساعة الثامنة.
 RE || Regional-Express || قطار إقليمي سريع (يتوقف في محطات أقل) || use: سفر، تذاكر || fm: n || ex: Der RE fährt jede Stunde. || exar: القطار الإقليمي السريع يمرّ كل ساعة.
 RB || Regionalbahn || قطار إقليمي بطيء (يتوقف في كل محطة تقريباً) || use: سفر، تذاكر || fm: n || ex: Die RB hält an jeder Station. || exar: القطار الإقليمي يتوقف في كل محطة.
@@ -116,8 +116,8 @@ Lkw / LKW || Lastkraftwagen || شاحنة || use: لافتات، دوائر || f
 StVO || Straßenverkehrs-Ordnung || قانون السير على الطرق || use: مدارس السياقة، قرارات || fm: f || ex: Das steht in der StVO. || exar: هذا مكتوب في قانون السير.
 HU || Hauptuntersuchung || الفحص الفنّي الدوري للسيارة (TÜV) || use: السيارات، ورش || fm: f || ex: Die HU ist bis Mai gültig. || exar: الفحص الفنّي ساري حتى مايو. || note: تكون كل سنتين غالباً.
 TÜV || Technischer Überwachungsverein || هيئة الفحص الفنّي (يُقال: «TÜV» للفحص الدوري للسيارة) || use: السيارات، ورش || fm: n || ex: Mein Auto muss zum TÜV. || exar: سيارتي يجب أن تذهب إلى الفحص الفنّي. || sp: Tüff
-ADAC || Allgemeiner Deutscher Automobil-Club || النادي الألماني العام للسيارات (يقدّم المساعدة على الطريق) || use: السيارات، أعطال || fm: n || ex: Ich rufe den ADAC an. || exar: سأتصل بنادي ADAC. || sp: A D A C
-BRD || Bundesrepublik Deutschland || جمهورية ألمانيا الاتحادية (الاسم الرسمي لألمانيا) || use: أوراق رسمية || fm: f || ex: Staatsangehörigkeit: BRD || exar: الجنسية: ألمانية
+ADAC || Allgemeiner Deutscher Automobil-Club || النادي الألماني العام للسيارات (يقدّم المساعدة على الطريق) || use: السيارات، أعطال || fm: n || ex: Ich rufe den ADAC an. || exar: سأتصل بنادي ADAC. || exsay: Ich rufe den Allgemeinen Deutschen Automobil-Club an.
+BRD || Bundesrepublik Deutschland || جمهورية ألمانيا الاتحادية (الاسم الرسمي لألمانيا) || use: أوراق رسمية || fm: f || ex: Staatsangehörigkeit: BRD || exar: الجنسية: جمهورية ألمانيا الاتحادية
 EU || Europäische Union || الاتحاد الأوروبي || use: أخبار، أوراق رسمية || fm: n || ex: Deutschland gehört zur EU. || exar: ألمانيا عضو في الاتحاد الأوروبي. || exsay: Deutschland gehört zur Europäischen Union.
 ## text | book-open | Im Text: z. B., usw., ca. | داخل النصوص | اختصارات تقرؤها في كل نص: الأخبار، الكتب، الرسائل والإعلانات. اكتبها بالمسافات والنقاط كما هي.
 z. B. || zum Beispiel || على سبيل المثال || use: كل أنواع الكتابة || fm: n || ex: Ich mag Obst, z. B. Äpfel. || exar: أحبّ الفاكهة، مثلاً التفّاح. || note: حسب دودن: z. B. بمسافة بين z. وB.
@@ -147,7 +147,7 @@ mind. || mindestens || على الأقل، كحدّ أدنى || use: إعلان�
 min. || minimal || كحدّ أدنى (أقل شيء ممكن) || use: إعلانات، كتابة رسمية || fm: n || ex: Die Frist beträgt min. 14 Tage. || exar: المهلة 14 يوماً كحدّ أدنى. || note: لا تخلطها مع Min. بمعنى Minute (دقيقة).
 insb. || insbesondere || خصوصاً، لا سيّما || use: كتابة رسمية || fm: f || ex: Insb. Kinder profitieren davon. || exar: الأطفال خصوصاً يستفيدون من ذلك.
 allg. || allgemein || عموماً، بشكل عام || use: كتابة رسمية، قواميس || fm: n || ex: Das gilt allg. für alle. || exar: هذا ينطبق عموماً على الجميع.
-ehem. || ehemalig || سابق، الذي كان || use: كتابة رسمية || fm: n || ex: Mein ehem. Chef wohnt in Köln. || exar: مديري السابق يسكن في كولن. || sp: ehemalige
+ehem. || ehemalig || سابق، الذي كان || use: كتابة رسمية || fm: n || ex: Mein ehem. Chef wohnt in Köln. || exar: مديري السابق يسكن في كولن. || sp: ehemaliger
 bes. || besonders || خاصة، بشكل خاص || use: كتابة رسمية || fm: n || ex: Bes. wichtig ist die Frist. || exar: المهلة مهمة بشكل خاص.
 ebd. || ebenda || في المكان نفسه (المصدر نفسه المذكور قبل قليل) || use: كتب، كتابة جامعية || fm: f || ex: Ebd., S. 15. || exar: المصدر نفسه، صفحة 15.
 zw. || zwischen || بين || use: جداول، كتابة عامة || fm: n || ex: Zw. 8 und 10 Uhr. || exar: بين الساعة الثامنة والعاشرة.
@@ -202,11 +202,11 @@ PV || Pflegeversicherung || تأمين الرعاية (للمرضى وكبار �
 SV || Sozialversicherung || التأمينات الاجتماعية (مجموع التأمينات الأربعة) || use: عقود عمل، كشف الراتب || fm: f || ex: Der Arbeitgeber zahlt die SV mit. || exar: صاحب العمل يشارك في دفع التأمينات الاجتماعية.
 GKV || gesetzliche Krankenversicherung || التأمين الصحي الإلزامي (القانوني) || use: تأمين صحي || fm: f || ex: Die meisten sind in der GKV. || exar: معظم الناس في التأمين الصحي الإلزامي. || note: ضدّها PKV. || exsay: Die meisten sind in der gesetzlichen Krankenversicherung.
 PKV || private Krankenversicherung || التأمين الصحي الخاص || use: تأمين صحي || fm: f || ex: Er hat eine PKV. || exar: عنده تأمين صحي خاص.
-AOK || Allgemeine Ortskrankenkasse || صندوق التأمين الصحي المحلي العام (من أكبر شركات التأمين الصحي) || use: تأمين صحي، رسائل || fm: n || ex: Ich bin bei der AOK versichert. || exar: أنا مؤمَّن لدى AOK. || note: اسم شركة تأمين صحي إلزامي؛ هناك شركات أخرى بنفس الفكرة. || sp: A O K
-DAK || Deutsche Angestellten-Krankenkasse || صندوق التأمين الصحي للموظفين الألمان (اسمه اليوم DAK-Gesundheit) || use: تأمين صحي، رسائل || fm: n || ex: Meine Frau ist bei der DAK. || exar: زوجتي مؤمَّنة لدى DAK. || note: اسم شركة تأمين صحي إلزامي. || sp: D A K
+AOK || Allgemeine Ortskrankenkasse || صندوق التأمين الصحي المحلي العام (من أكبر شركات التأمين الصحي) || use: تأمين صحي، رسائل || fm: n || ex: Ich bin bei der AOK versichert. || exar: أنا مؤمَّن لدى AOK. || note: اسم شركة تأمين صحي إلزامي؛ هناك شركات أخرى بنفس الفكرة. || exsay: Ich bin bei der Allgemeinen Ortskrankenkasse versichert.
+DAK || Deutsche Angestellten-Krankenkasse || صندوق التأمين الصحي للموظفين الألمان (اسمه اليوم DAK-Gesundheit) || use: تأمين صحي، رسائل || fm: n || ex: Meine Frau ist bei der DAK. || exar: زوجتي مؤمَّنة لدى DAK. || note: اسم شركة تأمين صحي إلزامي. || exsay: Meine Frau ist bei der Deutschen Angestellten-Krankenkasse.
 TK || Techniker Krankenkasse || صندوق التأمين الصحي «تِكنيكر» (من أكبر شركات التأمين) || use: تأمين صحي، رسائل || fm: n || ex: Ich wechsle zur TK. || exar: سأنتقل إلى TK. || note: اسم شركة تأمين صحي إلزامي.
 BKK || Betriebskrankenkasse || صندوق التأمين الصحي التابع لشركة || use: تأمين صحي، رسائل || fm: n || ex: Er ist bei einer BKK versichert. || exar: هو مؤمَّن لدى صندوق BKK. || note: اسم نوع من شركات التأمين الصحي الإلزامي.
-eGK || elektronische Gesundheitskarte || بطاقة التأمين الصحي الإلكترونية || use: طبيب، تأمين صحي || fm: f || ex: Bitte bringen Sie Ihre eGK mit. || exar: من فضلك أحضر بطاقتك الصحية. || note: تُعطى في العيادة عند كل زيارة.
+eGK || elektronische Gesundheitskarte || بطاقة التأمين الصحي الإلكترونية || use: طبيب، تأمين صحي || fm: f || ex: Bitte bringen Sie Ihre eGK mit. || exar: من فضلك أحضر بطاقتك الصحية. || note: تُقدَّم في العيادة عند كل زيارة.
 AU || Arbeitsunfähigkeitsbescheinigung || شهادة العجز عن العمل (إجازة مرضية من الطبيب) || use: طبيب، عمل || fm: f || ex: Ich brauche eine AU für meinen Chef. || exar: أحتاج إجازة مرضية لمديري. || note: تُسمّى في الحياة اليومية «gelber Schein» أيضاً.
 Az. || Aktenzeichen || رقم الملف / رقم المرجع (للمراسلات مع الدوائر والمحاكم) || use: رسائل رسمية || fm: f || ex: Bitte Az. 123/45 angeben. || exar: من فضلك اذكر رقم الملف 123/45. || note: اذكره في كل رسالة تردّ بها على الدائرة.
 SB || Selbstbedienung || خدمة ذاتية (تخدم نفسك بنفسك) || use: لافتات، بنوك || fm: n || ex: Der SB-Bereich ist rund um die Uhr offen. || exar: منطقة الخدمة الذاتية مفتوحة طوال اليوم. || note: مثل SB-Terminal في البنك. || exsay: Der Selbstbedienungsbereich ist rund um die Uhr offen.
@@ -230,16 +230,16 @@ ZKB || Zimmer, Küche, Bad || غرفة ومطبخ وحمّام || use: إعلا�
 EBK || Einbauküche || مطبخ مركَّب (بأثاث مثبّت في الشقة) || use: إعلانات سكن || fm: f || ex: Wohnung mit EBK || exar: شقة مع مطبخ مركَّب
 NR || Nichtraucher || غير مدخّن || use: إعلانات سكن، وظائف || fm: n || ex: Zimmer nur an NR || exar: الغرفة لغير المدخّنين فقط
 kHt || keine Haustiere || ممنوع الحيوانات الأليفة || use: إعلانات سكن || fm: n || ex: Wohnung, kHt || exar: شقة، الحيوانات الأليفة غير مسموحة
-NM || Nachmieter || مستأجر لاحق (شخص يأخذ الشقة بعد أن ترحل) || use: إعلانات سكن || fm: n || ex: Nachmieter gesucht! || exar: مطلوب مستأجر لاحق!
+NM || Nachmieter || مستأجر لاحق (شخص يأخذ الشقة بعد أن ترحل) || use: إعلانات سكن || fm: n || ex: NM gesucht! || exar: مطلوب مستأجر لاحق!
 WBS || Wohnberechtigungsschein || شهادة أهلية للسكن الاجتماعي (للدخل المحدود) || use: إعلانات سكن، دوائر || fm: f || ex: Die Wohnung gibt es nur mit WBS. || exar: هذه الشقة فقط لمن عنده شهادة أهلية للسكن الاجتماعي. || note: تحصل عليها من مكتب الإسكان.
 AB / NB || Altbau / Neubau || مبنى قديم / مبنى جديد || use: إعلانات سكن || fm: n || ex: Schöner AB, 3 Zi. || exar: مبنى قديم جميل، ثلاث غرف || note: AB = Altbau؛ NB = Neubau.
 EB || Erstbezug || سكن لأول مرة (شقة جديدة لم يسكنها أحد) || use: إعلانات سكن || fm: n || ex: Neubau, EB! || exar: مبنى جديد، يُسكن لأول مرة!
 TG || Tiefgarage || مرآب تحت الأرض || use: إعلانات سكن || fm: f || ex: Mit TG-Stellplatz || exar: مع موقف في المرآب تحت الأرض
-SP || Stellplatz || موقف سيارة || use: إعلانات سكن || fm: n || ex: Stellplatz vorhanden || exar: يوجد موقف سيارة
+SP || Stellplatz || موقف سيارة || use: إعلانات سكن || fm: n || ex: SP vorhanden || exar: يوجد موقف سيارة
 Blk. || Balkon || شرفة || use: إعلانات سكن || fm: n || ex: Wohnung mit Blk. || exar: شقة مع شرفة || note: تُكتب أيضاً BLK أو Balk.
 FBH || Fußbodenheizung || تدفئة أرضية || use: إعلانات سكن || fm: n || ex: Bad mit FBH || exar: حمّام مع تدفئة أرضية
 ZH || Zentralheizung || تدفئة مركزية || use: إعلانات سكن || fm: n || ex: Wohnung mit ZH || exar: شقة مع تدفئة مركزية
-GWC || Gäste-WC || مرحاض للضيوف (منفصل عن الحمّام) || use: إعلانات سكن || fm: n || ex: Mit Gäste-WC || exar: مع مرحاض للضيوف
+GWC || Gäste-WC || مرحاض للضيوف (منفصل عن الحمّام) || use: إعلانات سكن || fm: n || ex: Mit GWC || exar: مع مرحاض للضيوف
 GS || Geschirrspüler || غسّالة صحون || use: إعلانات سكن || fm: n || ex: Küche mit GS || exar: مطبخ مع غسّالة صحون
 EA || Energieausweis || شهادة الطاقة (تبيّن كم تستهلك الشقة من الطاقة) || use: إعلانات سكن، عقود || fm: f || ex: Der EA liegt vor. || exar: شهادة الطاقة متوفّرة.
 Bj. || Baujahr || سنة البناء || use: إعلانات سكن وسيارات || fm: n || ex: Bj. 1995 || exar: سنة البناء 1995 || exsay: Baujahr 1995
@@ -250,7 +250,7 @@ Std. || Stunde / Stunden || ساعة / ساعات || use: كل أنواع الك
 Min. || Minute / Minuten || دقيقة / دقائق || use: كل أنواع الكتابة || fm: n || ex: Der Bus kommt in 5 Min. || exar: الباص يصل بعد 5 دقائق. || note: لا تخلطها مع min. = minimal. || sp: Minuten
 Sek. || Sekunde / Sekunden || ثانية / ثوانٍ || use: كتابة عامة || fm: n || ex: Warten Sie 30 Sek. || exar: انتظر 30 ثانية. || sp: Sekunden
 Mo. – So. || Montag bis Sonntag || من الاثنين إلى الأحد || use: مواعيد، لافتات || fm: n || ex: Geöffnet Mo.–Fr. 9–18 Uhr || exar: مفتوح من الاثنين إلى الجمعة من 9 إلى 18 || note: الاختصارات: Mo، Di، Mi، Do، Fr، Sa، So. || exsay: Geöffnet Montag bis Freitag, 9 bis 18 Uhr
-Jan. – Dez. || Januar bis Dezember || من كانون الثاني (يناير) إلى كانون الأول (ديسمبر) || use: تواريخ، جداول || fm: n || ex: Termin: 15. Okt. || exar: الموعد: 15 أكتوبر || note: Jan.، Feb.، März، Apr.، Mai، Juni، Juli، Aug.، Sept.، Okt.، Nov.، Dez.
+Jan. – Dez. || Januar bis Dezember || من كانون الثاني (يناير) إلى كانون الأول (ديسمبر) || use: تواريخ، جداول || fm: n || ex: Termin: 15. Okt. || exar: الموعد: 15 أكتوبر || note: Jan.، Feb.، März، Apr.، Mai، Juni، Juli، Aug.، Sept.، Okt.، Nov.، Dez. || exsay: Termin: fünfzehnter Oktober.
 tägl. || täglich || يومياً || use: إعلانات، كتابة رسمية || fm: n || ex: Geöffnet tägl. von 8 bis 20 Uhr || exar: مفتوح يومياً من 8 إلى 20
 mtl. || monatlich || شهرياً || use: عقود، إعلانات || fm: n || ex: Miete: 500 Euro mtl. || exar: الإيجار: 500 يورو شهرياً.
 jährl. || jährlich || سنوياً || use: عقود، إعلانات || fm: n || ex: Die Gebühr zahlt man jährl. || exar: تُدفع الرسوم سنوياً.
@@ -271,17 +271,17 @@ ml || Milliliter || ملّيلتر (جزء من ألف من اللتر) || use: 
 cm || Zentimeter || سنتيمتر || use: قياسات || fm: n || ex: Das Kind ist 90 cm groß. || exar: طول الطفل 90 سنتيمتراً.
 % || Prozent || بالمئة || use: أسعار، أخبار || fm: n || ex: Die MwSt. beträgt 19 %. || exar: ضريبة القيمة المضافة 19%. || note: يُكتب بمسافة في الألمانية: 19 %.
 ## job | briefcase-business | Stellenanzeige und Lebenslauf | إعلانات الوظائف والسيرة الذاتية | ما يظهر في إعلانات الوظائف والسير الذاتية.
-m/w/d || männlich / weiblich / divers || ذكر / أنثى / متنوّع (الإعلان موجَّه لجميع الجنسين) || use: إعلانات وظائف || fm: f || ex: Verkäufer (m/w/d) gesucht || exar: مطلوب بائع (ذكر أو أنثى أو متنوّع) || note: تُكتب بين قوسين: (m/w/d). || exsay: Verkäufer, männlich, weiblich, divers, gesucht
+m/w/d || männlich / weiblich / divers || ذكر / أنثى / متنوّع (الإعلان موجَّه لجميع الفئات: الرجال والنساء والمتنوعين) || use: إعلانات وظائف || fm: f || ex: Verkäufer (m/w/d) gesucht || exar: مطلوب بائع (ذكر أو أنثى أو متنوّع) || note: تُكتب بين قوسين: (m/w/d). || exsay: Verkäufer, männlich, weiblich, divers, gesucht
 VZ || Vollzeit || دوام كامل || use: إعلانات وظائف || fm: n || ex: Stelle in VZ || exar: وظيفة بدوام كامل || note: حوالي 38–40 ساعة في الأسبوع.
 TZ || Teilzeit || دوام جزئي || use: إعلانات وظائف || fm: n || ex: Stelle in TZ, 20 Std./Wo. || exar: وظيفة بدوام جزئي، 20 ساعة في الأسبوع || exsay: Stelle in Teilzeit, 20 Stunden pro Woche
 n. V. || nach Vereinbarung || حسب الاتفاق (يُحدَّد لاحقاً بين الطرفين) || use: إعلانات وظائف وسكن || fm: f || ex: Gehalt n. V. || exar: الراتب حسب الاتفاق
 k. A. || keine Angabe || لم يُذكر، لا توجد معلومة || use: استمارات، إعلانات || fm: n || ex: Gehalt: k. A. || exar: الراتب: غير مذكور
 AN / AG || Arbeitnehmer / Arbeitgeber || العامل (الموظف) / صاحب العمل || use: عقود عمل || fm: f || ex: Der AG zahlt den Lohn an den AN. || exar: صاحب العمل يدفع الأجر للعامل. || note: AN = الموظف؛ AG = صاحب العمل (وقد يعني أيضاً شركة مساهمة). || exsay: Der Arbeitgeber zahlt den Lohn an den Arbeitnehmer.
 MA || Mitarbeiter / Mitarbeiterin || موظف / موظفة || use: إعلانات وظائف، شركات || fm: n || ex: Wir suchen MA für den Verkauf. || exar: نبحث عن موظفين للمبيعات.
-HR || Human Resources || الموارد البشرية (قسم التوظيف) || use: شركات، إعلانات || fm: n || ex: Bitte senden Sie die Bewerbung an HR. || exar: من فضلك أرسل طلب التوظيف إلى الموارد البشرية. || note: بالألمانية: Personalabteilung. || say: Hjumen Risorsis || sp: H R
-CV || Curriculum Vitae || السيرة الذاتية || use: طلبات توظيف || fm: n || ex: Bitte senden Sie Ihren CV. || exar: من فضلك أرسل سيرتك الذاتية. || note: بالألمانية: Lebenslauf. || sp: C V
+HR || Human Resources || الموارد البشرية (قسم التوظيف) || use: شركات، إعلانات || fm: n || ex: Bitte senden Sie die Bewerbung an HR. || exar: من فضلك أرسل طلب التوظيف إلى الموارد البشرية. || note: بالألمانية: Personalabteilung. || say: Hjumen Risorsis || sp: Hjumen Risorsis
+CV || Curriculum Vitae || السيرة الذاتية || use: طلبات توظيف || fm: n || ex: Bitte senden Sie Ihren CV. || exar: من فضلك أرسل سيرتك الذاتية. || note: بالألمانية: Lebenslauf. || sp: Kurrikulum Witeh
 B. A. / M. A. || Bachelor of Arts / Master of Arts || بكالوريوس آداب / ماجستير آداب || use: سير ذاتية || fm: f || ex: Studium: B. A. Germanistik || exar: الدراسة: بكالوريوس في الدراسات الألمانية || note: تُكتب مع مسافة: B. A. و M. A.
 B. Sc. / M. Sc. || Bachelor of Science / Master of Science || بكالوريوس علوم / ماجستير علوم || use: سير ذاتية || fm: f || ex: M. Sc. Informatik || exar: ماجستير علوم في المعلوماتية
 BWL || Betriebswirtschaftslehre || إدارة الأعمال || use: سير ذاتية، جامعات || fm: n || ex: Er studiert BWL. || exar: هو يدرس إدارة الأعمال.
-VWL || Volkswirtschaftslehre || علم الاقتصاد (الاقتصاد الكلّي) || use: سير ذاتية، جامعات || fm: n || ex: Sie studiert VWL. || exar: هي تدرس علم الاقتصاد.
+VWL || Volkswirtschaftslehre || علم الاقتصاد || use: سير ذاتية، جامعات || fm: n || ex: Sie studiert VWL. || exar: هي تدرس علم الاقتصاد.
 EDV || Elektronische Datenverarbeitung || المعالجة الإلكترونية للبيانات (مهارات الحاسوب) || use: إعلانات وظائف || fm: f || ex: Gute EDV-Kenntnisse erwünscht || exar: معرفة جيدة بالحاسوب مرغوبة || note: EDV-Kenntnisse = معرفة بالحاسوب. || exsay: Gute Kenntnisse in elektronischer Datenverarbeitung erwünscht

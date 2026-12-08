@@ -1482,7 +1482,7 @@ Arts|آداب (علوم إنسانية)||من الإنجليزية
 Aufenthaltsgesetz|قانون الإقامة|n|das Aufenthaltsgesetz
 Auflage|طبعة (الكتاب)|f|die Auflage
 Auftrag|تكليف، طلب عمل، مهمة|m|der Auftrag
-Auszubildende|المتدرّب / المتدرّبة (في مهنة)|m|der/die Auszubildende
+Auszubildende|المتدرّب / المتدرّبة (في مهنة)||der Auszubildende / die Auszubildende
 Auszubildender|المتدرّب في مهنة (مذكر)|m|der Auszubildende
 Automobil-Club|نادي السيارات|m|der Automobil-Club
 Bachelor|بكالوريوس (الدرجة الجامعية الأولى)|m|der Bachelor
@@ -1504,11 +1504,11 @@ Bundesrepublik|الجمهورية الاتحادية|f|die Bundesrepublik
 bürgerlichen|مدني (تصريف: bürgerlich)|adj|bürgerlich
 Bürgerliches|مدني (تصريف: bürgerlich)|adj|bürgerlich
 Business|أعمال، تجارة||من الإنجليزية
-By|بواسطة، عن طريق||من الإنجليزية
+By|جزء من العبارة by the way = بالمناسبة||من الإنجليزية
 care|عناية، رعاية||من الإنجليزية
 cetera|وبقية (من اللاتينية: et cetera)||لاتينية
 circa|حوالي، تقريباً|adv|circa
-Curriculum|منهج (من اللاتينية)||لاتينية
+Curriculum|مسار / سيرة (في Curriculum Vitae = السيرة الذاتية)||لاتينية
 Dachgeschoss|الطابق تحت السقف|n|das Dachgeschoss
 Datenschutz-Grundverordnung|اللائحة الأوروبية لحماية البيانات|f|die Datenschutz-Grundverordnung
 Datenverarbeitung|معالجة البيانات|f|die Datenverarbeitung

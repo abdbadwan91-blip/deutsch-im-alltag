@@ -1,12 +1,12 @@
 {
-  "contentVersion": 12,
+  "contentVersion": 13,
   "minNativeVersion": 8,
-  "notes": "قائمة جديدة «اختصارات الكتابة»: 276 اختصاراً ألمانياً حقيقياً في الشات والإيميل والرسائل الرسمية والفواتير والدوائر وإعلانات السكن والوظائف (بعد التحقق من Duden وويكيبيديا وويكشنري) مع المعنى والمثال والصوت",
+  "notes": "مراجعة دقيقة لقائمة «اختصارات الكتابة»: تصحيحات في المعنى العربي والأمثلة وترجمتها، وتصحيح نطق بعض الأمثلة الصوتية",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "f4683e9fc6df9dc0ba795d4fa0f9b12960be798904255fa909f946a76436e015",
+      "sha256": "029c684620c8b27a047640e3d8383d9797dcbfe58bf4f2d332310484380adcfd",
       "size": 2220
     },
     {
@@ -16,7 +16,7 @@
     },
     {
       "path": "js/core.js",
-      "sha256": "0ff2f4dd3fe1c486a227a42750fcfb194e016ad3549abeb7bbbaba8fe6bd963a",
+      "sha256": "5b1459615aa1cc2c4e83ce21330c8f00de0e7ea07f8eaac83ca20988838eb0d2",
       "size": 12474
     },
     {
@@ -76,13 +76,13 @@
     },
     {
       "path": "data/lexicon2.js",
-      "sha256": "7169535b83de3f41bef52b0d0c49c230935da5af7bf76e433a406d346b170fff",
-      "size": 201641
+      "sha256": "39d4c8d636ff416379426b9803b98ace51d3a38376de8eb16a91d253e73aa3d8",
+      "size": 201725
     },
     {
       "path": "data/list_abk.js",
-      "sha256": "94cf4a2e22fec20e2d445dc4782ae3cee87b504b4cc75b56b15a4a278d8895dd",
-      "size": 92580
+      "sha256": "92c9f4ec0cc65a9db0fcaf77e4c8829cc9c3013c6ebed0e02007733744e34091",
+      "size": 92875
     },
     {
       "path": "data/list_fahrschule.js",
