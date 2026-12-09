@@ -10,7 +10,9 @@ import android.media.MediaPlayer;
 import android.os.Build;
 import android.os.Bundle;
 import android.speech.tts.TextToSpeech;
+import android.view.GestureDetector;
 import android.view.Gravity;
+import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
@@ -23,6 +25,7 @@ import android.widget.TextView;
 import android.widget.ImageView;
 import android.widget.Toast;
 import java.io.File;
+import java.util.ArrayList;
 import java.util.Locale;
 import java.util.Set;
 
@@ -37,6 +40,14 @@ public class LockCardActivity extends Activity {
     private View sheet;
     private TextToSpeech tts; private boolean ttsReady;
     private MediaPlayer player;
+    // Wischen: Verlauf der gezeigten Karten (pos = aktuelle Stelle), Rundlauf an den Enden
+    private final ArrayList<Cards.Card> history = new ArrayList<>();
+    private int pos = -1;
+    private static final int HISTORY_MAX = 60;
+    private GestureDetector swipe;
+    private boolean sliding, hintDone;
+    private TextView swipeHint;
+    private static final int HINT_TIMES = 3;
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
@@ -47,10 +58,11 @@ public class LockCardActivity extends Activity {
         w.getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN);
         getSystemService(NotificationManager.class).cancel(LockService.NOTI_CARD);
         build();
+        initSwipe();
         showNext();
     }
 
-    @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); getSystemService(NotificationManager.class).cancel(LockService.NOTI_CARD); hideSheet(); showNext(); }
+    @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); getSystemService(NotificationManager.class).cancel(LockService.NOTI_CARD); hideSheet(); pos = history.size() - 1; showNext(); }
     @Override public void onBackPressed() { finish(); }
     @Override protected void onDestroy() { if (tts != null) tts.shutdown(); if (player != null) player.release(); super.onDestroy(); }
 
@@ -90,6 +102,9 @@ public class LockCardActivity extends Activity {
         center.addView(cardBox, cl);
         sv.addView(center, new FrameLayout.LayoutParams(-1, -1));
         col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
+        swipeHint = Ui.text(this, "اسحب لليمين للكلمة التالية · لليسار للكلمة السابقة", 12, 0xCCFFFFFF, false);
+        swipeHint.setGravity(Gravity.CENTER); swipeHint.setPadding(0, 0, 0, dp(8)); swipeHint.setVisibility(View.GONE);
+        col.addView(swipeHint);
 
         // Fuß: grün (nur ausblenden) + weiter
         LinearLayout row = new LinearLayout(this); row.setOrientation(LinearLayout.HORIZONTAL);
@@ -107,9 +122,76 @@ public class LockCardActivity extends Activity {
         setContentView(root);
     }
 
+    /** Nächste Karte: erst im Verlauf vorwärts (nach „zurück“), sonst eine neue ziehen. */
     private void showNext() {
-        card = Cards.next(this);
+        if (pos < history.size() - 1) { pos++; card = history.get(pos); }
+        else {
+            card = Cards.next(this); history.add(card);
+            if (history.size() > HISTORY_MAX) history.remove(0);
+            pos = history.size() - 1;
+        }
         render();
+    }
+
+    /** Vorherige Karte aus dem Verlauf; am Anfang Rundlauf zur neuesten. */
+    private boolean showPrev() {
+        if (history.size() < 2) return false;
+        pos = pos <= 0 ? history.size() - 1 : pos - 1;
+        card = history.get(pos);
+        render();
+        return true;
+    }
+
+    // ---------- Wischen: nach rechts = nächste, nach links = vorherige ----------
+    private void initSwipe() {
+        final float d = getResources().getDisplayMetrics().density;
+        final float minDist = 80 * d, minVel = Math.max(350 * d, android.view.ViewConfiguration.get(this).getScaledMinimumFlingVelocity());
+        final float edge = 32 * d; // Rand = Zone der System-Zurück-Geste (API 29+): dort startende Wischer ignorieren
+        final int screenW = getResources().getDisplayMetrics().widthPixels;
+        swipe = new GestureDetector(this, new GestureDetector.SimpleOnGestureListener() {
+            @Override public boolean onFling(MotionEvent e1, MotionEvent e2, float vx, float vy) {
+                if (e1 == null || e2 == null || sheet != null || sliding) return false;
+                float dx = e2.getX() - e1.getX(), dy = e2.getY() - e1.getY();
+                if (e1.getRawX() < edge || e1.getRawX() > screenW - edge) return false;
+                if (Math.abs(dx) < minDist || Math.abs(dx) < Math.abs(dy) * 1.8f || Math.abs(vx) < minVel || Math.abs(vx) < Math.abs(vy)) return false;
+                slide(dx > 0);
+                return false;
+            }
+        });
+    }
+
+    /** Tipp nur in den ersten HINT_TIMES Malen – erst wenn die Karte wirklich sichtbar ist (die Activity entsteht schon bei Bildschirm-aus). */
+    @Override public void onWindowFocusChanged(boolean hasFocus) {
+        super.onWindowFocusChanged(hasFocus);
+        if (!hasFocus || hintDone || swipeHint == null) return;
+        hintDone = true;
+        int shown = Prefs.p(this).getInt("swipe_hint", 0);
+        if (shown >= HINT_TIMES) return;
+        Prefs.put(this, "swipe_hint", shown + 1);
+        swipeHint.setVisibility(View.VISIBLE);
+        swipeHint.postDelayed(() -> swipeHint.setVisibility(View.GONE), 7000);
+    }
+
+    @Override public boolean dispatchTouchEvent(MotionEvent ev) {
+        if (swipe != null) swipe.onTouchEvent(ev); // nur mitlesen – Tasten und Scrollen bleiben unverändert
+        return super.dispatchTouchEvent(ev);
+    }
+
+    /** next = Wisch nach rechts: die Karte gleitet nach rechts hinaus, die neue kommt von links (bei „vorherige“ umgekehrt). */
+    private void slide(boolean next) {
+        if (next || history.size() >= 2) {
+            sliding = true; swipeHint.setVisibility(View.GONE);
+            Prefs.put(this, "swipe_hint", HINT_TIMES);
+            final float w = Math.max(root.getWidth(), 1) * 0.35f, dir = next ? 1 : -1;
+            cardBox.animate().translationX(dir * w).alpha(0f).setDuration(110).withEndAction(() -> {
+                if (next) showNext(); else showPrev();
+                cardBox.setTranslationX(-dir * w); cardBox.setAlpha(0f);
+                cardBox.animate().translationX(0).alpha(1f).setDuration(140).withEndAction(() -> sliding = false).start();
+            }).start();
+        } else { // noch nichts davor: kleines Federn statt Leere
+            sliding = true;
+            cardBox.animate().translationX(-dp(24)).setDuration(80).withEndAction(() -> cardBox.animate().translationX(0).setDuration(120).withEndAction(() -> sliding = false).start()).start();
+        }
     }
 
     private void render() {
