@@ -24,8 +24,8 @@
       for (let i = 0; i < list.length; i++) this.catById[list[i].id] = list[i];
     },
   });
-  DA.CACHE = "v16";
-  DA.CONTENT_VERSION = 16; // نفس contentVersion في content/manifest.json
+  DA.CACHE = "v17";
+  DA.CONTENT_VERSION = 17; // نفس contentVersion في content/manifest.json
   DA.loadedPacks = {};
   DA.loadingPacks = {};
   DA.packById = function (id) {

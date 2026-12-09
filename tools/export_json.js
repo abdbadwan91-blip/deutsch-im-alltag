@@ -4,7 +4,7 @@ const ROOT=path.join(__dirname,'..');
 const out={dialogues:[],lists:{},lex:{},phrases:[],chunks:{},audio:{},meta:null,catalog:null,files:[]};
 const DA={addDialogues:a=>out.dialogues.push(...a),addLexiconText:t=>t.split('\n').forEach(l=>{if(!l.trim()||l.trim().startsWith('#'))return;const p=l.split('|').map(s=>(s||'').trim());if(p[0]&&p[1])out.lex[p[0]]=p;}),
  addPhrases:a=>out.phrases.push(...a),addChunks:o=>Object.assign(out.chunks,o),setAudio:m=>out.audio=m,setMeta:m=>out.meta=m,addList:(id,cats)=>out.lists[id]=cats,
- setCatalog:c=>out.catalog=c, CACHE:'v16', loadedPacks:{}, loadingPacks:{}, catById:{}};
+ setCatalog:c=>out.catalog=c, CACHE:'v17', loadedPacks:{}, loadingPacks:{}, catById:{}};
 const ctx={DA,window:{DA}};vm.createContext(ctx);
 const core=['js/core.js','data/meta.js','data/catalog.js','data/lexicon.js','data/lexicon2.js','data/phrases.js','data/audio.js','data/wordaudio.js'];
 const files=[...core];

@@ -1,28 +1,28 @@
 {
-  "contentVersion": 16,
+  "contentVersion": 17,
   "minNativeVersion": 8,
-  "notes": "زر واحد «افحص آخر تحديث» مع توهّج أخضر عند وجود تحديث؛ الضغط يفحص دائماً بشكل إجباري وينزّل آخر تحديث إن وُجد",
+  "notes": "اختبر حالك: اختبار تفاعلي باللمس لكل موضوع (10/20/30 سؤالاً)",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "3baf0203c309d05bc457dd3e557c7cca9cc661e79c0d6796cfea49820daa1b70",
+      "sha256": "52083a7401b9e1034ccf9dac61c8f43af983b36c55cb6456caa12a00731bd71f",
       "size": 2220
     },
     {
       "path": "css/app.css",
-      "sha256": "09c7001fe1cb14d661adc7a645016a2c026826693e76e0469776db9ed9780648",
-      "size": 53420
+      "sha256": "17ad2973c3b19bc8e73c6b32656d37c6b6dbdfd0a64dfe259a58487412aa3ced",
+      "size": 63123
     },
     {
       "path": "js/core.js",
-      "sha256": "e14a1718e8686a2a29ced4a5920002f07c5ba404cdad74631db7303b443da0a6",
+      "sha256": "dc0d3180dee18d7f29474ec7cf4c11db21e35c5a730e20162addac0f910e579b",
       "size": 12553
     },
     {
       "path": "js/app.js",
-      "sha256": "fec33c1b6d19330fe9330fdaf4e94a9904fda7603221eb55c4931eb357af79ba",
-      "size": 185241
+      "sha256": "869dc16ff44e2da3e633fd3bbc6de90bed5505ebbdc484fe24267085463f9030",
+      "size": 219748
     },
     {
       "path": "data/amt.js",

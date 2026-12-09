@@ -253,6 +253,7 @@
     else if (p === "stats") { finish(renderStats, "more"); }
     else if (p === "backup") { finish(renderBackup, "more"); }
     else if (p === "more") { finish(renderMore, "more"); }
+    else if (p === "quiz") { finish(function () { renderQuizSetup(id ? decodeURIComponent(id) : ""); }, "home"); }
     else { finish(renderHome, "home"); }
   }
   window.addEventListener("hashchange", function () {
@@ -393,6 +394,7 @@
         <a class="today-pill" id="pk-review" href="#/review">${ic("list-checks")}<span class="pv"><b>المراجعة اليوم</b><small>${reviewSub()}</small></span><strong>${dueCount()}</strong></a>
         <a class="today-pill" id="pk-favs" href="#/favs"><span class="fav on">${STAR}</span><span class="pv"><b>المفضلة</b><small>${favN ? favN + " جملة بنجمة" : "اضغط النجمة ☆ بجانب أي جملة"}</small></span><strong>${favN}</strong></a>
       </div>
+      <a class="cont-card qz-home" href="#/quiz"><span class="cont-ico">${ic("badge-check")}</span><span class="pv"><b>اختبر حالك</b><small>اختر موضوعاً أو أكثر · 10 أو 20 أو 30 سؤالاً · لمس فقط</small></span>${ic("chevron-left", "chev")}</a>
       ${renderStatsCard()}
     </section>
     <div class="home-meta"><span>${done}/${total} حواراً مكتملاً</span><div class="bar"><i style="width:${total ? (done / total) * 100 : 0}%"></i></div></div>
@@ -956,6 +958,515 @@
     const rst = $("#reset"); if (rst) rst.onclick = function () { if (confirm("هل تريد فعلاً مسح كل التقدّم؟")) { store.done = {}; store.scores = {}; store.words = []; store.review = []; store.favs = []; store.stats = { last: "", streak: 0, days: {} }; save(); toast("تم المسح."); } };
   }
 
+  // ---------- اختبر حالك: اختبار تفاعلي باللمس فقط (بدون كتابة) ----------
+  // كل النصوص (الألمانية والعربية) تُؤخذ حرفياً من الحوارات والقوائم الموجودة؛ لا ترجمات جديدة.
+  const QZ_LEVELS = [{ id: "s", ar: "بسيط", n: 10 }, { id: "m", ar: "متوسط", n: 20 }, { id: "x", ar: "مكثّف", n: 30 }];
+  const QZ_T = {
+    gap: ["أكمل الفراغ", "text-select"],
+    sent: ["اختر الجملة الصحيحة", "list-checks"],
+    reply: ["اختر الرد المناسب", "messages-square"],
+    mde: ["ما معنى الكلمة؟", "languages"],
+    mar: ["اختر الكلمة الألمانية", "languages"],
+    order: ["رتّب الكلمات", "layout-grid"],
+    listen: ["استمع واختر", "headphones"],
+  };
+  const QZ_STOP = new Set(("aber alle allem allen aller alles also auch auf aus bei beim bin bis bist bitte dann dass dazu dein deine deinem deinen deiner dem den denn der des dich die dies diese diesem diesen dieser dir doch dort du durch ein eine einem einen einer eines er es etwas euch euer eure für gegen gibt gut habe haben hast hat hatte hier ich ihm ihn ihnen ihr ihre ihrem ihren ihrer im in ins ist ja jetzt kann kein keine keinen können könnte mal man mein meine meinem meinen meiner mich mir mit muss müssen nach nein nicht noch nur ob oder ohne schon sehr sein seine seinem seinen sich sie sind so soll sollte um und uns unser unsere von vor war wäre was weil wenn wer werde werden wie wir wird wo zu zum zur über danke dass gerne genau also okay klar").split(" "));
+  const QZ_GENERIC = /^(ja|nein|okay|ok|gut|danke|genau|alles klar|natürlich|klar|gerne|gern|super|prima|stimmt|richtig|einverstanden|kein problem|sehr gut|das ist gut|in ordnung|bitte|tschüss|auf wiedersehen|hallo|guten tag)\b/i;
+  const QZ_PUNCT = /[.,!?;:„“"()…«»]/g;
+  const qzNorm = (s) => String(s || "").toLowerCase().replace(/[.,!?;:„“"()…«»–\-]/g, " ").replace(/\s+/g, " ").trim();
+  const qzArNorm = (s) => String(s || "").replace(/[\u064B-\u0652\u0640]/g, "").replace(/[()«»"،.؟!:]/g, " ").replace(/\s+/g, " ").trim();
+  const qzCore = (tok) => tok.replace(QZ_PUNCT, "");
+  const QZ_AR_STOP = ["في", "من", "على", "إلى", "الى", "عن", "مع", "أو", "او", "أن", "ان", "ما", "لا", "هل", "هذا", "هذه", "ذلك", "التي", "الذي", "كل", "عند", "بعد", "قبل", "شيء"];
+  const qzArWords = (s) => s.split(/[\s\/،,]+/).map(function (w) { return w.replace(/^(و|ف|ب|ل)?ال/, "").replace(/[ةه]$/, ""); }).filter(function (w) { return w.length >= 3 && QZ_AR_STOP.indexOf(w) < 0; });
+  function qzShuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function qzLemma(v) { return String(v).replace(/^(der|die|das)\s+/i, "").split(/[,(\/]/)[0].trim(); }
+  function qzHead(v) { return String(v).split(",")[0].replace(/\s*\([^)]*\)\s*/g, " ").split(" / ")[0].trim(); }
+  let qzSel = { ids: [], multi: false, level: "s" };
+  let qz = null;
+  function qzSources() {
+    const cat = (DA.catalog && DA.catalog.dialogues) || [];
+    const cnt = {};
+    cat.forEach(function (c) { cnt[c.topic] = (cnt[c.topic] || 0) + 1; });
+    const out = [];
+    Object.keys(DA.topics || {}).forEach(function (t) {
+      if (!cnt[t]) return;
+      const T = DA.topics[t];
+      out.push({ id: t, ar: T.ar, de: T.de, icon: T.icon, color: T.color, sub: cnt[t] + " حواراً" });
+    });
+    (DA.listMeta || []).forEach(function (m) {
+      out.push({ id: "list-" + m.id, ar: m.ar, de: m.de, icon: m.icon, color: m.color, sub: listCount(m.id) + " عبارة وكلمة" });
+    });
+    return out;
+  }
+  function qzKey(ids) { return ids.slice().sort().join("+"); }
+  function qzBest(ids) { const b = store.quizBest && store.quizBest[qzKey(ids)]; return b ? b.b : null; }
+  function qzEnsure(ids, cb) {
+    const cat = (DA.catalog && DA.catalog.dialogues) || [];
+    const packs = [];
+    ids.forEach(function (id) {
+      if (id.indexOf("list-") === 0) { const lm = DA.listInfo(id.slice(5)); packs.push(lm && lm.pack ? lm.pack : id.slice(5)); return; }
+      cat.forEach(function (c) { if (c.topic === id && c.pack && packs.indexOf(c.pack) < 0) packs.push(c.pack); });
+    });
+    DA.ensurePacks(packs, cb);
+  }
+  function qzFindLine(d, lemma) {
+    const lw = lemma.toLowerCase();
+    if (!lw || lw.length < 3) return { li: -1, si: 0 };
+    for (let li = 0; li < d.lines.length; li++) {
+      const des = d.lines[li][1].split(" | ");
+      for (let si = 0; si < des.length; si++) if (des[si].toLowerCase().indexOf(lw) >= 0) return { li: li, si: si };
+    }
+    return { li: -1, si: 0 };
+  }
+  // جمع المادة من المواضيع المختارة
+  function qzPool(ids) {
+    const P = { sent: [], line: [], vocab: [], reply: [] };
+    ids.forEach(function (id) {
+      if (id.indexOf("list-") === 0) {
+        const lid = id.slice(5);
+        if (!DA.lists[lid]) return;
+        const d = listPseudo(lid);
+        d.items.forEach(function (it) {
+          if (it.o || it.x) return; // «للفهم فقط» و«خشن» لا تدخل الاختبار
+          const de = String(it.de).replace(/ \| /g, " "), ar = String(it.ar).replace(/ \| /g, " ");
+          if (!de || !ar) return;
+          const x = { d: d, li: it.i, de: de, ar: ar, src: id, did: lid, list: true };
+          P.line.push(x); P.sent.push(x);
+          if (de.split(" ").length <= 4) P.vocab.push({ d: d, li: it.i, de: de, ar: ar, head: de, src: id, did: lid, list: true });
+        });
+        return;
+      }
+      DA.dialogues.forEach(function (d) {
+        if (d.topic !== id || !d.lines) return;
+        d.lines.forEach(function (l, li) {
+          if (l[3] && l[3].off) return; // جمل مسيئة للفهم فقط: لا تدخل الاختبار
+          const des = l[1].split(" | "), ars = l[2].split(" | ");
+          P.line.push({ d: d, li: li, de: des.join(" "), ar: ars.join(" "), src: id, did: d.id });
+          des.forEach(function (s, si) { if (ars[si]) P.sent.push({ d: d, li: li, si: si, de: s.trim(), ar: ars[si].trim(), src: id, did: d.id }); });
+          const nx = d.lines[li + 1];
+          if (nx && nx[0] !== l[0] && !(nx[3] && nx[3].off)) {
+            P.reply.push({ d: d, li: li, ri: li + 1, q: des.join(" "), qar: ars.join(" "), de: nx[1].replace(/ \| /g, " "), ar: nx[2].replace(/ \| /g, " "), src: id, did: d.id });
+          }
+        });
+        (d.vocab || []).forEach(function (v) {
+          if (!v[0] || !v[1]) return;
+          const f = qzFindLine(d, qzLemma(v[0]));
+          P.vocab.push({ d: d, li: f.li, si: f.si, de: v[0], ar: v[1], head: qzHead(v[0]), src: id, did: d.id, word: true });
+        });
+      });
+    });
+    return P;
+  }
+  const qzWords = (s) => s.split(/\s+/).filter(Boolean);
+  // خيارات خاطئة من نفس الموضوع: معقولة لكنها ليست صحيحة أبداً
+  function qzDistract(cands, n, target, okFn, getText) {
+    const seen = [qzNorm(getText(target))];
+    const out = [];
+    const sh = qzShuffle(cands.slice());
+    for (let i = 0; i < sh.length && out.length < n; i++) {
+      const c = sh[i], t = qzNorm(getText(c));
+      if (!t || seen.indexOf(t) >= 0 || !okFn(c)) continue;
+      seen.push(t); out.push(c);
+    }
+    return out.length === n ? out : null;
+  }
+  function qzSameFirst(c, x) { return c.src === x.src; }
+  function qzBuild(type, x, P, ctx) {
+    // النصوص الدينية تُعرض كما هي حرفياً: لا فراغات ولا ترتيب كلمات فيها
+    if ((type === "gap" || type === "order") && (x.src === "list-islam" || x.src === "religion")) return null;
+    if (type === "gap") {
+      const toks = qzWords(x.de);
+      if (toks.length < 4 || toks.length > 16) return null;
+      const vocabLem = P.vocab.filter(function (v) { return v.did === x.did; }).map(function (v) { return qzLemma(v.de).toLowerCase(); });
+      const cand = [];
+      toks.forEach(function (t, j) {
+        const c = qzCore(t);
+        if (j === 0 || c.length < 4 || !/^[A-Za-zÄÖÜäöüß]+$/.test(c) || QZ_STOP.has(c.toLowerCase())) return;
+        cand.push({ j: j, c: c, v: vocabLem.indexOf(c.toLowerCase()) >= 0 });
+      });
+      if (!cand.length) return null;
+      const pref = cand.filter(function (c) { return c.v; });
+      const pick = qzShuffle(pref.length ? pref : cand)[0];
+      const noun = /^[A-ZÄÖÜ]/.test(pick.c);
+      const bank = ctx.bank;
+      const lower = pick.c.toLowerCase();
+      const opts = qzDistract(bank, 3, { w: pick.c }, function (w) {
+        const wl = w.w.toLowerCase();
+        if (/^[A-ZÄÖÜ]/.test(w.w) !== noun) return false;
+        if (Math.abs(w.w.length - pick.c.length) > 4) return false;
+        if (wl.slice(0, 4) === lower.slice(0, 4) || lower.indexOf(wl) >= 0 || wl.indexOf(lower) >= 0) return false;
+        if (w.src !== x.src) return false;
+        // الجملة بعد التعبئة يجب ألا تكون جملة صحيحة موجودة في التطبيق
+        const filled = toks.map(function (t, j) { return j === pick.j ? t.replace(pick.c, w.w) : t; }).join(" ");
+        return !ctx.sentSet[qzNorm(filled)];
+      }, function (w) { return w.w; });
+      if (!opts) return null;
+      const shown = toks.map(function (t, j) { return j === pick.j ? t.replace(pick.c, "\u2009_____\u2009") : t; }).join(" ");
+      return { type: type, item: x, shown: shown, hint: x.ar, opts: qzShuffle([{ t: pick.c, ok: true }].concat(opts.map(function (w) { return { t: w.w, ok: false }; }))), de: true };
+    }
+    if (type === "sent" || type === "listen") {
+      const n = qzWords(x.de).length;
+      if (n < 4 || n > (type === "listen" ? 16 : 18)) return null;
+      const tol = type === "listen" ? 4 : 5;
+      if (type === "listen" && !((DA.audio[x.did] || 0) > x.li)) return null;
+      const pool = type === "listen" ? P.line : P.sent;
+      const xa = qzArNorm(x.ar);
+      const opts = qzDistract(pool, 3, x, function (c) {
+        const m = qzWords(c.de).length;
+        return qzSameFirst(c, x) && m >= 4 && Math.abs(m - n) <= tol && qzArNorm(c.ar) !== xa;
+      }, function (c) { return c.de; });
+      if (!opts) return null;
+      return { type: type, item: x, hint: type === "sent" ? x.ar : "", opts: qzShuffle([{ t: x.de, ok: true }].concat(opts.map(function (c) { return { t: c.de, ok: false }; }))), de: true };
+    }
+    if (type === "reply") {
+      const n = qzWords(x.de).length, qn = qzWords(x.q).length;
+      if (n < 3 || n > 22 || qn > 26) return null;
+      const opts = qzDistract(P.reply, 3, x, function (c) {
+        const m = qzWords(c.de).length;
+        // ردود عامة مثل «Ja, gerne.» قد تصلح لأي سؤال: لا نستعملها كخيار خاطئ
+        if (m < 5 || QZ_GENERIC.test(c.de)) return false;
+        return qzSameFirst(c, x) && c.did !== x.did && m <= 22 && Math.abs(m - n) <= 8 && qzArNorm(c.ar) !== qzArNorm(x.ar);
+      }, function (c) { return c.de; });
+      if (!opts) return null;
+      return { type: type, item: { d: x.d, li: x.ri, de: x.de, ar: x.ar, src: x.src, did: x.did }, pli: x.li, shown: x.q, hint: x.qar, opts: qzShuffle([{ t: x.de, ok: true }].concat(opts.map(function (c) { return { t: c.de, ok: false }; }))), de: true };
+    }
+    if (type === "mde" || type === "mar") {
+      const xa = qzArNorm(x.ar), xl = qzLemma(x.de).toLowerCase();
+      const parts = xa.split(/\s*\/\s*/);
+      const opts = qzDistract(P.vocab, 3, x, function (c) {
+        const ca = qzArNorm(c.ar);
+        if (c.src !== x.src || ca === xa || qzLemma(c.de).toLowerCase() === xl) return false;
+        const cp = ca.split(/\s*\/\s*/);
+        if (cp.some(function (p) { return parts.indexOf(p) >= 0; })) return false;
+        if (ca.indexOf(xa) >= 0 || xa.indexOf(ca) >= 0) return false;
+        // لا خيار خاطئ يشارك الجواب كلمة عربية أساسية (تفادياً لمرادف صحيح بالصدفة)
+        const cw = qzArWords(ca);
+        if (qzArWords(xa).some(function (w) { return cw.indexOf(w) >= 0; })) return false;
+        return true;
+      }, function (c) { return type === "mde" ? c.ar : c.de; });
+      if (!opts) return null;
+      const ok = { t: type === "mde" ? x.ar : x.de, ok: true };
+      return { type: type, item: x, shown: type === "mde" ? x.de : x.ar, opts: qzShuffle([ok].concat(opts.map(function (c) { return { t: type === "mde" ? c.ar : c.de, ok: false }; }))), de: type === "mar" };
+    }
+    if (type === "order") {
+      const toks = qzWords(x.de);
+      if (toks.length < 3 || toks.length > 8 || toks.some(function (t) { return t.length > 22; })) return null;
+      let sh = toks.slice(), tries = 0;
+      do { qzShuffle(sh); tries++; } while (sh.join(" ") === toks.join(" ") && tries < 8);
+      if (sh.join(" ") === toks.join(" ")) return null;
+      return { type: type, item: x, hint: x.ar, toks: toks, chips: sh.map(function (t, i) { return { t: t, i: i }; }) };
+    }
+    return null;
+  }
+  function qzItemKey(type, x) { return (type === "mde" || type === "mar" ? "v:" : "s:") + x.did + "/" + x.li + "/" + (x.si || 0) + "/" + qzNorm(x.de).slice(0, 30); }
+  function qzMake(ids, n) {
+    const P = qzPool(ids);
+    // كل الجمل المحمّلة في التطبيق (لا فقط المختارة): الخيار الخاطئ في «أكمل الفراغ» يجب ألا يكوّن جملة موجودة
+    const sentSet = {};
+    DA.dialogues.forEach(function (d) { (d.lines || []).forEach(function (l) { sentSet[qzNorm(l[1])] = 1; l[1].split(" | ").forEach(function (t) { sentSet[qzNorm(t)] = 1; }); }); });
+    Object.keys(DA.lists || {}).forEach(function (id) { DA.lists[id].forEach(function (c) { c.items.forEach(function (it) { sentSet[qzNorm(it.de)] = 1; String(it.de).split(" | ").forEach(function (t) { sentSet[qzNorm(t)] = 1; }); }); }); });
+    const bankMap = {};
+    P.sent.forEach(function (s) {
+      qzWords(s.de).forEach(function (t, j) {
+        const c = qzCore(t);
+        if (j === 0 || c.length < 4 || !/^[A-Za-zÄÖÜäöüß]+$/.test(c) || QZ_STOP.has(c.toLowerCase())) return;
+        const k = s.src + "|" + c;
+        if (!bankMap[k]) bankMap[k] = { w: c, src: s.src };
+      });
+    });
+    const ctx = { sentSet: sentSet, bank: Object.keys(bankMap).map(function (k) { return bankMap[k]; }) };
+    const src = { gap: P.sent, sent: P.sent, listen: P.line, reply: P.reply, mde: P.vocab, mar: P.vocab, order: P.sent };
+    const types = Object.keys(src).filter(function (t) { return src[t].length; });
+    const used = {}, qs = [];
+    let seq = [];
+    let guard = 0;
+    while (qs.length < n && guard < n * 12) {
+      guard++;
+      if (!seq.length) seq = qzShuffle(types.slice());
+      const type = seq.shift();
+      const pool = qzShuffle(src[type].slice());
+      let made = null;
+      for (let k = 0; k < pool.length && k < 60 && !made; k++) {
+        const x = pool[k], key = qzItemKey(type, x);
+        if (used[key] && guard < n * 8) continue;
+        const q = qzBuild(type, x, P, ctx);
+        if (q) { made = q; used[key] = 1; }
+      }
+      if (made) qs.push(made);
+    }
+    // لا نضع نوعين متطابقين متتاليين إن أمكن
+    for (let i = 1; i < qs.length; i++) {
+      if (qs[i].type === qs[i - 1].type) {
+        for (let j = i + 1; j < qs.length; j++) if (qs[j].type !== qs[i - 1].type) { const t = qs[i]; qs[i] = qs[j]; qs[j] = t; break; }
+      }
+    }
+    return qs;
+  }
+  // للاختبارات الآلية فقط
+  DA._quiz = { make: function (ids, n) { return qzMake(ids, n); }, state: function () { return qz; } };
+
+  // ----- شاشة الإعداد -----
+  function renderQuizSetup(pre) {
+    Player.stop();
+    document.title = "اختبر حالك – Sprich einfach";
+    setGroupTheme(null);
+    if (!store.quizPrefs) store.quizPrefs = { level: "s" };
+    qzSel.level = store.quizPrefs.level || "s";
+    const srcs = qzSources();
+    const valid = function (id) { return srcs.some(function (s) { return s.id === id; }); };
+    if (pre) {
+      const ids = pre.split(",").filter(valid);
+      if (ids.length) { qzSel.ids = ids; qzSel.multi = ids.length > 1; }
+    }
+    qzSel.ids = qzSel.ids.filter(valid);
+    qz = null;
+    const L = function () { return QZ_LEVELS.find(function (l) { return l.id === qzSel.level; }) || QZ_LEVELS[0]; };
+    view.innerHTML = `<section class="page qz-page qz-setup">
+      <h1>${ic("badge-check")} اختبر حالك</h1>
+      <p class="tsub">اختر موضوعاً، أو اضغط «تحديد» لتختار عدة مواضيع، ثم اختر المستوى. لا كتابة أبداً — فقط لمس.</p>
+      <h2 class="grp-h">المستوى</h2>
+      <div class="seg qz-lv" role="radiogroup">${QZ_LEVELS.map(function (l) { return `<button type="button" data-lv="${l.id}" class="${qzSel.level === l.id ? "on" : ""}" role="radio" aria-checked="${qzSel.level === l.id}">${l.ar}<small>${l.n} سؤالاً</small></button>`; }).join("")}</div>
+      <div class="qz-bar-h"><h2 class="grp-h">الموضوع</h2>
+        <div class="qz-selbtns"><button type="button" class="btn sm ${qzSel.multi ? "on" : ""}" id="qz-multi">${ic("list-checks")} تحديد</button>
+        <button type="button" class="btn sm ${qzSel.multi ? "" : "hidden"}" id="qz-all">الكل</button>
+        <button type="button" class="btn sm ${qzSel.multi ? "" : "hidden"}" id="qz-none">مسح</button></div></div>
+      <div class="qz-topics ${qzSel.multi ? "multi" : ""}">${srcs.map(function (s) {
+        const b = qzBest([s.id]);
+        return `<button type="button" class="qz-tp" data-id="${s.id}" aria-pressed="false" style="--tc:${s.color}">
+          <span class="qz-ck">${ic("check")}</span><span class="tico" style="background:${s.color}">${ic(s.icon)}</span>
+          <span class="pv"><b>${esc(s.ar)}</b><small>${esc(s.sub)}${b != null ? ` · <span class="qz-best">أفضل ${b}%</span>` : ""}</small></span></button>`;
+      }).join("")}</div>
+      <div class="qz-start-bar"><button type="button" class="btn primary qz-start" id="qz-start" disabled>${ic("play")} <span id="qz-start-l"></span></button></div>
+    </section>`;
+    const paint = function () {
+      $$(".qz-tp").forEach(function (b) { const on = qzSel.ids.indexOf(b.dataset.id) >= 0; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+      $(".qz-topics").classList.toggle("multi", qzSel.multi);
+      $("#qz-multi").classList.toggle("on", qzSel.multi);
+      $("#qz-all").classList.toggle("hidden", !qzSel.multi);
+      $("#qz-none").classList.toggle("hidden", !qzSel.multi);
+      const st = $("#qz-start"), n = qzSel.ids.length;
+      st.disabled = !n;
+      const one = n === 1 ? srcs.find(function (s) { return s.id === qzSel.ids[0]; }) : null;
+      $("#qz-start-l").textContent = !n ? "اختر موضوعاً أولاً" : "ابدأ: " + L().n + " سؤالاً · " + (one ? one.ar : n + " مواضيع");
+    };
+    $$(".qz-lv button").forEach(function (b) { b.onclick = function () {
+      qzSel.level = b.dataset.lv; store.quizPrefs.level = qzSel.level; save();
+      $$(".qz-lv button").forEach(function (x) { x.classList.toggle("on", x === b); x.setAttribute("aria-checked", x === b); });
+      paint();
+    }; });
+    $$(".qz-tp").forEach(function (b) { b.onclick = function () {
+      const id = b.dataset.id, i = qzSel.ids.indexOf(id);
+      if (qzSel.multi) { if (i >= 0) qzSel.ids.splice(i, 1); else qzSel.ids.push(id); }
+      else qzSel.ids = [id];
+      paint();
+    }; });
+    $("#qz-multi").onclick = function () {
+      qzSel.multi = !qzSel.multi;
+      if (!qzSel.multi && qzSel.ids.length > 1) qzSel.ids = qzSel.ids.slice(0, 1);
+      paint();
+    };
+    $("#qz-all").onclick = function () { qzSel.ids = srcs.map(function (s) { return s.id; }); paint(); };
+    $("#qz-none").onclick = function () { qzSel.ids = []; paint(); };
+    $("#qz-start").onclick = function () { qzStart(qzSel.ids.slice(), L().n); };
+    paint();
+  }
+  function qzStart(ids, n) {
+    if (!ids.length) return;
+    view.innerHTML = '<div class="empty da-load">جاري تحضير الاختبار…</div>';
+    qzEnsure(ids, function () {
+      const qs = qzMake(ids, n);
+      if (!qs.length) { toast("لا توجد مادة كافية لهذا الاختيار."); renderQuizSetup(); return; }
+      qz = { ids: ids, n: n, qs: qs, i: 0, res: [], retry: false };
+      qzDraw();
+    });
+  }
+  // ----- السؤال -----
+  function qzOptHTML(o, k, de) {
+    return `<button type="button" class="opt qz-opt ${de ? "de-o" : ""}" data-k="${k}" ${de ? 'lang="de" dir="ltr"' : 'dir="rtl"'}><span class="l">${"أبجد"[k] || k + 1}</span><span class="qz-ot">${esc(o.t)}</span></button>`;
+  }
+  function qzDraw() {
+    if (!qz) return;
+    const q = qz.qs[qz.i];
+    if (!q) { qzResults(); return; }
+    Player.stop();
+    const T = QZ_T[q.type];
+    const pct = Math.round((qz.i / qz.qs.length) * 100);
+    let body = "";
+    if (q.type === "gap") body = `<p class="qz-de" lang="de" dir="ltr">${esc(q.shown).replace(/_____/, '<span class="qz-blank">_____</span>')}</p><p class="qz-ar">${esc(q.hint)}</p>`;
+    else if (q.type === "sent") body = `<p class="qz-ar big">${esc(q.hint)}</p>`;
+    else if (q.type === "reply") body = `<div class="qz-say"><button type="button" class="ib qz-pplay" title="استمع">${ic("volume-2")}</button><div><p class="qz-de" lang="de" dir="ltr">${esc(q.shown)}</p><p class="qz-ar">${esc(q.hint)}</p></div></div><p class="qz-ask">ما الرد المناسب؟</p>`;
+    else if (q.type === "mde") body = `<p class="qz-de word" lang="de" dir="ltr">${esc(q.shown)}</p>`;
+    else if (q.type === "mar") body = `<p class="qz-ar big">${esc(q.shown)}</p>`;
+    else if (q.type === "listen") body = `<div class="qz-listen"><button type="button" class="btn primary qz-lplay">${ic("volume-2")} استمع</button><span class="tsub">اضغط للاستماع مرة أخرى</span></div>`;
+    else if (q.type === "order") body = `<p class="qz-ar big">${esc(q.hint)}</p><div class="qz-ans" lang="de" dir="ltr" aria-label="جملتك"></div><div class="qz-chips" lang="de" dir="ltr"></div>`;
+    const opts = q.opts ? `<div class="opts qz-opts">${q.opts.map(function (o, k) { return qzOptHTML(o, k, q.de); }).join("")}</div>` : `<div class="qz-ord-acts"><button type="button" class="btn primary" id="qz-check" disabled>${ic("check")} تحقّق</button></div>`;
+    view.innerHTML = `<section class="page qz-page qz-run">
+      <div class="qz-top"><button type="button" class="ib qz-x" id="qz-x" title="إنهاء الاختبار">${ic("x")}</button>
+        <div class="qz-prog" role="progressbar" aria-valuemin="0" aria-valuemax="${qz.qs.length}" aria-valuenow="${qz.i}"><i style="width:${pct}%"></i></div>
+        <span class="qz-n">${qz.i + 1} / ${qz.qs.length}</span></div>
+      <div class="qz-type">${ic(T[1])} ${T[0]}</div>
+      <div class="qz-body">${body}</div>
+      ${opts}
+      <div class="qz-fb hidden" id="qz-fb" aria-live="polite"></div>
+      <div class="qz-next-bar hidden" id="qz-next-bar"><button type="button" class="btn primary qz-next" id="qz-next">${qz.i + 1 >= qz.qs.length ? "النتيجة" : "التالي"} ${ic("chevron-left")}</button></div>
+    </section>`;
+    window.scrollTo(0, 0);
+    $("#qz-x").onclick = function () { if (confirm("هل تريد إنهاء الاختبار؟")) { Player.stop(); renderQuizSetup(); } };
+    const pp = $(".qz-pplay"); if (pp) pp.onclick = function () { Player.playLine(q.item.d, q.pli); };
+    const lp = $(".qz-lplay"); if (lp) { lp.onclick = function () { Player.playLine(q.item.d, q.item.li); }; setTimeout(function () { if (qz && qz.qs[qz.i] === q) Player.playLine(q.item.d, q.item.li); }, 250); }
+    if (q.opts) {
+      $$(".qz-opt").forEach(function (b) { b.onclick = function () { qzAnswer(+b.dataset.k); }; });
+    } else qzOrderBind(q);
+    $("#qz-next").onclick = function () { qz.i++; qzDraw(); };
+  }
+  function qzOrderBind(q) {
+    const placed = [];
+    const draw = function () {
+      $(".qz-ans").innerHTML = placed.length ? placed.map(function (c, k) { return `<button type="button" class="qz-chip in" data-p="${k}">${esc(c.t)}</button>`; }).join("") : '<span class="qz-ph">اضغط الكلمات بالترتيب الصحيح</span>';
+      $(".qz-chips").innerHTML = q.chips.map(function (c) { const used = placed.indexOf(c) >= 0; return `<button type="button" class="qz-chip ${used ? "used" : ""}" data-c="${c.i}" ${used ? "disabled aria-hidden=\"true\"" : ""}>${esc(c.t)}</button>`; }).join("");
+      $$(".qz-ans .qz-chip").forEach(function (b) { b.onclick = function () { placed.splice(+b.dataset.p, 1); draw(); }; });
+      $$(".qz-chips .qz-chip").forEach(function (b) { b.onclick = function () { const c = q.chips.find(function (x) { return x.i === +b.dataset.c; }); if (placed.indexOf(c) < 0) placed.push(c); draw(); }; });
+      $("#qz-check").disabled = placed.length !== q.chips.length;
+    };
+    draw();
+    $("#qz-check").onclick = function () {
+      const got = placed.map(function (c) { return c.t; }).join(" ");
+      const ok = got === q.toks.join(" ");
+      $$(".qz-ans .qz-chip, .qz-chips .qz-chip").forEach(function (b) { b.disabled = true; });
+      $(".qz-ans").classList.add(ok ? "right" : "wrong");
+      $(".qz-chips").classList.add("hidden");
+      $("#qz-check").remove();
+      qzFeedback(q, ok, got);
+    };
+  }
+  function qzAnswer(k) {
+    const q = qz.qs[qz.i];
+    if (q.answered) return;
+    const ok = !!q.opts[k].ok;
+    $$(".qz-opt").forEach(function (b, j) {
+      b.disabled = true;
+      if (q.opts[j].ok) b.classList.add("right");
+      else if (j === k) b.classList.add("wrong");
+    });
+    qzFeedback(q, ok, q.opts[k].t);
+  }
+  function qzStarOn(q) {
+    const x = q.item;
+    if (q.type === "mde" || q.type === "mar") {
+      if (x.list) return isFav(x.d.id, x.li);
+      const k = wordKey(x.head || x.de);
+      return (store.review || []).some(function (r) { return r.k === k; });
+    }
+    return isFav(x.d.id, x.li);
+  }
+  // النجمة: جملة ← «الجمل المفضلة»، كلمة من مفردات حوار ← «قائمة المراجعة» (نفس التخزين الموجود)
+  function qzToggleStar(q) {
+    const x = q.item;
+    if ((q.type === "mde" || q.type === "mar") && !x.list) {
+      const head = x.head || x.de, k = wordKey(head);
+      if (!store.review) store.review = [];
+      const j = store.review.findIndex(function (r) { return r.k === k; });
+      if (j >= 0) { store.review.splice(j, 1); save(); toast("أُزيلت من «قائمة المراجعة»."); return false; }
+      const now = Date.now();
+      let sde = "", sar = "", li = x.li >= 0 ? x.li : 0;
+      if (x.li >= 0 && x.d.lines[x.li]) { sde = x.d.lines[x.li][1].split(" | ")[x.si || 0] || ""; sar = x.d.lines[x.li][2].split(" | ")[x.si || 0] || ""; }
+      const wa = !/\s/.test(k) && DA.wordAudio && DA.wordAudio[k] ? DA.wordAudio[k] : "";
+      store.review.unshift({ k: k, de: head, ar: x.ar, sde: sde, sar: sar, src: x.d.id, li: li, title: x.d.title_ar || x.d.title || "", tp: x.d.topic || "", wa: wa, ap: false, n: 1, t: now, lt: now, ok: false, due: now, iv: 0, rep: 0, ef: 2.5 });
+      save(); toast("★ أُضيفت إلى «قائمة المراجعة»"); return true;
+    }
+    const on = toggleFav(x.d, x.li);
+    toast(on ? "★ أُضيفت إلى «الجمل المفضلة»" : "أُزيلت من المفضلة.");
+    return on;
+  }
+  function qzSay(q) {
+    const x = q.item;
+    if ((q.type === "mde" || q.type === "mar") && !x.list) speakText(qzLemma(x.head || x.de), x.d, x.li >= 0 ? x.li : null);
+    else Player.playLine(x.d, x.li);
+  }
+  function qzToolsHTML(q) {
+    const on = qzStarOn(q), word = (q.type === "mde" || q.type === "mar") && !q.item.list;
+    return `<span class="qz-tools"><button type="button" class="ib qz-say" title="استمع">${ic("volume-2")}</button>${word ? "" : `<button type="button" class="ib qz-shd" title="قلّد هذه الجملة">${ic("headphones")}</button>`}<button type="button" class="ib fav qz-star ${on ? "on" : ""}" aria-pressed="${on}" title="${word ? "أضف إلى قائمة المراجعة" : "أضف إلى الجمل المفضلة"}">${STAR}</button></span>`;
+  }
+  function qzBindTools(root, q) {
+    const s = $(".qz-say", root); if (s) s.onclick = function () { qzSay(q); };
+    const st = $(".qz-star", root); if (st) st.onclick = function () { const on = qzToggleStar(q); st.classList.toggle("on", on); st.setAttribute("aria-pressed", on); };
+    const sh = $(".qz-shd", root); if (sh) sh.onclick = function () {
+      $$("#shadow-box").forEach(function (e) { e.remove(); });
+      const host = document.createElement("div"); host.id = "shadow-box"; host.className = "practice shadow-box";
+      root.appendChild(host);
+      openShadow(q.item.d, q.item.li);
+    };
+  }
+  function qzAnswerHTML(q) {
+    const x = q.item;
+    return `<div class="qz-model"><p class="qz-de" lang="de" dir="ltr">${esc(x.de)}</p><p class="qz-ar">${esc(x.ar)}</p>${qzToolsHTML(q)}</div>`;
+  }
+  function qzFeedback(q, ok, given) {
+    q.answered = true;
+    qz.res[qz.i] = { ok: ok, given: given };
+    const fb = $("#qz-fb");
+    fb.className = "qz-fb " + (ok ? "ok" : "no");
+    fb.innerHTML = `<div class="qz-verdict">${ic(ok ? "circle-check-big" : "circle-x")} ${ok ? "صح! أحسنت" : "غلط — الجواب الصحيح:"}</div>${qzAnswerHTML(q)}`;
+    qzBindTools(fb, q);
+    $("#qz-next-bar").classList.remove("hidden");
+    const nb = $("#qz-next"); if (nb && nb.focus) try { nb.focus({ preventScroll: true }); } catch (e) {}
+    // أظهر زر «التالي» فوق شريط التبويبات السفلي
+    const tb = $(".tabbar"), r = $("#qz-next-bar").getBoundingClientRect();
+    const limit = window.innerHeight - (tb ? tb.getBoundingClientRect().height : 64) - 12;
+    if (r.bottom > limit) window.scrollBy(0, Math.max(0, Math.min(r.bottom - limit, fb.getBoundingClientRect().top - 70)));
+  }
+  // ----- النتيجة -----
+  function qzResults() {
+    Player.stop();
+    const total = qz.qs.length;
+    const right = qz.res.filter(function (r) { return r && r.ok; }).length;
+    const pct = total ? Math.round((right / total) * 100) : 0;
+    const key = qzKey(qz.ids);
+    let isNew = false, best = null;
+    if (!qz.retry) {
+      if (!store.quizBest) store.quizBest = {};
+      const prev = store.quizBest[key];
+      if (!prev || pct > prev.b) { store.quizBest[key] = { b: pct, n: total, t: Date.now() }; isNew = !!prev && pct > 0; }
+      noteStudy("quiz", pct);
+      save();
+    }
+    best = store.quizBest && store.quizBest[key] ? store.quizBest[key].b : null;
+    const wrong = [];
+    qz.qs.forEach(function (q, i) { if (!(qz.res[i] && qz.res[i].ok)) wrong.push({ q: q, r: qz.res[i] }); });
+    const srcs = qzSources();
+    const names = qz.ids.map(function (id) { const s = srcs.find(function (x) { return x.id === id; }); return s ? s.ar : id; });
+    const msg = pct >= 90 ? "ممتاز!" : pct >= 70 ? "جيد جداً!" : pct >= 50 ? "جيد، تابع التدرّب" : "لا بأس — أعد الأخطاء وستتحسّن";
+    view.innerHTML = `<section class="page qz-page qz-res">
+      <h1>${ic("trophy")} نتيجتك</h1>
+      <p class="tsub">${esc(names.length > 3 ? names.slice(0, 3).join("، ") + " و" + (names.length - 3) + " غيرها" : names.join("، "))}${qz.retry ? " · إعادة الأخطاء" : ""}</p>
+      <div class="qz-score ${pct >= 70 ? "good" : pct >= 50 ? "mid" : "low"}"><b dir="ltr">${right} / ${total}</b><span dir="ltr">${pct}%</span><small>${msg}</small></div>
+      ${!qz.retry && best != null ? `<p class="qz-bestline">${ic("award")} أفضل نتيجة لهذا الاختيار: <b dir="ltr">${best}%</b>${isNew ? ' <span class="tag ok">رقم قياسي</span>' : ""}</p>` : ""}
+      <div class="qz-res-acts">
+        ${wrong.length ? `<button type="button" class="btn primary" id="qz-retry">${ic("repeat")} أعد الأخطاء (${wrong.length})</button>` : ""}
+        <button type="button" class="btn ${wrong.length ? "" : "primary"}" id="qz-new">${ic("rotate-ccw")} اختبار جديد</button>
+      </div>
+      ${wrong.length ? `<h2 class="grp-h">${ic("circle-x")} أخطاؤك</h2><div class="qz-mist">${wrong.map(function (w, k) {
+        return `<div class="qz-mi" data-k="${k}"><div class="qz-mt">${ic(QZ_T[w.q.type][1])} ${QZ_T[w.q.type][0]}</div>${qzAnswerHTML(w.q)}${w.r && w.r.given ? `<p class="qz-given">إجابتك: <span ${w.q.de || w.q.type === "order" ? 'lang="de" dir="ltr"' : ""}>${esc(w.r.given)}</span></p>` : ""}</div>`;
+      }).join("")}</div>` : `<div class="empty">${ic("party-popper")}<br>ولا خطأ! أحسنت.</div>`}
+    </section>`;
+    window.scrollTo(0, 0);
+    $$(".qz-mi").forEach(function (el) { qzBindTools(el, wrong[+el.dataset.k].q); });
+    const rt = $("#qz-retry"); if (rt) rt.onclick = function () {
+      const qs = wrong.map(function (w) {
+        const c = Object.assign({}, w.q); c.answered = false;
+        if (c.opts) c.opts = qzShuffle(c.opts.slice());
+        if (c.chips) c.chips = qzShuffle(c.chips.slice());
+        return c;
+      });
+      qz = { ids: qz.ids, n: qs.length, qs: qs, i: 0, res: [], retry: true };
+      qzDraw();
+    };
+    $("#qz-new").onclick = function () { const ids = qz.ids.slice(); qzSel.ids = ids; qzSel.multi = ids.length > 1; renderQuizSetup(); };
+  }
+  function quizBtnHTML(ids, label) {
+    return `<a class="btn qz-entry" href="#/quiz/${ids.map(encodeURIComponent).join(",")}">${ic("badge-check")} ${esc(label || "اختبر حالك في هذا الموضوع")}</a>`;
+  }
+
   function renderTopic(t) {
     const T = DA.topics[t]; document.title = (T.de || T.ar) + " – Sprich einfach";
     const gT = groupList().find(function (g) { return dialoguesInGroup(g).some(function (d) { return d.topic === t; }); }) || groupOfDialogue(dialogs().filter(function (d) { return d.topic === t; })[0]);
@@ -968,6 +1479,7 @@
       <div class="row"><div class="tico" style="background:${T.color || "var(--blue)"};width:52px;height:52px">${ic(T.icon)}</div>
       <div style="flex:1"><h1>${esc(T.ar)}</h1>${T.de ? `<div class="de-t" lang="de">${esc(T.de)}</div>` : ""}<p class="tsub">${all.length} حواراً في هذا الموضوع</p></div></div>
       <div class="lp">${dn}/${all.length} مكتمل<div class="bar"><i style="width:${all.length ? (dn / all.length) * 100 : 0}%"></i></div></div>
+      <div class="qz-entry-row">${quizBtnHTML([t])}${qzBest([t]) != null ? `<span class="qz-best">أفضل نتيجة: ${qzBest([t])}%</span>` : ""}</div>
     </section>
     <div class="filters"><label class="search">${ic("search")}<input id="tq" placeholder="ابحث في هذا الموضوع…"></label></div>
     <div class="pickrow"><button class="picker" id="pk-topic2">${ic(T.icon)}<span class="pv"><b>${esc(T.ar)}</b><small>غيّر الموضوع</small></span>${ic("chevron-down", "chev")}</button>
@@ -1109,6 +1621,7 @@
       <div class="row"><div class="tico" style="background:${m.color};width:52px;height:52px">${ic(m.icon)}</div>
       <div style="flex:1"><h1>${esc(m.ar)}</h1><div class="de-t" lang="de">${esc(m.de)}</div><p class="tsub">${esc(m.sub)}</p>
       <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">${ic("book-open")} ${d.items.length} ${isA ? "اختصاراً" : "عبارة وكلمة"}</span><span class="tag">${cats.length} قسماً</span></div></div></div>
+      <div class="qz-entry-row">${quizBtnHTML(["list-" + id], "اختبر حالك في هذه القائمة")}${qzBest(["list-" + id]) != null ? `<span class="qz-best">أفضل نتيجة: ${qzBest(["list-" + id])}%</span>` : ""}</div>
       ${isU ? `<div class="alert soft">${ic("triangle-alert")}<div>هذه القائمة لكي <b>تفهم</b> ما يقوله الناس في الشارع. العبارات المعلَّمة <span class="flag rgh">خشن</span> لا تستخدمها في الدوائر أو المقابلات أو مع المدير، والمعلَّمة <span class="flag off">للفهم فقط</span> إهانات أو تهديدات — لا تقلها أبداً. <span class="flag reg">إقليمي</span> = لهجة الرور/النيدرراين/الراين (فيزل وما حولها).</div></div>`
         : isA ? `<div class="alert soft">${ic("info")}<div>كل بطاقة تبدأ بـ<b>الاختصار</b> كما يُكتب، ثم <b>الصيغة الكاملة بالألمانية</b> (هذه التي يقرؤها الصوت) ومعناها بالعربية وأين تُستعمل ومثال مع ترجمته. الدرجة: <span class="fmchip fmi">غير رسمي</span> للأصدقاء والشات، <span class="fmchip fmn">عادي</span> لكل الناس، <span class="fmchip fmf">رسمي</span> للإيميل والدوائر والعقود. اكتب الاختصارات بنقاطها ومسافاتها كما هي. المصادر: Duden وWiktionary وويكيبيديا — مذكورة في docs/abkuerzungen-quellen.md.</div></div>`
         : isI ? `<div class="alert soft">${ic("book-open")}<div><b>المصادر:</b> القرآن الكريم (السورة:الآية) وصحيحا البخاري ومسلم برقم الحديث، وأركان الإسلام والإيمان المتفق عليها. الآيات بالألمانية <b>«Sinngemäß»</b> = ترجمة للمعنى وليست حرفية. هذه القائمة لتعلّم اللغة فقط: ليست فتوى، ومسائل الخلاف الفقهي تُذكر بحياد أو تُترك. عبارات العمل للتدرّب على اللغة وليست استشارة قانونية.</div></div>`
