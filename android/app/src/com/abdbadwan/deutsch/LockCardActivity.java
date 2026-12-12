@@ -10,7 +10,6 @@ import android.media.MediaPlayer;
 import android.os.Build;
 import android.os.Bundle;
 import android.speech.tts.TextToSpeech;
-import android.view.GestureDetector;
 import android.view.Gravity;
 import android.view.MotionEvent;
 import android.view.View;
@@ -44,8 +43,10 @@ public class LockCardActivity extends Activity {
     private final ArrayList<Cards.Card> history = new ArrayList<>();
     private int pos = -1;
     private static final int HISTORY_MAX = 60;
-    private GestureDetector swipe;
-    private boolean sliding, hintDone;
+    private boolean sliding, hintDone; private int slideGen;
+    private float edge, touchSlop, minDrag, minFlick, minFlickVel, downX, downY;
+    private long downT;
+    private boolean tracking, intercepting;
     private TextView swipeHint;
     private static final int HINT_TIMES = 3;
     /** Für LockService: wann die Karte zuletzt ankam (onCreate/onNewIntent) und ob sie gerade im Vordergrund ist. */
@@ -156,19 +157,55 @@ public class LockCardActivity extends Activity {
     // ---------- Wischen: nach rechts = nächste, nach links = vorherige ----------
     private void initSwipe() {
         final float d = getResources().getDisplayMetrics().density;
-        final float minDist = 80 * d, minVel = Math.max(350 * d, android.view.ViewConfiguration.get(this).getScaledMinimumFlingVelocity());
-        final float edge = 32 * d; // Rand = Zone der System-Zurück-Geste (API 29+): dort startende Wischer ignorieren
-        final int screenW = getResources().getDisplayMetrics().widthPixels;
-        swipe = new GestureDetector(this, new GestureDetector.SimpleOnGestureListener() {
-            @Override public boolean onFling(MotionEvent e1, MotionEvent e2, float vx, float vy) {
-                if (e1 == null || e2 == null || sheet != null || sliding) return false;
-                float dx = e2.getX() - e1.getX(), dy = e2.getY() - e1.getY();
-                if (e1.getRawX() < edge || e1.getRawX() > screenW - edge) return false;
-                if (Math.abs(dx) < minDist || Math.abs(dx) < Math.abs(dy) * 1.8f || Math.abs(vx) < minVel || Math.abs(vx) < Math.abs(vy)) return false;
-                slide(dx > 0);
-                return false;
+        edge = 20 * d;            // Rand = Zone der System-Zurück-Geste (API 29+): dort startende Berührungen ignorieren
+        touchSlop = android.view.ViewConfiguration.get(this).getScaledTouchSlop();
+        minDrag = 32 * d;         // kurzes, ruhiges Ziehen reicht
+        minFlick = 20 * d;        // schnelles Antippen-Wischen
+        minFlickVel = 150 * d;    // px/s
+    }
+
+    /**
+     * Wischen abfangen, BEVOR Kindelemente (Karte, ScrollView, Tasten) die Berührung verbrauchen:
+     * sobald eine Bewegung klar waagerecht ist, bekommen die Kinder ACTION_CANCEL (kein versehentlicher Tipp/Klick),
+     * und beim Loslassen wird ausgewertet – egal wo auf dem Bildschirm begonnen wurde.
+     */
+    @Override public boolean dispatchTouchEvent(MotionEvent ev) {
+        if (edge <= 0) { return super.dispatchTouchEvent(ev); }
+        final int act = ev.getActionMasked();
+        if (act == MotionEvent.ACTION_DOWN) {
+            downX = ev.getRawX(); downY = ev.getRawY(); downT = ev.getEventTime();
+            intercepting = false; tracking = sheet == null && !sliding;
+            int w = root != null ? root.getWidth() : getResources().getDisplayMetrics().widthPixels;
+            if (downX < edge || downX > w - edge) tracking = false;
+            return super.dispatchTouchEvent(ev);
+        }
+        if (!tracking) return super.dispatchTouchEvent(ev);
+        if (act == MotionEvent.ACTION_MOVE && !intercepting) {
+            float dx = ev.getRawX() - downX, dy = ev.getRawY() - downY;
+            if (Math.abs(dx) > touchSlop && Math.abs(dx) > Math.abs(dy) * 1.15f) {
+                intercepting = true;
+                MotionEvent c = MotionEvent.obtain(ev); c.setAction(MotionEvent.ACTION_CANCEL);
+                super.dispatchTouchEvent(c); c.recycle();
+            } else if (Math.abs(dy) > touchSlop * 2 && Math.abs(dy) > Math.abs(dx)) {
+                tracking = false;
             }
-        });
+            return super.dispatchTouchEvent(ev); // noch kein waagerechter Wisch: Kinder normal weiter bedienen
+        }
+        if (intercepting && (act == MotionEvent.ACTION_UP || act == MotionEvent.ACTION_CANCEL)) {
+            float dx = ev.getRawX() - downX, dy = ev.getRawY() - downY;
+            long dt = Math.max(1, ev.getEventTime() - downT);
+            float vx = Math.abs(dx) * 1000f / dt;
+            tracking = false; intercepting = false;
+            if (act == MotionEvent.ACTION_UP && sheet == null && !sliding && Math.abs(dx) > Math.abs(dy) * 1.2f) {
+                boolean drag = Math.abs(dx) >= minDrag;
+                boolean flick = Math.abs(dx) >= minFlick && vx >= minFlickVel;
+                if (drag || flick) slide(dx > 0);
+            }
+            return true;
+        }
+        if (intercepting) return true;
+        if (act == MotionEvent.ACTION_UP || act == MotionEvent.ACTION_CANCEL) tracking = false;
+        return super.dispatchTouchEvent(ev);
     }
 
     /** Tipp nur in den ersten HINT_TIMES Malen – erst wenn die Karte wirklich sichtbar ist (die Activity entsteht schon bei Bildschirm-aus). */
@@ -183,21 +220,19 @@ public class LockCardActivity extends Activity {
         swipeHint.postDelayed(() -> swipeHint.setVisibility(View.GONE), 7000);
     }
 
-    @Override public boolean dispatchTouchEvent(MotionEvent ev) {
-        if (swipe != null) swipe.onTouchEvent(ev); // nur mitlesen – Tasten und Scrollen bleiben unverändert
-        return super.dispatchTouchEvent(ev);
-    }
 
     /** next = Wisch nach rechts: die Karte gleitet nach rechts hinaus, die neue kommt von links (bei „vorherige“ umgekehrt). */
     private void slide(boolean next) {
         if (next || history.size() >= 2) {
             sliding = true; swipeHint.setVisibility(View.GONE);
+            final int gen = ++slideGen;
+            cardBox.postDelayed(() -> { if (sliding && gen == slideGen) { cardBox.animate().cancel(); cardBox.setTranslationX(0); cardBox.setAlpha(1f); sliding = false; } }, 600);
             Prefs.put(this, "swipe_hint", HINT_TIMES);
             final float w = Math.max(root.getWidth(), 1) * 0.35f, dir = next ? 1 : -1;
-            cardBox.animate().translationX(dir * w).alpha(0f).setDuration(110).withEndAction(() -> {
+            cardBox.animate().translationX(dir * w).alpha(0f).setDuration(75).withEndAction(() -> {
                 if (next) showNext(); else showPrev();
                 cardBox.setTranslationX(-dir * w); cardBox.setAlpha(0f);
-                cardBox.animate().translationX(0).alpha(1f).setDuration(140).withEndAction(() -> sliding = false).start();
+                cardBox.animate().translationX(0).alpha(1f).setDuration(95).withEndAction(() -> sliding = false).start();
             }).start();
         } else { // noch nichts davor: kleines Federn statt Leere
             sliding = true;
