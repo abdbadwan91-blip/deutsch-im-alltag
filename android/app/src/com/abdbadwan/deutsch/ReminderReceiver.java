@@ -16,6 +16,7 @@ public class ReminderReceiver extends BroadcastReceiver {
 
     @Override public void onReceive(Context c, Intent i) {
         String a = i.getAction() == null ? "" : i.getAction();
+        if (a.equals(LockService.ACTION_WATCHDOG)) { LockService.sync(c); return; } // Wächter: Dienst lebt? sonst neu starten
         if (a.equals(ACTION_REMIND)) {
             notifyNow(c);
             if (!i.getBooleanExtra("test", false)) schedule(c);

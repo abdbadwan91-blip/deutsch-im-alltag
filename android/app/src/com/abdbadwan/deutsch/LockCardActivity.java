@@ -48,6 +48,9 @@ public class LockCardActivity extends Activity {
     private boolean sliding, hintDone;
     private TextView swipeHint;
     private static final int HINT_TIMES = 3;
+    /** Für LockService: wann die Karte zuletzt ankam (onCreate/onNewIntent) und ob sie gerade im Vordergrund ist. */
+    static volatile long lastShown;
+    static volatile boolean resumed;
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
@@ -56,13 +59,21 @@ public class LockCardActivity extends Activity {
         Window w = getWindow();
         w.setStatusBarColor(Color.TRANSPARENT); w.setNavigationBarColor(0xFF0B1F48);
         w.getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN);
+        lastShown = System.currentTimeMillis();
         getSystemService(NotificationManager.class).cancel(LockService.NOTI_CARD);
         build();
         initSwipe();
         showNext();
     }
 
-    @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); getSystemService(NotificationManager.class).cancel(LockService.NOTI_CARD); hideSheet(); pos = history.size() - 1; showNext(); }
+    @Override protected void onNewIntent(Intent i) {
+        super.onNewIntent(i); lastShown = System.currentTimeMillis();
+        getSystemService(NotificationManager.class).cancel(LockService.NOTI_CARD);
+        if (i.getBooleanExtra(LockService.EXTRA_RESURFACE, false)) return; // nur nach vorne geholt (Aufwecken) → gleiche Karte
+        hideSheet(); pos = history.size() - 1; showNext();
+    }
+    @Override protected void onResume() { super.onResume(); resumed = true; }
+    @Override protected void onPause() { resumed = false; super.onPause(); }
     @Override public void onBackPressed() { finish(); }
     @Override protected void onDestroy() { if (tts != null) tts.shutdown(); if (player != null) player.release(); super.onDestroy(); }
 

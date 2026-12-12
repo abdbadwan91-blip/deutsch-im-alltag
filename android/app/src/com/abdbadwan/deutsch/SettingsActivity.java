@@ -35,7 +35,30 @@ public class SettingsActivity extends Activity {
         getWindow().setStatusBarColor(0xFF0F2A5F);
         LockService.channels(this);
     }
-    @Override protected void onResume() { super.onResume(); build(); Update.tryPendingInstall(this); ReminderReceiver.schedule(this); LockService.sync(this); }
+    @Override protected void onResume() { super.onResume(); LockService.sync(this); build(); Update.tryPendingInstall(this); ReminderReceiver.schedule(this); }
+    private TextView lockStatus;
+
+    /** Statuszeile: läuft der Dienst wirklich, und was geschah beim letzten Auslösen? */
+    private void updateLockStatus() {
+        if (lockStatus == null) return;
+        if (!Prefs.lockOn(this)) { lockStatus.setVisibility(View.GONE); return; }
+        lockStatus.setVisibility(View.VISIBLE);
+        boolean run = LockService.running;
+        String s = run ? "الخدمة تعمل في الخلفية ✓" : "الخدمة متوقفة – اضغط هنا لتشغيلها";
+        String[] e = Prefs.p(this).getString("lk_evt", "").split("\\|");
+        if (e.length == 3) {
+            String t = new java.text.SimpleDateFormat("HH:mm", Locale.US).format(new java.util.Date(Long.parseLong(e[2])));
+            switch (e[0]) {
+                case "ok": s += "\nآخر ظهور للبطاقة: " + t; break;
+                case "skip": s += "\nآخر مرة لم تظهر (" + t + "): " + ("dnd".equals(e[1]) ? "وضع «عدم الإزعاج» أو وضع النوم" : "مكالمة أو تطبيق اتصال يستخدم الصوت"); break;
+                case "fsi": s += "\nآخر ظهور (" + t + ") عن طريق إشعار ملء الشاشة"; break;
+                default: s += "\nآخر خطأ (" + t + "): " + e[0] + " · " + e[1];
+            }
+        }
+        lockStatus.setText(s);
+        lockStatus.setTextColor(run ? Ui.GREEN : Ui.RED);
+    }
+
     private int dp(float v) { return Ui.dp(this, v); }
 
     private void build() {
@@ -107,6 +130,10 @@ public class SettingsActivity extends Activity {
         // ---- 1. Sperrbildschirm-Karte
         LinearLayout lock = section(R.drawable.ic_lock_keyhole, "بطاقة شاشة القفل");
         lock.addView(toggle("أظهر بطاقة ألمانية عند إيقاظ الهاتف", Prefs.lockOn(this), on -> setLock(on)));
+        lockStatus = Ui.text(this, "", 14, Ui.GREEN, true); lockStatus.setPadding(0, dp(4), 0, dp(4)); lockStatus.setLineSpacing(0, 1.2f);
+        lockStatus.setOnClickListener(v -> { LockService.sync(this); lockStatus.postDelayed(this::updateLockStatus, 1200); });
+        lock.addView(lockStatus); updateLockStatus();
+        lockStatus.postDelayed(this::updateLockStatus, 1200);
         lock.addView(note("تظهر البطاقة فوق شاشة القفل. رمز PIN أو النمط أو البصمة يبقى كما هو تماماً: الزر الأخضر «إخفاء» يخفي البطاقة فقط، ثم تظهر شاشة القفل العادية. مطفأة افتراضياً."));
         if (Build.VERSION.SDK_INT >= 33) lock.addView(perm("الإشعارات", "لإشعار الخدمة الصامت ومنبّه الدراسة", checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED,
                 () -> requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1)));
