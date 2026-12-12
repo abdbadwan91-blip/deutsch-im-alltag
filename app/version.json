@@ -1,10 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8.0",
+  "versionCode": 10,
+  "versionName": "1.9.0",
   "apkUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/deutsch-im-alltag.apk",
-  "sha256": "c37894057b54031eddfe23787fe1888e2dbcd2a48d549b082cc26023df9d298e",
-  "size": 2394385,
-  "notes": "أيقونة جديدة (البومة)، واسم التطبيق على الشاشة: Deutsch im Alltag. بياناتك تبقى كما هي.",
-  "contentVersion": 5,
+  "sha256": "6c420042ad8d1a7358c75ab04f9de3cc62c12de350104bd00dd68d7d03e23956",
+  "size": 2672986,
+  "notes": "الاسم الجديد «Sprich einfach»، وتصليح بطاقة شاشة القفل لأندرويد 15 وسامسونج مع السحب يميناً ويساراً بين الكلمات، وزر «بدّك حوار عن موضوع معيّن؟» يرسل الطلب بالإيميل، واختبار تفاعلي لكل موضوع (10/20/30 سؤالاً)، وقائمة اختصارات الكتابة، وتعابير وحوارات جديدة. بياناتك تبقى كما هي.",
+  "contentVersion": 17,
   "contentUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/content/manifest.json"
 }
