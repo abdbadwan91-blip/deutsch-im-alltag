@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9.0",
+  "versionCode": 11,
+  "versionName": "1.9.1",
   "apkUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/deutsch-im-alltag.apk",
-  "sha256": "6c420042ad8d1a7358c75ab04f9de3cc62c12de350104bd00dd68d7d03e23956",
-  "size": 2672986,
-  "notes": "الاسم الجديد «Sprich einfach»، وتصليح بطاقة شاشة القفل لأندرويد 15 وسامسونج مع السحب يميناً ويساراً بين الكلمات، وزر «بدّك حوار عن موضوع معيّن؟» يرسل الطلب بالإيميل، واختبار تفاعلي لكل موضوع (10/20/30 سؤالاً)، وقائمة اختصارات الكتابة، وتعابير وحوارات جديدة. بياناتك تبقى كما هي.",
-  "contentVersion": 17,
+  "sha256": "bc330e3936151cf525457bf10b6e2ae561f0954a983094ba60ed07b8ce41ab51",
+  "size": 2677082,
+  "notes": "تحسين السحب على شاشة القفل (أخف وأسرع من وسط الشاشة)، ظهور بطاقة الدراسة فوراً عند إضاءة الشاشة، وإضافة زر قراءة الترجمة بالعربي على شاشة القفل وداخل التطبيق",
+  "contentVersion": 18,
   "contentUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/content/manifest.json"
 }
