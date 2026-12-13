@@ -60,6 +60,75 @@
   };
   Speech.load();
 
+  // ---------- قراءة الترجمة العربية بالصوت (عربي فقط – لا إنجليزي أبداً) ----------
+  const AR_MISSING = "صوت اللغة العربية غير مثبّت على الجهاز — فعّله من إعدادات تحويل النص إلى كلام";
+  const ArSpeak = {
+    btn: null, timer: null, retry: null,
+    isAr: (v) => /^ar([-_]|$)/i.test((v && v.lang) || ""),
+    voice() {
+      if (!("speechSynthesis" in window)) return null;
+      const vs = speechSynthesis.getVoices().filter((v) => ArSpeak.isAr(v));
+      if (!vs.length) return null;
+      const rank = (v) => (/^ar[-_]SA$/i.test(v.lang) ? 0 : /^ar[-_]EG$/i.test(v.lang) ? 1 : 2);
+      return vs.slice().sort((a, b) => rank(a) - rank(b))[0];
+    },
+    clean(t) { return String(t || "").replace(/\s*\|\s*/g, ". ").replace(/\s*\/\s*/g, "، ").replace(/[«»"]/g, "").replace(/\s+/g, " ").trim(); },
+    paint(b, on) { if (!b) return; b.classList.toggle("on", !!on); b.setAttribute("aria-pressed", on ? "true" : "false"); },
+    // fromDe: ألماني بدأ للتو (Player.stopSound يوقف speechSynthesis بنفسه)
+    stop(fromDe) {
+      clearTimeout(this.timer); clearTimeout(this.retry); this.timer = this.retry = null;
+      const was = this.btn; this.btn = null; this.paint(was, false);
+      if (was) {
+        try { if (window.AndroidApp && typeof window.AndroidApp.stopSpeak === "function") window.AndroidApp.stopSpeak(); } catch (e) {}
+        if (!fromDe && "speechSynthesis" in window) { try { speechSynthesis.cancel(); } catch (e) {} }
+      }
+    },
+    done(b) { if (this.btn === b) { clearTimeout(this.timer); this.timer = null; this.btn = null; this.paint(b, false); } },
+    speak(text, btn) {
+      const t = this.clean(text);
+      if (!t) return;
+      if (btn && this.btn === btn) { this.stop(); return; }      // ضغطة ثانية = إيقاف
+      this.stop();
+      Player.stop();                                              // لا يتكلّم الألماني والعربي معاً
+      const nativeOk = window.AndroidApp && typeof window.AndroidApp.speakAr === "function";
+      this.btn = btn || null; this.paint(btn, true);
+      const guard = () => { clearTimeout(this.timer); this.timer = setTimeout(() => this.done(btn), Math.min(90000, 6000 + t.length * 140)); };
+      if (nativeOk) {
+        window.onAndroidArEnd = () => this.done(btn);
+        try { window.AndroidApp.speakAr(t); guard(); return; } catch (e) { /* ← إلى الطريقة الاحتياطية */ }
+      }
+      const go = (v) => {
+        if (!v) { this.done(btn); toast(AR_MISSING, 6500); return; }
+        try { speechSynthesis.cancel(); } catch (e) {}
+        const u = new SpeechSynthesisUtterance(t);
+        u.voice = v; u.lang = v.lang || "ar-SA"; u.rate = Math.min(1.1, Math.max(0.6, (store.settings && store.settings.rate) || 1));
+        u.onend = () => this.done(btn);
+        u.onerror = (e) => {
+          this.done(btn);
+          if (e && e.error && !/^(canceled|interrupted)$/.test(e.error)) toast(AR_MISSING, 6500);
+        };
+        guard();
+        try { speechSynthesis.speak(u); } catch (e) { this.done(btn); toast(AR_MISSING, 6500); }
+      };
+      if (!("speechSynthesis" in window)) { this.done(btn); toast(AR_MISSING, 6500); return; }
+      const v = this.voice();
+      if (v || speechSynthesis.getVoices().length) { go(v); return; }
+      // قائمة الأصوات لم تُحمَّل بعد: انتظر لحظة ثم قرّر
+      let fired = false;
+      const again = () => { if (fired) return; fired = true; speechSynthesis.onvoiceschanged = null; if (this.btn === btn) go(this.voice()); };
+      speechSynthesis.onvoiceschanged = again;
+      this.retry = setTimeout(again, 900);
+    },
+  };
+  function speakArabic(text, btnEl) { ArSpeak.speak(text, btnEl || null); }
+  const arSayBtn = (text, cls) => (text && String(text).trim() ? `<button type="button" class="ar-say ${cls || ""}" data-ar="${esc(text)}" aria-pressed="false" title="اقرأ الترجمة بالعربية" aria-label="اقرأ الترجمة بالعربية">${ic("volume-2")}<b aria-hidden="true">ع</b></button>` : "");
+  document.addEventListener("click", function (e) {
+    const b = e.target && e.target.closest ? e.target.closest(".ar-say") : null;
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    speakArabic(b.getAttribute("data-ar"), b);
+  }, true);
+
   const Player = {
     audio: new Audio(), queue: [], playing: false, d: null,
     hasAudio(d, i) { return (DA.audio[d.id] || 0) > i; },
@@ -87,7 +156,7 @@
       const next = (i) => { if (!this.playing || i >= d.lines.length) { this.playing = false; updatePlayBtn(); return; } this.playLine(d, i, () => setTimeout(() => next(i + 1), 350)); };
       next(from);
     },
-    stopSound() { try { this.audio.pause(); } catch (e) {} Speech.stop(); },
+    stopSound() { try { this.audio.pause(); } catch (e) {} ArSpeak.stop(true); Speech.stop(); },
     stop() { this.playing = false; this.stopSound(); $$(".ln.playing").forEach((e) => e.classList.remove("playing")); updatePlayBtn(); },
   };
   function updatePlayBtn() { const b = $("#btn-playall"); if (b) b.innerHTML = Player.playing ? `${ic("square")}<span class="lbl">إيقاف</span>` : `${ic("play")}<span class="lbl">استمع للحوار كاملاً</span>`; }
@@ -1399,7 +1468,7 @@
   }
   function qzAnswerHTML(q) {
     const x = q.item;
-    return `<div class="qz-model"><p class="qz-de" lang="de" dir="ltr">${esc(x.de)}</p><p class="qz-ar">${esc(x.ar)}</p>${qzToolsHTML(q)}</div>`;
+    return `<div class="qz-model"><p class="qz-de" lang="de" dir="ltr">${esc(x.de)}</p><p class="qz-ar">${arSayBtn(x.ar)}${esc(x.ar)}</p>${qzToolsHTML(q)}</div>`;
   }
   function qzFeedback(q, ok, given) {
     q.answered = true;
@@ -1601,9 +1670,9 @@
           <span class="tools"><button class="ib play" title="استمع">${ic("volume-2")}</button><button class="ib sv" title="احفظ في كلماتي">${ic(isSaved(it.de) ? "bookmark-check" : "bookmark")}</button>${starBtn(id, it.i)}</span></div>
         ${it.std && it.std !== it.de ? `<div class="std" lang="de" dir="ltr"><small>Standard:</small> ${esc(it.std)}</div>` : ""}
         ${it.lit ? `<div class="lit"><b>حرفياً:</b> ${esc(it.lit)}</div>` : ""}
-        <div class="ar-m">${it.lit ? "<b>المعنى الحقيقي:</b> " : ""}${esc(it.ar)}</div>
+        <div class="ar-m">${it.lit ? "<b>المعنى الحقيقي:</b> " : ""}${arSayBtn(it.ar)}${esc(it.ar)}</div>
         ${it.use ? `<div class="abuse"><b>أين تُستعمل:</b> ${esc(it.use)}</div>` : ""}
-        ${it.ex ? `<div class="exrow"><button class="ib playx" title="استمع إلى المثال">${ic("volume-2")}</button><div class="exb"><p class="exde" lang="de" dir="ltr">${esc(it.ex)}</p><p class="exar">${esc(it.exar || "")}</p></div></div>` : ""}
+        ${it.ex ? `<div class="exrow"><button class="ib playx" title="استمع إلى المثال">${ic("volume-2")}</button><div class="exb"><p class="exde" lang="de" dir="ltr">${esc(it.ex)}</p><p class="exar">${arSayBtn(it.exar)}${esc(it.exar || "")}</p></div></div>` : ""}
         ${it.note || flags ? `<div class="note">${flags}${it.note ? `<span>${esc(it.note)}</span>` : ""}</div>` : ""}
       </div></div>`;
   }
@@ -1755,7 +1824,7 @@
     <div class="secnav"><a class="chip" href="javascript:void 0" data-go="sec-dlg">${ic("message-circle")} الحوار</a><a class="chip" data-go="sec-ph" href="javascript:void 0">${ic("star")} عبارات مفيدة</a><a class="chip" data-go="sec-vo" href="javascript:void 0">${ic("book-open")} المفردات</a><a class="chip" data-go="sec-q" href="javascript:void 0">${ic("list-checks")} الأسئلة</a></div>
     <section class="dlg selzone" id="sec-dlg">${d.lines.map((l, i) => lineHTML(d, l, i)).join("")}</section>
     <section class="sec" id="sec-tip"><h2>${ic("lightbulb")} نصيحة</h2><div class="tip">${ic("info")}<div>${esc(d.tip)}</div></div></section>
-    <section class="sec" id="sec-ph"><h2>${ic("star")} عبارات مفيدة من الحوار</h2><div class="plist">${d.phrases.map(([g, a], i) => `<div class="pitem"><button class="ib" data-say="${esc(g)}" title="استمع">${ic("volume-2")}</button><div class="txt"><div class="g" lang="de">${esc(g)}</div><div class="a">${esc(a)}</div></div></div>`).join("")}</div></section>
+    <section class="sec" id="sec-ph"><h2>${ic("star")} عبارات مفيدة من الحوار</h2><div class="plist">${d.phrases.map(([g, a], i) => `<div class="pitem"><button class="ib" data-say="${esc(g)}" title="استمع">${ic("volume-2")}</button><div class="txt"><div class="g" lang="de">${esc(g)}</div><div class="a">${arSayBtn(a)}${esc(a)}</div></div></div>`).join("")}</div></section>
     <section class="sec" id="sec-vo"><h2>${ic("book-open")} المفردات</h2><table class="vocab">${d.vocab.map(([g, a]) => `<tr><td class="g" lang="de">${artColor(g)}</td><td>${esc(a)}</td><td style="width:1%"><button class="ib" data-save-v="${esc(g)}|${esc(a)}" title="احفظ في كلماتي">${ic(isSaved(g) ? "bookmark-check" : "bookmark")}</button></td></tr>`).join("")}</table></section>
     <section class="sec" id="sec-q"><h2>${ic("list-checks")} الأسئلة والتمارين</h2><div id="quiz"></div></section>`;
     const dBack = $("#d-back"); if (dBack) dBack.onclick = function () { inAppBack(backFb); };
@@ -1800,7 +1869,7 @@
           <button class="ib tr" title="أظهر/أخفِ الترجمة">${ic("languages")}</button>${starBtn(d.id, i)}</span></div>
         ${off ? `<div class="offnote">${ic("triangle-alert")} عبارة عدائية يقولها المعتدي — للفهم فقط، لا تُستخدم</div>` : ""}
         <p class="de" lang="de">${de}</p>
-        <div class="ar ${store.settings.showAr ? "" : "hidden"}">${esc(l[2].replace(/ \| /g, " "))}</div>
+        <div class="ar ${store.settings.showAr ? "" : "hidden"}">${arSayBtn(l[2].replace(/ \| /g, " "))}${esc(l[2].replace(/ \| /g, " "))}</div>
       </div></div>`;
   }
 
@@ -2157,9 +2226,9 @@
         <button class="ib r-speak" title="تحقّق من نطقي">${ic("mic")}</button>
         <div class="txt">
           <div class="g" lang="de">${artColor(x.de)}${x.n > 1 ? `<span class="rn">×${x.n}</span>` : ""}</div>
-          <div class="a">${x.ar ? esc(x.ar) : "<i>—</i>"}${x.ap ? ` <small class="apx">تقريبية</small>` : ""}</div>
+          <div class="a">${arSayBtn(x.ar)}${x.ar ? esc(x.ar) : "<i>—</i>"}${x.ap ? ` <small class="apx">تقريبية</small>` : ""}</div>
           <div class="s" lang="de">${markIn(x.sde, x.de)}</div>
-          <div class="sa">${esc(x.sar)}</div>
+          <div class="sa">${arSayBtn(x.sar)}${esc(x.sar)}</div>
           <div class="m"><a href="${revHref(x)}">${ic("arrow-right")} ${esc(x.title)}</a> · ${fmtDate(x.lt)} · <span class="due-tag">${esc(dueLabel(x))}</span></div>
         </div>
         <div class="racts"><button class="ib r-ok ${x.ok ? "on" : ""}" title="${x.ok ? "أعدها للمراجعة" : "حفظتها"}">${ic("check")}</button><button class="ib r-del" title="حذف">${ic("x")}</button></div>
@@ -2206,7 +2275,7 @@
         <div class="a ${hide ? "" : "hidden"}" id="rc-ar">${esc(x.ar || "—")}</div>
         <div class="g ${hide ? "hidden" : ""}" lang="de" id="rc-de">${artColor(x.de)}</div><div class="s ${hide ? "hidden" : ""}" lang="de" id="rc-s">${markIn(x.sde, x.de)}</div>
         <button class="btn" id="rc-show">${ic("eye")} ${hide ? "أظهر الألماني" : "أظهر المعنى"}</button>
-        <div class="rc-ans hidden"><div class="a">${esc(x.ar || "—")}</div><div class="sa">${esc(x.sar)}</div>
+        <div class="rc-ans hidden"><div class="a">${arSayBtn(x.ar)}${esc(x.ar || "—")}</div><div class="sa">${arSayBtn(x.sar)}${esc(x.sar)}</div>
         ${srsButtons()}</div>
         <div class="rc-acts"><button class="ib" id="rc-say" title="استمع">${ic("volume-2")}</button><button class="ib" id="rc-mic" title="تحقّق من نطقي">${ic("mic")}</button></div></div>`;
       $("#rc-show").onclick = () => {
@@ -2254,7 +2323,7 @@
       ${all.length ? `<div class="rlist">${all.map((x) => `<div class="ritem ${isDueItem(x) ? "due" : ""}" data-k="${esc(x.k)}" data-de="${esc(x.de)}">
         <button class="ib r-say" title="استمع">${ic("volume-2")}</button>
         <button class="ib r-speak" title="تحقّق من نطقي">${ic("mic")}</button>
-        <div class="txt"><div class="s fs" lang="de">${esc(x.de)}</div><div class="a">${esc(x.ar)}</div>
+        <div class="txt"><div class="s fs" lang="de">${esc(x.de)}</div><div class="a">${arSayBtn(x.ar)}${esc(x.ar)}</div>
           <div class="m"><a href="${revHref({ src: x.src, sde: x.de })}">${ic("arrow-right")} ${esc(x.title)}</a> · ${fmtDate(x.t)} · <span class="due-tag">${esc(dueLabel(x))}</span></div></div>
         <div class="racts"><button class="ib fav on" title="أزل من المفضلة">${STAR}</button></div></div>`).join("")}</div>`
       : `<div class="empty">${ic("star")}<br>لا توجد جمل مفضلة بعد. افتح أي حوار أو قائمة واضغط النجمة ☆ في زاوية الجملة.</div>`}</section>`;
@@ -2278,7 +2347,7 @@
         <div class="a ${hide ? "" : "hidden"}">${esc(x.ar)}</div>
         <div class="g ${hide ? "hidden" : ""}" lang="de" id="rc-de">${esc(x.de)}</div>
         <button class="btn" id="rc-show">${ic("eye")} ${hide ? "أظهر الألماني" : "أظهر المعنى"}</button>
-        <div class="rc-ans hidden"><div class="a">${esc(x.ar)}</div><div class="sa">${esc(x.title)}</div>
+        <div class="rc-ans hidden"><div class="a">${arSayBtn(x.ar)}${esc(x.ar)}</div><div class="sa">${esc(x.title)}</div>
         ${srsButtons()}</div>
         <div class="rc-acts"><button class="ib" id="rc-say" title="استمع">${ic("volume-2")}</button><button class="ib" id="rc-mic" title="تحقّق من نطقي">${ic("mic")}</button></div></div>`;
       $("#rc-show").onclick = () => {
@@ -2298,7 +2367,7 @@
     document.title = "كلماتي – Sprich einfach";
     setGroupTheme(null);
     view.innerHTML = `<section class="page"><button type="button" class="back" id="w-back">${ic("arrow-right")} المزيد</button><h1>${ic("bookmark")} كلماتي المحفوظة</h1>
-      ${store.words.length ? `<div class="plist">${store.words.map((w, i) => `<div class="pitem"><button class="ib" data-say="${esc(w.key || w.de)}">${ic("volume-2")}</button><div class="txt"><div class="g" lang="de">${artColor(w.de)}</div><div class="a">${esc(w.ar)}</div>${w.from && DA.byId[w.from] ? `<a href="#/d/${w.from}" style="font-size:12px;color:#64748b">من: ${esc(DA.byId[w.from].title_ar)}</a>` : "" + (w.from && DA.lists[w.from] && (DA.listMeta || []).find((x) => x.id === w.from) ? `<a href="#/list/${w.from}" style="font-size:12px;color:#64748b">من: ${esc((DA.listMeta || []).find((x) => x.id === w.from).ar)}</a>` : "")}</div><button class="ib" data-del="${i}" title="حذف">${ic("x")}</button></div>`).join("")}</div>
+      ${store.words.length ? `<div class="plist">${store.words.map((w, i) => `<div class="pitem"><button class="ib" data-say="${esc(w.key || w.de)}">${ic("volume-2")}</button><div class="txt"><div class="g" lang="de">${artColor(w.de)}</div><div class="a">${arSayBtn(w.ar)}${esc(w.ar)}</div>${w.from && DA.byId[w.from] ? `<a href="#/d/${w.from}" style="font-size:12px;color:#64748b">من: ${esc(DA.byId[w.from].title_ar)}</a>` : "" + (w.from && DA.lists[w.from] && (DA.listMeta || []).find((x) => x.id === w.from) ? `<a href="#/list/${w.from}" style="font-size:12px;color:#64748b">من: ${esc((DA.listMeta || []).find((x) => x.id === w.from).ar)}</a>` : "")}</div><button class="ib" data-del="${i}" title="حذف">${ic("x")}</button></div>`).join("")}</div>
       <div style="margin-top:14px"><button class="btn" id="print-words">${ic("printer")} طباعة القائمة</button></div>` : `<div class="empty">${ic("bookmark")}<br>لم تحفظ أي كلمة بعد. انقر على كلمة في أي حوار ثم اضغط «احفظ».</div>`}</section>`;
     const wb = $("#w-back"); if (wb) wb.onclick = function () { inAppBack("#/more"); };
     $$("[data-say]").forEach((b) => (b.onclick = () => speakText(b.dataset.say)));

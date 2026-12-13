@@ -102,6 +102,7 @@ public class MainActivity extends Activity {
     }
     @Override protected void onDestroy() {
         Voice.release();
+        Voice.shutdownSpeak();
         super.onDestroy();
     }
     @Override protected void onSaveInstanceState(Bundle o) { super.onSaveInstanceState(o); web.saveState(o); }
@@ -171,6 +172,7 @@ public class MainActivity extends Activity {
         String hook = "onAndroidUpdate";
         if ("speech".equals(fn)) hook = "onAndroidSpeech";
         else if ("backup".equals(fn)) hook = "onAndroidBackup";
+        else if ("arend".equals(fn)) hook = "onAndroidArEnd";
         final String src = "void(window." + hook + "&&window." + hook + "(" + JSONObject.quote(kind) + "," + (jsonArg == null || jsonArg.length() == 0 ? "null" : jsonArg) + "))";
         runOnUiThread(() -> { try { web.evaluateJavascript(src, null); } catch (Exception ignored) {} });
     }
@@ -220,6 +222,7 @@ public class MainActivity extends Activity {
         }
     }
 
+    private final java.util.concurrent.atomic.AtomicInteger arSeq = new java.util.concurrent.atomic.AtomicInteger();
     class Bridge {
         /** Für die Web-App: Knopf „إعدادات الهاتف“ öffnet die nativen Einstellungen. */
         @JavascriptInterface public void openSettings() { runOnUiThread(() -> startActivity(new Intent(MainActivity.this, SettingsActivity.class))); }
@@ -274,6 +277,13 @@ public class MainActivity extends Activity {
         @JavascriptInterface public void stopRec() { Voice.stopRec(true, speechSink()); }
         @JavascriptInterface public void playRec() { Voice.playRec(speechSink()); }
         @JavascriptInterface public void stopPlay() { Voice.stopPlay(); }
+        /** Arabische Übersetzung vorlesen (Android-TextToSpeech, Locale "ar"; nie mit einer anderen Sprache). Ende → window.onAndroidArEnd(). */
+        @JavascriptInterface public void speakAr(String text) {
+            final int my = arSeq.incrementAndGet();
+            Voice.speakAr(MainActivity.this, text, () -> { if (my == arSeq.get()) jsEvent2("arend", "end", null); });
+        }
+        @JavascriptInterface public void stopSpeak() { Voice.stopSpeak(); }
+        @JavascriptInterface public boolean isSpeakingAr() { return Voice.isSpeakingAr(); }
 
         @JavascriptInterface public void shareBackup(String json) {
             if (json == null || json.length() > 5_000_000) return;

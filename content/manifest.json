@@ -1,28 +1,28 @@
 {
-  "contentVersion": 17,
+  "contentVersion": 18,
   "minNativeVersion": 8,
-  "notes": "اختبر حالك: اختبار تفاعلي باللمس لكل موضوع (10/20/30 سؤالاً)",
+  "notes": "قراءة الترجمة العربية بالصوت: زر سماعة «ع» بجانب الترجمة",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "52083a7401b9e1034ccf9dac61c8f43af983b36c55cb6456caa12a00731bd71f",
+      "sha256": "1a83a26ce156f006a201282f9ca15c8f7e694ca8d822f0c7f942995c089aa26d",
       "size": 2220
     },
     {
       "path": "css/app.css",
-      "sha256": "17ad2973c3b19bc8e73c6b32656d37c6b6dbdfd0a64dfe259a58487412aa3ced",
-      "size": 63123
+      "sha256": "c97dedc236f6a2dbd6377229d2329ac991e99ceb8179b179a9bf60f5583cb1ff",
+      "size": 64228
     },
     {
       "path": "js/core.js",
-      "sha256": "dc0d3180dee18d7f29474ec7cf4c11db21e35c5a730e20162addac0f910e579b",
+      "sha256": "8eebaf8f5caa4fbd5721593b11e90ccc630116931a536f884a40b6a216fc0383",
       "size": 12553
     },
     {
       "path": "js/app.js",
-      "sha256": "869dc16ff44e2da3e633fd3bbc6de90bed5505ebbdc484fe24267085463f9030",
-      "size": 219748
+      "sha256": "9432e7acfd467914bc9d6870db4f968d877e4e1ee8c7383e65873027698e4311",
+      "size": 224427
     },
     {
       "path": "data/amt.js",

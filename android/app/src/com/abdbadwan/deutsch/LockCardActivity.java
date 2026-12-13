@@ -76,7 +76,7 @@ public class LockCardActivity extends Activity {
     @Override protected void onResume() { super.onResume(); resumed = true; }
     @Override protected void onPause() { resumed = false; super.onPause(); }
     @Override public void onBackPressed() { finish(); }
-    @Override protected void onDestroy() { if (tts != null) tts.shutdown(); if (player != null) player.release(); super.onDestroy(); }
+    @Override protected void onDestroy() { Voice.stopSpeak(); if (tts != null) tts.shutdown(); if (player != null) player.release(); super.onDestroy(); }
 
     private int dp(float v) { return Ui.dp(this, v); }
 
@@ -241,6 +241,7 @@ public class LockCardActivity extends Activity {
     }
 
     private void render() {
+        Voice.stopSpeak();
         cardBox.removeAllViews();
         // Quelle
         LinearLayout head = new LinearLayout(this); head.setOrientation(LinearLayout.HORIZONTAL); head.setGravity(Gravity.CENTER_VERTICAL);
@@ -286,7 +287,7 @@ public class LockCardActivity extends Activity {
                 cardBox.addView(sv);
             }
             String ar = (card.ar == null || card.ar.isEmpty() ? "" : card.ar) + (card.sentenceAr == null || card.sentenceAr.isEmpty() ? "" : (card.ar == null || card.ar.isEmpty() ? "" : "\n\n") + "الجملة: " + card.sentenceAr);
-            cardBox.addView(arabicReveal(ar));
+            cardBox.addView(arabicReveal(ar, (card.ar == null ? "" : card.ar) + (card.sentenceAr == null || card.sentenceAr.isEmpty() ? "" : ". " + card.sentenceAr)));
             LinearLayout acts = new LinearLayout(this); acts.setPadding(0, dp(12), 0, 0);
             LinearLayout ok = Ui.button(this, R.drawable.ic_check, "حفظتها", 0xFFDCFCE7, 0xFF166534, 14);
             ok.setOnClickListener(v -> { UserLists.reviewAction(this, card.key, "ok"); Toast.makeText(this, "رائع! نُقلت إلى «حفظتها» ✓", Toast.LENGTH_SHORT).show(); showNext(); });
@@ -296,9 +297,9 @@ public class LockCardActivity extends Activity {
             acts.addView(ok, ol); acts.addView(del, Ui.lpW(1));
             cardBox.addView(acts);
         } else if (!card.question) {
-            cardBox.addView(arabicReveal(card.ar));
+            cardBox.addView(arabicReveal(card.ar, card.ar));
         } else {
-            if (card.ar != null && !card.ar.isEmpty()) cardBox.addView(arabicReveal(card.ar));
+            if (card.ar != null && !card.ar.isEmpty()) cardBox.addView(arabicReveal(card.ar, card.ar));
             if (card.options != null) {
                 for (int i = 0; i < card.options.length; i++) {
                     final int idx = i;
@@ -340,18 +341,45 @@ public class LockCardActivity extends Activity {
         return sp;
     }
 
-    private View arabicReveal(String ar) {
-        TextView t = Ui.text(this, ar, 18, 0xFF334155, false);
+    /** Arabische Übersetzung (erst nach Tipp sichtbar) + kleiner Lautsprecher daneben, der NUR Arabisch (Locale "ar") vorliest. */
+    private View arabicReveal(final String ar, final String speakText) {
+        final TextView t = Ui.text(this, ar, 18, 0xFF334155, false);
         t.setTextDirection(View.TEXT_DIRECTION_RTL); t.setLineSpacing(0, 1.2f);
         t.setPadding(dp(14), dp(12), dp(14), dp(12));
-        boolean shown = Prefs.revealAr(this);
-        LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(-1, -2); l.topMargin = dp(10); t.setLayoutParams(l);
-        if (shown) { t.setBackground(Ui.round(this, 0xFFF1F5F9, 14)); return t; }
+        final boolean shown = Prefs.revealAr(this);
+        final LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL); row.setGravity(Gravity.CENTER_VERTICAL);
+        row.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
+        LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(-1, -2); l.topMargin = dp(10); row.setLayoutParams(l);
+        // Arabisch-Lautsprecher (türkis, bewusst anders als der blaue deutsche Lautsprecher)
+        final ImageView ico = Ui.icon(this, R.drawable.ic_volume_2, 0xFF0F766E, 20);
+        final LinearLayout spkAr = new LinearLayout(this); spkAr.setGravity(Gravity.CENTER);
+        Ui.ripple(spkAr, Ui.round(this, 0xFFCCFBF1, 20), 0x330F766E);
+        spkAr.addView(ico); spkAr.setContentDescription("اقرأ الترجمة بالعربية");
+        final boolean[] on = {false};
+        final Runnable idle = () -> { on[0] = false; Ui.ripple(spkAr, Ui.round(this, 0xFFCCFBF1, 20), 0x330F766E); };
+        spkAr.setOnClickListener(v -> {
+            if (on[0]) { Voice.stopSpeak(); idle.run(); return; }
+            // nie zwei Stimmen gleichzeitig: deutsches Audio/TTS zuerst stoppen
+            try { if (tts != null) tts.stop(); } catch (Exception ignored) {}
+            try { if (player != null && player.isPlaying()) player.stop(); } catch (Exception ignored) {}
+            on[0] = true; Ui.ripple(spkAr, Ui.round(this, 0xFF99F6E4, 20), 0x330F766E);
+            Voice.speakAr(this, speakText, () -> runOnUiThread(idle));
+        });
+        LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(dp(40), dp(40)); sl.setMarginStart(dp(8));
+        LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(0, -2, 1f);
+        if (shown) {
+            t.setBackground(Ui.round(this, 0xFFF1F5F9, 14));
+            row.addView(t, tl); row.addView(spkAr, sl);
+            return row;
+        }
+        spkAr.setVisibility(View.GONE);
         t.setText("اضغط لإظهار المعنى بالعربية");
         t.setTextColor(Ui.MUTED); t.setTextSize(15); t.setGravity(Gravity.CENTER);
         Ui.ripple(t, Ui.stroke(this, 0xFFF8FAFC, Ui.LINE, 14), 0x222563EB);
-        t.setOnClickListener(v -> { t.setText(ar); t.setTextColor(0xFF334155); t.setTextSize(18); t.setGravity(Gravity.START); t.setBackground(Ui.round(this, 0xFFF1F5F9, 14)); t.setOnClickListener(null); t.setClickable(false); });
-        return t;
+        t.setOnClickListener(v -> { t.setText(ar); t.setTextColor(0xFF334155); t.setTextSize(18); t.setGravity(Gravity.START); t.setBackground(Ui.round(this, 0xFFF1F5F9, 14)); t.setOnClickListener(null); t.setClickable(false); spkAr.setVisibility(View.VISIBLE); });
+        row.addView(t, tl); row.addView(spkAr, sl);
+        return row;
     }
 
     private void answer(int idx) {
@@ -373,6 +401,7 @@ public class LockCardActivity extends Activity {
 
     // ---------- Ton: gespeicherte/entfernte Aufnahme, sonst Android-TTS (Deutsch) ----------
     private void speak() {
+        Voice.stopSpeak();
         final boolean rev = "rev".equals(card.kind);
         final String rel = rev ? (card.wordAudio != null && !card.wordAudio.isEmpty() ? "assets/audio/w/" + card.wordAudio + ".mp3" : null) : "assets/audio/" + card.audio + ".mp3";
         final String text = rev ? card.de.replaceFirst("^(der|die|das) ", "") : card.de;

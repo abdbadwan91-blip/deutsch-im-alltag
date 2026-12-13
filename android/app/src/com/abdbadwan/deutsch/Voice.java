@@ -13,6 +13,10 @@ import android.os.Handler;
 import android.os.Looper;
 import android.speech.RecognitionListener;
 import android.speech.RecognizerIntent;
+import android.speech.tts.TextToSpeech;
+import android.speech.tts.UtteranceProgressListener;
+import android.widget.Toast;
+import java.util.Locale;
 import android.speech.SpeechRecognizer;
 import java.io.File;
 import java.util.ArrayList;
@@ -172,6 +176,99 @@ public final class Voice {
         stopListen();
         stopRec(false);
         stopPlay();
+        stopSpeak();
+    }
+
+    // ---------- Arabisch vorlesen (nur Arabisch, NIE mit einer englischen/anderen Stimme) ----------
+    public static final String AR_MISSING = "صوت اللغة العربية غير مثبّت على الجهاز — فعّله من إعدادات تحويل النص إلى كلام";
+    private static TextToSpeech arTts;
+    private static boolean arReady, arInitializing;
+    private static String arPending;
+    private static Runnable arDone;
+    private static Context arCtx;
+
+    /** Liest den arabischen Text vor. Beendet vorher laufende Aufnahme-Wiedergabe und andere TTS-Ausgabe. onDone (optional) läuft am Ende/bei Abbruch/Fehler im Hauptthread. */
+    public static void speakAr(final Context c, final String text, final Runnable onDone) {
+        if (text == null || text.trim().isEmpty()) { if (onDone != null) main.post(onDone); return; }
+        final Context app = c.getApplicationContext();
+        final String t = text.length() > 3500 ? text.substring(0, 3500) : text;
+        main.post(new Runnable() {
+            @Override public void run() {
+                stopPlay();
+                finishAr();                       // vorherigen Callback beenden
+                arDone = onDone; arCtx = app;
+                if (arTts != null && arReady) { doSpeakAr(t); return; }
+                arPending = t;
+                if (arInitializing) return;
+                arInitializing = true;
+                try {
+                    arTts = new TextToSpeech(app, new TextToSpeech.OnInitListener() {
+                        @Override public void onInit(final int status) {
+                            main.post(new Runnable() {
+                                @Override public void run() {
+                                    arInitializing = false;
+                                    if (status != TextToSpeech.SUCCESS || arTts == null) { destroyAr(); toastAr(); finishAr(); return; }
+                                    arReady = true;
+                                    arTts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
+                                        @Override public void onStart(String id) {}
+                                        @Override public void onDone(String id) { main.post(new Runnable() { public void run() { finishAr(); } }); }
+                                        @Override public void onError(String id) { main.post(new Runnable() { public void run() { finishAr(); } }); }
+                                        @Override public void onStop(String id, boolean interrupted) { main.post(new Runnable() { public void run() { finishAr(); } }); }
+                                    });
+                                    String p = arPending; arPending = null;
+                                    if (p != null) doSpeakAr(p);
+                                }
+                            });
+                        }
+                    });
+                } catch (Exception e) { arInitializing = false; destroyAr(); toastAr(); finishAr(); }
+            }
+        });
+    }
+    public static void speakAr(Context c, String text) { speakAr(c, text, null); }
+
+    private static void doSpeakAr(String t) {
+        try {
+            Locale ar = new Locale("ar");
+            int a = arTts.isLanguageAvailable(ar);
+            if (a < TextToSpeech.LANG_AVAILABLE) { toastAr(); finishAr(); return; }
+            int r = arTts.setLanguage(ar);
+            if (r < TextToSpeech.LANG_AVAILABLE) { toastAr(); finishAr(); return; }
+            // Sicherheitsnetz: die tatsächlich gewählte Stimme muss Arabisch sein, sonst nie sprechen
+            try {
+                android.speech.tts.Voice v = arTts.getVoice();
+                if (v != null && v.getLocale() != null && !"ar".equalsIgnoreCase(v.getLocale().getLanguage())) { toastAr(); finishAr(); return; }
+            } catch (Exception ignored) {}
+            if (arTts.speak(t, TextToSpeech.QUEUE_FLUSH, null, "ar") != TextToSpeech.SUCCESS) { toastAr(); finishAr(); }
+        } catch (Exception e) { toastAr(); finishAr(); }
+    }
+    private static void toastAr() {
+        try { if (arCtx != null) Toast.makeText(arCtx, AR_MISSING, Toast.LENGTH_LONG).show(); } catch (Exception ignored) {}
+    }
+    private static void finishAr() {
+        Runnable d = arDone; arDone = null;
+        if (d != null) { try { d.run(); } catch (Exception ignored) {} }
+    }
+    private static void destroyAr() {
+        try { if (arTts != null) arTts.shutdown(); } catch (Exception ignored) {}
+        arTts = null; arReady = false; arInitializing = false; arPending = null;
+    }
+    public static boolean isSpeakingAr() {
+        try { return arTts != null && arReady && arTts.isSpeaking(); } catch (Exception e) { return false; }
+    }
+    /** Stoppt die arabische Ausgabe (die Engine bleibt für den nächsten Tipp bereit). */
+    public static void stopSpeak() {
+        main.post(new Runnable() {
+            @Override public void run() {
+                arPending = null;
+                try { if (arTts != null && arReady) arTts.stop(); } catch (Exception ignored) {}
+                finishAr();
+            }
+        });
+    }
+    /** Beim Beenden der App: Engine freigeben. */
+    public static void shutdownSpeak() {
+        main.post(new Runnable() { @Override public void run() { arDone = null; destroyAr(); } });
     }
     private static void cleanOld(Context c) {
         File dir = new File(c.getCacheDir(), "rec");

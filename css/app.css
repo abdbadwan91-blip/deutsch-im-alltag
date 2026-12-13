@@ -937,3 +937,16 @@ html.dark .qz-opts .opt.wrong{background:var(--bad-50);border-color:var(--bad)}
 .qz-ans .qz-chip,.qz-chips .qz-chip{margin:4px}
 .qz-res-acts{margin:0 -4px}
 .qz-res-acts .btn{margin:4px}
+/* ---------- زر «اقرأ الترجمة بالعربية» (صوت عربي فقط) ---------- */
+.ar-say{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;box-sizing:border-box;min-width:46px;height:40px;margin:-10px 0;margin-inline-end:10px;padding:0 10px;border-radius:20px;border:1.5px solid #5eead4;background:#f0fdfa;color:#0f766e;font:inherit;font-weight:800;font-size:14px;line-height:1;cursor:pointer;-webkit-tap-highlight-color:transparent;direction:ltr}
+.ar-say svg{width:17px;height:17px;flex:none}
+.ar-say b{font-weight:800;font-size:15px;margin-inline-start:3px;font-family:var(--ar,inherit)}
+.ar-say:hover{background:#ccfbf1}
+.ar-say.on{background:#0f766e;border-color:#0f766e;color:#fff}
+.ar-say.on svg{animation:ar-pulse 1s ease-in-out infinite}
+@keyframes ar-pulse{50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.ar-say.on svg{animation:none}}
+html.dark .ar-say{background:#0b2a2a;border-color:#115e59;color:#5eead4}
+html.dark .ar-say:hover{background:#0f3b3a}
+html.dark .ar-say.on{background:#14b8a6;border-color:#14b8a6;color:#042f2e}
+
