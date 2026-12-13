@@ -130,11 +130,16 @@ public class LockService extends Service {
     private void onScreenOn() {
         if (!Prefs.lockOn(this)) return;
         h.removeCallbacksAndMessages(null);
-        h.postDelayed(() -> {
-            KeyguardManager km = getSystemService(KeyguardManager.class);
-            if (!km.isKeyguardLocked() || LockCardActivity.resumed || quiet(this)) return;
-            showCard(this, true);
-        }, 450);
+        resurfaceIfHidden(); // sofort, ohne Verzögerung
+        h.postDelayed(this::resurfaceIfHidden, 250); // Sicherheitsnetz, falls die Sperre die Karte kurz danach verdeckt
+    }
+
+    /** Karte nach vorne holen – nur wenn die Sperre aktiv ist und die Karte NICHT schon sichtbar ist (kein Doppelstart). */
+    private void resurfaceIfHidden() {
+        if (!Prefs.lockOn(this)) return;
+        KeyguardManager km = getSystemService(KeyguardManager.class);
+        if (!km.isKeyguardLocked() || LockCardActivity.resumed || quiet(this)) return;
+        showCard(this, true);
     }
 
     /** Startet die Karte. Ab Android 10 sind Activity-Starts aus dem Hintergrund nur mit Ausnahme erlaubt:
