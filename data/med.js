@@ -1,4 +1,4 @@
-/* Liste A – Beim Arzt (50 Dialoge)
+/* Liste A – Beim Arzt
    automatisch erzeugt aus content/med_*.txt mit tools/build_content.py – bitte dort bearbeiten.
    Format: siehe data/README.md */
 DA.addDialogues([
@@ -2314,6 +2314,432 @@ DA.addDialogues([
     { q: "Was hat der Chef besorgt?", qa: "ماذا أحضر المدير؟", o: ["Einen Stuhl", "Einen neuen Hubwagen", "Ein Auto"], a: 1, e: "«einen neuen Hubwagen»." },
     { q: "Wie oft soll er weiter üben?", qa: "كم مرة يتمرن؟", o: ["Jeden Tag dreimal", "Zwei- bis dreimal pro Woche", "Gar nicht"], a: 1, e: "«zwei- bis dreimal pro Woche reicht»." },
     { q: "Wie stark sind die Schmerzen jetzt höchstens? (Zahl)", qa: "ما شدة الألم الآن على الأكثر؟", t: 1, a: ["zwei", "2", "höchstens zwei"], s: "Höchstens zwei.", e: "في البداية ثمانية، الآن اثنان." }
+  ]
+},
+{
+  id: "med51", col: "med", level: 2, topic: "arzt",
+  title: "Beim Zahnarzt: Füllung oder Krone?", title_ar: "عند طبيب الأسنان: حشوة أم تاج؟",
+  setting_ar: "السيد كريم في عيادة طبيب الأسنان بسبب سنّ مكسور قليلاً. الطبيبة تشرح له خيارات العلاج والتكاليف وخطة العلاج والتكلفة.",
+  speakers: { A: { name: "Dr. Weber", role: "طبيبة أسنان", g: "f" }, B: { name: "Karim", role: "مريض", g: "m" } },
+  lines: [
+    ["A", "Guten Tag, Herr Karim. | Bitte nehmen Sie Platz. | Welcher Zahn macht denn Probleme?", "نهارك سعيد يا سيد كريم. | تفضّل بالجلوس من فضلك. | أيّ سنّ يسبّب لك مشاكل؟"],
+    ["B", "Guten Tag, Frau Doktor. | Hinten links ist gestern beim Essen ein kleines Stück abgebrochen.", "نهارك سعيد يا دكتورة. | في الخلف على اليسار انكسرت قطعة صغيرة أمس أثناء الأكل."],
+    ["A", "Haben Sie Schmerzen, wenn Sie etwas Kaltes oder Warmes trinken?", "هل تشعر بألم عندما تشرب شيئاً بارداً أو ساخناً؟"],
+    ["B", "Bei kaltem Wasser zieht es kurz, aber sonst tut es nicht weh.", "مع الماء البارد أشعر بوخزة قصيرة، لكن عدا ذلك لا يؤلمني."],
+    ["A", "Gut, ich schaue mir das genau an. | Bitte öffnen Sie den Mund weit.", "حسناً، سأفحص ذلك بدقّة. | افتح فمك واسعاً من فضلك."],
+    ["A", "Der Nerv ist zum Glück nicht betroffen. | Aber das Loch ist ziemlich groß.", "لحسن الحظ العصب غير متأثّر. | لكن التجويف كبير نوعاً ما."],
+    ["B", "Reicht eine normale Füllung, oder brauche ich eine Krone?", "هل تكفي حشوة عادية، أم أحتاج إلى تاج؟"],
+    ["A", "Eine Kunststofffüllung ist möglich, aber eine Krone hält langfristig viel besser.", "حشوة البلاستيك (الكمبوزيت) ممكنة، لكن التاج يدوم بشكل أفضل بكثير على المدى الطويل."],
+    ["B", "Was übernimmt die Krankenkasse davon?", "ماذا تغطّي شركة التأمين الصحي من ذلك؟"],
+    ["A", "Die Krankenkasse zahlt einen festen Zuschuss. | Den Rest zahlen Sie selbst. | Ich erstelle Ihnen einen Heil- und Kostenplan.", "شركة التأمين الصحي تدفع مساهمة ثابتة. | والباقي تدفعه أنت بنفسك. | سأعدّ لك خطة العلاج والتكلفة."],
+    ["B", "Und diesen Plan schicke ich zuerst an meine Krankenkasse?", "وهذه الخطة أرسلها أولاً إلى شركة التأمين الصحي الخاصة بي؟"],
+    ["A", "Genau. | Erst wenn die Kasse zustimmt, fangen wir mit der Krone an. | Heute mache ich eine provisorische Füllung, damit nichts wehtut.", "بالضبط. | فقط عندما توافق الشركة، نبدأ بالتاج. | اليوم سأضع حشوة مؤقتة حتى لا يؤلمك شيء."]
+  ],
+  phrases: [
+    ["ein Stück ist abgebrochen", "انكسرت قطعة"],
+    ["bei kaltem Wasser zieht es kurz", "مع الماء البارد أشعر بوخزة قصيرة"],
+    ["Was übernimmt die Krankenkasse?", "ماذا تغطّي شركة التأمين الصحي؟"],
+    ["einen festen Zuschuss zahlen", "يدفع مساهمة ثابتة"],
+    ["der Heil- und Kostenplan", "خطة العلاج والتكلفة"],
+    ["eine provisorische Füllung", "حشوة مؤقتة"]
+  ],
+  vocab: [
+    ["die Füllung, -en", "الحشوة"],
+    ["die Krone, -n", "التاج (للسن)"],
+    ["abbrechen", "ينكسر (قطعة منه)"],
+    ["der Nerv, -en", "العصب"],
+    ["der Zuschuss, -¨e", "المساهمة المالية / الدعم"],
+    ["provisorisch", "مؤقت"]
+  ],
+  tip: "قبل أي علاج أسنان مكلف مثل التاج أو الجسر، اطلب دائماً «Heil- und Kostenplan» وأرسله إلى شركة التأمين الصحي قبل بدء العلاج. لا تنسَ دفتر الفحص السنوي (Bonusheft) لأنه قد يرفع مساهمة التأمين. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)",
+  quiz: [
+    { q: "Warum ist Herr Karim beim Zahnarzt?", qa: "لماذا السيد كريم عند طبيب الأسنان؟", o: ["Er möchte eine Zahnreinigung", "Ein Stück vom Zahn ist abgebrochen", "Er hat Fieber"], a: 1, e: "«ein kleines Stück abgebrochen»." },
+    { q: "Was macht die Ärztin heute?", qa: "ماذا تفعل الطبيبة اليوم؟", o: ["Sie zieht den Zahn", "Sie macht eine provisorische Füllung", "Sie setzt sofort die Krone ein"], a: 1, e: "حشوة مؤقتة اليوم." },
+    { q: "Wohin muss der Heil- und Kostenplan zuerst?", qa: "إلى أين يجب إرسال خطة العلاج والتكلفة أولاً؟", o: ["Zum Hausarzt", "Zur Krankenkasse", "Zur Apotheke"], a: 1, e: "لتوافق شركة التأمين على المساهمة." },
+    { q: "Ergänzen Sie: „Ich erstelle Ihnen einen Heil- und … .“", qa: "أكمل", t: 1, a: ["kostenplan"], s: "Kostenplan", e: "«Heil- und Kostenplan» = خطة العلاج والتكلفة." }
+  ]
+},
+{
+  id: "med52", col: "med", level: 2, topic: "arzt",
+  title: "Schwangerschaft: Vorsorge und Mutterpass", title_ar: "الحمل: المتابعة الدورية ودفتر الأمومة",
+  setting_ar: "السيدة ندى حامل في الأسبوع العاشر، وتحضر أول موعد متابعة دورية عند طبيبة النساء وتستلم دفتر الأمومة (Mutterpass).",
+  speakers: { A: { name: "Dr. Klein", role: "طبيبة نساء", g: "f" }, B: { name: "Nada", role: "مريضة حامل", g: "f" } },
+  lines: [
+    ["A", "Guten Tag, Frau Nada. | Wie fühlen Sie sich in den letzten Wochen?", "نهاركِ سعيد يا سيدة ندى. | كيف تشعرين في الأسابيع الأخيرة؟"],
+    ["B", "Guten Tag, Frau Doktor. | Morgens ist mir oft etwas übel, aber sonst geht es mir gut.", "نهاركِ سعيد يا دكتورة. | في الصباح أشعر غالباً ببعض الغثيان، لكن عدا ذلك أنا بخير."],
+    ["A", "Das ist am Anfang der Schwangerschaft ganz normal. | Essen Sie morgens am besten schon eine Kleinigkeit, zum Beispiel Zwieback.", "هذا طبيعي تماماً في بداية الحمل. | من الأفضل أن تأكلي صباحاً شيئاً بسيطاً، مثل البقسماط."],
+    ["B", "Danke für den Tipp. | Was machen wir heute bei der Untersuchung?", "شكراً على النصيحة. | ماذا سنفعل اليوم في الفحص؟"],
+    ["A", "Heute messen wir Blutdruck und Gewicht, nehmen Blut ab und machen einen Ultraschall.", "اليوم نقيس ضغط الدم والوزن، ونسحب دماً، ونجري فحصاً بالموجات فوق الصوتية (السونار)."],
+    ["B", "Bekomme ich heute auch den Mutterpass?", "هل سأحصل اليوم أيضاً على دفتر الأمومة (Mutterpass)؟"],
+    ["A", "Ja, genau. | In den Mutterpass tragen wir alle wichtigen Ergebnisse ein. | Bitte nehmen Sie ihn immer zu jedem Arzttermin mit.", "نعم، بالضبط. | في دفتر الأمومة نسجّل كل النتائج المهمة. | من فضلكِ أحضريه معكِ دائماً إلى كل موعد طبي."],
+    ["B", "Wie oft muss ich zur Vorsorge kommen?", "كم مرة يجب أن آتي للمتابعة الدورية؟"],
+    ["A", "Am Anfang alle vier Wochen, und später gegen Ende der Schwangerschaft alle zwei Wochen.", "في البداية كل أربعة أسابيع، ولاحقاً قرب نهاية الحمل كل أسبوعين."],
+    ["B", "Sollte ich mir schon früh eine Hebamme suchen?", "هل ينبغي أن أبحث مبكراً عن قابلة (ممرضة ولادة ورعاية بعد الولادة)؟"],
+    ["A", "Ja, unbedingt! | Hebammen sind schnell ausgebucht. | Sie hilft Ihnen nach der Geburt zu Hause mit dem Baby.", "نعم، بكل تأكيد! | القابلات تُحجز مواعيدهن بسرعة. | هي تساعدكِ بعد الولادة في المنزل مع الطفل."],
+    ["B", "Vielen Dank, Frau Doktor. | Dann mache ich gleich vorne den nächsten Termin aus.", "شكراً جزيلاً يا دكتورة. | إذن سأحجز فوراً في الاستقبال الموعد القادم."]
+  ],
+  phrases: [
+    ["mir ist morgens oft übel", "أشعر صباحاً بالغثيان غالباً"],
+    ["einen Ultraschall machen", "يجري فحصاً بالسونار (الموجات فوق الصوتية)"],
+    ["alle wichtigen Ergebnisse eintragen", "يسجّل كل النتائج المهمة"],
+    ["zur Vorsorge kommen", "يأتي للمتابعة الوقائية الدورية"],
+    ["eine Hebamme suchen", "يبحث عن قابلة"],
+    ["schnell ausgebucht sein", "تكون مواعيده محجوزة بسرعة"]
+  ],
+  vocab: [
+    ["die Schwangerschaft, -en", "الحمل"],
+    ["der Mutterpass, -¨e", "دفتر الأمومة"],
+    ["der Ultraschall", "السونار (الموجات فوق الصوتية)"],
+    ["die Hebamme, -n", "القابلة (تساعد قبل الولادة وبعدها)"],
+    ["übel", "يشعر بالغثيان"],
+    ["ausgebucht", "محجوز بالكامل"]
+  ],
+  tip: "«Mutterpass» دفتر مهم جداً في ألمانيا، احمليه دائماً في حقيبتكِ حتى في حالات الطوارئ. والبحث عن «Hebamme» مبكراً ضروري لأن شركة التأمين الصحي تغطّي زياراتها المنزلية بعد الولادة. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)",
+  quiz: [
+    { q: "Welche Beschwerden hat Frau Nada?", qa: "ما الأعراض التي تشعر بها السيدة ندى؟", o: ["Starke Rückenschmerzen", "Morgens ist ihr oft etwas übel", "Fieber"], a: 1, e: "الغثيان الصباحي الخفيف." },
+    { q: "Was soll Frau Nada zu jedem Arzttermin mitnehmen?", qa: "ماذا يجب أن تحضر السيدة ندى إلى كل موعد طبي؟", o: ["Nur den Pass", "Den Mutterpass", "Ein Foto"], a: 1, e: "دفتر الأمومة." },
+    { q: "Warum soll sie früh eine Hebamme suchen?", qa: "لماذا ينبغي أن تبحث عن قابلة مبكراً؟", o: ["Weil es sonst Geld kostet", "Weil Hebammen schnell ausgebucht sind", "Weil das Krankenhaus es verbietet"], a: 1, e: "لأن القابلات تُحجز مواعيدهن بسرعة." },
+    { q: "Ergänzen Sie: „Bekomme ich heute auch den …?“", qa: "أكمل", t: 1, a: ["mutterpass"], s: "Mutterpass", e: "«Mutterpass» = دفتر الأمومة." }
+  ]
+},
+{
+  id: "med53", col: "med", level: 2, topic: "arzt",
+  title: "Im Kreißsaal: Die Wehen haben begonnen", title_ar: "في غرفة الولادة: بدأ المخاض",
+  setting_ar: "السيد سامي يصل مع زوجته إلى قسم الولادة في المستشفى بعد بدء الطلق، ويتحدث مع القابلة عند الاستقبال.",
+  speakers: { A: { name: "Hebamme", role: "قابلة في المستشفى", g: "f" }, B: { name: "Sami", role: "الزوج", g: "m" } },
+  lines: [
+    ["B", "Guten Abend! | Meine Frau hat seit zwei Stunden regelmäßige Wehen.", "مساء الخير! | زوجتي عندها طلق منتظم منذ ساعتين."],
+    ["A", "Guten Abend, kommen Sie bitte herein. | In welchem Abstand kommen die Wehen jetzt?", "مساء الخير، تفضّلا بالدخول من فضلكما. | كل كم دقيقة يأتي الطلق الآن؟"],
+    ["B", "Etwa alle fünf Minuten, und sie dauern ungefähr eine Minute.", "تقريباً كل خمس دقائق، وتستمرّ حوالي دقيقة."],
+    ["A", "Ist die Fruchtblase schon geplatzt?", "هل انفجر كيس الماء (السائل الأمنيوسي)؟"],
+    ["B", "Nein, bisher nicht. | Aber die Schmerzen sind deutlich stärker geworden.", "لا، ليس حتى الآن. | لكن الآلام أصبحت أقوى بوضوح."],
+    ["A", "Gut, dass Sie gekommen sind. | Haben Sie den Mutterpass und die Versichertenkarte dabei?", "جيد أنكما جئتما. | هل معكما دفتر الأمومة وبطاقة التأمين الصحي؟"],
+    ["B", "Ja, hier ist alles zusammen in dieser Mappe.", "نعم، كل شيء هنا معاً في هذا الملف."],
+    ["A", "Wunderbar. | Wir schreiben jetzt zuerst ein CTG, um die Herztöne des Babys und die Wehen zu messen.", "رائع. | سنُجري الآن أولاً تخطيطاً (CTG) لقياس نبضات قلب الطفل والطلق."],
+    ["B", "Darf ich die ganze Zeit bei meiner Frau bleiben?", "هل يُسمح لي أن أبقى طوال الوقت مع زوجتي؟"],
+    ["A", "Ja, natürlich. | Sie können ihr helfen, ruhig zu atmen, und ihr Wasser reichen.", "نعم، بالطبع. | يمكنك مساعدتها على التنفّس بهدوء، ومناولتها الماء."],
+    ["B", "Falls sie etwas gegen die Schmerzen braucht, sagen wir Ihnen einfach Bescheid?", "إذا احتاجت شيئاً ضد الألم، هل نخبركِ فقط؟"],
+    ["A", "Auf jeden Fall. | Wir besprechen alle Möglichkeiten in Ruhe, sobald wir die Untersuchung fertig haben.", "بكل تأكيد. | سنناقش كل الخيارات بهدوء حالما ننتهي من الفحص."]
+  ],
+  phrases: [
+    ["regelmäßige Wehen haben", "عندها طلق منتظم"],
+    ["in welchem Abstand?", "كل كم من الوقت (ما الفاصل الزمني)؟"],
+    ["Ist die Fruchtblase geplatzt?", "هل انفجر كيس الماء؟"],
+    ["die Herztöne messen", "يقيس نبضات القلب"],
+    ["ruhig atmen", "يتنفّس بهدوء"],
+    ["Bescheid sagen", "يخبر / يُعلم"]
+  ],
+  vocab: [
+    ["der Kreißsaal, -säle", "غرفة الولادة"],
+    ["die Wehe, -n", "طلقة الولادة (المخاض)"],
+    ["der Abstand, -¨e", "الفاصل الزمني / المسافة"],
+    ["die Fruchtblase", "كيس الماء (حول الجنين)"],
+    ["platzen", "ينفجر"],
+    ["atmen", "يتنفّس"]
+  ],
+  tip: "في ألمانيا يُنصح بحمل ملف جاهز قرب موعد الولادة فيه «Mutterpass» و«Versichertenkarte» والهوية، ومعرفة رقم قسم الولادة (Kreißsaal) للاتصال قبل التوجّه إلى المستشفى. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)",
+  quiz: [
+    { q: "Wie oft kommen die Wehen?", qa: "كل كم دقيقة يأتي الطلق؟", o: ["Alle dreißig Minuten", "Etwa alle fünf Minuten", "Einmal pro Stunde"], a: 1, e: "«Etwa alle fünf Minuten»." },
+    { q: "Was macht die Hebamme zuerst?", qa: "ماذا تفعل القابلة أولاً؟", o: ["Sie schickt beide nach Hause", "Sie schreibt ein CTG", "Sie macht ein Röntgenbild"], a: 1, e: "لقياس نبضات قلب الجنين والطلق." },
+    { q: "Darf der Ehemann bei seiner Frau bleiben?", qa: "هل يُسمح للزوج بالبقاء مع زوجته؟", o: ["Nein, er muss draußen warten", "Ja, die ganze Zeit", "Nur zehn Minuten"], a: 1, e: "«Ja, natürlich»." },
+    { q: "Ergänzen Sie: „Meine Frau hat seit zwei Stunden regelmäßige … .“", qa: "أكمل", t: 1, a: ["wehen"], s: "Wehen", e: "«Wehen» = طلق الولادة." }
+  ]
+},
+{
+  id: "med54", col: "med", level: 2, topic: "arzt",
+  title: "Rezept und Überweisung telefonisch bestellen", title_ar: "طلب وصفة وتحويل عبر الهاتف",
+  setting_ar: "السيدة سارة تتصل بعيادة طبيب العائلة لطلب تجديد وصفة دواء منتظم (eRezept) وتحويل إلى طبيبة العيون.",
+  speakers: { A: { name: "Arzthelferin", role: "موظفة الاستقبال في العيادة", g: "f" }, B: { name: "Sara", role: "مريضة", g: "f" } },
+  lines: [
+    ["A", "Praxis Dr. Hartmann, guten Tag!", "عيادة الدكتور هارتمان، نهاركِ سعيد!"],
+    ["B", "Guten Tag, hier ist Sara Mansour. | Ich brauche ein Folgerezept für meine Blutdrucktabletten.", "نهاركِ سعيد، معكِ سارة منصور. | أحتاج إلى تجديد وصفة لحبوب ضغط الدم الخاصة بي."],
+    ["A", "Sehr gern. | Nennen Sie mir bitte kurz Ihr Geburtsdatum.", "بكل سرور. | اذكري لي تاريخ ميلادكِ سريعاً من فضلكِ."],
+    ["B", "Am zwölften März 1988.", "في الثاني عشر من مارس 1988."],
+    ["A", "Danke, ich sehe Ihre Akte. | Waren Sie in diesem Quartal schon mit Ihrer Gesundheitskarte bei uns?", "شكراً، أرى ملفكِ. | هل زرتِنا في هذا الربع السنوي ببطاقة التأمين الصحي الخاصة بكِ؟"],
+    ["B", "Ja, letzten Monat war ich zur Blutabnahme da.", "نعم، الشهر الماضي كنتُ عندكم لسحب الدم."],
+    ["A", "Perfekt! | Dann lade ich das E-Rezept direkt auf Ihre Gesundheitskarte. | Ab morgen früh können Sie die Tabletten in jeder Apotheke abholen.", "ممتاز! | إذن سأحمّل الوصفة الإلكترونية مباشرة على بطاقة التأمين الصحي الخاصة بكِ. | ابتداءً من صباح الغد يمكنكِ استلام الحبوب من أيّ صيدلية."],
+    ["B", "Das ist sehr praktisch. | Und ich bräuchte bitte noch eine Überweisung zum Augenarzt.", "هذا عملي جداً. | وأحتاج من فضلكِ أيضاً إلى تحويل إلى طبيب العيون."],
+    ["A", "Die Überweisung drucken wir auf Papier aus. | Die können Sie morgen ab zehn Uhr an der Anmeldung abholen.", "التحويل نطبعه على ورق. | يمكنكِ استلامه غداً ابتداءً من الساعة العاشرة من الاستقبال."],
+    ["B", "Muss ich dafür lange warten?", "هل يجب أن أنتظر طويلاً من أجل ذلك؟"],
+    ["A", "Nein, sagen Sie einfach am Tresen Bescheid, dass Sie nur eine Überweisung abholen.", "لا، أخبريهم فقط عند مكتب الاستقبال أنكِ تستلمين تحويلاً فقط."],
+    ["B", "Vielen Dank und auf Wiederhören!", "شكراً جزيلاً وإلى اللقاء!"]
+  ],
+  phrases: [
+    ["ein Folgerezept brauchen", "يحتاج إلى تجديد وصفة دواء"],
+    ["in diesem Quartal", "في هذا الربع السنوي (كل 3 أشهر)"],
+    ["auf die Gesundheitskarte laden", "يحمّل على بطاقة التأمين الصحي"],
+    ["das E-Rezept", "الوصفة الإلكترونية"],
+    ["auf Papier ausdrucken", "يطبع على ورق"],
+    ["am Tresen Bescheid sagen", "يخبر عند مكتب الاستقبال"]
+  ],
+  vocab: [
+    ["das Folgerezept, -e", "وصفة التجديد (لدواء مستمر)"],
+    ["das Geburtsdatum, -daten", "تاريخ الميلاد"],
+    ["die Akte, -n", "الملف الطبي"],
+    ["das Quartal, -e", "الربع السنوي (3 أشهر)"],
+    ["die Überweisung, -en", "التحويل الطبي"],
+    ["der Tresen, -", "مكتب الاستقبال (الكاونتر)"]
+  ],
+  tip: "في ألمانيا تُحفظ الوصفات العادية غالباً كـ«E-Rezept» على بطاقة التأمين الصحي نفسها، بشرط أن تكون البطاقة قد مُسحت في العيادة خلال الربع السنوي الحالي (Quartal). (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)",
+  quiz: [
+    { q: "Was braucht Frau Mansour?", qa: "ماذا تحتاج السيدة منصور؟", o: ["Einen Krankenwagen", "Ein Folgerezept und eine Überweisung", "Eine Impfung"], a: 1, e: "تجديد وصفة حبوب الضغط وتحويل لطبيب العيون." },
+    { q: "Wie bekommt sie die Blutdrucktabletten?", qa: "كيف تحصل على حبوب الضغط؟", o: ["Per Post", "Über das E-Rezept auf ihrer Gesundheitskarte in der Apotheke", "Gar nicht"], a: 1, e: "الوصفة تُحمَّل إلكترونياً على بطاقتها." },
+    { q: "Wie bekommt sie die Überweisung?", qa: "كيف تحصل على التحويل؟", o: ["Per SMS", "Auf Papier an der Anmeldung ab zehn Uhr", "In der Apotheke"], a: 1, e: "مطبوعاً على ورق من الاستقبال." },
+    { q: "Ergänzen Sie: „Ich brauche ein … für meine Blutdrucktabletten.“", qa: "أكمل", t: 1, a: ["folgerezept"], s: "Folgerezept", e: "«Folgerezept» = وصفة تجديد." }
+  ]
+},
+{
+  id: "med55", col: "med", level: 2, topic: "arzt",
+  title: "Krankenkasse: Zuzahlungsbefreiung beantragen", title_ar: "شركة التأمين الصحي: طلب الإعفاء من المساهمة الإضافية",
+  setting_ar: "السيد طارق يراجع فرع شركة التأمين الصحي ليستفسر عن حدّ المساهمة الإضافية (Zuzahlung) للأدوية والمستشفى، وكيف يحصل على بطاقة الإعفاء.",
+  speakers: { A: { name: "Beraterin", role: "موظفة التأمين الصحي", g: "f" }, B: { name: "Tariq", role: "مؤمَّن لديه", g: "m" } },
+  lines: [
+    ["B", "Guten Tag! | Ich musste dieses Jahr schon viel für Medikamente und meinen Krankenhausaufenthalt zuzahlen.", "نهاركِ سعيد! | اضطررتُ هذا العام أن أدفع مبالغ إضافية كثيرة للأدوية وإقامتي في المستشفى."],
+    ["A", "Guten Tag! | Dann sollten wir prüfen, ob Sie die Belastungsgrenze schon erreicht haben.", "نهارك سعيد! | إذن ينبغي أن نفحص ما إذا كنتَ قد وصلتَ بالفعل إلى الحدّ الأقصى للمساهمة."],
+    ["B", "Wie hoch ist diese Grenze denn?", "كم تبلغ هذه الحدود؟"],
+    ["A", "In der Regel zwei Prozent vom jährlichen Bruttoeinkommen der Familie. | Bei einer anerkannten chronischen Krankheit ist es nur ein Prozent.", "في العادة اثنان بالمئة من الدخل الإجمالي السنوي للعائلة. | وعند وجود مرض مزمن معترف به تكون واحداً بالمئة فقط."],
+    ["B", "Ich habe Diabetes und nehme regelmäßig Medikamente. | Gilt das als chronisch?", "عندي سكري وآخذ أدوية بانتظام. | هل يُعتبر ذلك مزمناً؟"],
+    ["A", "Dafür braucht es eine kurze Bescheinigung von Ihrem Hausarzt. | Dann gilt für Sie die Grenze von einem Prozent.", "من أجل ذلك يلزم شهادة قصيرة من طبيب عائلتك. | عندها ينطبق عليك حدّ الواحد بالمئة."],
+    ["B", "Ich habe alle Quittungen aus der Apotheke und vom Krankenhaus gesammelt.", "لقد جمعتُ كل الإيصالات من الصيدلية ومن المستشفى."],
+    ["A", "Das ist super! | Bringen Sie die Quittungen, Ihren Einkommensnachweis und die Bescheinigung vom Arzt mit.", "هذا رائع! | أحضر الإيصالات، وإثبات الدخل، والشهادة من الطبيب معك."],
+    ["B", "Und was passiert, wenn ich schon mehr bezahlt habe als die Grenze?", "وماذا يحدث إذا كنتُ قد دفعتُ أكثر من الحدّ؟"],
+    ["A", "Dann bekommen Sie den zu viel gezahlten Betrag zurück und erhalten einen Befreiungsausweis für den Rest des Jahres.", "عندها تستردّ المبلغ الزائد الذي دفعتَه وتحصل على بطاقة إعفاء لبقية العام."],
+    ["B", "Mit diesem Ausweis muss ich in der Apotheke nichts mehr zuzahlen?", "بهذه البطاقة لا أضطرّ لدفع أي مبلغ إضافي في الصيدلية؟"],
+    ["A", "Genau, bei den normalen gesetzlichen Zuzahlungen sind Sie dann befreit.", "بالضبط، في المساهمات القانونية العادية تكون معفىً عندها."]
+  ],
+  phrases: [
+    ["viel zuzahlen müssen", "يضطرّ لدفع مساهمات إضافية كثيرة"],
+    ["die Belastungsgrenze erreichen", "يصل إلى الحدّ الأقصى للمساهمة"],
+    ["eine chronische Krankheit", "مرض مزمن"],
+    ["alle Quittungen sammeln", "يجمع كل الإيصالات"],
+    ["den Betrag zurückbekommen", "يستردّ المبلغ"],
+    ["der Befreiungsausweis", "بطاقة الإعفاء"]
+  ],
+  vocab: [
+    ["die Zuzahlung, -en", "المساهمة الإضافية (التي يدفعها المريض)"],
+    ["die Belastungsgrenze, -n", "الحدّ الأقصى للمساهمة"],
+    ["chronisch", "مزمن"],
+    ["die Quittung, -en", "الإيصال"],
+    ["der Einkommensnachweis, -e", "إثبات الدخل"],
+    ["befreit", "معفى"]
+  ],
+  tip: "احتفظ دائماً بإيصالات الصيدلية والمستشفى والعلاج الطبيعي، أو اطلب من صيدلية واحدة «Sammelquittung» في نهاية السنة، فإذا تجاوزتَ حدّ المساهمة (Belastungsgrenze) تعيد لك شركة التأمين الصحي الفارق. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)",
+  quiz: [
+    { q: "Warum ist Herr Tariq bei der Krankenkasse?", qa: "لماذا السيد طارق في شركة التأمين الصحي؟", o: ["Er möchte die Kasse wechseln", "Er möchte eine Zuzahlungsbefreiung prüfen lassen", "Er sucht einen Zahnarzt"], a: 1, e: "لأنه دفع مبالغ إضافية كثيرة." },
+    { q: "Welche Bescheinigung braucht er für die niedrigere Grenze bei chronischer Krankheit?", qa: "ما الشهادة التي يحتاجها للحدّ الأقل عند المرض المزمن؟", o: ["Eine vom Arbeitgeber", "Eine vom Hausarzt", "Eine von der Polizei"], a: 1, e: "شهادة قصيرة من طبيب العائلة." },
+    { q: "Was bekommt er, wenn er zu viel gezahlt hat?", qa: "ماذا يحصل إذا كان قد دفع أكثر من الحدّ؟", o: ["Nichts", "Das zu viel gezahlte Geld zurück und einen Befreiungsausweis", "Neue Tabletten"], a: 1, e: "استرداد المبلغ الزائد وبطاقة إعفاء." },
+    { q: "Ergänzen Sie: „Ich habe alle … aus der Apotheke gesammelt.“", qa: "أكمل", t: 1, a: ["quittungen"], s: "Quittungen", e: "«Quittungen» = إيصالات." }
+  ]
+},
+{
+  id: "med56", col: "med", level: 2, topic: "arzt",
+  title: "Reha nach einer Operation beantragen", title_ar: "طلب إعادة التأهيل (Reha) بعد العملية",
+  setting_ar: "السيد جمال بعد عملية جراحية في الركبة يتحدث مع موظفة الخدمة الاجتماعية في المستشفى حول طلب إعادة التأهيل الطبي (Reha).",
+  speakers: { A: { name: "Sozialdienst", role: "موظفة الخدمة الاجتماعية في المستشفى", g: "f" }, B: { name: "Jamal", role: "مريض", g: "m" } },
+  lines: [
+    ["A", "Guten Tag, Herr Jamal. | Ich bin vom Sozialdienst im Krankenhaus. | Ihr Arzt empfiehlt nach der Knieoperation eine Reha.", "نهارك سعيد يا سيد جمال. | أنا من قسم الخدمة الاجتماعية في المستشفى. | طبيبك ينصح بإعادة تأهيل (Reha) بعد عملية الركبة."],
+    ["B", "Guten Tag! | Das klingt gut, denn ich kann noch kaum richtig gehen. | Wie läuft so eine Reha ab?", "نهاركِ سعيد! | هذا يبدو جيداً، لأنني بالكاد أستطيع المشي بشكل سليم. | كيف تجري إعادة التأهيل هذه؟"],
+    ["A", "Eine Reha dauert normalerweise drei Wochen. | Dort bekommen Sie täglich Physiotherapie, Bewegungstraining und ärztliche Betreuung.", "تستمرّ إعادة التأهيل عادةً ثلاثة أسابيع. | هناك تحصل يومياً على علاج طبيعي وتدريب حركي وإشراف طبي."],
+    ["B", "Muss ich dort übernachten, oder kann ich abends nach Hause?", "هل يجب أن أبيت هناك، أم أستطيع العودة مساءً إلى البيت؟"],
+    ["A", "Beides ist möglich: stationär in einer Reha-Klinik oder ambulant in der Nähe von zu Hause. | Was wäre Ihnen lieber?", "كلا الأمرين ممكن: إقامة كاملة في عيادة تأهيل أو علاج نهاري بالقرب من البيت. | أيهما تفضّل؟"],
+    ["B", "Lieber ambulant, weil meine Frau arbeitet und ich unsere Kinder nachmittags sehen möchte.", "أفضّل العلاجي النهاري، لأن زوجتي تعمل وأريد أن أرى أطفالنا بعد الظهر."],
+    ["A", "Das schreiben wir als Wunsch in den Antrag. | Wer trägt die Kosten — arbeiten Sie zurzeit?", "نكتب ذلك كرغبة في الطلب. | من يتحمّل التكاليف — هل تعمل حالياً؟"],
+    ["B", "Ja, ich arbeite seit fünf Jahren in einer Firma.", "نعم، أعمل منذ خمس سنوات في شركة."],
+    ["A", "Dann ist meistens die Deutsche Rentenversicherung zuständig. | Wir füllen den Antrag heute gemeinsam aus und schicken ihn direkt ab.", "إذن تكون هيئة التأمين التقاعدي الألمانية هي الجهة المختصة غالباً. | نملأ الطلب اليوم معاً ونرسله مباشرة."],
+    ["B", "Und wie sieht es mit meinem Lohn während der Reha aus?", "وكيف يكون الوضع بالنسبة لراتبي أثناء إعادة التأهيل؟"],
+    ["A", "Sie bekommen in der Regel Lohnfortzahlung oder Übergangsgeld. | Ich gebe Ihnen dazu ein Informationsblatt mit.", "تحصل في العادة على استمرار الراتب أو بدل انتقالي. | سأعطيك ورقة معلومات حول ذلك."]
+  ],
+  phrases: [
+    ["eine Reha empfehlen", "ينصح بإعادة تأهيل طبي"],
+    ["stationär oder ambulant", "إقامة كاملة أم علاج نهاري (دون مبيت)"],
+    ["als Wunsch in den Antrag schreiben", "يكتب كرغبة في الطلب"],
+    ["Wer trägt die Kosten?", "من يتحمّل التكاليف؟"],
+    ["den Antrag gemeinsam ausfüllen", "يملأ الطلب معاً"],
+    ["das Informationsblatt", "ورقة المعلومات"]
+  ],
+  vocab: [
+    ["die Reha (Rehabilitation)", "إعادة التأهيل الطبي"],
+    ["der Sozialdienst, -e", "قسم الخدمة الاجتماعية"],
+    ["stationär", "مع إقامة ومبيت في المستشفى/العيادة"],
+    ["ambulant", "نهاري (دون مبيت)"],
+    ["zuständig", "مختص / مسؤول عن"],
+    ["das Übergangsgeld", "البدل الانتقالي (أثناء التأهيل)"]
+  ],
+  tip: "في كل مستشفى ألماني يوجد «Sozialdienst» مجاني يساعد المرضى في تقديم طلب الـ«Reha» (وغالباً تُسمّى بعد العملية مباشرة Anschlussheilbehandlung). لا تتردّد في سؤاله قبل الخروج من المستشفى. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)",
+  quiz: [
+    { q: "Warum möchte Herr Jamal lieber eine ambulante Reha?", qa: "لماذا يفضّل السيد جمال إعادة التأهيل النهارية؟", o: ["Weil sie billiger ist", "Weil seine Frau arbeitet und er die Kinder nachmittags sehen möchte", "Weil er Angst vor Ärzten hat"], a: 1, e: "يريد العودة للبيت لرؤية أطفاله." },
+    { q: "Wie lange dauert eine Reha normalerweise?", qa: "كم تستمرّ إعادة التأهيل عادةً؟", o: ["Drei Tage", "Drei Wochen", "Sechs Monate"], a: 1, e: "«normalerweise drei Wochen»." },
+    { q: "Wer hilft beim Ausfüllen des Antrags?", qa: "من يساعد في ملء الطلب؟", o: ["Der Arbeitgeber", "Der Sozialdienst im Krankenhaus", "Die Apotheke"], a: 1, e: "موظفة الخدمة الاجتماعية في المستشفى." },
+    { q: "Ergänzen Sie: „Eine Reha kann stationär oder … sein.“", qa: "أكمل", t: 1, a: ["ambulant"], s: "ambulant", e: "«ambulant» = علاجي نهاري دون مبيت." }
+  ]
+},
+{
+  id: "med57", col: "med", level: 2, topic: "arzt",
+  title: "Beim Kardiologen: Belastungs-EKG", title_ar: "عند طبيب القلب: تخطيط القلب مع الجهد",
+  setting_ar: "السيد نبيل عند طبيب القلب لإجراء فحص تخطيط القلب مع الجهد (على الدراجة الثابتة) بسبب ضيق نفس عند صعود الدرج.",
+  speakers: { A: { name: "Dr. Hofstetter", role: "طبيب قلب", g: "m" }, B: { name: "Nabil", role: "مريض", g: "m" } },
+  lines: [
+    ["A", "Guten Tag, Herr Nabil. | Ihr Hausarzt hat Sie zu mir überwiesen. | Was genau spüren Sie?", "نهارك سعيد يا سيد نبيل. | طبيب عائلتك حوّلك إليّ. | بماذا تشعر بالتحديد؟"],
+    ["B", "Guten Tag, Herr Doktor. | Wenn ich Treppen steige oder schnell gehe, bekomme ich schlecht Luft und mein Herz klopft sehr stark.", "نهارك سعيد يا دكتور. | عندما أصعد الدرج أو أمشي بسرعة، أشعر بضيق في التنفّس وقلبي يخفق بقوة شديدة."],
+    ["A", "Haben Sie auch Schmerzen in der Brust oder im linken Arm?", "هل لديك أيضاً آلام في الصدر أو في الذراع اليسرى؟"],
+    ["B", "Nein, Schmerzen habe ich nicht, aber ich bin schnell erschöpft.", "لا، ليس عندي آلام، لكنني أتعب بسرعة."],
+    ["A", "Gut. | Wir machen heute ein Belastungs-EKG auf dem Fahrrad und danach einen Ultraschall vom Herzen.", "حسناً. | سنجري اليوم تخطيط قلب مع الجهد على الدراجة الثابتة، وبعد ذلك سوناراً للقلب."],
+    ["B", "Wie funktioniert das Belastungs-EKG genau?", "كيف يعمل تخطيط القلب مع الجهد بالضبط؟"],
+    ["A", "Sie treten ganz normal in die Pedale. | Alle zwei Minuten wird der Widerstand etwas schwerer, während wir Ihren Puls und Blutdruck beobachten.", "تدوس على الدواسات بشكل طبيعي تماماً. | وكل دقيقتين تصبح المقاومة أصعب قليلاً، بينما نراقب نبضك وضغط دمك."],
+    ["B", "Und was, wenn mir schwindelig wird oder ich nicht mehr kann?", "وماذا لو شعرتُ بدوخة أو لم أعد أستطيع المتابعة؟"],
+    ["A", "Dann sagen Sie sofort Bescheid, und wir brechen den Test sofort ab. | Sie müssen sich nicht überfordern.", "عندها تخبرنا فوراً، ونوقف الفحص في الحال. | ليس عليك أن تجهد نفسك فوق طاقتك."],
+    ["B", "Alles klar, das beruhigt mich. | Wann erfahre ich das Ergebnis?", "مفهوم، هذا يطمئنني. | متى سأعرف النتيجة؟"],
+    ["A", "Das besprechen wir direkt im Anschluss. | Und Ihr Hausarzt bekommt meinen Bericht per Post.", "نناقش ذلك مباشرة بعد الفحص. | وطبيب عائلتك سيحصل على تقريري بالبريد."]
+  ],
+  phrases: [
+    ["schlecht Luft bekommen", "يشعر بضيق في التنفّس"],
+    ["mein Herz klopft stark", "قلبي يخفق بقوة"],
+    ["schnell erschöpft sein", "يتعب بسرعة"],
+    ["ein Belastungs-EKG machen", "يجري تخطيط قلب مع الجهد"],
+    ["den Test abbrechen", "يوقف الفحص"],
+    ["direkt im Anschluss", "مباشرة بعد ذلك"]
+  ],
+  vocab: [
+    ["der Kardiologe, -n", "طبيب القلب"],
+    ["das Belastungs-EKG", "تخطيط القلب مع الجهد"],
+    ["erschöpft", "مُنهَك / متعب"],
+    ["der Widerstand, -¨e", "المقاومة"],
+    ["der Puls", "النبض"],
+    ["überfordern", "يجهد فوق الطاقة"]
+  ],
+  tip: "إذا كان لديك موعد «Belastungs-EKG»، ارتدِ ملابس مريحة وحذاءً رياضياً، واسأل العيادة مسبقاً إن كان يجب تناول أدويتك المعتادة صباح الفحص أم لا. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)",
+  quiz: [
+    { q: "Wann bekommt Herr Nabil schlecht Luft?", qa: "متى يشعر السيد نبيل بضيق في التنفّس؟", o: ["Beim Schlafen", "Beim Treppensteigen oder schnellen Gehen", "Beim Sitzen"], a: 1, e: "عند صعود الدرج أو المشي السريع." },
+    { q: "Was passiert alle zwei Minuten beim Belastungs-EKG?", qa: "ماذا يحدث كل دقيقتين أثناء تخطيط القلب مع الجهد؟", o: ["Das Licht geht aus", "Der Widerstand wird etwas schwerer", "Der Test ist vorbei"], a: 1, e: "تزداد المقاومة تدريجياً." },
+    { q: "Was soll Herr Nabil tun, wenn ihm schwindelig wird?", qa: "ماذا يفعل السيد نبيل إذا شعر بدوخة؟", o: ["Weiterfahren", "Sofort Bescheid sagen, dann wird abgebrochen", "Wasser trinken und nichts sagen"], a: 1, e: "يخبرهم فوراً ليوقفوا الفحص." },
+    { q: "Ergänzen Sie: „Wir machen heute ein … auf dem Fahrrad.“", qa: "أكمل", t: 1, a: ["belastungs-ekg"], s: "Belastungs-EKG", e: "«Belastungs-EKG» = تخطيط القلب مع الجهد." }
+  ]
+},
+{
+  id: "med58", col: "med", level: 2, topic: "arzt",
+  title: "Starke Flankenschmerzen: Verdacht auf Nierensteine", title_ar: "ألم شديد في الخاصرة: اشتباه بحصوات الكلى",
+  setting_ar: "السيد عماد يعاني من ألم حاد مفاجئ في الجانب الأيمن من الظهر والبطن ويراجع الطبيب.",
+  speakers: { A: { name: "Dr. Bauer", role: "طبيب", g: "m" }, B: { name: "Imad", role: "مريض", g: "m" } },
+  lines: [
+    ["B", "Guten Tag, Herr Doktor. | Ich habe seit heute Morgen plötzlich sehr starke Schmerzen rechts in der Seite.", "نهارك سعيد يا دكتور. | عندي منذ صباح اليوم فجأة آلام شديدة جداً في الجانب الأيمن (الخاصرة)."],
+    ["A", "Guten Tag, Herr Imad. | Strahlen die Schmerzen nach vorne in den Unterbauch aus?", "نهارك سعيد يا سيد عماد. | هل يمتدّ الألم إلى الأمام نحو أسفل البطن؟"],
+    ["B", "Ja, genau! | Es kommt in Wellen, und mir ist auch ein bisschen schlecht.", "نعم، بالضبط! | يأتي على شكل موجات، وأشعر أيضاً ببعض الغثيان."],
+    ["A", "Haben Sie Fieber oder Schüttelfrost?", "هل عندك حرارة أو قشعريرة؟"],
+    ["B", "Nein, Fieber habe ich nicht. | Aber beim Wasserlassen hat es leicht gebrannt.", "لا، ليس عندي حرارة. | لكن أثناء التبوّل شعرتُ بحرقة خفيفة."],
+    ["A", "Das klingt typisch nach einem Nierenstein. | Wir brauchen jetzt eine Urinprobe und machen sofort einen Ultraschall der Nieren.", "هذا يبدو نموذجياً لحصوة في الكلى. | نحتاج الآن إلى عيّنة بول، وسنجري فوراً سوناراً للكلى."],
+    ["B", "Ist das gefährlich? | Muss ich operiert werden?", "هل هذا خطير؟ | هل يجب أن أُجري عملية؟"],
+    ["A", "Keine Sorge, die meisten kleinen Steine gehen von selbst ab. | Gegen die Schmerzen bekommen Sie jetzt erst einmal ein starkes Schmerzmittel.", "لا تقلق، معظم الحصوات الصغيرة تنزل من تلقاء نفسها. | وللألم ستحصل الآن أولاً على مسكّن قوي."],
+    ["B", "Was kann ich selbst tun, damit der Stein abgeht?", "ماذا أستطيع أن أفعل بنفسي حتى تنزل الحصوة؟"],
+    ["A", "Viel Wasser trinken und sich bewegen, sobald die Schmerzen nachlassen. | Wenn Sie aber Fieber bekommen, fahren Sie bitte sofort in die Notaufnahme!", "اشرب الكثير من الماء وتحرّك حالما يخفّ الألم. | لكن إذا ارتفعت حرارتك، فاذهب فوراً إلى قسم الطوارئ من فضلك!"],
+    ["B", "Verstanden, Herr Doktor. | Vielen Dank!", "مفهوم يا دكتور. | شكراً جزيلاً!"]
+  ],
+  phrases: [
+    ["es kommt in Wellen", "يأتي على شكل موجات"],
+    ["beim Wasserlassen brennt es", "هناك حرقة أثناء التبوّل"],
+    ["eine Urinprobe abgeben", "يقدّم عيّنة بول"],
+    ["von selbst abgehen", "ينزل من تلقاء نفسه"],
+    ["sobald die Schmerzen nachlassen", "حالما يخفّ الألم"],
+    ["sofort in die Notaufnahme fahren", "يذهب فوراً إلى الطوارئ"]
+  ],
+  vocab: [
+    ["die Niere, -n", "الكلية"],
+    ["der Nierenstein, -e", "حصوة الكلى"],
+    ["der Unterbauch", "أسفل البطن"],
+    ["der Schüttelfrost", "القشعريرة (الرجفة مع الحمّى)"],
+    ["die Urinprobe, -n", "عيّنة البول"],
+    ["nachlassen", "يخفّ / يتراجع"]
+  ],
+  tip: "كلمات مهمّة لوصف الألم عند الطبيب: «stechend» (طاعن/حاد)، «krampfartig» (تشنجي)، «in Wellen» (على شكل موجات)، «ausstrahlen» (يمتدّ إلى مكان آخر). (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)",
+  quiz: [
+    { q: "Wie beschreibt Herr Imad seine Schmerzen?", qa: "كيف يصف السيد عماد آلامه؟", o: ["Leicht und nur beim Schlafen", "Sehr stark rechts in der Seite, in Wellen", "Nur im Knie"], a: 1, e: "ألم شديد في الجانب الأيمن يأتي على شكل موجات." },
+    { q: "Welche Untersuchungen macht der Arzt?", qa: "ما الفحوصات التي يجريها الطبيب؟", o: ["Nur Blutdruck", "Urinprobe und Ultraschall der Nieren", "Einen Sehtest"], a: 1, e: "عيّنة بول وسونار للكلى." },
+    { q: "Wann muss Herr Imad sofort in die Notaufnahme?", qa: "متى يجب أن يذهب السيد عماد فوراً إلى الطوارئ؟", o: ["Wenn er Durst hat", "Wenn er Fieber bekommt", "Wenn der Stein abgeht"], a: 1, e: "عند ظهور الحرارة." },
+    { q: "Ergänzen Sie: „Das klingt typisch nach einem … .“", qa: "أكمل", t: 1, a: ["nierenstein"], s: "Nierenstein", e: "«Nierenstein» = حصوة الكلى." }
+  ]
+},
+{
+  id: "med59", col: "med", level: 1, topic: "apotheke",
+  title: "In der Notdienst-Apotheke am Abend", title_ar: "في الصيدلية المناوبة مساءً",
+  setting_ar: "الساعة التاسعة مساءً يوم الأحد، السيدة لينا تذهب إلى الصيدلية المناوبة لإحضار دواء خافض للحرارة لطفلها.",
+  speakers: { A: { name: "Apotheker", role: "صيدلي مناوب", g: "m" }, B: { name: "Lina", role: "أم", g: "f" } },
+  lines: [
+    ["B", "Guten Abend! | Zum Glück haben Sie heute Notdienst. | Mein Sohn hat hohes Fieber, fast 39,5 Grad.", "مساء الخير! | لحسن الحظ أنتم مناوبون اليوم. | ابني عنده حرارة مرتفعة، قرابة 39,5 درجة."],
+    ["A", "Guten Abend. | Wie alt ist Ihr Sohn, und wie viel wiegt er ungefähr?", "مساء الخير. | كم عمر ابنكِ، وكم يزن تقريباً؟"],
+    ["B", "Er ist vier Jahre alt und wiegt etwa siebzehn Kilo. | Wir waren vorhin beim Bereitschaftsdienst, hier ist das Rezept.", "عمره أربع سنوات ويزن حوالي سبعة عشر كيلوغراماً. | كنا قبل قليل عند الطبيب المناوب، وهذه هي الوصفة."],
+    ["A", "Gut, das ist ein Fiebersaft. | Ich hole ihn sofort für Sie.", "حسناً، هذا شراب خافض للحرارة. | سأحضره لكِ فوراً."],
+    ["A", "Bitte schön. | Geben Sie ihm fünf Milliliter, maximal dreimal am Tag, im Abstand von mindestens sechs Stunden.", "تفضّلي. | أعطيه خمسة ملليلترات، بحدّ أقصى ثلاث مرات في اليوم، بفاصل لا يقل عن ست ساعات."],
+    ["B", "Ist eine Dosierspritze in der Packung?", "هل يوجد محقنة قياس (سرنجة جرعة) داخل العلبة؟"],
+    ["A", "Ja, die liegt direkt bei. | Bitte schütteln Sie die Flasche vor jedem Gebrauch gut.", "نعم، هي مرفقة مباشرة. | من فضلكِ رجّي الزجاجة جيداً قبل كل استخدام."],
+    ["B", "Kostet der Notdienst extra?", "هل تكلّف الخدمة المناوبة مبلغاً إضافياً؟"],
+    ["A", "Mit einem ärztlichen Rezept für ein Kind fällt die Notdienstgebühr weg. | Das Rezept ist kostenlos.", "مع وصفة طبية لطفل لا تُفرض رسوم المناوبة. | الوصفة مجانية."],
+    ["B", "Das ist eine große Erleichterung. | Vielen Dank und eine ruhige Schicht!", "هذا يريحني كثيراً. | شكراً جزيلاً ومناوبة هادئة!"],
+    ["A", "Danke schön, und gute Besserung für Ihren Kleinen!", "شكراً جزيلاً، وبالشفاء العاجل لصغيركِ!"]
+  ],
+  phrases: [
+    ["Zum Glück haben Sie Notdienst", "لحسن الحظ أنتم مناوبون"],
+    ["maximal dreimal am Tag", "بحدّ أقصى ثلاث مرات في اليوم"],
+    ["im Abstand von mindestens sechs Stunden", "بفاصل لا يقل عن ست ساعات"],
+    ["die Flasche gut schütteln", "يرجّ الزجاجة جيداً"],
+    ["die Notdienstgebühr fällt weg", "تُلغى رسوم المناوبة"],
+    ["eine ruhige Schicht!", "مناوبة هادئة!"]
+  ],
+  vocab: [
+    ["die Notdienst-Apotheke, -n", "الصيدلية المناوبة (ليلاً أو في العطل)"],
+    ["der Fiebersaft, -¨e", "شراب خافض للحرارة"],
+    ["die Dosierspritze, -n", "محقنة قياس الجرعة"],
+    ["schütteln", "يرجّ"],
+    ["die Gebühr, -en", "الرسوم"],
+    ["die Erleichterung", "الارتياح / التخفيف"]
+  ],
+  tip: "لمعرفة أقرب «Notdienst-Apotheke» في الليل أو يوم الأحد، ابحث على الإنترنت عن «Apotheken Notdienst» مع الرمز البريدي (PLZ)، أو اقرأ اللوحة المعلّقة على باب أيّ صيدلية قريبة. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)",
+  quiz: [
+    { q: "Wie alt ist Linas Sohn?", qa: "كم عمر ابن لينا؟", o: ["Zwei Jahre", "Vier Jahre", "Zehn Jahre"], a: 1, e: "«vier Jahre alt»." },
+    { q: "Wie oft darf er den Fiebersaft maximal bekommen?", qa: "كم مرة كحدّ أقصى يُسمح بإعطائه شراب الحرارة؟", o: ["Einmal am Tag", "Dreimal am Tag", "Sechsmal am Tag"], a: 1, e: "ثلاث مرات كحدّ أقصى بفاصل ست ساعات." },
+    { q: "Was muss Lina vor jedem Gebrauch tun?", qa: "ماذا يجب أن تفعل لينا قبل كل استخدام؟", o: ["Die Flasche erwärmen", "Die Flasche gut schütteln", "Wasser dazugießen"], a: 1, e: "رجّ الزجاجة جيداً." },
+    { q: "Ergänzen Sie: „Bitte … Sie die Flasche vor jedem Gebrauch gut.“", qa: "أكمل", t: 1, a: ["schütteln"], s: "schütteln", e: "«schütteln» = يرجّ." }
+  ]
+},
+{
+  id: "med60", col: "med", level: 3, topic: "arzt",
+  title: "Pflegegrad für die kranke Mutter beantragen", title_ar: "طلب درجة الرعاية (Pflegegrad) للأم المريضة",
+  setting_ar: "السيدة هدى تتصل بمكتب استشارة الرعاية (Pflegestützpunkt) لتستفسر عن كيفية تقديم طلب درجة رعاية (Pflegegrad) لوالدتها المسنّة.",
+  speakers: { A: { name: "Berater", role: "مستشار رعاية", g: "m" }, B: { name: "Huda", role: "ابنة ترعى والدتها", g: "f" } },
+  lines: [
+    ["A", "Pflegestützpunkt Wesel, guten Tag!", "مركز استشارات الرعاية في فيزل، نهاركِ سعيد!"],
+    ["B", "Guten Tag! | Meine Mutter ist 78 Jahre alt und braucht nach einem Sturz viel Hilfe im Alltag. | Ich möchte einen Pflegegrad für sie beantragen.", "نهارك سعيد! | والدتي عمرها 78 سنة وتحتاج بعد سقوط إلى مساعدة كبيرة في الحياة اليومية. | أريد أن أقدّم لها طلب درجة رعاية (Pflegegrad)."],
+    ["A", "Das ist genau richtig. | Den Antrag stellen Sie bei der Pflegekasse Ihrer Mutter — die gehört direkt zu ihrer Krankenkasse.", "هذا صحيح تماماً. | الطلب تقدّمينه لدى صندوق الرعاية التابع لوالدتكِ — وهو يتبع مباشرة لشركة تأمينها الصحي."],
+    ["B", "Wie geht es nach dem Antrag weiter?", "ماذا يحدث بعد تقديم الطلب؟"],
+    ["A", "Dann vereinbart der Medizinische Dienst einen Termin für einen Hausbesuch. | Eine Gutachterin prüft, wie selbstständig Ihre Mutter noch ist.", "عندها يحدّد «الخدمة الطبية» (MD) موعداً لزيارة منزلية. | وتفحص خبيرة مدى استقلالية والدتكِ."],
+    ["B", "Worauf achtet die Gutachterin dabei?", "على ماذا تركز الخبيرة في ذلك؟"],
+    ["A", "Zum Beispiel auf Mobilität, Körperpflege, Medikamente und ob sie den Haushalt noch schafft. | Am besten führen Sie vorher eine Woche lang ein kurzes Pflegetagebuch.", "مثلاً على الحركة، والعناية الشخصية، والأدوية، وما إذا كانت لا تزال تقدر على شؤون البيت. | والأفضل أن تكتبي قبلها لمدة أسبوع مذكّرات رعاية قصيرة."],
+    ["B", "Darf ich bei diesem Hausbesuch dabei sein?", "هل يُسمح لي أن أكون موجودة في هذه الزيارة المنزلية؟"],
+    ["A", "Ja, unbedingt! | Ältere Menschen sagen oft aus Höflichkeit, es gehe ihnen gut, obwohl sie Hilfe brauchen.", "نعم، بكل تأكيد! | كبار السن يقولون غالباً من باب اللطف إنهم بخير، رغم أنهم يحتاجون إلى مساعدة."],
+    ["B", "Und welche Unterstützung bekommt man mit einem Pflegegrad?", "وما الدعم الذي يحصل عليه الشخص بدرجة الرعاية؟"],
+    ["A", "Zum Beispiel Pflegegeld, wenn Angehörige pflegen, oder einen ambulanten Pflegedienst, der täglich vorbeikommt. | Kommen Sie gern zu einer kostenlosen Beratung vorbei.", "مثلاً بدل رعاية مالي إذا كان الأقارب يقومون بالرعاية، أو خدمة تمريض منزلية تأتي يومياً. | تفضّلي بزيارتنا لاستشارة مجانية بكل سرور."],
+    ["B", "Das mache ich sehr gern. | Vielen Dank für die hilfreiche Auskunft!", "سأفعل ذلك بكل سرور. | شكراً جزيلاً على هذه المعلومات المفيدة!"]
+  ],
+  phrases: [
+    ["einen Pflegegrad beantragen", "يقدّم طلب درجة رعاية"],
+    ["einen Hausbesuch vereinbaren", "يحدّد موعداً لزيارة منزلية"],
+    ["ein Pflegetagebuch führen", "يكتب مذكّرات يومية للرعاية"],
+    ["aus Höflichkeit", "من باب اللطف والمجاملة"],
+    ["Angehörige pflegen", "الأقارب يقومون بالرعاية"],
+    ["ein ambulanter Pflegedienst", "خدمة تمريض ورعاية منزلية"]
+  ],
+  vocab: [
+    ["der Pflegegrad, -e", "درجة الرعاية (من 1 إلى 5)"],
+    ["die Pflegekasse, -n", "صندوق التأمين للرعاية"],
+    ["die Gutachterin, -nen", "الخبيرة / المقيِّمة"],
+    ["selbstständig", "مستقلّ (يعتمد على نفسه)"],
+    ["das Pflegegeld", "بدل الرعاية المالي"],
+    ["der Angehörige, -n", "القريب / أحد أفراد العائلة"]
+  ],
+  tip: "الاستشارة في «Pflegestützpunkt» في ألمانيا مجانية ومستقلة. وقبل زيارة «Medizinischer Dienst»، يساعد تدوين كل ما تقوم به يومياً لوالديك (مساعدة في الاستحمام، الأدوية، المشي، الطبخ) في إعطاء صورة دقيقة عن الحاجة الفعلية. (تنبيه: هذا الحوار للتدرّب على اللغة فقط، وليس نصيحة طبية.)",
+  quiz: [
+    { q: "Wo stellt man den Antrag auf einen Pflegegrad?", qa: "أين يُقدَّم طلب درجة الرعاية؟", o: ["Beim Finanzamt", "Bei der Pflegekasse (Teil der Krankenkasse)", "Bei der Polizei"], a: 1, e: "صندوق الرعاية التابع لشركة التأمين الصحي." },
+    { q: "Wer kommt für die Einschätzung nach Hause?", qa: "من يأتي إلى المنزل للتقييم؟", o: ["Der Vermieter", "Der Medizinische Dienst", "Die Apotheke"], a: 1, e: "خبيرة من «Medizinischer Dienst»." },
+    { q: "Warum sollte Frau Huda beim Hausbesuch dabei sein?", qa: "لماذا ينبغي أن تحضر السيدة هدى الزيارة المنزلية؟", o: ["Um Kaffee zu kochen", "Weil ältere Menschen oft aus Höflichkeit sagen, alles sei gut", "Weil es Pflicht ist"], a: 1, e: "لتوضيح الحاجة الحقيقية للمساعدة." },
+    { q: "Ergänzen Sie: „Am besten führen Sie vorher ein kurzes … .“", qa: "أكمل", t: 1, a: ["pflegetagebuch"], s: "Pflegetagebuch", e: "«Pflegetagebuch» = مذكّرات الرعاية." }
   ]
 }
 ]);

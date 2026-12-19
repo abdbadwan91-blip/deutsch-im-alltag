@@ -1,0 +1,526 @@
+# Wortformen für die 40 neuen Dialoge (med51–60, amt51–60, int66–75, top76–85)
+A1|مستوى اللغة A1 (المبتدئ الأول)|n|das Sprachniveau A1
+Abbuchung|عملية خصم بنكي من الحساب|f|die Abbuchung
+Abbuchungen|عمليات خصم بنكي من الحساب|pl|die Abbuchung
+Abbuchungstag|يوم الخصم البنكي|m|der Abbuchungstag
+abgebrochen|انكسر (قطعة منه)؛ توقّف|v|abbrechen (Partizip II)
+abgedreht|أغلق (الصنبور/الماء)|v|abdrehen (Partizip II)
+abgeht|ينزل / يخرج من تلقاء نفسه|v|abgehen
+abgenutzte|متآكلة / مستهلَكة|adj|abgenutzt
+Abholbenachrichtigung|إشعار استلام (طرد أو رسالة)|f|die Abholbenachrichtigung
+Abläufe|خطوات وإجراءات العمل|pl|der Ablauf
+Abo|اشتراك شهري أو دوري|n|das Abo (Abonnement)
+Abschlussprüfung|الامتحان النهائي|f|die Abschlussprüfung
+Absendernummer|رقم المرسِل|f|die Absendernummer
+absolut|تماماً / بالتأكيد / مطلقاً|adv|absolut
+achtet|ينتبه / يركّز على|v|achten
+aktivieren|يفعّل (ميزة أو خدمة)|v|aktivieren
+akuten|طارئ / حادّ (حالة عاجلة)|adj|akut
+akzeptieren|يقبل / يوافق على|v|akzeptieren
+allgemeines|عامّ / شامل|adj|allgemein
+ambulant|نهاري (علاج دون مبيت في المستشفى)|adj|ambulant
+ambulanten|نهاري / منزلي (علاج أو تمريض دون مبيت)|adj|ambulant
+anabin|قاعدة بيانات رسمية لمعادلة الشهادات الأجنبية في ألمانيا|n|anabin (Datenbank)
+anerkannten|معترف به رسمياً|adj|anerkannt
+Anerkennungsverfahren|إجراء معادلة الشهادة|n|das Anerkennungsverfahren
+angeblich|يُزعَم أنه / على ما يُقال|adv|angeblich
+Angehörige|الأقارب / أفراد العائلة|pl|der/die Angehörige
+ansprechen|يشير إلى / يتحدّث عن موضوع|v|ansprechen
+Antragsbestätigung|تأكيد تقديم الطلب|f|die Antragsbestätigung
+Antragstellung|تقديم الطلب|f|die Antragstellung
+Arbeitgeberbestätigung|شهادة رسمية من صاحب العمل|f|die Arbeitgeberbestätigung
+Arbeitsmarkt|سوق العمل|m|der Arbeitsmarkt
+Arbeitsprobe|اختبار عمل تطبيقي عملي|f|die Arbeitsprobe
+Armlehne|مسند الذراع (في الكرسي)|f|die Armlehne
+ärztliche|طبيّة (رعاية أو إشراف)|adj|ärztlich
+ärztlichen|طبيّ (وصفة أو فحص)|adj|ärztlich
+Assistierte|مدعوم / مساعَد (في: التدريب المهني المدعوم)|adj|assistiert
+Aufenthaltskarte|بطاقة الإقامة|f|die Aufenthaltskarte
+Aufforderung|الطلب الرسمي / الخطاب الموجّه|f|die Aufforderung
+Aufgabenliste|قائمة المهام|f|die Aufgabenliste
+aufgesprungen|انفتح فجأة (الدرج/الباب)|v|aufspringen (Partizip II)
+Ausbilder|المدرّب المسؤول عن المتدرّب في الشركة|m|der Ausbilder
+Ausbildungsjahr|سنة من سنوات التدريب المهني|n|das Ausbildungsjahr
+Ausbildungsvergütung|راتب المتدرّب أثناء التدريب المهني|f|die Ausbildungsvergütung
+Ausbildungsvertrags|عقد التدريب المهني (مضاف إليه)|m|der Ausbildungsvertrag
+Ausflug|رحلة قصيرة / نزهة|m|der Ausflug
+Ausflügen|الرحلات القصيرة / النزهات|pl|der Ausflug
+ausgebucht|محجوز بالكامل (لا مواعيد شاغرة)|adj|ausgebucht
+ausgeführt|مُنفَّذ (عملية دفع أو مهمة)|v|ausführen (Partizip II)
+ausgeglichen|مُسوّى / متوازن|v|ausgleichen (Partizip II)
+ausgelegt|مفروش (مناشف على الأرض مثلاً)|v|auslegen (Partizip II)
+ausländischen|أجنبي (من خارج ألمانيا)|adj|ausländisch
+Auslastung|ضغط العمل / حجم الطلبات|f|die Auslastung
+ausreichender|كافٍ (مساحة سكن كافية مثلاً)|adj|ausreichend
+ausstellen|يُصدِر (وثيقة أو شهادة)|v|ausstellen
+Auszubildenden|المتدرّب المهني (Azubi)|m|der Auszubildende
+auszugleichen|لتسوية (الحساب البنكي مثلاً)|v|ausgleichen
+AWV-Meldepflicht|واجب الإبلاغ للبنك المركزي عند التحويلات الكبيرة|f|die AWV-Meldepflicht
+Babys|الرضيع / الطفل (مضاف إليه)|n|das Baby
+BAföG|دعم الطلاب الحكومي في ألمانيا|n|das BAföG
+Banküberweisung|تحويل بنكي|f|die Banküberweisung
+beachte|أنتبه لـ / ألتزم بـ|v|beachten
+Bearbeitungsgebühr|رسوم معالجة المعاملة|f|die Bearbeitungsgebühr
+Befreiungsausweis|بطاقة الإعفاء (من المساهمة الإضافية)|m|der Befreiungsausweis
+beglaubigte|مصدّقة رسمياً (وثيقة)|adj|beglaubigt
+Belastungs-EKG|تخطيط القلب مع الجهد|n|das Belastungs-EKG
+Belastungsgrenze|الحدّ الأقصى للمساهمة المالية للمريض|f|die Belastungsgrenze
+beobachten|يراقب / يتابع|v|beobachten
+Beobachtung|ملاحظة / استنتاج|f|die Beobachtung
+bequem|مريح / بكل سهولة|adj|bequem
+Berechnung|حساب / احتساب (الرسوم مثلاً)|f|die Berechnung
+berechtigt|يؤهّل / يمنح الحق في|v|berechtigen
+bereite|أجهّز / أُعدّ|v|vorbereiten
+Berichtsheft|دفتر التقارير الأسبوعية للمتدرّب|n|das Berichtsheft
+Bestätigungslink|رابط التأكيد (في البريد الإلكتروني)|m|der Bestätigungslink
+besteht|يتكوّن من / يصرّ على|v|bestehen
+Beträge|المبالغ المالية|pl|der Betrag
+Beträgen|المبالغ المالية (مجرور)|pl|der Betrag
+betroffen|متأثّر / مصاب (العصب مثلاً)|adj|betroffen
+Bewegungstraining|تدريب حركي علاجي|n|das Bewegungstraining
+Bewerbungsfristen|مواعيد انتهاء التقديم|pl|die Bewerbungsfrist
+BIC|رمز تعريف البنك الدولي (للتحويلات)|m|der BIC
+Bildungsträger|المعهد أو الجهة التعليمية|m|der Bildungsträger
+bisherigen|السابق / الحالي حتى الآن|adj|bisherig
+bisheriger|السابق / الحالي حتى الآن|adj|bisherig
+Blick|النظرة (في: im Blick haben = في باله)|m|der Blick
+blicke|أفهم بوضوح (مع durch: durchblicken)|v|durchblicken
+blockieren|يحظر (رقماً أو مرسِلاً)|v|blockieren
+Blockunterricht|نظام الدراسة بأسابيع متصلة في المدرسة المهنية|m|der Blockunterricht
+Bluetooth|البلوتوث (اتصال لاسلكي قصير المدى)|n|das Bluetooth
+Blutdrucktabletten|حبوب ضغط الدم|pl|die Blutdrucktablette
+Bonitätsauskunft|شهادة الملاءة المالية (شوفا)|f|die Bonitätsauskunft
+Botschaft|السفارة|f|die Botschaft
+bräuchte|أحتاج (بصيغة مهذّبة)|v|brauchen (Konjunktiv II)
+Brücke|الجسر / حلقة الوصل|f|die Brücke
+Bruttoeinkommen|الدخل الإجمالي قبل الضرائب والاستقطاعات|n|das Bruttoeinkommen
+Buchhaltungssoftware|برامج المحاسبة|f|die Buchhaltungssoftware
+Bundesbank|البنك المركزي الألماني|f|die Deutsche Bundesbank
+bzw|أو بتعبير أدقّ / على التوالي (اختصار beziehungsweise)|conj|beziehungsweise
+Campus|الحرم الجامعي|m|der Campus
+chronisch|مزمن (مرض طويل الأمد)|adj|chronisch
+chronischen|مزمن (مرض)|adj|chronisch
+Computern|الحواسيب|pl|der Computer
+CTG|تخطيط نبضات قلب الجنين والطلق|n|das CTG
+Datenbank|قاعدة بيانات|f|die Datenbank
+Datenkopie|نسخة البيانات الشخصية|f|die Datenkopie
+deines|الخاص بك (ضمير ملكية مضاف إليه)|pron|dein
+derselben|نفسها (في نفس الرسالة)|pron|derselbe
+Deswegen|لذلك / لهذا السبب|adv|deswegen
+Deutsch-Niveau|مستوى اللغة الألمانية|n|das Deutsch-Niveau
+deutschsprachiges|ناطق بالألمانية / باللغة الألمانية|adj|deutschsprachig
+DHL-App|تطبيق شركة البريد DHL|f|die DHL-App
+Dina|دينا (اسم علم)|f|Vorname
+Dispo|السحب على المكشوف في الحساب البنكي|m|der Dispo (Dispositionskredit)
+Dispo-Änderung|تعديل حدّ السحب على المكشوف|f|die Dispo-Änderung
+Dokumentationen|التوثيق / التقارير المكتوبة|pl|die Dokumentation
+doppelt|مضاعف / الضعف|adv|doppelt
+Dosierspritze|محقنة قياس الجرعة الدوائية|f|die Dosierspritze
+drinstehen|يكون مكتوباً في الداخل|v|drinstehen
+dritter|الثالث (الطابق الثالث مثلاً)|num|dritte
+drucken|يطبع (على ورق)|v|drucken
+DSH|امتحان اللغة الألمانية للقبول الجامعي|f|die DSH-Prüfung
+DSL-Tarif|باقة الإنترنت المنزلي DSL|m|der DSL-Tarif
+durchaus|بالتأكيد / تماماً|adv|durchaus
+durchlesen|يقرأ بالكامل من البداية للنهاية|v|durchlesen
+E-Mail-Adresse|عنوان البريد الإلكتروني|f|die E-Mail-Adresse
+E-Rezept|الوصفة الطبية الإلكترونية|n|das E-Rezept
+ebenfalls|كذلك / أيضاً|adv|ebenfalls
+Ehepaare|الأزواج (الزوج والزوجة)|pl|das Ehepaar
+eingeben|يُدخل (بيانات أو رمزاً)|v|eingeben
+eingezahlt|دفع اشتراكات / أودع مالاً|v|einzahlen (Partizip II)
+Einkommensnachweis|إثبات الدخل|m|der Einkommensnachweis
+Einreise|الدخول إلى البلاد|f|die Einreise
+Einstiegsqualifizierung|تأهيل تمهيدي قبل التدريب المهني|f|die Einstiegsqualifizierung
+Eintrag|القيد / التسجيل في الملف أو الدفتر|m|der Eintrag
+Einträge|القيود / السجلات|pl|der Eintrag
+einwandfrei|بلا أي عيب / بشكل ممتاز|adj|einwandfrei
+einzelne|بعض / فردية (أوراق ناقصة مثلاً)|adj|einzeln
+ELSTER|البوابة الإلكترونية الرسمية لمكتب الضرائب الألماني|n|ELSTER (Steuerportal)
+Elternbeiträge|مساهمات الأهل (رسوم الروضة)|pl|der Elternbeitrag
+Elternbrief|رسالة المدرسة للأهل|m|der Elternbrief
+Elternvertreter|ممثّلو الأهل في الصف|pl|der Elternvertreter
+Elternvertretung|ممثّلية الأهل في المدرسة|f|die Elternvertretung
+Empfänger|المستلم (للتحويل أو الطرد)|m|der Empfänger
+empfiehlt|ينصح بـ / يوصي بـ|v|empfehlen
+Engagement|المشاركة الفاعلة / الالتزام التطوّعي|n|das Engagement
+Entwurf|المسوّدة (لعقد أو شهادة)|m|der Entwurf
+erfahrene|ذات خبرة (زميلة)|adj|erfahren
+Ergebnis|النتيجة|n|das Ergebnis
+erhalten|يحصل على / يتلقّى|v|erhalten
+Erstattung|الاسترداد المالي (إرجاع مبلغ)|f|die Erstattung
+erstelle|أُعدّ / أُنشئ (خطة أو وثيقة)|v|erstellen
+erweitertes|موسّع (شهادة حسن سيرة موسّعة)|adj|erweitert
+Essensgeld|رسوم وجبات الطعام|n|das Essensgeld
+Euro-Betrag|المبلغ باليورو|m|der Euro-Betrag
+Fachbegriffe|المصطلحات المهنية / التخصصية|pl|der Fachbegriff
+Fahrtzeit|وقت المواصلات / التنقّل|f|die Fahrtzeit
+falscher|خاطئ / غير صحيح|adj|falsch
+Familienüberweisungen|التحويلات المالية العائلية|pl|die Familienüberweisung
+Fatima|فاطمة (اسم علم)|f|Vorname
+Feedback-Gespräch|حديث التقييم والملاحظات|n|das Feedback-Gespräch
+flexiblen|مرنة (أيام عمل مرنة)|adj|flexibel
+flexiblere|أكثر مرونة|adj|flexibel (Komparativ)
+Folgerezept|وصفة تجديد لدواء مستمر|n|das Folgerezept
+Förderprogramme|برامج الدعم والتمويل|pl|das Förderprogramm
+Förderung|الدعم المالي أو التعليمي|f|die Förderung
+Formularen|الاستمارات / النماذج|pl|das Formular
+freundliche|لطيفة / ودودة|adj|freundlich
+Fruchtblase|كيس الماء حول الجنين|f|die Fruchtblase
+frühzeitig|مبكراً / في وقت مبكر|adv|frühzeitig
+Füllung|الحشوة (للأسنان)|f|die Füllung
+fürs|من أجل الـ (اختصار für das)|prep|für das
+Gartenstraße|شارع غارتن (اسم شارع)|f|Straßenname
+Gebäck|المعجّنات / المخبوزات|n|das Gebäck
+Gebäudeversicherung|تأمين المبنى|f|die Gebäudeversicherung
+gebrannt|أحرق / سبّب حرقة|v|brennen (Partizip II)
+Gebrauch|الاستخدام / الاستعمال|m|der Gebrauch
+Gebührenoptionen|خيارات تحمّل الرسوم|pl|die Gebührenoption
+gegangen|ضاع / ذهب (في: verloren gegangen)|v|gehen (Partizip II)
+Gegenteil|العكس (في: im Gegenteil = بالعكس)|n|das Gegenteil
+geheiratet|تزوّج|v|heiraten (Partizip II)
+geklärt|واضح / مرتّب / محلول|v|klären (Partizip II)
+geklickt|ضغط (بالماوس أو الإصبع على رابط)|v|klicken (Partizip II)
+genutzt|استخدم / استغلّ|v|nutzen (Partizip II)
+geplatzt|انفجر (كيس الماء مثلاً)|v|platzen (Partizip II)
+Gesamteinkommen|إجمالي الدخل|n|das Gesamteinkommen
+geschrieben|كتب / تواصل بالكتابة|v|schreiben (Partizip II)
+Geschwisterermäßigung|تخفيض الأشقاء في رسوم الروضة|f|die Geschwisterermäßigung
+gesetzlichen|قانونية (مساهمات أو حدود)|adj|gesetzlich
+gesichert|مؤمَّن / مضمون|adj|gesichert
+gespeicherten|محفوظة / مخزّنة (بيانات)|adj|gespeichert
+gestoppt|توقّف / أُوقف|v|stoppen (Partizip II)
+geteilt|مقسوم / مقسَّم|v|teilen (Partizip II)
+gewählt|مُنتخَب / مُختار|v|wählen (Partizip II)
+gezahlten|المدفوع (المبلغ المدفوع)|adj|gezahlt
+Glasfaser|الألياف الضوئية (للإنترنت السريع)|f|die Glasfaser
+gründlich|بإتقان / بدقة وعمق|adv|gründlich
+Gruppenticket|تذكرة جماعية|n|das Gruppenticket
+gültigen|ساري المفعول (جواز سفر)|adj|gültig
+Gutachterin|الخبيرة / المقيِّمة (الطبية)|f|die Gutachterin
+Guthabenkonto|حساب رصيد فعلي فقط (بدون سحب على المكشوف)|n|das Guthabenkonto
+hältst|ما رأيك (في: Was hältst du von…?)|v|halten
+Handtücher|المناشف|pl|das Handtuch
+Handwerk|الحِرَف اليدوية والمهنية|n|das Handwerk
+Hausaufgabenheft|دفتر الواجبات المدرسية|n|das Hausaufgabenheft
+Hebamme|القابلة (ممرضة الولادة والرعاية بعد الولادة)|f|die Hebamme
+Hebammen|القابلات|pl|die Hebamme
+Heil|علاج (في: Heil- und Kostenplan = خطة العلاج والتكلفة)|m|der Heil- und Kostenplan
+heraus|إلى الخارج (في: herausnehmen = يُخرج)|adv|heraus
+Herztöne|نبضات قلب الجنين|pl|der Herzton
+hilfreiche|مفيدة / مساعدة|adj|hilfreich
+Hochschule|الجامعة / المعهد العالي|f|die Hochschule
+Hochschulen|الجامعات / المعاهد العليا|pl|die Hochschule
+Höflichkeit|اللطف / المجاملة / الأدب|f|die Höflichkeit
+Höhenverstellung|تعديل الارتفاع (في الكرسي)|f|die Höhenverstellung
+Imad|عماد (اسم علم)|m|Vorname
+Informatik|المعلوماتية / علوم الحاسوب|f|die Informatik
+Informationsblatt|ورقة معلومات إرشادية|n|das Informationsblatt
+infrage|مطروح / مناسب (في: infrage kommen)|adv|infrage
+Inkasso|شركة تحصيل الديون|n|das Inkasso
+Inspektion|الصيانة الدورية للسيارة|f|die Inspektion
+Installateur|السباك / فني التمديدات|m|der Installateur
+Internetadresse|عنوان الموقع الإلكتروني|f|die Internetadresse
+Internetvertrag|عقد الإنترنت|m|der Internetvertrag
+Jahresabrechnung|فاتورة الحساب السنوي|f|die Jahresabrechnung
+jährlichen|السنوي (الدخل)|adj|jährlich
+Justiz|العدل / القضاء (في: Bundesamt für Justiz)|f|die Justiz
+Kalendertage|أيام تقويمية (تشمل العطل)|pl|der Kalendertag
+kaltem|بارد (ماء بارد)|adj|kalt
+kandidieren|يترشّح (لانتخاب)|v|kandidieren
+Kita-Beiträge|رسوم الروضة / الحضانة|pl|der Kita-Beitrag
+klaren|واضح (خطة واضحة)|adj|klar
+klassische|تقليدية / كلاسيكية|adj|klassisch
+klassischer|تقليدي / كلاسيكي|adj|klassisch
+Kleinanzeigen|منصّة الإعلانات المبوّبة للمستعمل في ألمانيا|pl|Kleinanzeigen
+Klempner|السباك|m|der Klempner
+klicke|أضغط / اضغط (على رابط)|v|klicken
+klicken|يضغط (على رابط أو زر)|v|klicken
+Klimatechniker|فني تكييف وتبريد|m|der Klimatechniker
+klingele|أرنّ الجرس|v|klingeln
+klopft|يخفق (القلب) / يطرق|v|klopfen
+Knieoperation|عملية جراحية في الركبة|f|die Knieoperation
+Köhler|كولر (اسم عائلة)|m|Nachname
+Kombination|التركيبة / الجمع بين خيارين|f|die Kombination
+komische|غريبة / مريبة|adj|komisch
+Kommunikation|التواصل|f|die Kommunikation
+komplett|بالكامل / تماماً|adv|komplett
+Konsulat|القنصلية|n|das Konsulat
+Kontodetails|تفاصيل الحساب البنكي|pl|das Kontodetail
+Kontonummer|رقم الحساب البنكي|f|die Kontonummer
+Korrektur|التصحيح|f|die Korrektur
+kostenpflichtige|مدفوعة الأجر (بمقابل مالي)|adj|kostenpflichtig
+kostenpflichtigen|مدفوعة الأجر|adj|kostenpflichtig
+Kostenplan|خطة التكاليف (في: Heil- und Kostenplan)|m|der Kostenplan
+Krankenhausaufenthalt|الإقامة في المستشفى|m|der Krankenhausaufenthalt
+Krone|تاج السن|f|die Krone
+kündbares|قابل للإلغاء (اشتراك)|adj|kündbar
+Kundendaten|بيانات العملاء|pl|die Kundendaten
+Kundenportal|بوابة العملاء الإلكترونية|n|das Kundenportal
+Kunststofffüllung|حشوة أسنان من البلاستيك (كمبوزيت)|f|die Kunststofffüllung
+Kursgebühren|رسوم الدورة|pl|die Kursgebühr
+Kursgruppe|مجموعة الدورة|f|die Kursgruppe
+kurzen|قصير (في: für ein kurzes Anliegen)|adj|kurz
+laufenden|الجاري / الحالي (الشهر الجاري)|adj|laufend
+letztes|الماضي (العام الماضي)|adj|letzt-
+Lichter|الأضواء / المصابيح|pl|das Licht
+Lindenstraße|شارع ليندن (اسم شارع)|f|Straßenname
+Link|رابط إلكتروني|m|der Link
+Loch|تجويف / ثقب (في السن)|n|das Loch
+Lohnfortzahlung|استمرار صرف الراتب أثناء المرض أو التأهيل|f|die Lohnfortzahlung
+Löschen|يحذف / احذف|v|löschen
+Luftdruck|ضغط الهواء (في الإطارات)|m|der Luftdruck
+Luftfilter|فلتر الهواء (في السيارة)|m|der Luftfilter
+Mahngebühren|رسوم الإنذار بتأخر الدفع|pl|die Mahngebühr
+Marwan|مروان (اسم علم)|m|Vorname
+Maschinenbau|الهندسة الميكانيكية|m|der Maschinenbau
+Mazen|مازن (اسم علم)|m|Vorname
+Mbit|ميغابت (وحدة سرعة الإنترنت)|n|Megabit
+merke|ألاحظ / أشعر|v|merken
+merkwürdig|غريب / مثير للاستغراب|adj|merkwürdig
+Minus|السالب (في: im Minus = حساب بالسالب)|n|das Minus
+misstrauisch|حذر / متشكّك|adj|misstrauisch
+mitbringt|يُحضر معه|v|mitbringen
+mitschicke|أرسل معه (مرفقاً)|v|mitschicken
+mitschicken|يرسل معه (مرفقاً)|v|mitschicken
+Mobilität|القدرة على الحركة والتنقّل|f|die Mobilität
+Museum|المتحف|n|das Museum
+Muttersprachler|الناطق الأصلي باللغة|m|der Muttersprachler
+nachfragen|يستفسر / يسأل للتأكّد|v|nachfragen
+nachlassen|يخفّ / يتراجع (الألم مثلاً)|v|nachlassen
+nachziehen|يعيد الشدّ (لصواميل العجلات مثلاً)|v|nachziehen
+Nada|ندى (اسم علم)|f|Vorname
+nass|مبلّل|adj|nass
+nassen|مبلّل (الأرضية المبلّلة)|adj|nass
+negativen|سلبية (قيود سلبية في الشوفا)|adj|negativ
+negativer|سلبي (قيد سلبي)|adj|negativ
+neuere|أحدث (طراز أحدث)|adj|neu (Komparativ)
+Niederlassungserlaubnis|الإقامة الدائمة في ألمانيا|f|die Niederlassungserlaubnis
+niedriger|أقلّ / أخفض|adj|niedrig (Komparativ)
+Nieren|الكِلى|pl|die Niere
+Nierenstein|حصوة الكلى|m|der Nierenstein
+nimm|خذ (صيغة الأمر من nehmen)|v|nehmen (Imperativ)
+Niveau|المستوى (اللغوي)|n|das Niveau
+Notdienst|الخدمة المناوبة / الطوارئ|m|der Notdienst
+Notdienst-Installateur|سباك الطوارئ المناوب|m|der Notdienst-Installateur
+Notdienstgebühr|رسوم الخدمة المناوبة|f|die Notdienstgebühr
+Notizen|الملاحظات|pl|die Notiz
+notwendige|ضرورية / لازمة|adj|notwendig
+Obergrenze|الحدّ الأقصى|f|die Obergrenze
+obwohl|رغم أن / على الرغم من أن|conj|obwohl
+Office|مكتب (في: International Office = المكتب الدولي)|n|das Office
+Ölfilter|فلتر الزيت|m|der Ölfilter
+Online-Terminvergabe|نظام حجز المواعيد عبر الإنترنت|f|die Online-Terminvergabe
+Organisation|التنظيم|f|die Organisation
+Passnummer|رقم جواز السفر|f|die Passnummer
+Passwörter|كلمات المرور|pl|das Passwort
+Pflegedienst|خدمة التمريض والرعاية المنزلية|m|der Pflegedienst
+Pflegegeld|بدل الرعاية المالي|n|das Pflegegeld
+Pflegegrad|درجة الرعاية (من 1 إلى 5)|m|der Pflegegrad
+Pflegekasse|صندوق التأمين للرعاية|f|die Pflegekasse
+pflegen|يرعى / يعتني بمريض أو مسنّ|v|pflegen
+Pflegestützpunkt|مركز استشارات الرعاية المجاني|m|der Pflegestützpunkt
+Pflegetagebuch|مذكّرات الرعاية اليومية|n|das Pflegetagebuch
+Phishing-Meldeadresse|عنوان البريد للإبلاغ عن رسائل التصيّد|f|die Meldeadresse
+Phishing-Versuch|محاولة تصيّد إلكتروني احتيالية|m|der Phishing-Versuch
+Picknick|نزهة طعام في الهواء الطلق|n|das Picknick
+piept|يصدر صوت صفير (تنبيه إلكتروني)|v|piepen
+Polster|مبلغ احتياطي صغير (أمان مالي)|n|das Polster
+Postmappe|ملف الرسائل المدرسية في حقيبة الطفل|f|die Postmappe
+Praktikums|التدريب العملي (مضاف إليه)|n|das Praktikum
+Praktikumsbescheinigung|شهادة التدريب العملي|f|die Praktikumsbescheinigung
+Preistabelle|جدول الأسعار والرسوم|f|die Preistabelle
+Profiltiefe|عمق نقشة الإطار|f|die Profiltiefe
+Programm|البرنامج (الحاسوبي)|n|das Programm
+Projekte|المشاريع|pl|das Projekt
+provisorische|مؤقتة (حشوة مؤقتة)|adj|provisorisch
+Prüfungen|الامتحانات|pl|die Prüfung
+Puls|النبض|m|der Puls
+Push-Benachrichtigung|إشعار فوري على الهاتف|f|die Push-Benachrichtigung
+Qualifikationsanalyse|تحليل الكفاءة العملية (للمعادلة عند نقص الشهادات)|f|die Qualifikationsanalyse
+qualifiziertes|مفصّلة (شهادة خبرة تتضمن تقييم الأداء)|adj|qualifiziert
+Radmuttern|صواميل العجلات|pl|die Radmutter
+Reaktion|ردّ الفعل / الاستجابة|f|die Reaktion
+Reem|ريم (اسم علم)|f|Vorname
+regelmäßige|منتظمة (طلق منتظم)|adj|regelmäßig
+Regionalzügen|القطارات الإقليمية|pl|der Regionalzug
+Reha|إعادة التأهيل الطبي|f|die Reha (Rehabilitation)
+Reha-Klinik|عيادة إعادة التأهيل الطبي|f|die Reha-Klinik
+reiche|أقدّم (مع ein: einreichen = يقدّم طلباً/أوراقاً)|v|einreichen
+Reifenwechsel|تغيير الإطارات|m|der Reifenwechsel
+reines|بحت / فقط (حساب رصيد فقط)|adj|rein
+reingestellt|عرضه للبيع (على موقع إعلانات)|v|reinstellen (Partizip II)
+Rentenversicherungsverlauf|كشف اشتراكات التأمين التقاعدي|m|der Rentenversicherungsverlauf
+Richter|ريختر (اسم عائلة)|m|Nachname
+Rohr|الأنبوب / الماسورة|n|das Rohr
+Rücklastschriftgebühr|رسوم إرجاع عملية سحب بنكي فاشلة|f|die Rücklastschriftgebühr
+Rückzahlung|السداد / إعادة المبلغ|f|die Rückzahlung
+rund|على مدار (في: rund um die Uhr = على مدار الساعة)|adv|rund
+sah|بدا (الماضي من aussehen)|v|sehen / aussehen (Präteritum)
+Satzung|اللائحة التنظيمية (للمدينة/البلدية)|f|die Satzung
+schafft|يقدر على / ينجز|v|schaffen
+Schreibtischstuhls|كرسي المكتب (مضاف إليه)|m|der Schreibtischstuhl
+schriftliches|مكتوب / خطي (كتاب رسمي)|adj|schriftlich
+Schufa|مؤسسة شوفا لتقييم الملاءة المالية في ألمانيا|f|die Schufa
+Schufa-Auskunft|شهادة شوفا (تقرير الملاءة المالية)|f|die Schufa-Auskunft
+Schul-App|تطبيق المدرسة للتواصل مع الأهل|f|die Schul-App
+Schulabschluss|الشهادة المدرسية|m|der Schulabschluss
+Schulbegleiter|المرافق المدرسي|m|der Schulbegleiter
+Schulfesten|الحفلات المدرسية|pl|das Schulfest
+Schuster|شوستر (اسم عائلة)|m|Nachname
+Schüttelfrost|القشعريرة (الرجفة الشديدة مع الحمّى)|m|der Schüttelfrost
+Schutzschuhe|أحذية السلامة المهنية|pl|der Schutzschuh
+schwärze|أسوّد / أخفي (تفاصيل في وثيقة)|v|schwärzen
+Score|درجة التقييم الائتماني (في شوفا)|m|der Score
+See|البحيرة|m|der See
+Semester|الفصل الدراسي الجامعي|n|das Semester
+Semesterbeginn|بداية الفصل الدراسي|m|der Semesterbeginn
+Semesterferien|العطلة بين الفصول الدراسية|pl|die Semesterferien
+Sendung|الشحنة / الطرد|f|die Sendung
+SEPA-Raums|منطقة التحويل الأوروبي الموحّد SEPA (مضاف إليه)|m|der SEPA-Raum
+Serviceheft|دفتر صيانة السيارة|n|das Serviceheft
+siebte|السابع (اليوم السابع من الشهر)|num|siebte
+sinnvolle|منطقي / مفيد|adj|sinnvoll
+Software|البرنامج الحاسوبي / البرمجيات|f|die Software
+sogenannte|ما يُسمّى بـ|adj|sogenannt
+Sommersemester|الفصل الدراسي الصيفي|n|das Sommersemester
+sowie|وكذلك / بالإضافة إلى|conj|sowie
+Sozialdienst|قسم الخدمة الاجتماعية (في المستشفى)|m|der Sozialdienst
+Sparkasse|مصرف شباركاسه الألماني|f|die Sparkasse
+spart|يوفّر (وقتاً أو مالاً)|v|sparen
+speichere|أحفظ (رقماً على الهاتف)|v|speichern
+Sperr-Notruf|رقم الطوارئ لإيقاف البطاقات البنكية|m|der Sperr-Notruf
+speziellen|خاصّة / مخصّصة|adj|speziell
+Spiel|في: ins Spiel kommen = يدخل في الإجراء/الدور|n|das Spiel
+Sprachförderung|الدعم اللغوي (دروس تقوية في اللغة)|f|die Sprachförderung
+Sprachkurs|دورة اللغة|m|der Sprachkurs
+Sprechstunde|ساعات الاستشارة / المعاينة|f|die Sprechstunde
+staatliche|حكومية / تابعة للدولة|adj|staatlich
+stammen|تأتي من / صادرة عن|v|stammen
+Standort|الموقع الجغرافي (GPS)|m|der Standort
+stärker|أقوى (مقارنة من stark)|adj|stark (Komparativ)
+starkes|قويّ (مسكّن قويّ)|adj|stark
+Station|المحطة / خزانة الطرود|f|die Station
+stationär|مع إقامة ومبيت في المستشفى/العيادة|adj|stationär
+stattdessen|بدلاً من ذلك|adv|stattdessen
+steige|أصعد (الدرج)|v|steigen
+Steine|الحصوات (حصوات الكلى)؛ الأحجار|pl|der Stein
+Stellenanzeigen|إعلانات الوظائف|pl|die Stellenanzeige
+stellt|يقدّم (طلباً) / يضع|v|stellen
+Steuerklassen|الفئات الضريبية|pl|die Steuerklasse
+Stipendien|المنح الدراسية|pl|das Stipendium
+Straßenbahn|الترام / القطار الكهربائي داخل المدينة|f|die Straßenbahn
+Studienfinanzierung|تمويل الدراسة الجامعية|f|die Studienfinanzierung
+Studienkolleg|السنة التحضيرية للجامعة في ألمانيا|n|das Studienkolleg
+studienvorbereitende|تحضيرية للدراسة الجامعية|adj|studienvorbereitend
+studieren|يدرس في الجامعة|v|studieren
+Studierendenstatus|وضع الطالب الجامعي القانوني|m|der Studierendenstatus
+Studierendenwerk|مكتب شؤون الطلاب الجامعيين|n|das Studierendenwerk
+studierst|تدرس في الجامعة (أنت)|v|studieren
+Stundenplan|جدول المحاضرات / الحصص|m|der Stundenplan
+Sturz|السقوط / الوقعة|m|der Sturz
+SWIFT-Code|رمز سويفت للتحويلات البنكية الدولية|m|der SWIFT-Code
+TAE-Dose|مقبس الهاتف والإنترنت الجداري في ألمانيا|f|die TAE-Dose
+Tagesausflug|رحلة ليوم واحد|m|der Tagesausflug
+Tageskurs|سعر الصرف اليومي|m|der Tageskurs
+TAN|رمز التأكيد البنكي لمرة واحدة|f|die TAN
+TANs|رموز التأكيد البنكية|pl|die TAN
+Tariq|طارق (اسم علم)|m|Vorname
+Tätigkeiten|المهام / الأنشطة المهنية|pl|die Tätigkeit
+Technikertermin|موعد حضور الفني|m|der Technikertermin
+technischen|تقنية / فنية|adj|technisch
+Teilnehmer|المشاركون (في دورة)|pl|der Teilnehmer
+telc|مؤسسة امتحانات اللغة المعتمدة telc|f|telc (Prüfung)
+Terminen|المواعيد|pl|der Termin
+TestDaF|امتحان اللغة الألمانية للدراسة الجامعية|m|der TestDaF
+Tests|الاختبارات|pl|der Test
+tippe|اضغط / انقر (على الشاشة)|v|tippen
+tippen|يضغط / ينقر (على الشاشة)|v|tippen
+Tresen|مكتب الاستقبال (الكاونتر)|m|der Tresen
+Überblick|النظرة الشاملة / المتابعة الواضحة|m|der Überblick
+überfordern|يُجهد فوق الطاقة|v|überfordern
+Übergangsgeld|البدل المالي الانتقالي (أثناء إعادة التأهيل)|n|das Übergangsgeld
+übernachten|يبيت / يقضي الليلة|v|übernachten
+Übersetzern|المترجمون (مجرور)|pl|der Übersetzer
+Übersetzungen|الترجمات|pl|die Übersetzung
+übertragen|ينقل (بطاقة الإقامة لجواز جديد)|v|übertragen
+überwiesen|حوّل (طبياً أو بنكياً)|v|überweisen (Partizip II)
+überzeugt|يقنع|v|überzeugen
+Übung|التدريب / التمرين|f|die Übung
+umgerechnet|مُحوَّل (إلى عملة أخرى)|v|umrechnen (Partizip II)
+umschalten|يحوّل الخط / يبدّل الاتصال|v|umschalten
+Uni|الجامعة (اختصار Universität)|f|die Uni
+uni-assist|بوابة فحص الشهادات الأجنبية للجامعات الألمانية|n|uni-assist
+Universitäten|الجامعات|pl|die Universität
+Unterbauch|أسفل البطن|m|der Unterbauch
+unterrichten|يدرّس / يعلّم|v|unterrichten
+unterstützt|يدعم / يساعد|v|unterstützen
+unverändert|دون تغيير|adv|unverändert
+Urinprobe|عيّنة البول|f|die Urinprobe
+VB|السعر قابل للتفاوض (اختصار Verhandlungsbasis)|f|die Verhandlungsbasis
+verbindet|يتّصل بـ / يربط|v|verbinden
+vereinbaren|يتّفق على / يحدّد (موعداً أو تقسيطاً)|v|vereinbaren
+vereinbart|يحدّد (موعداً)|v|vereinbaren
+verfällt|يُلغى تلقائياً / تسقط صلاحيته|v|verfallen
+Verfügbarkeit|التوفّر / إمكانية التوصيل|f|die Verfügbarkeit
+Verfügung|في: zur Verfügung stellen = يوفّر / يضع تحت التصرف|f|die Verfügung
+Vergütung|الراتب / المكافأة|f|die Vergütung
+verkürzte|مختصرة (مدة تدريب مختصرة)|adj|verkürzt
+verlängert|يُمدَّد / يُجدَّد|v|verlängern (Partizip II)
+Vermieter-Bescheinigung|شهادة مخصّصة للمؤجّرين (من شوفا)|f|die Bescheinigung
+verschiedene|مختلفة / متعدّدة|adj|verschieden
+verständliche|واضحة / مفهومة|adj|verständlich
+vertraulichen|سرّية / خاصة|adj|vertraulich
+verwalten|يدير (اشتراكاً أو حساباً)|v|verwalten
+Visumantrag|طلب التأشيرة (الفيزا)|m|der Visumantrag
+vollständigen|الكامل (الاسم الكامل)|adj|vollständig
+voraussichtliche|المتوقّع / المُحتمل|adj|voraussichtlich
+vorbeikommt|يأتي / يمرّ لزيارة أو خدمة|v|vorbeikommen
+vorbereitenden|تحضيري (دورة تحضيرية)|adj|vorbereitend
+Vorgesetztenwechsel|تغيير المدير المباشر|m|der Vorgesetztenwechsel
+vorlesungsfreien|فترة العطلة دون محاضرات|adj|vorlesungsfrei
+Vorlesungszeit|فترة المحاضرات الجامعية|f|die Vorlesungszeit
+vorliegen|يكون موجوداً / متوفّراً (في الملف)|v|vorliegen
+Vormieters|المستأجر السابق (مضاف إليه)|m|der Vormieter
+Vorsprache|الحضور الشخصي في الدائرة الرسمية|f|die Vorsprache
+wählst|تختار (أنت)|v|wählen
+Warnung|التنبيه / التحذير|f|die Warnung
+Warterei|الانتظار الطويل المزعج|f|die Warterei
+Wartezeit|وقت الانتظار|f|die Wartezeit
+Wasserschaden|ضرر تسرّب المياه|m|der Wasserschaden
+Wassim|وسيم (اسم علم)|m|Vorname
+Wege|الطرق / الحلول|pl|der Weg
+Wehen|طلق الولادة / المخاض|pl|die Wehe
+weiterleiten|يحوّل / يعيد إرسال (رسالة أو طلب)|v|weiterleiten
+weiterverwenden|يستمرّ في استخدامه|v|weiterverwenden
+Wellen|موجات (الألم على شكل موجات)|pl|die Welle
+wen|مَن (في حالة النصب: an wen = إلى مَن)|pron|wer (Akkusativ)
+Werkstudentenstelle|وظيفة طالب جامعي في مجال دراسته|f|die Werkstudentenstelle
+Werktage|أيام العمل|pl|der Werktag
+wertvollen|قيّمة / ثمينة (معلومة قيّمة)|adj|wertvoll
+widerspiegeln|يعكس / يُظهر بوضوح|v|widerspiegeln
+Widerstand|المقاومة (في الدراجة الثابتة)|m|der Widerstand
+Wohnadresse|عنوان السكن|f|die Wohnadresse
+Wohnraum|مساحة السكن / المسكن|m|der Wohnraum
+wohnst|تسكن (أنت)|v|wohnen
+Yasmin|ياسمين (اسم علم)|f|Vorname
+Youssef|يوسف (اسم علم)|m|Vorname
+zahlreich|بعدد كبير|adv|zahlreich
+Zaid|زيد (اسم علم)|m|Vorname
+Zeichnungen|الرسومات (التقنية)|pl|die Zeichnung
+zertifizierte|معتمدة رسمياً (دورات)|adj|zertifiziert
+Zeugnis|الشهادة (العملية أو الدراسية)|n|das Zeugnis
+Zeugnissen|الشهادات (مجرور)|pl|das Zeugnis
+zinslosen|بدون فوائد (قرض بلا فوائد)|adj|zinslos
+zugedreht|أغلق (الصمّام/الصنبور)|v|zudrehen (Partizip II)
+Zugverbindungen|خطوط ومواعيد القطارات|pl|die Zugverbindung
+zusammengearbeitet|عمل معاً / تعاون|v|zusammenarbeiten (Partizip II)
+zuschicken|يرسل (وثيقة بالبريد)|v|zuschicken
+zuständigen|المختصّة / المسؤولة|adj|zuständig
+zustimmt|يوافق على|v|zustimmen
+zuzahlen|يدفع مساهمة مالية إضافية|v|zuzahlen
+Zuzahlungen|المساهمات المالية الإضافية|pl|die Zuzahlung
+Zwecke|الأغراض (لأغراض خاصة)|pl|der Zweck
+zweites|ثانٍ (طفل ثانٍ)|num|zweite
+Zwischenzeugnis|شهادة خبرة مرحلية (أثناء العمل)|n|das Zwischenzeugnis
+zwölften|الثاني عشر (من الشهر)|num|zwölfte

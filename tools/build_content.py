@@ -190,7 +190,7 @@ def main():
             if d['id'] in allids: err(f'duplicate id {d["id"]}')
             allids.add(d['id'])
         if ds:
-            hdr = {'med': 'Liste A – Beim Arzt (50 Dialoge)', 'amt': 'Liste B – Jobcenter, Sozialamt & Beratungsstellen (50 Dialoge)', 'int': 'Liste C – Vorstellungsgespräche & Behördengespräche (50 Dialoge)', 'top': 'Liste D – Die gefragtesten Alltagsgespräche (50 Dialoge)', 'isl': 'Liste E – Fragen zum Islam im Alltag (Sprachübung, keine Fatwa)'}[col]
+            hdr = {'med': 'Liste A – Beim Arzt', 'amt': 'Liste B – Jobcenter, Sozialamt & Beratungsstellen', 'int': 'Liste C – Vorstellungsgespräche & Behördengespräche', 'top': 'Liste D – Die gefragtesten Alltagsgespräche', 'isl': 'Liste E – Fragen zum Islam im Alltag (Sprachübung, keine Fatwa)'}[col]
             open(os.path.join(D, f'{col}.js'), 'w', encoding='utf-8').write(
                 f'/* {hdr}\n   automatisch erzeugt aus content/{col}_*.txt mit tools/build_content.py – bitte dort bearbeiten.\n   Format: siehe data/README.md */\nDA.addDialogues([\n' + ',\n'.join(emit_dialogue(d, col) for d in ds) + '\n]);\n')
         stats[col] = len(ds)

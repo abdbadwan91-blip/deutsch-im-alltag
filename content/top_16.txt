@@ -1,0 +1,327 @@
+# Neue Dialoge: Internet & Digitales, Finanzen, Wohnen, Auto & Verkehr (top76–top85)
+
+=== top76 | 1 | digital | Etwas über Kleinanzeigen kaufen und abholen | شراء واستلام غرض عبر إعلانات Kleinanzeigen
+@ السيد رامي وجد كرسي مكتب مستعملاً على موقع Kleinanzeigen، ويصل إلى بيت البائع لمعاينته ودفع ثمنه نقداً.
+A = Verkäufer | بائع على Kleinanzeigen | m
+B = Rami | مشترٍ | m
+B: Guten Tag! | Ich bin Rami — wir haben wegen des Schreibtischstuhls auf Kleinanzeigen geschrieben. || نهارك سعيد! | أنا رامي — تواصلنا بخصوص كرسي المكتب على موقع Kleinanzeigen.
+A: Hallo, Rami! | Schön, dass du pünktlich bist. | Komm kurz in den Flur, hier steht der Stuhl schon bereit. || مرحباً يا رامي! | جميل أنك جئتَ في الموعد. | تفضّل لحظة إلى الممر، ها هو الكرسي جاهز هنا.
+B: Danke! | Er sieht wirklich noch sehr gepflegt aus. | Darf ich ihn kurz ausprobieren? || شكراً! | يبدو بالفعل بحالة ممتازة ومعتنى به جداً. | هل يُسمح لي بتجربته سريعاً؟
+A: Klar, setz dich ruhig drauf und teste die Höhenverstellung und die Rollen. || طبعاً، اجلس عليه بهدوء وجرّب تعديل الارتفاع والعجلات.
+B: Alles funktioniert einwandfrei, nur an der rechten Armlehne ist ein kleiner Kratzer. || كل شيء يعمل بلا أي مشكلة، فقط على مسند الذراع الأيمن هناك خدش صغير.
+A: Ja, genau, den hatte ich auch auf dem dritten Foto gezeigt. | Deswegen habe ich ihn für fünfundvierzig Euro VB reingestellt. || نعم، بالضبط، كنتُ قد أظهرتُه أيضاً في الصورة الثالثة. | ولهذا عرضتُه بخمسة وأربعين يورو قابلاً للتفاوض (VB).
+B: Wären vierzig Euro für dich in Ordnung? | Ich habe es genau passend bar dabei. || هل أربعون يورو مناسبة لك؟ | معي المبلغ نقداً بالضبط.
+A: Vierzig Euro ist fair, einverstanden! || أربعون يورو مبلغ عادل، موافق!
+B: Super, hier bitte — zweimal zwanzig Euro. | Vielen Dank! || رائع، تفضّل — ورقتان من فئة عشرين يورو. | شكراً جزيلاً!
+A: Danke dir auch! | Passt der Stuhl in dein Auto? | Wenn du willst, helfe ich kurz beim Tragen. || شكراً لك أيضاً! | هل يتّسع الكرسي في سيارتك؟ | إذا أردت، أساعدك سريعاً في حمله.
+B: Das ist sehr nett, aber er ist nicht schwer — ich schaffe das allein. | Schönes Wochenende! || هذا لطيف جداً، لكنه ليس ثقيلاً — أستطيع حمله وحدي. | عطلة نهاية أسبوع سعيدة!
+p: sehr gepflegt aussehen = يبدو بحالة ممتازة ومعتنى به
+p: einwandfrei funktionieren = يعمل بلا أيّ عيب
+p: VB (Verhandlungsbasis) = السعر قابل للتفاوض
+p: es passend bar dabei haben = معه المبلغ نقداً بالضبط
+p: beim Tragen helfen = يساعد في الحمل
+p: ein kleiner Kratzer = خدش صغير
+v: der Schreibtischstuhl, -¨e = كرسي المكتب
+v: gepflegt = معتنى به / بحالة جيدة
+v: die Höhenverstellung = تعديل الارتفاع
+v: der Kratzer, - = الخدش
+v: die Verhandlungsbasis (VB) = قابل للتفاوض
+v: passend = بالضبط (بدون باقي)
+tip: في إعلانات «Kleinanzeigen» في ألمانيا: «VB» تعني قابل للتفاوض، و«Festpreis» تعني سعر ثابت، و«Nur Abholung» تعني استلام شخصي فقط. عند الشراء من غرباء، أفضل وأأمن طريقة هي المعاينة الشخصية والدفع نقداً عند الاستلام.
+q: Was steht in der Anzeige hinter 45 Euro? || ماذا كان مكتوباً بجانب 45 يورو في الإعلان؟ || Kostenlos ;; *VB (Verhandlungsbasis) ;; Festpreis || يعني أن السعر قابل للتفاوض.
+q: Auf welchen Preis einigen sich beide? || على أيّ سعر اتفق الاثنان؟ || Fünfzig Euro ;; *Vierzig Euro ;; Zwanzig Euro || أربعون يورو نقداً.
+q: Welchen kleinen Mangel bemerkt Rami? || ما العيب الصغير الذي يلاحظه رامي؟ || Eine Rolle fehlt ;; *Ein kleiner Kratzer an der rechten Armlehne ;; Der Stuhl ist kaputt || خدش صغير على مسند الذراع الأيمن.
+t: Ergänzen Sie: „Ich habe es genau passend … dabei.“ || أكمل || bar || bar || «bar» = نقداً.
+
+=== top77 | 2 | digital | Online-Betrug: Verdächtige SMS von der Bank melden | احتيال إلكتروني: الإبلاغ عن رسالة مشبوهة باسم البنك
+@ السيدة سمر وصلتها رسالة نصية مشبوهة تدّعي أنها من بنكها وتطلب الضغط على رابط لتحديث بياناتها، فتتصل فوراً برقم البنك الرسمي للتحقق.
+A = Bankmitarbeiterin | موظفة خدمة العملاء في البنك | f
+B = Samar | عميلة في البنك | f
+A: Sparkasse Kundenservice, guten Tag! | Wie kann ich Ihnen helfen? || خدمة عملاء شباركاسه، نهاركِ سعيد! | كيف يمكنني مساعدتكِ؟
+B: Guten Tag! | Ich habe gerade eine komische SMS bekommen, angeblich von meiner Bank. | Dort steht, mein Online-Banking wird gesperrt, wenn ich nicht sofort auf einen Link klicke. || نهاركِ سعيد! | وصلتني للتوّ رسالة SMS غريبة، يُزعَم أنها من بنكي. | مكتوب فيها أن حسابي الإلكتروني سيُغلق إذا لم أضغط فوراً على رابط.
+A: Gut, dass Sie uns direkt anrufen! | Haben Sie schon auf den Link geklickt oder eine TAN eingegeben? || جيد أنكِ تتصلين بنا مباشرة! | هل ضغطتِ بالفعل على الرابط أو أدخلتِ رمز تأكيد (TAN)؟
+B: Nein, zum Glück nicht! | Die Internetadresse sah irgendwie merkwürdig aus, deshalb war ich misstrauisch. || لا، لحسن الحظ لم أفعل! | عنوان الموقع بدا غريباً نوعاً ما، ولذلك شككتُ في الأمر.
+A: Sie haben genau richtig gehandelt! | Das ist ein klassischer Phishing-Versuch. | Wir schicken niemals SMS mit einem Link, über den Sie Passwörter oder TANs eingeben sollen. || لقد تصرّفتِ بشكل صحيح تماماً! | هذه محاولة تصيّد احتيالي (Phishing) كلاسيكية. | نحن لا نرسل أبداً رسائل SMS فيها رابط لتدخلي عبره كلمات مرور أو رموز TAN.
+B: Was soll ich jetzt mit der SMS machen? || ماذا أفعل الآن بالرسالة النصية؟
+A: Löschen Sie die Nachricht am besten sofort und blockieren Sie die Absendernummer. | Sie können uns die Nachricht auch an unsere Phishing-Meldeadresse weiterleiten. || من الأفضل أن تحذفي الرسالة فوراً وتحظري رقم المرسل. | يمكنكِ أيضاً تحويل الرسالة إلى عنوان الإبلاغ عن التصيّد الخاص بنا.
+B: Und was wäre, wenn jemand aus Versehen doch seine Daten eingegeben hätte? || وماذا لو أن شخصاً أدخل بياناته بالخطأ فعلاً؟
+A: Dann muss man sofort das Online-Banking und die Karte sperren lassen — rund um die Uhr über den Sperr-Notruf 116 116 — und Anzeige bei der Polizei erstatten. || عندها يجب إيقاف الحساب الإلكتروني والبطاقة فوراً — على مدار الساعة عبر رقم الإيقاف الطارئ 116 116 — وتقديم بلاغ لدى الشرطة.
+B: Diese Nummer speichere ich mir gleich ab. | Vielen Dank für Ihre schnelle Hilfe! || سأحفظ هذا الرقم عندي فوراً. | شكراً جزيلاً على مساعدتكِ السريعة!
+p: auf einen Link klicken = يضغط على رابط
+p: misstrauisch sein = يشكّ / يكون حذراً
+p: ein klassischer Phishing-Versuch = محاولة تصيّد احتيالي كلاسيكية
+p: die Absendernummer blockieren = يحظر رقم المرسل
+p: die Karte sperren lassen = يوقف (يجمّد) البطاقة
+p: rund um die Uhr = على مدار الساعة (24 ساعة)
+v: der Betrug = الاحتيال / النصب
+v: verdächtig = مشبوه
+v: misstrauisch = متشكّك / حذر
+v: das Phishing = التصيّد الإلكتروني (سرقة البيانات)
+v: sperren = يوقف / يحظر / يجمّد
+v: der Sperr-Notruf = رقم الطوارئ لإيقاف البطاقات
+tip: في ألمانيا تنتشر رسائل SMS وإيميلات مزيفة باسم البنوك وDHL وFinanzamt. القاعدة الذهبية: لا تضغط على أي رابط في رسالة تهددك بإغلاق الحساب، وافتح تطبيق البنك الرسمي بنفسك أو اتصل بالرقم المطبوع خلف بطاقتك. والرقم المجاني لإيقاف البطاقات في ألمانيا هو 116 116.
+q: Was stand in der verdächtigen SMS? || ماذا كان مكتوباً في الرسالة المشبوهة؟ || Dass sie Geld gewonnen hat ;; *Dass ihr Online-Banking gesperrt wird, wenn sie nicht auf einen Link klickt ;; Dass die Filiale umzieht || تهديد بإغلاق الحساب الإلكتروني للضغط على رابط.
+q: Hat Frau Samar auf den Link geklickt? || هل ضغطت السيدة سمر على الرابط؟ || Ja, zweimal ;; *Nein, zum Glück nicht ;; Sie hat ihre PIN geschickt || لم تضغط لأنها شكّت في العنوان.
+q: Welche Nummer hilft rund um die Uhr beim Kartensperren? || ما الرقم الذي يساعد على مدار الساعة في إيقاف البطاقات؟ || 115 ;; *116 116 ;; 11880 || رقم الطوارئ لإيقاف البطاقات في ألمانيا.
+t: Ergänzen Sie: „Das ist ein klassischer … .“ || أكمل || phishing-versuch || Phishing-Versuch || «Phishing-Versuch» = محاولة تصيّد احتيالي.
+
+=== top78 | 1 | digital | Ein Paket an der Packstation abholen | استلام طرد من خزانة الطرود (Packstation)
+@ السيد عدنان يقف لأول مرة أمام خزانة طرود DHL (Packstation) ويحتاج مساعدة صغيرة من سيدة تقف بجانبه لفتح الخزانة بالتطبيق.
+A = Passantin | سيدة تستخدم الخزانة | f
+B = Adnan | مستلم طرد | m
+B: Entschuldigung, kennen Sie sich mit dieser Packstation aus? | Ich benutze sie heute zum ersten Mal und finde hier gar keinen Bildschirm. || عفواً، هل تعرفين كيف تعمل خزانة الطرود هذه؟ | أستخدمها اليوم لأول مرة ولا أجد هنا أيّ شاشة أصلاً.
+A: Hallo! | Ja, kein Problem — das ist eine neuere Packstation, die funktioniert nur über die DHL-App und Bluetooth. || مرحباً! | نعم، لا مشكلة — هذه خزانة طرود أحدث، وتعمل فقط عبر تطبيق DHL والبلوتوث.
+B: Ach so! | Die App habe ich schon installiert, und ich habe auch eine Abholbenachrichtigung per E-Mail bekommen. || آه هكذا! | التطبيق ثبّتُّه بالفعل، ووصلني أيضاً إشعار استلام عبر البريد الإلكتروني.
+A: Super! | Dann schalten Sie zuerst Bluetooth und den Standort auf Ihrem Handy ein. || رائع! | إذن شغّل أولاً البلوتوث والموقع (GPS) على هاتفك.
+B: Beides ist jetzt an. | Und wie geht es weiter? || كلاهما مشغّل الآن. | وكيف أتابع؟
+A: Öffnen Sie in der App Ihre Sendung und tippen Sie auf „Fach öffnen“. | Das Handy verbindet sich dann automatisch mit der Station. || افتح شحنتك في التطبيق واضغط على «فتح الدرج» (Fach öffnen). | سيتّصل الهاتف عندها تلقائياً بالمحطة.
+B: Oh, es piept — und da links ist gerade ein Fach aufgesprungen! || أوه، يصدر صوتاً — وهناك على اليسار انفتح درج للتوّ!
+A: Genau das ist Ihres! | Nehmen Sie Ihr Paket heraus und drücken Sie die Tür danach wieder fest zu. || هذا هو درْجك بالضبط! | أخرج طردك وأغلق الباب بعدها بقوة مرة أخرى.
+B: Wie viele Tage bleibt ein Paket eigentlich in der Packstation, wenn man mal keine Zeit hat? || كم يوماً يبقى الطرد عادةً في خزانة الطرود إذا لم يكن لدى الشخص وقت؟
+A: Meistens sieben Kalendertage — das genaue Datum steht aber immer direkt in der App. || غالباً سبعة أيام تقويمية — لكن التاريخ الدقيق مكتوب دائماً مباشرة في التطبيق.
+B: Super, das war ja total einfach! | Vielen Dank für Ihre freundliche Hilfe! || رائع، كان ذلك سهلاً للغاية! | شكراً جزيلاً على مساعدتكِ اللطيفة!
+p: sich mit etwas auskennen = يعرف كيف يعمل شيء ما
+p: zum ersten Mal benutzen = يستخدمه لأول مرة
+p: Bluetooth und Standort einschalten = يشغّل البلوتوث والموقع
+p: auf „Fach öffnen“ tippen = يضغط على «فتح الدرج»
+p: die Tür fest zudrücken = يغلق الباب بإحكام
+p: die Abholbenachrichtigung = إشعار الاستلام
+v: die Packstation, -en = خزانة الطرود الآلية
+v: der Bildschirm, -e = الشاشة
+v: der Standort = الموقع الجغرافي (GPS)
+v: die Sendung, -en = الشحنة / الطرد
+v: das Fach, -¨er = الدرج / الخزانة الصغيرة
+v: aufspringen = ينفتح فجأة (الباب/الدرج)
+tip: الخزانات الحديثة في ألمانيا (App-gesteuerte Packstation) لا تحتوي على شاشة أو لوحة مفاتيح، وتحتاج فقط إلى تطبيق DHL مع تشغيل البلوتوث والموقع. تذكّر دائماً إغلاق باب الدرج جيداً بعد أخذ الطرد.
+q: Warum findet Herr Adnan keinen Bildschirm an der Packstation? || لماذا لا يجد السيد عدنان شاشة على خزانة الطرود؟ || Der Bildschirm ist kaputt ;; *Diese neuere Packstation funktioniert nur über App und Bluetooth ;; Es ist ein Briefkasten || لأنها من النوع الحديث الذي يعمل بالتطبيق والبلوتوث فقط.
+q: Was muss er auf dem Handy einschalten? || ماذا يجب أن يشغّل على هاتفه؟ || Die Taschenlampe ;; *Bluetooth und den Standort ;; Den Flugmodus || البلوتوث وتحديد الموقع.
+q: Was muss er tun, nachdem er das Paket herausgenommen hat? || ماذا يجب أن يفعل بعد إخراج الطرد؟ || Die Tür offen lassen ;; *Die Tür wieder fest zudrücken ;; Die Polizei rufen || إغلاق باب الدرج بإحكام.
+t: Ergänzen Sie: „Da links ist gerade ein … aufgesprungen!“ || أكمل || fach || Fach || «Fach» = الدرج / الخزانة الصغيرة.
+
+=== top79 | 2 | digital | Internet-Anschluss in der neuen Wohnung einrichten | توصيل الإنترنت المنزلي في الشقة الجديدة
+@ السيد إياد انتقل إلى شقة جديدة ويتصل بشركة الإنترنت ليطلب نقل خط الإنترنت (Umzug) ومعرفة إن كان يحتاج إلى فني.
+A = Berater | موظف خدمة العملاء بشركة الإنترنت | m
+B = Iyad | عميل | m
+A: Kundenservice, mein Name ist Schuster, guten Tag! || خدمة العملاء، اسمي شوستر، نهارك سعيد!
+B: Guten Tag, Herr Schuster! | Ich ziehe nächsten Monat um und möchte meinen Internetvertrag an die neue Adresse mitnehmen. || نهارك سعيد يا سيد شوستر! | سأنتقل الشهر القادم وأريد نقل عقد الإنترنت الخاص بي إلى العنوان الجديد.
+A: Gern! | Geben Sie mir bitte die neue Straße, Hausnummer und Postleitzahl, dann prüfe ich sofort die Verfügbarkeit. || بكل سرور! | أعطني من فضلك اسم الشارع الجديد ورقم المبنى والرمز البريدي، فأفحص التوفّر فوراً.
+B: Gartenstraße 18 in 46483 Wesel, zweiter Stock links. || شارع غارتن 18 في 46483 فيزل، الطابق الثاني يسار.
+A: Moment… ja, dort ist Ihr bisheriger DSL-Tarif mit 100 Mbit verfügbar, und sogar Glasfaser liegt schon im Haus. || لحظة… نعم، باقتك الحالية DSL بسرعة 100 ميغابت متوفّرة هناك، بل وحتى الألياف الضوئية (Glasfaser) واصلة بالفعل إلى المبنى.
+B: Super! | Kann ich meinen bisherigen Router weiterverwenden? || رائع! | هل أستطيع الاستمرار في استخدام جهاز الراوتر الحالي الخاص بي؟
+A: Wenn Sie bei Ihrem DSL-Tarif bleiben, ja — einfach in die TAE-Dose stecken. | Brauchen wir einen Technikertermin? | Wissen Sie den Namen des Vormieters? || إذا بقيتَ على باقة DSL، فنعم — فقط توصلُه في مقبس الهاتف (TAE-Dose). | هل نحتاج إلى موعد فني؟ | هل تعرف اسم المستأجر السابق؟
+B: Ja, der Vormieter hieß Herr Brandt. | Warum ist das wichtig? || نعم، المستأجر السابق كان اسمه السيد براندت. | لماذا هذا مهم؟
+A: Mit dem Namen des Vormieters können wir die Leitung oft aus der Ferne umschalten, dann muss gar kein Techniker kommen. || بمعرفة اسم المستأجر السابق نستطيع غالباً تحويل الخط عن بُعد، فلا يضطرّ أي فني للحضور.
+B: Das spart viel Warterei! | Und ab welchem Tag habe ich dort Internet? || هذا يوفّر الكثير من الانتظار! | وابتداءً من أيّ يوم سيكون عندي إنترنت هناك؟
+A: Wenn Sie den Umzug heute anmelden, schalten wir den Anschluss pünktlich zum ersten des Monats frei. | Sie bekommen den genauen Termin per E-Mail. || إذا سجّلتَ الانتقال اليوم، نُفعّل الخط في موعده في الأول من الشهر. | ستتلقّى الموعد الدقيق عبر البريد الإلكتروني.
+p: den Vertrag mitnehmen = ينقل العقد (معه للعنوان الجديد)
+p: die Verfügbarkeit prüfen = يفحص توفّر الخدمة
+p: den Router weiterverwenden = يستمرّ في استخدام الراوتر نفسه
+p: aus der Ferne umschalten = يحوّل الخط عن بُعد
+p: den Anschluss freischalten = يُفعّل خط الإنترنت
+p: das spart viel Warterei = هذا يوفّر الكثير من الانتظار
+v: die Verfügbarkeit = التوفّر / إمكانية التوصيل
+v: die Glasfaser = الألياف الضوئية (إنترنت فائق السرعة)
+v: der Router, - = جهاز الراوتر
+v: der Vormieter, - = المستأجر السابق
+v: die Leitung, -en = خط الاتصال / الكابل
+v: freischalten = يُفعّل (خدمة/خطاً)
+tip: أبلغ شركة الإنترنت بانتقالك (Umzug melden) قبل الانتقال بـ4 إلى 6 أسابيع حتى لا تبقى بلا إنترنت في الشقة الجديدة. ومعرفة اسم «Vormieter» (المستأجر السابق) تختصر غالباً انتظار حضور الفني!
+q: Was möchte Herr Iyad tun? || ماذا يريد السيد إياد أن يفعل؟ || Ein Handy kaufen ;; *Seinen Internetvertrag an die neue Adresse mitnehmen ;; Den Vertrag kündigen || نقل عقد الإنترنت إلى الشقة الجديدة.
+q: Warum fragt der Berater nach dem Namen des Vormieters? || لماذا يسأل الموظف عن اسم المستأجر السابق؟ || Aus Neugier ;; *Damit die Leitung oft aus der Ferne umgeschaltet werden kann ;; Für die Polizei || لتحويل الخط عن بُعد دون الحاجة لفني.
+q: Wann wird der Anschluss freigeschaltet? || متى يُفعَّل الخط في الشقة الجديدة؟ || In einem Jahr ;; *Zum ersten des Monats ;; Gar nicht || في الأول من الشهر القادم.
+t: Ergänzen Sie: „Mit dem Namen des … schalten wir die Leitung aus der Ferne um.“ || أكمل || vormieters || Vormieters || «Vormieter» = المستأجر السابق.
+
+=== top80 | 1 | digital | Online-Termin beim Bürgeramt buchen und verschieben | حجز وتأجيل موعد إلكتروني في مكتب المواطنين
+@ السيد مازن يشرح لجارته السيدة فاطمة كيف تحجز موعداً إلكترونياً في مكتب المواطنين، وكيف تلغيه أو تغيّره بالرابط في البريد الإلكتروني إذا طرأ ظرف.
+A = Mazen | جار يساعد | m
+B = Fatima | جارة | f
+B: Hallo, Mazen! | Du kennst dich doch gut mit Computern aus. | Ich muss meinen Ausweis verlängern, aber im Bürgerbüro geht niemand ans Telefon. || مرحباً يا مازن! | أنت تفهم جيداً في الحواسيب. | عليّ أن أجدّد بطاقتي، لكن لا أحد يردّ على الهاتف في مكتب المواطنين.
+A: Hallo, Fatima! | Ja, heute läuft fast alles über die Online-Terminvergabe auf der Website der Stadt. | Wollen wir das kurz zusammen machen? || مرحباً يا فاطمة! | نعم، اليوم يسير كل شيء تقريباً عبر حجز المواعيد الإلكتروني على موقع المدينة. | هل نفعله سريعاً معاً؟
+B: Oh, das wäre super lieb! | Worauf muss ich zuerst klicken? || أوه، هذا سيكون لطيفاً جداً! | على ماذا يجب أن أضغط أولاً؟
+A: Zuerst wählst du das Anliegen aus — hier steht „Personalausweis beantragen“ — und dann auf „Weiter“. || أولاً تختارين موضوع المعاملة — هنا مكتوب «طلب بطاقة شخصية» — ثم تضغطين على «التالي».
+B: Ah, jetzt sehe ich einen Kalender! | Die grünen Tage sind noch frei, oder? || آه، الآن أرى تقويماً! | الأيام الخضراء ما زالت متاحة، أليس كذلك؟
+A: Genau! | Tippe einfach auf einen grünen Tag und suche dir eine Uhrzeit aus. | Danach trägst du deinen Namen und deine E-Mail-Adresse ein. || بالضبط! | اضغطي فقط على يوم أخضر واختاري وقتاً. | وبعد ذلك تُدخلين اسمكِ وعنوان بريدكِ الإلكتروني.
+B: Fertig! | Jetzt steht hier: „Bitte bestätigen Sie den Termin über den Link in Ihrer E-Mail.“ || انتهيتُ! | الآن مكتوب هنا: «يرجى تأكيد الموعد عبر الرابط في بريدكِ الإلكتروني».
+A: Ganz wichtig: Klicke sofort auf den Bestätigungslink in der E-Mail, sonst verfällt die Reservierung automatisch! || مهم جداً: اضغطي فوراً على رابط التأكيد في البريد الإلكتروني، وإلا فسيُلغى الحجز تلقائياً!
+B: Danke für die Warnung — ich habe gerade bestätigt, und jetzt habe ich eine Vorgangsnummer. | Was mache ich, wenn ich an dem Tag krank werde? || شكراً على التنبيه — لقد أكّدتُ للتوّ، والآن عندي رقم معاملة (Vorgangsnummer). | ماذا أفعل إذا مرضتُ في ذلك اليوم؟
+A: In derselben E-Mail ist unten ein Link zum Stornieren. | Wenn man einen Termin nicht wahrnehmen kann, sollte man ihn immer rechtzeitig absagen, damit jemand anderes ihn bekommt. || في نفس البريد الإلكتروني يوجد في الأسفل رابط للإلغاء. | عندما لا يستطيع الشخص حضور موعد، ينبغي إلغاؤه دائماً في الوقت المناسب حتى يستفيد منه شخص آخر.
+B: Das habe ich jetzt verstanden — beim nächsten Mal schaffe ich es ganz allein! || فهمتُ ذلك الآن — في المرة القادمة سأفعله بنفسي تماماً!
+p: über die Online-Terminvergabe = عبر نظام حجز المواعيد الإلكتروني
+p: das Anliegen auswählen = يختار موضوع المعاملة
+p: auf den Bestätigungslink klicken = يضغط على رابط التأكيد
+p: sonst verfällt die Reservierung = وإلا فسيُلغى الحجز تلقائياً
+p: einen Termin wahrnehmen = يحضر موعداً
+p: rechtzeitig stornieren / absagen = يلغي الموعد في الوقت المناسب
+v: die Online-Terminvergabe = حجز المواعيد الإلكتروني
+v: der Kalender, - = التقويم
+v: der Bestätigungslink, -s = رابط التأكيد
+v: verfallen = يسقط / يُلغى تلقائياً
+v: die Vorgangsnummer, -n = رقم المعاملة / الحجز
+v: stornieren = يُلغي (حجزاً/موعداً)
+tip: في كثير من الدوائر الألمانية (Bürgerbüro, Ausländerbehörde, Kfz-Zulassung) يجب الضغط على رابط التأكيد في الإيميل (غالباً خلال دقائق أو ساعة) وإلا يُحذف الموعد تلقائياً. ولا تنسَ حفظ «Vorgangsnummer» لظهور رقمك على الشاشة عند الحضور!
+q: Was bedeuten die grünen Tage im Kalender? || ماذا تعني الأيام الخضراء في التقويم؟ || Das Amt ist geschlossen ;; *Dort sind noch Termine frei ;; Es ist ein Feiertag || الأيام التي ما زالت فيها مواعيد متاحة.
+q: Warum muss Fatima sofort auf den Bestätigungslink klicken? || لماذا يجب أن تضغط فاطمة فوراً على رابط التأكيد؟ || Sonst kostet es Geld ;; *Sonst verfällt die Reservierung automatisch ;; Sonst löscht sich ihre E-Mail || وإلا فسيُلغى الحجز تلقائياً.
+q: Wie kann man den Termin bei Krankheit wieder absagen? || كيف يمكن إلغاء الموعد عند المرض؟ || Gar nicht ;; *Über den Link zum Stornieren in derselben E-Mail ;; Per Brief || عبر رابط الإلغاء في نفس رسالة الإيميل.
+t: Ergänzen Sie: „Sonst … die Reservierung automatisch!“ || أكمل || verfällt || verfällt || «verfallen» = يُلغى تلقائياً.
+
+=== top81 | 2 | finanzen | Konto überzogen: Gespräch mit dem Bankberater | تجاوز رصيد الحساب: حديث مع مستشار البنك
+@ السيد خالد لاحظ أن حسابه البنكي بالسالب (im Minus) وتُخصَم عليه فوائد مرتفعة، فيتحدث مع مستشار البنك لترتيب الوضع ومنع السحب على المكشوف مستقبلاً.
+A = Bankberater | مستشار في البنك | m
+B = Khalid | عميل في البنك | m
+B: Guten Tag, Herr Peters! | Ich habe gesehen, dass mein Girokonto diesen Monat 250 Euro im Minus ist. | Ich möchte das sofort klären. || نهارك سعيد يا سيد بيترس! | رأيتُ أن حسابي الجاري هذا الشهر بالسالب بمبلغ 250 يورو. | أريد أن أرتّب هذا الأمر فوراً.
+A: Guten Tag, Herr Khalid! | Gut, dass Sie direkt vorbeikommen. | Sie haben den Dispo genutzt, weil zwei Abbuchungen kurz vor Ihrem Gehalt abgebucht wurden. || نهارك سعيد يا سيد خالد! | جيد أنك جئتَ مباشرة. | لقد استُخدم السحب على المكشوف (Dispo) لأن عمليتي سحب خُصِمتا قبل نزول راتبك بوقت قصير.
+B: Genau, das wollte ich eigentlich gar nicht! | Und beim Dispo fallen ja hohe Zinsen an, und ich möchte grundsätzlich keine Zinsen zahlen. || بالضبط، لم أرد ذلك أصلاً! | ومع السحب على المكشوف تُفرَض فوائد مرتفعة، وأنا من حيث المبدأ لا أريد دفع فوائد أبداً.
+A: Das verstehe ich sehr gut. | Sie können Ihren Dispo komplett auf null setzen lassen oder Ihr Konto als reines Guthabenkonto führen. || أتفهم ذلك جيداً. | يمكنك أن تجعل حدّ السحب على المكشوف صفراً بالكامل، أو تدير حسابك كحساب رصيد فقط (Guthabenkonto).
+B: Was passiert dann, wenn einmal nicht genug Geld auf dem Konto ist? || وماذا يحدث عندها إذا لم يكن هناك مال كافٍ في الحساب مرةً؟
+A: Dann wird eine Lastschrift nicht ausgeführt, und es kann eine Rücklastschriftgebühr entstehen. | Deshalb hilft ein kleines Polster auf dem Konto und der richtige Abbuchungstag. || عندها لا تُنفَّذ عملية السحب المباشر، وقد تنتج رسوم إرجاع. | لذلك يساعد وجود مبلغ احتياطي صغير في الحساب وضبط يوم السحب المناسب.
+B: Das ist ein super Tipp! | Ich zahle die 250 Euro heute bar ein, um das Konto sofort auszugleichen, und bitte setzen Sie den Dispo auf null. || هذه نصيحة رائعة! | سأودع الـ250 يورو اليوم نقداً لتسوية الحساب فوراً، ومن فضلك اجعل حدّ السحب على المكشوف صفراً.
+A: Gern, ich bereite das Formular für die Dispo-Änderung direkt vor. | Außerdem können Sie in der Banking-App eine Push-Benachrichtigung bei jeder Abbuchung aktivieren. || بكل سرور، أجهّز استمارة تعديل السحب على المكشوف حالاً. | وإضافةً إلى ذلك يمكنك في تطبيق البنك تفعيل إشعار فوري عند كل عملية سحب.
+B: Perfekt, so behalte ich immer den Überblick! | Vielen Dank, Herr Peters. || ممتاز، هكذا أحتفظ دائماً بالمتابعة الواضحة! | شكراً جزيلاً يا سيد بيترس.
+p: im Minus sein = يكون الحساب بالسالب
+p: den Dispo auf null setzen lassen = يجعل حدّ السحب على المكشوف صفراً
+p: das Konto ausgleichen = يسوّي الحساب (يعيده للموجب)
+p: ein reines Guthabenkonto = حساب رصيد فقط (بلا سحب على المكشوف)
+p: eine Push-Benachrichtigung aktivieren = يفعّل الإشعارات الفورية
+p: den Überblick behalten = يظلّ ملمّاً بالوضع ومتابعاً له
+v: überziehen (Konto) = يتجاوز رصيد الحساب (ينزل للسالب)
+v: der Dispo (Dispositionskredit) = السحب على المكشوف
+v: die Abbuchung, -en = عملية الخصم من الحساب
+v: das Guthabenkonto, -konten = حساب الرصيد الفعلي فقط (دون سالب)
+v: die Lastschrift, -en = السحب البنكي المباشر (SEPA)
+v: der Überblick = النظرة الشاملة / المتابعة
+tip: كثير من الحسابات البنكية في ألمانيا يُفعَّل فيها «Dispo» تلقائياً بعد نزول الراتب، وفوائده مرتفعة جداً. يمكنك في أي وقت الطلب من البنك خطياً أو عبر التطبيق «Dispo auf 0 Euro setzen» لتجنّب الفوائد والديون.
+q: Warum ist Herr Khalids Konto im Minus? || لماذا حساب السيد خالد بالسالب؟ || Weil er eine Reise gebucht hat ;; *Weil zwei Abbuchungen kurz vor dem Gehalt abgebucht wurden ;; Weil die Karte gestohlen wurde || خُصمت عمليتا سحب قبل وصول الراتب.
+q: Was lässt Herr Khalid beim Bankberater ändern? || ماذا يطلب السيد خالد من مستشار البنك تعديله؟ || Den Dispo erhöhen ;; *Den Dispo komplett auf null setzen ;; Das Konto schließen || إلغاء السحب على المكشوف وجعله صفراً.
+q: Was empfiehlt der Berater in der Banking-App? || بماذا ينصح المستشار في تطبيق البنك؟ || Die App zu löschen ;; *Eine Push-Benachrichtigung bei jeder Abbuchung zu aktivieren ;; Niemals nachzuschauen || تفعيل الإشعارات لمتابعة الحساب.
+t: Ergänzen Sie: „Sie können Ihren … komplett auf null setzen lassen.“ || أكمل || dispo || Dispo || «Dispo» = السحب على المكشوف.
+
+=== top82 | 2 | finanzen | Geld ins Ausland überweisen: Gebühren und Dauer | تحويل المال إلى الخارج: الرسوم والمدة
+@ السيد حسان يريد إرسال مبلغ مالي إلى عائلته خارج الاتحاد الأوروبي، ويستفسر في البنك عن التحويل الدولي والبيانات المطلوبة والرسوم.
+A = Bankberaterin | موظفة في البنك | f
+B = Hassan | عميل | m
+B: Guten Tag! | Ich möchte meiner Familie Geld ins Ausland überweisen — außerhalb der EU. | Was brauche ich dafür? || نهاركِ سعيد! | أريد تحويل مال لعائلتي إلى الخارج — خارج الاتحاد الأوروبي. | ماذا أحتاج من أجل ذلك؟
+A: Guten Tag, Herr Hassan! | Für eine Auslandsüberweisung außerhalb des SEPA-Raums brauchen Sie den vollständigen Namen des Empfängers, die IBAN oder Kontonummer und den BIC- bzw. SWIFT-Code der Bank. || نهارك سعيد يا سيد حسان! | من أجل تحويل دولي خارج منطقة SEPA تحتاج إلى الاسم الكامل للمستلم، ورقم IBAN أو رقم الحساب، ورمز BIC أو SWIFT للبنك.
+B: Ich habe alle Daten von meinem Bruder aufgeschrieben. | Wie hoch sind die Gebühren? || كتبتُ كل البيانات من أخي. | كم تبلغ الرسوم؟
+A: Bei einer Auslandsüberweisung gibt es verschiedene Gebührenoptionen: Sie zahlen alle Gebühren, der Empfänger zahlt sie, oder die Gebühren werden geteilt. | Ich zeige Ihnen die genaue Preistabelle. || في التحويل الدولي توجد خيارات مختلفة للرسوم: إما أن تدفع أنت كل الرسوم، أو يدفعها المستلم، أو تُقسَم الرسوم بينكما. | سأريك جدول الأسعار الدقيق.
+B: Und wie funktioniert das mit dem Wechselkurs? || وكيف يعمل الأمر بالنسبة لسعر الصرف؟
+A: Der Euro-Betrag wird zum aktuellen Tageskurs umgerechnet. | Vor der Bestätigung sehen Sie immer genau, wie viel beim Empfänger ankommt. || يُحوَّل مبلغ اليورو وفق سعر الصرف اليومي الحالي. | وقبل التأكيد ترى دائماً بدقة كم سيصل إلى المستلم.
+B: Wie lange dauert es, bis das Geld auf dem Konto dort ist? || كم يستغرق الأمر حتى يصل المال إلى الحساب هناك؟
+A: Außerhalb Europas dauert eine klassische Banküberweisung meistens zwei bis fünf Werktage. || خارج أوروبا يستغرق التحويل البنكي التقليدي غالباً من يومي عمل إلى خمسة أيام عمل.
+B: Muss ich ab einem bestimmten Betrag etwas besonders melden? || هل يجب أن أبلغ عن شيء خاص ابتداءً من مبلغ معيّن؟
+A: Erst bei sehr hohen Beträgen gibt es die sogenannte AWV-Meldepflicht bei der Bundesbank — bei normalen Familienüberweisungen fällt das nicht an. || فقط عند المبالغ الكبيرة جداً يوجد ما يُسمّى واجب الإبلاغ (AWV) للبنك المركزي — في التحويلات العائلية العادية لا ينطبق ذلك.
+B: Super, dann möchte ich die Überweisung jetzt gern aufgeben. || رائع، إذن أودّ إجراء التحويل الآن بكل سرور.
+p: Geld ins Ausland überweisen = يحوّل مالاً إلى الخارج
+p: außerhalb des SEPA-Raums = خارج منطقة التحويل الأوروبي (SEPA)
+p: die Gebühren teilen = يقسم الرسوم (بين المرسل والمستلم)
+p: zum aktuellen Tageskurs umrechnen = يحوّل العملة بسعر الصرف اليومي
+p: zwei bis fünf Werktage = يومان إلى خمسة أيام عمل
+p: eine Überweisung aufgeben = يُجري / يرسل تحويلاً بنكياً
+v: die Auslandsüberweisung, -en = التحويل البنكي الدولي
+v: der Empfänger, - = المستلم
+v: der Wechselkurs, -e = سعر الصرف
+v: umrechnen = يحوّل العملة / يحسب المعادل
+v: der Werktag, -e = يوم العمل (عادةً الإثنين–السبت دون العطل)
+v: die Gebührenoption, -en = خيار تحمّل الرسوم
+tip: قبل إرسال تحويل خارج الاتحاد الأوروبي، قارن دائماً بين شيئين: «Gebühr» (الرسوم الظاهرة) و«Wechselkurs» (سعر الصرف الفعلي)، لأن الفرق في سعر الصرف قد يكون أكبر من الرسوم نفسها. وتأكّد من كتابة الاسم وIBAN/SWIFT بدقة تامة.
+q: Welche Daten braucht man für eine Überweisung außerhalb des SEPA-Raums? || ما البيانات المطلوبة للتحويل خارج منطقة SEPA؟ || Nur die Handynummer ;; *Name des Empfängers, IBAN/Kontonummer und BIC/SWIFT-Code ;; Nur die Adresse || الاسم الكامل ورقم الحساب/IBAN ورمز SWIFT/BIC.
+q: Wie lange dauert eine klassische Überweisung außerhalb Europas meistens? || كم يستغرق التحويل البنكي التقليدي خارج أوروبا غالباً؟ || Fünf Sekunden ;; *Zwei bis fünf Werktage ;; Zwei Monate || من يومين إلى خمسة أيام عمل.
+q: Was sieht Herr Hassan immer vor der Bestätigung? || ماذا يرى السيد حسان دائماً قبل التأكيد؟ || Gar nichts ;; *Wie viel genau beim Empfänger ankommt ;; Den Namen des Bankdirektors || المبلغ الدقيق الذي سيصل بعد التحويل والرسوم.
+t: Ergänzen Sie: „Der Betrag wird zum aktuellen Tageskurs … .“ || أكمل || umgerechnet || umgerechnet || «umrechnen» = يحوّل العملة.
+
+=== top83 | 2 | wohnung | Wasserschaden in der Küche: Sofort den Vermieter anrufen | تسرّب ماء في المطبخ: الاتصال الفوري بالمؤجّر
+@ السيدة ياسمين تكتشف تسرّب ماء تحت مغسلة المطبخ، فتغلق الصنبور الرئيسي وتتصل فوراً بإدارة العقار (Hausverwaltung).
+A = Hausverwaltung | موظف إدارة العقار | m
+B = Yasmin | مستأجرة | f
+A: Hausverwaltung Meier, guten Tag! || إدارة العقارات ماير، نهاركِ سعيد!
+B: Guten Tag, hier ist Yasmin Al-Ali aus der Lindenstraße 12, dritter Stock! | Ich habe einen akuten Wasserschaden in der Küche — unter der Spüle läuft Wasser aus einem Rohr! || نهارك سعيد، معك ياسمين العلي من شارع ليندن 12، الطابق الثالث! | عندي تسرّب ماء طارئ في المطبخ — تحت المغسلة يتسرّب الماء من أنبوب!
+A: Bleiben Sie ganz ruhig — sehr gut, dass Sie sofort anrufen! | Haben Sie das Wasser schon abgedreht? || ابقي هادئة تماماً — جيد جداً أنكِ تتصلين فوراً! | هل أغلقتِ الماء بالفعل؟
+B: Ja, ich habe das Eckventil unter der Spüle zugedreht und Handtücher ausgelegt. | Aber der Boden ist schon ziemlich nass. || نعم، أغلقتُ صمّام الزاوية تحت المغسلة وفرشتُ مناشف. | لكن الأرضية مبلّلة جداً بالفعل.
+A: Perfekt reagiert! | Läuft es vielleicht auch schon durch die Decke zum Nachbarn unter Ihnen? || تصرّفتِ بشكل ممتاز! | هل يتسرّب ربما أيضاً عبر السقف إلى الجار تحتكِ؟
+B: Ich klingele gleich bei ihm und frage nach. | Wann kann ein Klempner vorbeikommen? || سأرنّ الجرس عنده حالاً وأسأل. | متى يستطيع السباك أن يأتي؟
+A: Ich schicke sofort unseren Notdienst-Installateur los — er ist voraussichtlich in einer Stunde bei Ihnen. || سأرسل فوراً سباك الطوارئ التابع لنا — من المتوقّع أن يكون عندكِ خلال ساعة.
+B: Soll ich Fotos vom Schaden machen? || هل ينبغي أن ألتقط صوراً للضرر؟
+A: Ja, unbedingt! | Machen Sie Fotos vom Rohr und vom nassen Boden für die Gebäudeversicherung. | Wir schicken Ihnen danach auch alles schriftlich. || نعم، بكل تأكيد! | التقطي صوراً للأنبوب وللأرضية المبلّلة من أجل تأمين المبنى. | وسنرسل لكِ بعدها كل شيء خطياً أيضاً.
+B: Gut, ich bin die ganze Zeit zu Hause und warte auf den Installateur. | Vielen Dank für die schnelle Reaktion! || حسناً، أنا في البيت طوال الوقت وسأنتظر السباك. | شكراً جزيلاً على الاستجابة السريعة!
+p: einen akuten Wasserschaden haben = لديه تسرّب ماء طارئ
+p: das Wasser abdrehen = يغلق صمّام الماء
+p: Handtücher auslegen = يفرش مناشف (لامتصاص الماء)
+p: beim Nachbarn klingeln = يرنّ جرس الجار
+p: Fotos vom Schaden machen = يلتقط صوراً للضرر
+p: den Notdienst-Installateur losschicken = يرسل فني الطوارئ فوراً
+v: der Wasserschaden, -¨ = ضرر تسرّب المياه
+v: die Spüle, -n = مغسلة المطبخ
+v: das Rohr, -e = الأنبوب / الماسورة
+v: zudrehen = يغلق (الصنبور/الصمام)
+v: der Klempner / Installateur, -e = السباك / فني التمديدات الصحية
+v: die Gebäudeversicherung = تأمين المبنى (لدى المالك)
+tip: عند أي تسرّب ماء (Wasserschaden) في الشقة: 1) أغلق الصمّام فوراً (Eckventil أو Haupthahn)، 2) بلّغ المؤجّر أو «Hausverwaltung» فوراً بالهاتف ثم أرسل إيميلاً مع صور للتوثيق، 3) تفقد الشقة أسفلك إذا كان الماء كثيراً.
+q: Was hat Frau Yasmin sofort gemacht, als sie das Wasser sah? || ماذا فعلت السيدة ياسمين فوراً عندما رأت الماء؟ || Sie ist spazieren gegangen ;; *Sie hat das Ventil zugedreht und Handtücher ausgelegt ;; Sie hat das Fenster geöffnet || أغلقت صمّام الماء وفرشت مناشف.
+q: Wer kommt voraussichtlich in einer Stunde? || من سيأتي خلال ساعة تقريباً؟ || Der Vermieter mit Farbe ;; *Der Notdienst-Installateur ;; Der Postbote || سباك الطوارئ.
+q: Wofür soll sie Fotos machen? || لماذا يجب أن تلتقط صوراً؟ || Für soziale Medien ;; *Für die Gebäudeversicherung ;; Für die Schule || لتوثيق الضرر لتأمين المبنى.
+t: Ergänzen Sie: „Ich habe einen akuten … in der Küche.“ || أكمل || wasserschaden || Wasserschaden || «Wasserschaden» = ضرر تسرّب مياه.
+
+=== top84 | 2 | fuehrerschein | Reifenwechsel und Inspektion in der Werkstatt | تغيير الإطارات والصيانة الدورية في الورشة
+@ السيد عمر يأخذ سيارته إلى ورشة السيارات لتغيير الإطارات من الصيفية إلى الشتوية وإجراء صيانة دورية (Inspektion) مع تغيير الزيت.
+A = Kfz-Meister | مشرف ورشة السيارات | m
+B = Omar | صاحب السيارة | m
+B: Guten Morgen! | Ich habe um neun Uhr einen Termin für den Reifenwechsel und die Inspektion. || صباح الخير! | عندي موعد الساعة التاسعة لتغيير الإطارات والصيانة الدورية.
+A: Guten Morgen, Herr Omar! | Prima, geben Sie mir bitte kurz den Fahrzeugschein und den Schlüssel. || صباح الخير يا سيد عمر! | ممتاز، أعطني من فضلك سريعاً رخصة السيارة (Fahrzeugschein) والمفتاح.
+B: Hier bitte. | Die Winterreifen liegen hinten im Kofferraum. | Können Sie bitte prüfen, ob das Profil noch gut genug ist? || تفضّل. | الإطارات الشتوية موجودة في الخلف في صندوق السيارة. | هل يمكنك من فضلك فحص ما إذا كانت نقشة الإطار ما زالت جيدة بما يكفي؟
+A: Klar, wir messen die Profiltiefe und prüfen auch gleich den Luftdruck und die Bremsen. || طبعاً، نقيس عمق النقشة ونفحص أيضاً في نفس الوقت ضغط الهواء والفرامل.
+B: Was gehört bei der Inspektion heute alles dazu? || ما الذي يشمله فحص الصيانة الدورية اليوم؟
+A: Ölwechsel, Ölfilter, Luftfilter, Bremsflüssigkeit prüfen, Lichter kontrollieren und der Eintrag ins Serviceheft. || تغيير الزيت، فلتر الزيت، فلتر الهواء، فحص سائل الفرامل، فحص الأضواء، والتسجيل في دفتر الصيانة.
+B: Wie hoch sind die Kosten ungefähr? || كم تبلغ التكاليف تقريباً؟
+A: Für Reifenwechsel und die kleine Inspektion rechnen wir mit etwa 260 Euro. | Falls wir etwas Zusätzliches finden — zum Beispiel abgenutzte Bremsbeläge —, rufen wir Sie auf jeden Fall vorher an. || لتغيير الإطارات والصيانة الصغيرة نتوقّع حوالي 260 يورو. | وإذا وجدنا شيئاً إضافياً — مثلاً تيل فرامل متآكلاً — فسنتّصل بك بالتأكيد قبل ذلك.
+B: Das ist mir sehr wichtig, bitte nichts ohne Rücksprache reparieren. | Wann kann ich das Auto wieder abholen? || هذا مهم جداً لي، من فضلك لا تصلحوا شيئاً دون استشارتي. | متى أستطيع استلام السيارة مرة أخرى؟
+A: Ab sechzehn Uhr ist der Wagen fertig. | Denken Sie bitte daran, nach fünfzig Kilometern die Radmuttern kurz nachziehen zu lassen — das machen wir kostenlos. || ابتداءً من الساعة الرابعة عصراً تكون السيارة جاهزة. | وتذكّر من فضلك بعد خمسين كيلومتراً إعادة شدّ صواميل العجلات سريعاً — ونحن نفعل ذلك مجاناً.
+B: Vielen Dank, bis heute Nachmittag! || شكراً جزيلاً، أراك بعد الظهر!
+p: das Profil prüfen = يفحص نقشة الإطار
+p: den Luftdruck kontrollieren = يفحص ضغط الهواء
+p: nichts ohne Rücksprache reparieren = لا يُصلح شيئاً دون استشارة وموافقة مسبقة
+p: den Eintrag ins Serviceheft machen = يسجّل الصيانة في دفتر الخدمة
+p: die Radmuttern nachziehen lassen = يعيد شدّ صواميل العجلات (بعد 50 كم)
+p: mit etwa … Euro rechnen = يتوقّع تكلفة حوالي … يورو
+v: der Reifenwechsel = تغيير الإطارات
+v: die Inspektion, -en = الصيانة الدورية للسيارة
+v: der Kofferraum, -¨e = صندوق السيارة الخلفي
+v: die Profiltiefe = عمق نقشة الإطار
+v: der Bremsbelag, -¨e = تيل / بطانة الفرامل
+v: die Rücksprache = الاستشارة / الموافقة المسبقة
+tip: في ألمانيا يُنصح بقاعدة «O bis O» (من أكتوبر إلى أبريل) للإطارات الشتوية، مع شرط وجود رمز الجبل والندفة الثلجية (Alpine-Symbol). واطلب دائماً في الورشة: «Bitte rufen Sie mich an, bevor Sie etwas Zusätzliches reparieren!» لتفادي فواتير مفاجئة.
+q: Wo liegen die Winterreifen? || أين توجد الإطارات الشتوية؟ || Zu Hause ;; *Hinten im Kofferraum ;; In der Garage der Werkstatt || في صندوق السيارة الخلفي.
+q: Was macht die Werkstatt, falls sie abgenutzte Bremsbeläge findet? || ماذا تفعل الورشة إذا وجدت تيل فرامل متآكلاً؟ || Sofort ohne Frage wechseln ;; *Herrn Omar auf jeden Fall vorher anrufen ;; Gar nichts sagen || يتّصلون به قبل أيّ إصلاح إضافي.
+q: Was soll Herr Omar nach fünfzig Kilometern tun? || ماذا ينبغي أن يفعل السيد عمر بعد خمسين كيلومتراً؟ || Öl ablassen ;; *Die Radmuttern kurz nachziehen lassen ;; Neue Reifen kaufen || إعادة شدّ صواميل العجلات مجاناً.
+t: Ergänzen Sie: „Bitte nichts ohne … reparieren.“ || أكمل || rücksprache || Rücksprache || «ohne Rücksprache» = دون استشارة مسبقة.
+
+=== top85 | 1 | verkehr | Deutschlandticket kündigen oder pausieren | إلغاء أو إيقاف تذكرة ألمانيا (Deutschlandticket)
+@ السيدة نوال سافرت لفترة وتريد معرفة كيف تلغي اشتراك تذكرة ألمانيا (Deutschlandticket) في الموعد الصحيح دون أن يتجدّد تلقائياً للشهر التالي.
+A = Kundenberater | موظف خدمة عملاء النقل العام | m
+B = Nawal | راكبة | f
+B: Guten Tag! | Ich habe das Deutschlandticket als Abo auf dem Handy, aber nächsten Monat bin ich im Ausland und brauche es nicht. | Kann man das einfach pausieren? || نهارك سعيد! | عندي تذكرة ألمانيا (Deutschlandticket) كاشتراك على الهاتف، لكن الشهر القادم سأكون في الخارج ولا أحتاجها. | هل يمكن إيقافها مؤقتاً ببساطة؟
+A: Guten Tag! | Das Deutschlandticket ist ein monatlich kündbares Abo. | Wenn Sie es einen Monat nicht brauchen, kündigen Sie es einfach und bestellen es später wieder neu. || نهاركِ سعيد! | تذكرة ألمانيا اشتراك شهري قابل للإلغاء شهرياً. | إذا لم تحتاجيها لشهر، ألغيها ببساطة ثم اطلبيها مجدداً لاحقاً.
+B: Bis wann muss ich kündigen, damit es für den nächsten Monat nicht verlängert wird? || حتى متى يجب أن ألغي حتى لا يتجدّد للشهر القادم؟
+A: In der Regel bis zum zehnten des laufenden Monats zum Monatsende — manche Anbieter haben aber noch flexiblere Fristen. || في العادة حتى العاشر من الشهر الجاري لينتهي في نهاية الشهر — لكن بعض مزوّدي الخدمة لديهم مهل أكثر مرونة.
+B: Heute ist der siebte — dann bin ich ja noch rechtzeitig! | Wo genau kündige ich das Abo? || اليوم هو السابع — إذن أنا ما زلتُ في الوقت المناسب! | أين بالضبط ألغي الاشتراك؟
+A: Immer direkt bei dem Anbieter, bei dem Sie es gekauft haben — also in der App oder im Kundenportal unter „Abo verwalten“. || دائماً مباشرة لدى المزوّد الذي اشتريتِها منه — أي في التطبيق أو في بوابة العملاء تحت «إدارة الاشتراك».
+B: Bekomme ich dann eine Kündigungsbestätigung? || هل سأحصل عندها على تأكيد الإلغاء؟
+A: Ja, sofort per E-Mail! | Bitte heben Sie diese Bestätigung gut auf, falls es später Fragen zur Abbuchung gibt. || نعم، فوراً عبر البريد الإلكتروني! | من فضلكِ احتفظي بهذا التأكيد جيداً، في حال ظهرت لاحقاً أي أسئلة حول الخصم البنكي.
+B: Und gilt mein Ticket noch bis zum letzten Tag dieses Monats? || وهل تبقى تذكرتي سارية حتى آخر يوم في هذا الشهر؟
+A: Ja, genau — Sie können bis zum Monatsende noch ganz normal mit Bus, Straßenbahn und Regionalzügen fahren. || نعم، بالضبط — يمكنكِ حتى نهاية الشهر أن تركبي بشكل طبيعي تماماً الباص والترام والقطارات الإقليمية.
+B: Super, das ist sehr klar! | Vielen Dank! || رائع، هذا واضح جداً! | شكراً جزيلاً!
+p: ein monatlich kündbares Abo = اشتراك يمكن إلغاؤه شهرياً
+p: bis zum zehnten des laufenden Monats = حتى اليوم العاشر من الشهر الجاري
+p: noch rechtzeitig sein = ما زال في الوقت المناسب
+p: unter „Abo verwalten“ = تحت خيار «إدارة الاشتراك»
+p: die Kündigungsbestätigung gut aufheben = يحتفظ بتأكيد الإلغاء جيداً
+p: bis zum Monatsende gültig sein = ساري المفعول حتى نهاية الشهر
+v: das Abo (Abonnement), -s = الاشتراك الشهري
+v: pausieren = يوقف مؤقتاً
+v: die Frist, -en = المهلة / الموعد النهائي
+v: der Anbieter, - = مزوّد الخدمة
+v: die Kündigungsbestätigung, -en = تأكيد إلغاء الاشتراك
+v: der Regionalzug, -¨e = القطار الإقليمي (RE / RB / S-Bahn)
+tip: تذكرة «Deutschlandticket» لا تشمل قطارات المسافات الطويلة (ICE / IC / EC)، لكنها تشمل كل وسائل النقل العام والقطارات الإقليمية في كل ألمانيا. تذكّر دائماً الإلغاء قبل يوم 10 من الشهر لدى نفس الجهة التي اشتريتها منها (DB Navigator أو شركة النقل المحلية) والاحتفاظ بإيميل تأكيد الإلغاء.
+q: Warum möchte Frau Nawal ihr Deutschlandticket kündigen? || لماذا تريد السيدة نوال إلغاء تذكرة ألمانيا؟ || Weil der Zug zu langsam ist ;; *Weil sie nächsten Monat im Ausland ist ;; Weil sie ihr Handy verloren hat || لأنها ستسافر للخارج الشهر القادم.
+q: Bis wann muss man das Abo in der Regel kündigen? || حتى متى يجب إلغاء الاشتراك عادةً؟ || Bis zum letzten Tag des Monats ;; *Bis zum zehnten des laufenden Monats ;; Ein Jahr vorher || حتى اليوم العاشر من الشهر الجاري.
+q: Welche Züge sind mit dem Deutschlandticket nutzbar? || ما القطارات التي يمكن استخدامها بتذكرة ألمانيا؟ || Nur ICE ;; *Bus, Straßenbahn und Regionalzüge ;; Nur Flugzeuge || الباصات والترام والقطارات الإقليمية.
+t: Ergänzen Sie: „Bitte heben Sie diese … gut auf.“ || أكمل || kündigungsbestätigung || Kündigungsbestätigung || «Kündigungsbestätigung» = تأكيد الإلغاء.

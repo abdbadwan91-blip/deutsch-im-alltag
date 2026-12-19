@@ -1,4 +1,4 @@
-/* Liste D – Die gefragtesten Alltagsgespräche (50 Dialoge)
+/* Liste D – Die gefragtesten Alltagsgespräche
    automatisch erzeugt aus content/top_*.txt mit tools/build_content.py – bitte dort bearbeiten.
    Format: siehe data/README.md */
 DA.addDialogues([
@@ -3771,6 +3771,422 @@ DA.addDialogues([
     { q: "Wie soll Lina Herrn Klein loben?", qa: "كيف تمدح لينا السيد كلاين؟", o: ["Über sein Aussehen", "Konkret für seine Hilfe", "Gar nicht"], a: 1, e: "«loben Sie konkret, was er gemacht hat»." },
     { q: "Was ist bei Komplimenten bei der Arbeit tabu?", qa: "ما الممنوع في المجاملات في العمل؟", o: ["Lob für gute Arbeit", "Kommentare über Körper oder Gewicht", "Danke sagen"], a: 1, e: "هذا ما قالته." },
     { q: "Ergänzen Sie: „Vielen Dank, das … mich sehr!“", qa: "أكمل", t: 1, a: ["freut"], s: "freut", e: "«Das freut mich sehr» = هذا يسعدني كثيراً." }
+  ]
+},
+{
+  id: "top76", col: "top", level: 1, topic: "digital",
+  title: "Etwas über Kleinanzeigen kaufen und abholen", title_ar: "شراء واستلام غرض عبر إعلانات Kleinanzeigen",
+  setting_ar: "السيد رامي وجد كرسي مكتب مستعملاً على موقع Kleinanzeigen، ويصل إلى بيت البائع لمعاينته ودفع ثمنه نقداً.",
+  speakers: { A: { name: "Verkäufer", role: "بائع على Kleinanzeigen", g: "m" }, B: { name: "Rami", role: "مشترٍ", g: "m" } },
+  lines: [
+    ["B", "Guten Tag! | Ich bin Rami — wir haben wegen des Schreibtischstuhls auf Kleinanzeigen geschrieben.", "نهارك سعيد! | أنا رامي — تواصلنا بخصوص كرسي المكتب على موقع Kleinanzeigen."],
+    ["A", "Hallo, Rami! | Schön, dass du pünktlich bist. | Komm kurz in den Flur, hier steht der Stuhl schon bereit.", "مرحباً يا رامي! | جميل أنك جئتَ في الموعد. | تفضّل لحظة إلى الممر، ها هو الكرسي جاهز هنا."],
+    ["B", "Danke! | Er sieht wirklich noch sehr gepflegt aus. | Darf ich ihn kurz ausprobieren?", "شكراً! | يبدو بالفعل بحالة ممتازة ومعتنى به جداً. | هل يُسمح لي بتجربته سريعاً؟"],
+    ["A", "Klar, setz dich ruhig drauf und teste die Höhenverstellung und die Rollen.", "طبعاً، اجلس عليه بهدوء وجرّب تعديل الارتفاع والعجلات."],
+    ["B", "Alles funktioniert einwandfrei, nur an der rechten Armlehne ist ein kleiner Kratzer.", "كل شيء يعمل بلا أي مشكلة، فقط على مسند الذراع الأيمن هناك خدش صغير."],
+    ["A", "Ja, genau, den hatte ich auch auf dem dritten Foto gezeigt. | Deswegen habe ich ihn für fünfundvierzig Euro VB reingestellt.", "نعم، بالضبط، كنتُ قد أظهرتُه أيضاً في الصورة الثالثة. | ولهذا عرضتُه بخمسة وأربعين يورو قابلاً للتفاوض (VB)."],
+    ["B", "Wären vierzig Euro für dich in Ordnung? | Ich habe es genau passend bar dabei.", "هل أربعون يورو مناسبة لك؟ | معي المبلغ نقداً بالضبط."],
+    ["A", "Vierzig Euro ist fair, einverstanden!", "أربعون يورو مبلغ عادل، موافق!"],
+    ["B", "Super, hier bitte — zweimal zwanzig Euro. | Vielen Dank!", "رائع، تفضّل — ورقتان من فئة عشرين يورو. | شكراً جزيلاً!"],
+    ["A", "Danke dir auch! | Passt der Stuhl in dein Auto? | Wenn du willst, helfe ich kurz beim Tragen.", "شكراً لك أيضاً! | هل يتّسع الكرسي في سيارتك؟ | إذا أردت، أساعدك سريعاً في حمله."],
+    ["B", "Das ist sehr nett, aber er ist nicht schwer — ich schaffe das allein. | Schönes Wochenende!", "هذا لطيف جداً، لكنه ليس ثقيلاً — أستطيع حمله وحدي. | عطلة نهاية أسبوع سعيدة!"]
+  ],
+  phrases: [
+    ["sehr gepflegt aussehen", "يبدو بحالة ممتازة ومعتنى به"],
+    ["einwandfrei funktionieren", "يعمل بلا أيّ عيب"],
+    ["VB (Verhandlungsbasis)", "السعر قابل للتفاوض"],
+    ["es passend bar dabei haben", "معه المبلغ نقداً بالضبط"],
+    ["beim Tragen helfen", "يساعد في الحمل"],
+    ["ein kleiner Kratzer", "خدش صغير"]
+  ],
+  vocab: [
+    ["der Schreibtischstuhl, -¨e", "كرسي المكتب"],
+    ["gepflegt", "معتنى به / بحالة جيدة"],
+    ["die Höhenverstellung", "تعديل الارتفاع"],
+    ["der Kratzer, -", "الخدش"],
+    ["die Verhandlungsbasis (VB)", "قابل للتفاوض"],
+    ["passend", "بالضبط (بدون باقي)"]
+  ],
+  tip: "في إعلانات «Kleinanzeigen» في ألمانيا: «VB» تعني قابل للتفاوض، و«Festpreis» تعني سعر ثابت، و«Nur Abholung» تعني استلام شخصي فقط. عند الشراء من غرباء، أفضل وأأمن طريقة هي المعاينة الشخصية والدفع نقداً عند الاستلام.",
+  quiz: [
+    { q: "Was steht in der Anzeige hinter 45 Euro?", qa: "ماذا كان مكتوباً بجانب 45 يورو في الإعلان؟", o: ["Kostenlos", "VB (Verhandlungsbasis)", "Festpreis"], a: 1, e: "يعني أن السعر قابل للتفاوض." },
+    { q: "Auf welchen Preis einigen sich beide?", qa: "على أيّ سعر اتفق الاثنان؟", o: ["Fünfzig Euro", "Vierzig Euro", "Zwanzig Euro"], a: 1, e: "أربعون يورو نقداً." },
+    { q: "Welchen kleinen Mangel bemerkt Rami?", qa: "ما العيب الصغير الذي يلاحظه رامي؟", o: ["Eine Rolle fehlt", "Ein kleiner Kratzer an der rechten Armlehne", "Der Stuhl ist kaputt"], a: 1, e: "خدش صغير على مسند الذراع الأيمن." },
+    { q: "Ergänzen Sie: „Ich habe es genau passend … dabei.“", qa: "أكمل", t: 1, a: ["bar"], s: "bar", e: "«bar» = نقداً." }
+  ]
+},
+{
+  id: "top77", col: "top", level: 2, topic: "digital",
+  title: "Online-Betrug: Verdächtige SMS von der Bank melden", title_ar: "احتيال إلكتروني: الإبلاغ عن رسالة مشبوهة باسم البنك",
+  setting_ar: "السيدة سمر وصلتها رسالة نصية مشبوهة تدّعي أنها من بنكها وتطلب الضغط على رابط لتحديث بياناتها، فتتصل فوراً برقم البنك الرسمي للتحقق.",
+  speakers: { A: { name: "Bankmitarbeiterin", role: "موظفة خدمة العملاء في البنك", g: "f" }, B: { name: "Samar", role: "عميلة في البنك", g: "f" } },
+  lines: [
+    ["A", "Sparkasse Kundenservice, guten Tag! | Wie kann ich Ihnen helfen?", "خدمة عملاء شباركاسه، نهاركِ سعيد! | كيف يمكنني مساعدتكِ؟"],
+    ["B", "Guten Tag! | Ich habe gerade eine komische SMS bekommen, angeblich von meiner Bank. | Dort steht, mein Online-Banking wird gesperrt, wenn ich nicht sofort auf einen Link klicke.", "نهاركِ سعيد! | وصلتني للتوّ رسالة SMS غريبة، يُزعَم أنها من بنكي. | مكتوب فيها أن حسابي الإلكتروني سيُغلق إذا لم أضغط فوراً على رابط."],
+    ["A", "Gut, dass Sie uns direkt anrufen! | Haben Sie schon auf den Link geklickt oder eine TAN eingegeben?", "جيد أنكِ تتصلين بنا مباشرة! | هل ضغطتِ بالفعل على الرابط أو أدخلتِ رمز تأكيد (TAN)؟"],
+    ["B", "Nein, zum Glück nicht! | Die Internetadresse sah irgendwie merkwürdig aus, deshalb war ich misstrauisch.", "لا، لحسن الحظ لم أفعل! | عنوان الموقع بدا غريباً نوعاً ما، ولذلك شككتُ في الأمر."],
+    ["A", "Sie haben genau richtig gehandelt! | Das ist ein klassischer Phishing-Versuch. | Wir schicken niemals SMS mit einem Link, über den Sie Passwörter oder TANs eingeben sollen.", "لقد تصرّفتِ بشكل صحيح تماماً! | هذه محاولة تصيّد احتيالي (Phishing) كلاسيكية. | نحن لا نرسل أبداً رسائل SMS فيها رابط لتدخلي عبره كلمات مرور أو رموز TAN."],
+    ["B", "Was soll ich jetzt mit der SMS machen?", "ماذا أفعل الآن بالرسالة النصية؟"],
+    ["A", "Löschen Sie die Nachricht am besten sofort und blockieren Sie die Absendernummer. | Sie können uns die Nachricht auch an unsere Phishing-Meldeadresse weiterleiten.", "من الأفضل أن تحذفي الرسالة فوراً وتحظري رقم المرسل. | يمكنكِ أيضاً تحويل الرسالة إلى عنوان الإبلاغ عن التصيّد الخاص بنا."],
+    ["B", "Und was wäre, wenn jemand aus Versehen doch seine Daten eingegeben hätte?", "وماذا لو أن شخصاً أدخل بياناته بالخطأ فعلاً؟"],
+    ["A", "Dann muss man sofort das Online-Banking und die Karte sperren lassen — rund um die Uhr über den Sperr-Notruf 116 116 — und Anzeige bei der Polizei erstatten.", "عندها يجب إيقاف الحساب الإلكتروني والبطاقة فوراً — على مدار الساعة عبر رقم الإيقاف الطارئ 116 116 — وتقديم بلاغ لدى الشرطة."],
+    ["B", "Diese Nummer speichere ich mir gleich ab. | Vielen Dank für Ihre schnelle Hilfe!", "سأحفظ هذا الرقم عندي فوراً. | شكراً جزيلاً على مساعدتكِ السريعة!"]
+  ],
+  phrases: [
+    ["auf einen Link klicken", "يضغط على رابط"],
+    ["misstrauisch sein", "يشكّ / يكون حذراً"],
+    ["ein klassischer Phishing-Versuch", "محاولة تصيّد احتيالي كلاسيكية"],
+    ["die Absendernummer blockieren", "يحظر رقم المرسل"],
+    ["die Karte sperren lassen", "يوقف (يجمّد) البطاقة"],
+    ["rund um die Uhr", "على مدار الساعة (24 ساعة)"]
+  ],
+  vocab: [
+    ["der Betrug", "الاحتيال / النصب"],
+    ["verdächtig", "مشبوه"],
+    ["misstrauisch", "متشكّك / حذر"],
+    ["das Phishing", "التصيّد الإلكتروني (سرقة البيانات)"],
+    ["sperren", "يوقف / يحظر / يجمّد"],
+    ["der Sperr-Notruf", "رقم الطوارئ لإيقاف البطاقات"]
+  ],
+  tip: "في ألمانيا تنتشر رسائل SMS وإيميلات مزيفة باسم البنوك وDHL وFinanzamt. القاعدة الذهبية: لا تضغط على أي رابط في رسالة تهددك بإغلاق الحساب، وافتح تطبيق البنك الرسمي بنفسك أو اتصل بالرقم المطبوع خلف بطاقتك. والرقم المجاني لإيقاف البطاقات في ألمانيا هو 116 116.",
+  quiz: [
+    { q: "Was stand in der verdächtigen SMS?", qa: "ماذا كان مكتوباً في الرسالة المشبوهة؟", o: ["Dass sie Geld gewonnen hat", "Dass ihr Online-Banking gesperrt wird, wenn sie nicht auf einen Link klickt", "Dass die Filiale umzieht"], a: 1, e: "تهديد بإغلاق الحساب الإلكتروني للضغط على رابط." },
+    { q: "Hat Frau Samar auf den Link geklickt?", qa: "هل ضغطت السيدة سمر على الرابط؟", o: ["Ja, zweimal", "Nein, zum Glück nicht", "Sie hat ihre PIN geschickt"], a: 1, e: "لم تضغط لأنها شكّت في العنوان." },
+    { q: "Welche Nummer hilft rund um die Uhr beim Kartensperren?", qa: "ما الرقم الذي يساعد على مدار الساعة في إيقاف البطاقات؟", o: ["115", "116 116", "11880"], a: 1, e: "رقم الطوارئ لإيقاف البطاقات في ألمانيا." },
+    { q: "Ergänzen Sie: „Das ist ein klassischer … .“", qa: "أكمل", t: 1, a: ["phishing-versuch"], s: "Phishing-Versuch", e: "«Phishing-Versuch» = محاولة تصيّد احتيالي." }
+  ]
+},
+{
+  id: "top78", col: "top", level: 1, topic: "digital",
+  title: "Ein Paket an der Packstation abholen", title_ar: "استلام طرد من خزانة الطرود (Packstation)",
+  setting_ar: "السيد عدنان يقف لأول مرة أمام خزانة طرود DHL (Packstation) ويحتاج مساعدة صغيرة من سيدة تقف بجانبه لفتح الخزانة بالتطبيق.",
+  speakers: { A: { name: "Passantin", role: "سيدة تستخدم الخزانة", g: "f" }, B: { name: "Adnan", role: "مستلم طرد", g: "m" } },
+  lines: [
+    ["B", "Entschuldigung, kennen Sie sich mit dieser Packstation aus? | Ich benutze sie heute zum ersten Mal und finde hier gar keinen Bildschirm.", "عفواً، هل تعرفين كيف تعمل خزانة الطرود هذه؟ | أستخدمها اليوم لأول مرة ولا أجد هنا أيّ شاشة أصلاً."],
+    ["A", "Hallo! | Ja, kein Problem — das ist eine neuere Packstation, die funktioniert nur über die DHL-App und Bluetooth.", "مرحباً! | نعم، لا مشكلة — هذه خزانة طرود أحدث، وتعمل فقط عبر تطبيق DHL والبلوتوث."],
+    ["B", "Ach so! | Die App habe ich schon installiert, und ich habe auch eine Abholbenachrichtigung per E-Mail bekommen.", "آه هكذا! | التطبيق ثبّتُّه بالفعل، ووصلني أيضاً إشعار استلام عبر البريد الإلكتروني."],
+    ["A", "Super! | Dann schalten Sie zuerst Bluetooth und den Standort auf Ihrem Handy ein.", "رائع! | إذن شغّل أولاً البلوتوث والموقع (GPS) على هاتفك."],
+    ["B", "Beides ist jetzt an. | Und wie geht es weiter?", "كلاهما مشغّل الآن. | وكيف أتابع؟"],
+    ["A", "Öffnen Sie in der App Ihre Sendung und tippen Sie auf „Fach öffnen“. | Das Handy verbindet sich dann automatisch mit der Station.", "افتح شحنتك في التطبيق واضغط على «فتح الدرج» (Fach öffnen). | سيتّصل الهاتف عندها تلقائياً بالمحطة."],
+    ["B", "Oh, es piept — und da links ist gerade ein Fach aufgesprungen!", "أوه، يصدر صوتاً — وهناك على اليسار انفتح درج للتوّ!"],
+    ["A", "Genau das ist Ihres! | Nehmen Sie Ihr Paket heraus und drücken Sie die Tür danach wieder fest zu.", "هذا هو درْجك بالضبط! | أخرج طردك وأغلق الباب بعدها بقوة مرة أخرى."],
+    ["B", "Wie viele Tage bleibt ein Paket eigentlich in der Packstation, wenn man mal keine Zeit hat?", "كم يوماً يبقى الطرد عادةً في خزانة الطرود إذا لم يكن لدى الشخص وقت؟"],
+    ["A", "Meistens sieben Kalendertage — das genaue Datum steht aber immer direkt in der App.", "غالباً سبعة أيام تقويمية — لكن التاريخ الدقيق مكتوب دائماً مباشرة في التطبيق."],
+    ["B", "Super, das war ja total einfach! | Vielen Dank für Ihre freundliche Hilfe!", "رائع، كان ذلك سهلاً للغاية! | شكراً جزيلاً على مساعدتكِ اللطيفة!"]
+  ],
+  phrases: [
+    ["sich mit etwas auskennen", "يعرف كيف يعمل شيء ما"],
+    ["zum ersten Mal benutzen", "يستخدمه لأول مرة"],
+    ["Bluetooth und Standort einschalten", "يشغّل البلوتوث والموقع"],
+    ["auf „Fach öffnen“ tippen", "يضغط على «فتح الدرج»"],
+    ["die Tür fest zudrücken", "يغلق الباب بإحكام"],
+    ["die Abholbenachrichtigung", "إشعار الاستلام"]
+  ],
+  vocab: [
+    ["die Packstation, -en", "خزانة الطرود الآلية"],
+    ["der Bildschirm, -e", "الشاشة"],
+    ["der Standort", "الموقع الجغرافي (GPS)"],
+    ["die Sendung, -en", "الشحنة / الطرد"],
+    ["das Fach, -¨er", "الدرج / الخزانة الصغيرة"],
+    ["aufspringen", "ينفتح فجأة (الباب/الدرج)"]
+  ],
+  tip: "الخزانات الحديثة في ألمانيا (App-gesteuerte Packstation) لا تحتوي على شاشة أو لوحة مفاتيح، وتحتاج فقط إلى تطبيق DHL مع تشغيل البلوتوث والموقع. تذكّر دائماً إغلاق باب الدرج جيداً بعد أخذ الطرد.",
+  quiz: [
+    { q: "Warum findet Herr Adnan keinen Bildschirm an der Packstation?", qa: "لماذا لا يجد السيد عدنان شاشة على خزانة الطرود؟", o: ["Der Bildschirm ist kaputt", "Diese neuere Packstation funktioniert nur über App und Bluetooth", "Es ist ein Briefkasten"], a: 1, e: "لأنها من النوع الحديث الذي يعمل بالتطبيق والبلوتوث فقط." },
+    { q: "Was muss er auf dem Handy einschalten?", qa: "ماذا يجب أن يشغّل على هاتفه؟", o: ["Die Taschenlampe", "Bluetooth und den Standort", "Den Flugmodus"], a: 1, e: "البلوتوث وتحديد الموقع." },
+    { q: "Was muss er tun, nachdem er das Paket herausgenommen hat?", qa: "ماذا يجب أن يفعل بعد إخراج الطرد؟", o: ["Die Tür offen lassen", "Die Tür wieder fest zudrücken", "Die Polizei rufen"], a: 1, e: "إغلاق باب الدرج بإحكام." },
+    { q: "Ergänzen Sie: „Da links ist gerade ein … aufgesprungen!“", qa: "أكمل", t: 1, a: ["fach"], s: "Fach", e: "«Fach» = الدرج / الخزانة الصغيرة." }
+  ]
+},
+{
+  id: "top79", col: "top", level: 2, topic: "digital",
+  title: "Internet-Anschluss in der neuen Wohnung einrichten", title_ar: "توصيل الإنترنت المنزلي في الشقة الجديدة",
+  setting_ar: "السيد إياد انتقل إلى شقة جديدة ويتصل بشركة الإنترنت ليطلب نقل خط الإنترنت (Umzug) ومعرفة إن كان يحتاج إلى فني.",
+  speakers: { A: { name: "Berater", role: "موظف خدمة العملاء بشركة الإنترنت", g: "m" }, B: { name: "Iyad", role: "عميل", g: "m" } },
+  lines: [
+    ["A", "Kundenservice, mein Name ist Schuster, guten Tag!", "خدمة العملاء، اسمي شوستر، نهارك سعيد!"],
+    ["B", "Guten Tag, Herr Schuster! | Ich ziehe nächsten Monat um und möchte meinen Internetvertrag an die neue Adresse mitnehmen.", "نهارك سعيد يا سيد شوستر! | سأنتقل الشهر القادم وأريد نقل عقد الإنترنت الخاص بي إلى العنوان الجديد."],
+    ["A", "Gern! | Geben Sie mir bitte die neue Straße, Hausnummer und Postleitzahl, dann prüfe ich sofort die Verfügbarkeit.", "بكل سرور! | أعطني من فضلك اسم الشارع الجديد ورقم المبنى والرمز البريدي، فأفحص التوفّر فوراً."],
+    ["B", "Gartenstraße 18 in 46483 Wesel, zweiter Stock links.", "شارع غارتن 18 في 46483 فيزل، الطابق الثاني يسار."],
+    ["A", "Moment… ja, dort ist Ihr bisheriger DSL-Tarif mit 100 Mbit verfügbar, und sogar Glasfaser liegt schon im Haus.", "لحظة… نعم، باقتك الحالية DSL بسرعة 100 ميغابت متوفّرة هناك، بل وحتى الألياف الضوئية (Glasfaser) واصلة بالفعل إلى المبنى."],
+    ["B", "Super! | Kann ich meinen bisherigen Router weiterverwenden?", "رائع! | هل أستطيع الاستمرار في استخدام جهاز الراوتر الحالي الخاص بي؟"],
+    ["A", "Wenn Sie bei Ihrem DSL-Tarif bleiben, ja — einfach in die TAE-Dose stecken. | Brauchen wir einen Technikertermin? | Wissen Sie den Namen des Vormieters?", "إذا بقيتَ على باقة DSL، فنعم — فقط توصلُه في مقبس الهاتف (TAE-Dose). | هل نحتاج إلى موعد فني؟ | هل تعرف اسم المستأجر السابق؟"],
+    ["B", "Ja, der Vormieter hieß Herr Brandt. | Warum ist das wichtig?", "نعم، المستأجر السابق كان اسمه السيد براندت. | لماذا هذا مهم؟"],
+    ["A", "Mit dem Namen des Vormieters können wir die Leitung oft aus der Ferne umschalten, dann muss gar kein Techniker kommen.", "بمعرفة اسم المستأجر السابق نستطيع غالباً تحويل الخط عن بُعد، فلا يضطرّ أي فني للحضور."],
+    ["B", "Das spart viel Warterei! | Und ab welchem Tag habe ich dort Internet?", "هذا يوفّر الكثير من الانتظار! | وابتداءً من أيّ يوم سيكون عندي إنترنت هناك؟"],
+    ["A", "Wenn Sie den Umzug heute anmelden, schalten wir den Anschluss pünktlich zum ersten des Monats frei. | Sie bekommen den genauen Termin per E-Mail.", "إذا سجّلتَ الانتقال اليوم، نُفعّل الخط في موعده في الأول من الشهر. | ستتلقّى الموعد الدقيق عبر البريد الإلكتروني."]
+  ],
+  phrases: [
+    ["den Vertrag mitnehmen", "ينقل العقد (معه للعنوان الجديد)"],
+    ["die Verfügbarkeit prüfen", "يفحص توفّر الخدمة"],
+    ["den Router weiterverwenden", "يستمرّ في استخدام الراوتر نفسه"],
+    ["aus der Ferne umschalten", "يحوّل الخط عن بُعد"],
+    ["den Anschluss freischalten", "يُفعّل خط الإنترنت"],
+    ["das spart viel Warterei", "هذا يوفّر الكثير من الانتظار"]
+  ],
+  vocab: [
+    ["die Verfügbarkeit", "التوفّر / إمكانية التوصيل"],
+    ["die Glasfaser", "الألياف الضوئية (إنترنت فائق السرعة)"],
+    ["der Router, -", "جهاز الراوتر"],
+    ["der Vormieter, -", "المستأجر السابق"],
+    ["die Leitung, -en", "خط الاتصال / الكابل"],
+    ["freischalten", "يُفعّل (خدمة/خطاً)"]
+  ],
+  tip: "أبلغ شركة الإنترنت بانتقالك (Umzug melden) قبل الانتقال بـ4 إلى 6 أسابيع حتى لا تبقى بلا إنترنت في الشقة الجديدة. ومعرفة اسم «Vormieter» (المستأجر السابق) تختصر غالباً انتظار حضور الفني!",
+  quiz: [
+    { q: "Was möchte Herr Iyad tun?", qa: "ماذا يريد السيد إياد أن يفعل؟", o: ["Ein Handy kaufen", "Seinen Internetvertrag an die neue Adresse mitnehmen", "Den Vertrag kündigen"], a: 1, e: "نقل عقد الإنترنت إلى الشقة الجديدة." },
+    { q: "Warum fragt der Berater nach dem Namen des Vormieters?", qa: "لماذا يسأل الموظف عن اسم المستأجر السابق؟", o: ["Aus Neugier", "Damit die Leitung oft aus der Ferne umgeschaltet werden kann", "Für die Polizei"], a: 1, e: "لتحويل الخط عن بُعد دون الحاجة لفني." },
+    { q: "Wann wird der Anschluss freigeschaltet?", qa: "متى يُفعَّل الخط في الشقة الجديدة؟", o: ["In einem Jahr", "Zum ersten des Monats", "Gar nicht"], a: 1, e: "في الأول من الشهر القادم." },
+    { q: "Ergänzen Sie: „Mit dem Namen des … schalten wir die Leitung aus der Ferne um.“", qa: "أكمل", t: 1, a: ["vormieters"], s: "Vormieters", e: "«Vormieter» = المستأجر السابق." }
+  ]
+},
+{
+  id: "top80", col: "top", level: 1, topic: "digital",
+  title: "Online-Termin beim Bürgeramt buchen und verschieben", title_ar: "حجز وتأجيل موعد إلكتروني في مكتب المواطنين",
+  setting_ar: "السيد مازن يشرح لجارته السيدة فاطمة كيف تحجز موعداً إلكترونياً في مكتب المواطنين، وكيف تلغيه أو تغيّره بالرابط في البريد الإلكتروني إذا طرأ ظرف.",
+  speakers: { A: { name: "Mazen", role: "جار يساعد", g: "m" }, B: { name: "Fatima", role: "جارة", g: "f" } },
+  lines: [
+    ["B", "Hallo, Mazen! | Du kennst dich doch gut mit Computern aus. | Ich muss meinen Ausweis verlängern, aber im Bürgerbüro geht niemand ans Telefon.", "مرحباً يا مازن! | أنت تفهم جيداً في الحواسيب. | عليّ أن أجدّد بطاقتي، لكن لا أحد يردّ على الهاتف في مكتب المواطنين."],
+    ["A", "Hallo, Fatima! | Ja, heute läuft fast alles über die Online-Terminvergabe auf der Website der Stadt. | Wollen wir das kurz zusammen machen?", "مرحباً يا فاطمة! | نعم، اليوم يسير كل شيء تقريباً عبر حجز المواعيد الإلكتروني على موقع المدينة. | هل نفعله سريعاً معاً؟"],
+    ["B", "Oh, das wäre super lieb! | Worauf muss ich zuerst klicken?", "أوه، هذا سيكون لطيفاً جداً! | على ماذا يجب أن أضغط أولاً؟"],
+    ["A", "Zuerst wählst du das Anliegen aus — hier steht „Personalausweis beantragen“ — und dann auf „Weiter“.", "أولاً تختارين موضوع المعاملة — هنا مكتوب «طلب بطاقة شخصية» — ثم تضغطين على «التالي»."],
+    ["B", "Ah, jetzt sehe ich einen Kalender! | Die grünen Tage sind noch frei, oder?", "آه، الآن أرى تقويماً! | الأيام الخضراء ما زالت متاحة، أليس كذلك؟"],
+    ["A", "Genau! | Tippe einfach auf einen grünen Tag und suche dir eine Uhrzeit aus. | Danach trägst du deinen Namen und deine E-Mail-Adresse ein.", "بالضبط! | اضغطي فقط على يوم أخضر واختاري وقتاً. | وبعد ذلك تُدخلين اسمكِ وعنوان بريدكِ الإلكتروني."],
+    ["B", "Fertig! | Jetzt steht hier: „Bitte bestätigen Sie den Termin über den Link in Ihrer E-Mail.“", "انتهيتُ! | الآن مكتوب هنا: «يرجى تأكيد الموعد عبر الرابط في بريدكِ الإلكتروني»."],
+    ["A", "Ganz wichtig: Klicke sofort auf den Bestätigungslink in der E-Mail, sonst verfällt die Reservierung automatisch!", "مهم جداً: اضغطي فوراً على رابط التأكيد في البريد الإلكتروني، وإلا فسيُلغى الحجز تلقائياً!"],
+    ["B", "Danke für die Warnung — ich habe gerade bestätigt, und jetzt habe ich eine Vorgangsnummer. | Was mache ich, wenn ich an dem Tag krank werde?", "شكراً على التنبيه — لقد أكّدتُ للتوّ، والآن عندي رقم معاملة (Vorgangsnummer). | ماذا أفعل إذا مرضتُ في ذلك اليوم؟"],
+    ["A", "In derselben E-Mail ist unten ein Link zum Stornieren. | Wenn man einen Termin nicht wahrnehmen kann, sollte man ihn immer rechtzeitig absagen, damit jemand anderes ihn bekommt.", "في نفس البريد الإلكتروني يوجد في الأسفل رابط للإلغاء. | عندما لا يستطيع الشخص حضور موعد، ينبغي إلغاؤه دائماً في الوقت المناسب حتى يستفيد منه شخص آخر."],
+    ["B", "Das habe ich jetzt verstanden — beim nächsten Mal schaffe ich es ganz allein!", "فهمتُ ذلك الآن — في المرة القادمة سأفعله بنفسي تماماً!"]
+  ],
+  phrases: [
+    ["über die Online-Terminvergabe", "عبر نظام حجز المواعيد الإلكتروني"],
+    ["das Anliegen auswählen", "يختار موضوع المعاملة"],
+    ["auf den Bestätigungslink klicken", "يضغط على رابط التأكيد"],
+    ["sonst verfällt die Reservierung", "وإلا فسيُلغى الحجز تلقائياً"],
+    ["einen Termin wahrnehmen", "يحضر موعداً"],
+    ["rechtzeitig stornieren / absagen", "يلغي الموعد في الوقت المناسب"]
+  ],
+  vocab: [
+    ["die Online-Terminvergabe", "حجز المواعيد الإلكتروني"],
+    ["der Kalender, -", "التقويم"],
+    ["der Bestätigungslink, -s", "رابط التأكيد"],
+    ["verfallen", "يسقط / يُلغى تلقائياً"],
+    ["die Vorgangsnummer, -n", "رقم المعاملة / الحجز"],
+    ["stornieren", "يُلغي (حجزاً/موعداً)"]
+  ],
+  tip: "في كثير من الدوائر الألمانية (Bürgerbüro, Ausländerbehörde, Kfz-Zulassung) يجب الضغط على رابط التأكيد في الإيميل (غالباً خلال دقائق أو ساعة) وإلا يُحذف الموعد تلقائياً. ولا تنسَ حفظ «Vorgangsnummer» لظهور رقمك على الشاشة عند الحضور!",
+  quiz: [
+    { q: "Was bedeuten die grünen Tage im Kalender?", qa: "ماذا تعني الأيام الخضراء في التقويم؟", o: ["Das Amt ist geschlossen", "Dort sind noch Termine frei", "Es ist ein Feiertag"], a: 1, e: "الأيام التي ما زالت فيها مواعيد متاحة." },
+    { q: "Warum muss Fatima sofort auf den Bestätigungslink klicken?", qa: "لماذا يجب أن تضغط فاطمة فوراً على رابط التأكيد؟", o: ["Sonst kostet es Geld", "Sonst verfällt die Reservierung automatisch", "Sonst löscht sich ihre E-Mail"], a: 1, e: "وإلا فسيُلغى الحجز تلقائياً." },
+    { q: "Wie kann man den Termin bei Krankheit wieder absagen?", qa: "كيف يمكن إلغاء الموعد عند المرض؟", o: ["Gar nicht", "Über den Link zum Stornieren in derselben E-Mail", "Per Brief"], a: 1, e: "عبر رابط الإلغاء في نفس رسالة الإيميل." },
+    { q: "Ergänzen Sie: „Sonst … die Reservierung automatisch!“", qa: "أكمل", t: 1, a: ["verfällt"], s: "verfällt", e: "«verfallen» = يُلغى تلقائياً." }
+  ]
+},
+{
+  id: "top81", col: "top", level: 2, topic: "finanzen",
+  title: "Konto überzogen: Gespräch mit dem Bankberater", title_ar: "تجاوز رصيد الحساب: حديث مع مستشار البنك",
+  setting_ar: "السيد خالد لاحظ أن حسابه البنكي بالسالب (im Minus) وتُخصَم عليه فوائد مرتفعة، فيتحدث مع مستشار البنك لترتيب الوضع ومنع السحب على المكشوف مستقبلاً.",
+  speakers: { A: { name: "Bankberater", role: "مستشار في البنك", g: "m" }, B: { name: "Khalid", role: "عميل في البنك", g: "m" } },
+  lines: [
+    ["B", "Guten Tag, Herr Peters! | Ich habe gesehen, dass mein Girokonto diesen Monat 250 Euro im Minus ist. | Ich möchte das sofort klären.", "نهارك سعيد يا سيد بيترس! | رأيتُ أن حسابي الجاري هذا الشهر بالسالب بمبلغ 250 يورو. | أريد أن أرتّب هذا الأمر فوراً."],
+    ["A", "Guten Tag, Herr Khalid! | Gut, dass Sie direkt vorbeikommen. | Sie haben den Dispo genutzt, weil zwei Abbuchungen kurz vor Ihrem Gehalt abgebucht wurden.", "نهارك سعيد يا سيد خالد! | جيد أنك جئتَ مباشرة. | لقد استُخدم السحب على المكشوف (Dispo) لأن عمليتي سحب خُصِمتا قبل نزول راتبك بوقت قصير."],
+    ["B", "Genau, das wollte ich eigentlich gar nicht! | Und beim Dispo fallen ja hohe Zinsen an, und ich möchte grundsätzlich keine Zinsen zahlen.", "بالضبط، لم أرد ذلك أصلاً! | ومع السحب على المكشوف تُفرَض فوائد مرتفعة، وأنا من حيث المبدأ لا أريد دفع فوائد أبداً."],
+    ["A", "Das verstehe ich sehr gut. | Sie können Ihren Dispo komplett auf null setzen lassen oder Ihr Konto als reines Guthabenkonto führen.", "أتفهم ذلك جيداً. | يمكنك أن تجعل حدّ السحب على المكشوف صفراً بالكامل، أو تدير حسابك كحساب رصيد فقط (Guthabenkonto)."],
+    ["B", "Was passiert dann, wenn einmal nicht genug Geld auf dem Konto ist?", "وماذا يحدث عندها إذا لم يكن هناك مال كافٍ في الحساب مرةً؟"],
+    ["A", "Dann wird eine Lastschrift nicht ausgeführt, und es kann eine Rücklastschriftgebühr entstehen. | Deshalb hilft ein kleines Polster auf dem Konto und der richtige Abbuchungstag.", "عندها لا تُنفَّذ عملية السحب المباشر، وقد تنتج رسوم إرجاع. | لذلك يساعد وجود مبلغ احتياطي صغير في الحساب وضبط يوم السحب المناسب."],
+    ["B", "Das ist ein super Tipp! | Ich zahle die 250 Euro heute bar ein, um das Konto sofort auszugleichen, und bitte setzen Sie den Dispo auf null.", "هذه نصيحة رائعة! | سأودع الـ250 يورو اليوم نقداً لتسوية الحساب فوراً، ومن فضلك اجعل حدّ السحب على المكشوف صفراً."],
+    ["A", "Gern, ich bereite das Formular für die Dispo-Änderung direkt vor. | Außerdem können Sie in der Banking-App eine Push-Benachrichtigung bei jeder Abbuchung aktivieren.", "بكل سرور، أجهّز استمارة تعديل السحب على المكشوف حالاً. | وإضافةً إلى ذلك يمكنك في تطبيق البنك تفعيل إشعار فوري عند كل عملية سحب."],
+    ["B", "Perfekt, so behalte ich immer den Überblick! | Vielen Dank, Herr Peters.", "ممتاز، هكذا أحتفظ دائماً بالمتابعة الواضحة! | شكراً جزيلاً يا سيد بيترس."]
+  ],
+  phrases: [
+    ["im Minus sein", "يكون الحساب بالسالب"],
+    ["den Dispo auf null setzen lassen", "يجعل حدّ السحب على المكشوف صفراً"],
+    ["das Konto ausgleichen", "يسوّي الحساب (يعيده للموجب)"],
+    ["ein reines Guthabenkonto", "حساب رصيد فقط (بلا سحب على المكشوف)"],
+    ["eine Push-Benachrichtigung aktivieren", "يفعّل الإشعارات الفورية"],
+    ["den Überblick behalten", "يظلّ ملمّاً بالوضع ومتابعاً له"]
+  ],
+  vocab: [
+    ["überziehen (Konto)", "يتجاوز رصيد الحساب (ينزل للسالب)"],
+    ["der Dispo (Dispositionskredit)", "السحب على المكشوف"],
+    ["die Abbuchung, -en", "عملية الخصم من الحساب"],
+    ["das Guthabenkonto, -konten", "حساب الرصيد الفعلي فقط (دون سالب)"],
+    ["die Lastschrift, -en", "السحب البنكي المباشر (SEPA)"],
+    ["der Überblick", "النظرة الشاملة / المتابعة"]
+  ],
+  tip: "كثير من الحسابات البنكية في ألمانيا يُفعَّل فيها «Dispo» تلقائياً بعد نزول الراتب، وفوائده مرتفعة جداً. يمكنك في أي وقت الطلب من البنك خطياً أو عبر التطبيق «Dispo auf 0 Euro setzen» لتجنّب الفوائد والديون.",
+  quiz: [
+    { q: "Warum ist Herr Khalids Konto im Minus?", qa: "لماذا حساب السيد خالد بالسالب؟", o: ["Weil er eine Reise gebucht hat", "Weil zwei Abbuchungen kurz vor dem Gehalt abgebucht wurden", "Weil die Karte gestohlen wurde"], a: 1, e: "خُصمت عمليتا سحب قبل وصول الراتب." },
+    { q: "Was lässt Herr Khalid beim Bankberater ändern?", qa: "ماذا يطلب السيد خالد من مستشار البنك تعديله؟", o: ["Den Dispo erhöhen", "Den Dispo komplett auf null setzen", "Das Konto schließen"], a: 1, e: "إلغاء السحب على المكشوف وجعله صفراً." },
+    { q: "Was empfiehlt der Berater in der Banking-App?", qa: "بماذا ينصح المستشار في تطبيق البنك؟", o: ["Die App zu löschen", "Eine Push-Benachrichtigung bei jeder Abbuchung zu aktivieren", "Niemals nachzuschauen"], a: 1, e: "تفعيل الإشعارات لمتابعة الحساب." },
+    { q: "Ergänzen Sie: „Sie können Ihren … komplett auf null setzen lassen.“", qa: "أكمل", t: 1, a: ["dispo"], s: "Dispo", e: "«Dispo» = السحب على المكشوف." }
+  ]
+},
+{
+  id: "top82", col: "top", level: 2, topic: "finanzen",
+  title: "Geld ins Ausland überweisen: Gebühren und Dauer", title_ar: "تحويل المال إلى الخارج: الرسوم والمدة",
+  setting_ar: "السيد حسان يريد إرسال مبلغ مالي إلى عائلته خارج الاتحاد الأوروبي، ويستفسر في البنك عن التحويل الدولي والبيانات المطلوبة والرسوم.",
+  speakers: { A: { name: "Bankberaterin", role: "موظفة في البنك", g: "f" }, B: { name: "Hassan", role: "عميل", g: "m" } },
+  lines: [
+    ["B", "Guten Tag! | Ich möchte meiner Familie Geld ins Ausland überweisen — außerhalb der EU. | Was brauche ich dafür?", "نهاركِ سعيد! | أريد تحويل مال لعائلتي إلى الخارج — خارج الاتحاد الأوروبي. | ماذا أحتاج من أجل ذلك؟"],
+    ["A", "Guten Tag, Herr Hassan! | Für eine Auslandsüberweisung außerhalb des SEPA-Raums brauchen Sie den vollständigen Namen des Empfängers, die IBAN oder Kontonummer und den BIC- bzw. SWIFT-Code der Bank.", "نهارك سعيد يا سيد حسان! | من أجل تحويل دولي خارج منطقة SEPA تحتاج إلى الاسم الكامل للمستلم، ورقم IBAN أو رقم الحساب، ورمز BIC أو SWIFT للبنك."],
+    ["B", "Ich habe alle Daten von meinem Bruder aufgeschrieben. | Wie hoch sind die Gebühren?", "كتبتُ كل البيانات من أخي. | كم تبلغ الرسوم؟"],
+    ["A", "Bei einer Auslandsüberweisung gibt es verschiedene Gebührenoptionen: Sie zahlen alle Gebühren, der Empfänger zahlt sie, oder die Gebühren werden geteilt. | Ich zeige Ihnen die genaue Preistabelle.", "في التحويل الدولي توجد خيارات مختلفة للرسوم: إما أن تدفع أنت كل الرسوم، أو يدفعها المستلم، أو تُقسَم الرسوم بينكما. | سأريك جدول الأسعار الدقيق."],
+    ["B", "Und wie funktioniert das mit dem Wechselkurs?", "وكيف يعمل الأمر بالنسبة لسعر الصرف؟"],
+    ["A", "Der Euro-Betrag wird zum aktuellen Tageskurs umgerechnet. | Vor der Bestätigung sehen Sie immer genau, wie viel beim Empfänger ankommt.", "يُحوَّل مبلغ اليورو وفق سعر الصرف اليومي الحالي. | وقبل التأكيد ترى دائماً بدقة كم سيصل إلى المستلم."],
+    ["B", "Wie lange dauert es, bis das Geld auf dem Konto dort ist?", "كم يستغرق الأمر حتى يصل المال إلى الحساب هناك؟"],
+    ["A", "Außerhalb Europas dauert eine klassische Banküberweisung meistens zwei bis fünf Werktage.", "خارج أوروبا يستغرق التحويل البنكي التقليدي غالباً من يومي عمل إلى خمسة أيام عمل."],
+    ["B", "Muss ich ab einem bestimmten Betrag etwas besonders melden?", "هل يجب أن أبلغ عن شيء خاص ابتداءً من مبلغ معيّن؟"],
+    ["A", "Erst bei sehr hohen Beträgen gibt es die sogenannte AWV-Meldepflicht bei der Bundesbank — bei normalen Familienüberweisungen fällt das nicht an.", "فقط عند المبالغ الكبيرة جداً يوجد ما يُسمّى واجب الإبلاغ (AWV) للبنك المركزي — في التحويلات العائلية العادية لا ينطبق ذلك."],
+    ["B", "Super, dann möchte ich die Überweisung jetzt gern aufgeben.", "رائع، إذن أودّ إجراء التحويل الآن بكل سرور."]
+  ],
+  phrases: [
+    ["Geld ins Ausland überweisen", "يحوّل مالاً إلى الخارج"],
+    ["außerhalb des SEPA-Raums", "خارج منطقة التحويل الأوروبي (SEPA)"],
+    ["die Gebühren teilen", "يقسم الرسوم (بين المرسل والمستلم)"],
+    ["zum aktuellen Tageskurs umrechnen", "يحوّل العملة بسعر الصرف اليومي"],
+    ["zwei bis fünf Werktage", "يومان إلى خمسة أيام عمل"],
+    ["eine Überweisung aufgeben", "يُجري / يرسل تحويلاً بنكياً"]
+  ],
+  vocab: [
+    ["die Auslandsüberweisung, -en", "التحويل البنكي الدولي"],
+    ["der Empfänger, -", "المستلم"],
+    ["der Wechselkurs, -e", "سعر الصرف"],
+    ["umrechnen", "يحوّل العملة / يحسب المعادل"],
+    ["der Werktag, -e", "يوم العمل (عادةً الإثنين–السبت دون العطل)"],
+    ["die Gebührenoption, -en", "خيار تحمّل الرسوم"]
+  ],
+  tip: "قبل إرسال تحويل خارج الاتحاد الأوروبي، قارن دائماً بين شيئين: «Gebühr» (الرسوم الظاهرة) و«Wechselkurs» (سعر الصرف الفعلي)، لأن الفرق في سعر الصرف قد يكون أكبر من الرسوم نفسها. وتأكّد من كتابة الاسم وIBAN/SWIFT بدقة تامة.",
+  quiz: [
+    { q: "Welche Daten braucht man für eine Überweisung außerhalb des SEPA-Raums?", qa: "ما البيانات المطلوبة للتحويل خارج منطقة SEPA؟", o: ["Nur die Handynummer", "Name des Empfängers, IBAN/Kontonummer und BIC/SWIFT-Code", "Nur die Adresse"], a: 1, e: "الاسم الكامل ورقم الحساب/IBAN ورمز SWIFT/BIC." },
+    { q: "Wie lange dauert eine klassische Überweisung außerhalb Europas meistens?", qa: "كم يستغرق التحويل البنكي التقليدي خارج أوروبا غالباً؟", o: ["Fünf Sekunden", "Zwei bis fünf Werktage", "Zwei Monate"], a: 1, e: "من يومين إلى خمسة أيام عمل." },
+    { q: "Was sieht Herr Hassan immer vor der Bestätigung?", qa: "ماذا يرى السيد حسان دائماً قبل التأكيد؟", o: ["Gar nichts", "Wie viel genau beim Empfänger ankommt", "Den Namen des Bankdirektors"], a: 1, e: "المبلغ الدقيق الذي سيصل بعد التحويل والرسوم." },
+    { q: "Ergänzen Sie: „Der Betrag wird zum aktuellen Tageskurs … .“", qa: "أكمل", t: 1, a: ["umgerechnet"], s: "umgerechnet", e: "«umrechnen» = يحوّل العملة." }
+  ]
+},
+{
+  id: "top83", col: "top", level: 2, topic: "wohnung",
+  title: "Wasserschaden in der Küche: Sofort den Vermieter anrufen", title_ar: "تسرّب ماء في المطبخ: الاتصال الفوري بالمؤجّر",
+  setting_ar: "السيدة ياسمين تكتشف تسرّب ماء تحت مغسلة المطبخ، فتغلق الصنبور الرئيسي وتتصل فوراً بإدارة العقار (Hausverwaltung).",
+  speakers: { A: { name: "Hausverwaltung", role: "موظف إدارة العقار", g: "m" }, B: { name: "Yasmin", role: "مستأجرة", g: "f" } },
+  lines: [
+    ["A", "Hausverwaltung Meier, guten Tag!", "إدارة العقارات ماير، نهاركِ سعيد!"],
+    ["B", "Guten Tag, hier ist Yasmin Al-Ali aus der Lindenstraße 12, dritter Stock! | Ich habe einen akuten Wasserschaden in der Küche — unter der Spüle läuft Wasser aus einem Rohr!", "نهارك سعيد، معك ياسمين العلي من شارع ليندن 12، الطابق الثالث! | عندي تسرّب ماء طارئ في المطبخ — تحت المغسلة يتسرّب الماء من أنبوب!"],
+    ["A", "Bleiben Sie ganz ruhig — sehr gut, dass Sie sofort anrufen! | Haben Sie das Wasser schon abgedreht?", "ابقي هادئة تماماً — جيد جداً أنكِ تتصلين فوراً! | هل أغلقتِ الماء بالفعل؟"],
+    ["B", "Ja, ich habe das Eckventil unter der Spüle zugedreht und Handtücher ausgelegt. | Aber der Boden ist schon ziemlich nass.", "نعم، أغلقتُ صمّام الزاوية تحت المغسلة وفرشتُ مناشف. | لكن الأرضية مبلّلة جداً بالفعل."],
+    ["A", "Perfekt reagiert! | Läuft es vielleicht auch schon durch die Decke zum Nachbarn unter Ihnen?", "تصرّفتِ بشكل ممتاز! | هل يتسرّب ربما أيضاً عبر السقف إلى الجار تحتكِ؟"],
+    ["B", "Ich klingele gleich bei ihm und frage nach. | Wann kann ein Klempner vorbeikommen?", "سأرنّ الجرس عنده حالاً وأسأل. | متى يستطيع السباك أن يأتي؟"],
+    ["A", "Ich schicke sofort unseren Notdienst-Installateur los — er ist voraussichtlich in einer Stunde bei Ihnen.", "سأرسل فوراً سباك الطوارئ التابع لنا — من المتوقّع أن يكون عندكِ خلال ساعة."],
+    ["B", "Soll ich Fotos vom Schaden machen?", "هل ينبغي أن ألتقط صوراً للضرر؟"],
+    ["A", "Ja, unbedingt! | Machen Sie Fotos vom Rohr und vom nassen Boden für die Gebäudeversicherung. | Wir schicken Ihnen danach auch alles schriftlich.", "نعم، بكل تأكيد! | التقطي صوراً للأنبوب وللأرضية المبلّلة من أجل تأمين المبنى. | وسنرسل لكِ بعدها كل شيء خطياً أيضاً."],
+    ["B", "Gut, ich bin die ganze Zeit zu Hause und warte auf den Installateur. | Vielen Dank für die schnelle Reaktion!", "حسناً، أنا في البيت طوال الوقت وسأنتظر السباك. | شكراً جزيلاً على الاستجابة السريعة!"]
+  ],
+  phrases: [
+    ["einen akuten Wasserschaden haben", "لديه تسرّب ماء طارئ"],
+    ["das Wasser abdrehen", "يغلق صمّام الماء"],
+    ["Handtücher auslegen", "يفرش مناشف (لامتصاص الماء)"],
+    ["beim Nachbarn klingeln", "يرنّ جرس الجار"],
+    ["Fotos vom Schaden machen", "يلتقط صوراً للضرر"],
+    ["den Notdienst-Installateur losschicken", "يرسل فني الطوارئ فوراً"]
+  ],
+  vocab: [
+    ["der Wasserschaden, -¨", "ضرر تسرّب المياه"],
+    ["die Spüle, -n", "مغسلة المطبخ"],
+    ["das Rohr, -e", "الأنبوب / الماسورة"],
+    ["zudrehen", "يغلق (الصنبور/الصمام)"],
+    ["der Klempner / Installateur, -e", "السباك / فني التمديدات الصحية"],
+    ["die Gebäudeversicherung", "تأمين المبنى (لدى المالك)"]
+  ],
+  tip: "عند أي تسرّب ماء (Wasserschaden) في الشقة: 1) أغلق الصمّام فوراً (Eckventil أو Haupthahn)، 2) بلّغ المؤجّر أو «Hausverwaltung» فوراً بالهاتف ثم أرسل إيميلاً مع صور للتوثيق، 3) تفقد الشقة أسفلك إذا كان الماء كثيراً.",
+  quiz: [
+    { q: "Was hat Frau Yasmin sofort gemacht, als sie das Wasser sah?", qa: "ماذا فعلت السيدة ياسمين فوراً عندما رأت الماء؟", o: ["Sie ist spazieren gegangen", "Sie hat das Ventil zugedreht und Handtücher ausgelegt", "Sie hat das Fenster geöffnet"], a: 1, e: "أغلقت صمّام الماء وفرشت مناشف." },
+    { q: "Wer kommt voraussichtlich in einer Stunde?", qa: "من سيأتي خلال ساعة تقريباً؟", o: ["Der Vermieter mit Farbe", "Der Notdienst-Installateur", "Der Postbote"], a: 1, e: "سباك الطوارئ." },
+    { q: "Wofür soll sie Fotos machen?", qa: "لماذا يجب أن تلتقط صوراً؟", o: ["Für soziale Medien", "Für die Gebäudeversicherung", "Für die Schule"], a: 1, e: "لتوثيق الضرر لتأمين المبنى." },
+    { q: "Ergänzen Sie: „Ich habe einen akuten … in der Küche.“", qa: "أكمل", t: 1, a: ["wasserschaden"], s: "Wasserschaden", e: "«Wasserschaden» = ضرر تسرّب مياه." }
+  ]
+},
+{
+  id: "top84", col: "top", level: 2, topic: "fuehrerschein",
+  title: "Reifenwechsel und Inspektion in der Werkstatt", title_ar: "تغيير الإطارات والصيانة الدورية في الورشة",
+  setting_ar: "السيد عمر يأخذ سيارته إلى ورشة السيارات لتغيير الإطارات من الصيفية إلى الشتوية وإجراء صيانة دورية (Inspektion) مع تغيير الزيت.",
+  speakers: { A: { name: "Kfz-Meister", role: "مشرف ورشة السيارات", g: "m" }, B: { name: "Omar", role: "صاحب السيارة", g: "m" } },
+  lines: [
+    ["B", "Guten Morgen! | Ich habe um neun Uhr einen Termin für den Reifenwechsel und die Inspektion.", "صباح الخير! | عندي موعد الساعة التاسعة لتغيير الإطارات والصيانة الدورية."],
+    ["A", "Guten Morgen, Herr Omar! | Prima, geben Sie mir bitte kurz den Fahrzeugschein und den Schlüssel.", "صباح الخير يا سيد عمر! | ممتاز، أعطني من فضلك سريعاً رخصة السيارة (Fahrzeugschein) والمفتاح."],
+    ["B", "Hier bitte. | Die Winterreifen liegen hinten im Kofferraum. | Können Sie bitte prüfen, ob das Profil noch gut genug ist?", "تفضّل. | الإطارات الشتوية موجودة في الخلف في صندوق السيارة. | هل يمكنك من فضلك فحص ما إذا كانت نقشة الإطار ما زالت جيدة بما يكفي؟"],
+    ["A", "Klar, wir messen die Profiltiefe und prüfen auch gleich den Luftdruck und die Bremsen.", "طبعاً، نقيس عمق النقشة ونفحص أيضاً في نفس الوقت ضغط الهواء والفرامل."],
+    ["B", "Was gehört bei der Inspektion heute alles dazu?", "ما الذي يشمله فحص الصيانة الدورية اليوم؟"],
+    ["A", "Ölwechsel, Ölfilter, Luftfilter, Bremsflüssigkeit prüfen, Lichter kontrollieren und der Eintrag ins Serviceheft.", "تغيير الزيت، فلتر الزيت، فلتر الهواء، فحص سائل الفرامل، فحص الأضواء، والتسجيل في دفتر الصيانة."],
+    ["B", "Wie hoch sind die Kosten ungefähr?", "كم تبلغ التكاليف تقريباً؟"],
+    ["A", "Für Reifenwechsel und die kleine Inspektion rechnen wir mit etwa 260 Euro. | Falls wir etwas Zusätzliches finden — zum Beispiel abgenutzte Bremsbeläge —, rufen wir Sie auf jeden Fall vorher an.", "لتغيير الإطارات والصيانة الصغيرة نتوقّع حوالي 260 يورو. | وإذا وجدنا شيئاً إضافياً — مثلاً تيل فرامل متآكلاً — فسنتّصل بك بالتأكيد قبل ذلك."],
+    ["B", "Das ist mir sehr wichtig, bitte nichts ohne Rücksprache reparieren. | Wann kann ich das Auto wieder abholen?", "هذا مهم جداً لي، من فضلك لا تصلحوا شيئاً دون استشارتي. | متى أستطيع استلام السيارة مرة أخرى؟"],
+    ["A", "Ab sechzehn Uhr ist der Wagen fertig. | Denken Sie bitte daran, nach fünfzig Kilometern die Radmuttern kurz nachziehen zu lassen — das machen wir kostenlos.", "ابتداءً من الساعة الرابعة عصراً تكون السيارة جاهزة. | وتذكّر من فضلك بعد خمسين كيلومتراً إعادة شدّ صواميل العجلات سريعاً — ونحن نفعل ذلك مجاناً."],
+    ["B", "Vielen Dank, bis heute Nachmittag!", "شكراً جزيلاً، أراك بعد الظهر!"]
+  ],
+  phrases: [
+    ["das Profil prüfen", "يفحص نقشة الإطار"],
+    ["den Luftdruck kontrollieren", "يفحص ضغط الهواء"],
+    ["nichts ohne Rücksprache reparieren", "لا يُصلح شيئاً دون استشارة وموافقة مسبقة"],
+    ["den Eintrag ins Serviceheft machen", "يسجّل الصيانة في دفتر الخدمة"],
+    ["die Radmuttern nachziehen lassen", "يعيد شدّ صواميل العجلات (بعد 50 كم)"],
+    ["mit etwa … Euro rechnen", "يتوقّع تكلفة حوالي … يورو"]
+  ],
+  vocab: [
+    ["der Reifenwechsel", "تغيير الإطارات"],
+    ["die Inspektion, -en", "الصيانة الدورية للسيارة"],
+    ["der Kofferraum, -¨e", "صندوق السيارة الخلفي"],
+    ["die Profiltiefe", "عمق نقشة الإطار"],
+    ["der Bremsbelag, -¨e", "تيل / بطانة الفرامل"],
+    ["die Rücksprache", "الاستشارة / الموافقة المسبقة"]
+  ],
+  tip: "في ألمانيا يُنصح بقاعدة «O bis O» (من أكتوبر إلى أبريل) للإطارات الشتوية، مع شرط وجود رمز الجبل والندفة الثلجية (Alpine-Symbol). واطلب دائماً في الورشة: «Bitte rufen Sie mich an, bevor Sie etwas Zusätzliches reparieren!» لتفادي فواتير مفاجئة.",
+  quiz: [
+    { q: "Wo liegen die Winterreifen?", qa: "أين توجد الإطارات الشتوية؟", o: ["Zu Hause", "Hinten im Kofferraum", "In der Garage der Werkstatt"], a: 1, e: "في صندوق السيارة الخلفي." },
+    { q: "Was macht die Werkstatt, falls sie abgenutzte Bremsbeläge findet?", qa: "ماذا تفعل الورشة إذا وجدت تيل فرامل متآكلاً؟", o: ["Sofort ohne Frage wechseln", "Herrn Omar auf jeden Fall vorher anrufen", "Gar nichts sagen"], a: 1, e: "يتّصلون به قبل أيّ إصلاح إضافي." },
+    { q: "Was soll Herr Omar nach fünfzig Kilometern tun?", qa: "ماذا ينبغي أن يفعل السيد عمر بعد خمسين كيلومتراً؟", o: ["Öl ablassen", "Die Radmuttern kurz nachziehen lassen", "Neue Reifen kaufen"], a: 1, e: "إعادة شدّ صواميل العجلات مجاناً." },
+    { q: "Ergänzen Sie: „Bitte nichts ohne … reparieren.“", qa: "أكمل", t: 1, a: ["rücksprache"], s: "Rücksprache", e: "«ohne Rücksprache» = دون استشارة مسبقة." }
+  ]
+},
+{
+  id: "top85", col: "top", level: 1, topic: "verkehr",
+  title: "Deutschlandticket kündigen oder pausieren", title_ar: "إلغاء أو إيقاف تذكرة ألمانيا (Deutschlandticket)",
+  setting_ar: "السيدة نوال سافرت لفترة وتريد معرفة كيف تلغي اشتراك تذكرة ألمانيا (Deutschlandticket) في الموعد الصحيح دون أن يتجدّد تلقائياً للشهر التالي.",
+  speakers: { A: { name: "Kundenberater", role: "موظف خدمة عملاء النقل العام", g: "m" }, B: { name: "Nawal", role: "راكبة", g: "f" } },
+  lines: [
+    ["B", "Guten Tag! | Ich habe das Deutschlandticket als Abo auf dem Handy, aber nächsten Monat bin ich im Ausland und brauche es nicht. | Kann man das einfach pausieren?", "نهارك سعيد! | عندي تذكرة ألمانيا (Deutschlandticket) كاشتراك على الهاتف، لكن الشهر القادم سأكون في الخارج ولا أحتاجها. | هل يمكن إيقافها مؤقتاً ببساطة؟"],
+    ["A", "Guten Tag! | Das Deutschlandticket ist ein monatlich kündbares Abo. | Wenn Sie es einen Monat nicht brauchen, kündigen Sie es einfach und bestellen es später wieder neu.", "نهاركِ سعيد! | تذكرة ألمانيا اشتراك شهري قابل للإلغاء شهرياً. | إذا لم تحتاجيها لشهر، ألغيها ببساطة ثم اطلبيها مجدداً لاحقاً."],
+    ["B", "Bis wann muss ich kündigen, damit es für den nächsten Monat nicht verlängert wird?", "حتى متى يجب أن ألغي حتى لا يتجدّد للشهر القادم؟"],
+    ["A", "In der Regel bis zum zehnten des laufenden Monats zum Monatsende — manche Anbieter haben aber noch flexiblere Fristen.", "في العادة حتى العاشر من الشهر الجاري لينتهي في نهاية الشهر — لكن بعض مزوّدي الخدمة لديهم مهل أكثر مرونة."],
+    ["B", "Heute ist der siebte — dann bin ich ja noch rechtzeitig! | Wo genau kündige ich das Abo?", "اليوم هو السابع — إذن أنا ما زلتُ في الوقت المناسب! | أين بالضبط ألغي الاشتراك؟"],
+    ["A", "Immer direkt bei dem Anbieter, bei dem Sie es gekauft haben — also in der App oder im Kundenportal unter „Abo verwalten“.", "دائماً مباشرة لدى المزوّد الذي اشتريتِها منه — أي في التطبيق أو في بوابة العملاء تحت «إدارة الاشتراك»."],
+    ["B", "Bekomme ich dann eine Kündigungsbestätigung?", "هل سأحصل عندها على تأكيد الإلغاء؟"],
+    ["A", "Ja, sofort per E-Mail! | Bitte heben Sie diese Bestätigung gut auf, falls es später Fragen zur Abbuchung gibt.", "نعم، فوراً عبر البريد الإلكتروني! | من فضلكِ احتفظي بهذا التأكيد جيداً، في حال ظهرت لاحقاً أي أسئلة حول الخصم البنكي."],
+    ["B", "Und gilt mein Ticket noch bis zum letzten Tag dieses Monats?", "وهل تبقى تذكرتي سارية حتى آخر يوم في هذا الشهر؟"],
+    ["A", "Ja, genau — Sie können bis zum Monatsende noch ganz normal mit Bus, Straßenbahn und Regionalzügen fahren.", "نعم، بالضبط — يمكنكِ حتى نهاية الشهر أن تركبي بشكل طبيعي تماماً الباص والترام والقطارات الإقليمية."],
+    ["B", "Super, das ist sehr klar! | Vielen Dank!", "رائع، هذا واضح جداً! | شكراً جزيلاً!"]
+  ],
+  phrases: [
+    ["ein monatlich kündbares Abo", "اشتراك يمكن إلغاؤه شهرياً"],
+    ["bis zum zehnten des laufenden Monats", "حتى اليوم العاشر من الشهر الجاري"],
+    ["noch rechtzeitig sein", "ما زال في الوقت المناسب"],
+    ["unter „Abo verwalten“", "تحت خيار «إدارة الاشتراك»"],
+    ["die Kündigungsbestätigung gut aufheben", "يحتفظ بتأكيد الإلغاء جيداً"],
+    ["bis zum Monatsende gültig sein", "ساري المفعول حتى نهاية الشهر"]
+  ],
+  vocab: [
+    ["das Abo (Abonnement), -s", "الاشتراك الشهري"],
+    ["pausieren", "يوقف مؤقتاً"],
+    ["die Frist, -en", "المهلة / الموعد النهائي"],
+    ["der Anbieter, -", "مزوّد الخدمة"],
+    ["die Kündigungsbestätigung, -en", "تأكيد إلغاء الاشتراك"],
+    ["der Regionalzug, -¨e", "القطار الإقليمي (RE / RB / S-Bahn)"]
+  ],
+  tip: "تذكرة «Deutschlandticket» لا تشمل قطارات المسافات الطويلة (ICE / IC / EC)، لكنها تشمل كل وسائل النقل العام والقطارات الإقليمية في كل ألمانيا. تذكّر دائماً الإلغاء قبل يوم 10 من الشهر لدى نفس الجهة التي اشتريتها منها (DB Navigator أو شركة النقل المحلية) والاحتفاظ بإيميل تأكيد الإلغاء.",
+  quiz: [
+    { q: "Warum möchte Frau Nawal ihr Deutschlandticket kündigen?", qa: "لماذا تريد السيدة نوال إلغاء تذكرة ألمانيا؟", o: ["Weil der Zug zu langsam ist", "Weil sie nächsten Monat im Ausland ist", "Weil sie ihr Handy verloren hat"], a: 1, e: "لأنها ستسافر للخارج الشهر القادم." },
+    { q: "Bis wann muss man das Abo in der Regel kündigen?", qa: "حتى متى يجب إلغاء الاشتراك عادةً؟", o: ["Bis zum letzten Tag des Monats", "Bis zum zehnten des laufenden Monats", "Ein Jahr vorher"], a: 1, e: "حتى اليوم العاشر من الشهر الجاري." },
+    { q: "Welche Züge sind mit dem Deutschlandticket nutzbar?", qa: "ما القطارات التي يمكن استخدامها بتذكرة ألمانيا؟", o: ["Nur ICE", "Bus, Straßenbahn und Regionalzüge", "Nur Flugzeuge"], a: 1, e: "الباصات والترام والقطارات الإقليمية." },
+    { q: "Ergänzen Sie: „Bitte heben Sie diese … gut auf.“", qa: "أكمل", t: 1, a: ["kündigungsbestätigung"], s: "Kündigungsbestätigung", e: "«Kündigungsbestätigung» = تأكيد الإلغاء." }
   ]
 }
 ]);

@@ -35,14 +35,17 @@ DA.setMeta({
     freizeit: { ar: "الدعوات ووقت الفراغ", de: "Freizeit & Einladungen", icon: "party-popper", color: "#e11d48" },
     vertraege: { ar: "العقود والتأمينات", de: "Verträge & Versicherungen", icon: "list-checks", color: "#4d7c0f" },
     pruefung: { ar: "الامتحان", de: "Prüfung", icon: "badge-check", color: "#a21caf" },
-    religion: { ar: "الإسلام في الحياة اليومية", de: "Islam im Alltag", icon: "moon-star", color: "#0f766e" }
+    religion: { ar: "الإسلام في الحياة اليومية", de: "Islam im Alltag", icon: "moon-star", color: "#0f766e" },
+    ausbildung: { ar: "التدريب المهني والجامعة", de: "Ausbildung & Studium", icon: "book-open", color: "#0284c7" },
+    finanzen: { ar: "البنك والضرائب والمال", de: "Bank, Steuern & Geld", icon: "chart-column", color: "#15803d" },
+    digital: { ar: "الإنترنت والخدمات الرقمية", de: "Internet & Digitales", icon: "smartphone", color: "#7c3aed" }
   },
   /* Die großen Dialoglisten (Feld col in den Dialogen) */
   collections: [
-    { id: "med", ar: "عند الطبيب", de: "Beim Arzt", icon: "stethoscope", color: "#059669", sub: "50 حواراً: ألم الظهر، طبيب الأسنان، الأطفال، الطوارئ، الصيدلية…" },
-    { id: "amt", ar: "الجوب سنتر والمساعدات والدوائر", de: "Jobcenter, Sozialamt & Beratung", icon: "building-2", color: "#1d4ed8", sub: "50 حواراً: Grundsicherungsgeld، الاعتراض، بدل السكن، مكتب الأجانب، الاستشارات…" },
-    { id: "int", ar: "المقابلات والمراجعات الرسمية", de: "Vorstellungsgespräche & Behörden", icon: "briefcase-business", color: "#7c3aed", sub: "65 حواراً: مقابلات عمل، عقد العمل، مشاكل العمل، الشرطة، المدرسة، السيارة، امتحان telc B1 الشفهي…" },
-    { id: "top", ar: "أكثر المحادثات طلباً", de: "Die gefragtesten Alltagsgespräche", icon: "star", color: "#d97706", sub: "75 حواراً: المطعم والمخبز، السوبرماركت والملابس، الطريق والفندق، البريد والبنك، التعارف والمجاملات، العنصرية والتمييز، السكن والمؤجّر، العقود والتأمينات…" },
+    { id: "med", ar: "عند الطبيب", de: "Beim Arzt", icon: "stethoscope", color: "#059669", sub: "ألم الظهر، طبيب الأسنان، الأطفال، الحمل، الطوارئ، الصيدلية، إعادة التأهيل والرعاية…" },
+    { id: "amt", ar: "الجوب سنتر والمساعدات والدوائر", de: "Jobcenter, Sozialamt & Beratung", icon: "building-2", color: "#1d4ed8", sub: "Grundsicherungsgeld، الاعتراض، الإقامة الدائمة، لمّ الشمل، الضرائب، الشوفا والاستشارات…" },
+    { id: "int", ar: "المقابلات والمراجعات الرسمية", de: "Vorstellungsgespräche & Behörden", icon: "briefcase-business", color: "#7c3aed", sub: "مقابلات عمل، عقد العمل، التدريب المهني والجامعة، الشرطة، المدرسة، السيارة وامتحانات B1 الشفهية…" },
+    { id: "top", ar: "أكثر المحادثات طلباً", de: "Die gefragtesten Alltagsgespräche", icon: "star", color: "#d97706", sub: "المطعم، التسوّق، المواصلات، السكن، البنك والمال، الإنترنت والخدمات الرقمية، التعارف والعقود…" },
     { id: "isl", ar: "أسئلة عن الإسلام", de: "Fragen zum Islam im Alltag", icon: "moon-star", color: "#0f766e", sub: "19 حواراً: رمضان، تهنئة العيد (عيد مبارك)، الطعام الحلال، الصلاة والجمعة، العيد، الحجاب، المسجد، التعزية، معنى الجهاد، التوكّل، دعوة عيد الميلاد، الحج، عيسى ومريم، الكعبة والقبلة… (للتدرّب على اللغة فقط)" }
   ],
   /* Wort- und Satzlisten (data/list_*.js) */

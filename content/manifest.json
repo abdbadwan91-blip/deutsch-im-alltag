@@ -1,12 +1,12 @@
 {
-  "contentVersion": 18,
+  "contentVersion": 19,
   "minNativeVersion": 8,
-  "notes": "قراءة الترجمة العربية بالصوت: زر سماعة «ع» بجانب الترجمة",
+  "notes": "",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "1a83a26ce156f006a201282f9ca15c8f7e694ca8d822f0c7f942995c089aa26d",
+      "sha256": "cb61768dfdf5975b2b8a8f39f95457fb3d7956039f4844cf9337dd46d2196e89",
       "size": 2220
     },
     {
@@ -16,7 +16,7 @@
     },
     {
       "path": "js/core.js",
-      "sha256": "8eebaf8f5caa4fbd5721593b11e90ccc630116931a536f884a40b6a216fc0383",
+      "sha256": "138043229de33152018749fb4e54d486bfb28a84e6527cee264ee12084cfcf42",
       "size": 12553
     },
     {
@@ -26,18 +26,18 @@
     },
     {
       "path": "data/amt.js",
-      "sha256": "6bb211966ae77398dcfdba30022fb32d4343ec48898b0983b7abc7ee9de2b446",
-      "size": 254156
+      "sha256": "d654ef2438bc5b609de75842e4c5794a99a04568770f8ab13b23532005d19224",
+      "size": 311541
     },
     {
       "path": "data/audio.js",
-      "sha256": "da843889e80f8ba9bd31be24466d1c4884db8d6e22b7d5d40136affba806e43d",
-      "size": 4368
+      "sha256": "6c72c5e4f07631c50f9bab6b02fe868d9006ea6a00289e6a56e46a03ff4bd4e8",
+      "size": 4887
     },
     {
       "path": "data/catalog.js",
-      "sha256": "3de3af58ccdd6d37a7eb40c860518af9a9641e51cb884dfbd197f63a2a9f98f7",
-      "size": 102862
+      "sha256": "1170eec9be06ba2eb44fd708852cc12000cf2659839fe231e9e1ba1578329523",
+      "size": 120946
     },
     {
       "path": "data/chunks.js",
@@ -46,8 +46,8 @@
     },
     {
       "path": "data/int.js",
-      "sha256": "405c838ea66d0d417fe4546292f90504060d978980b96097afaf473539a37cb1",
-      "size": 368579
+      "sha256": "91f66045a79d891c78acb8b0c1e14cb1e149e343922eb7e3483671a9af72fdc2",
+      "size": 427705
     },
     {
       "path": "data/isl.js",
@@ -76,8 +76,8 @@
     },
     {
       "path": "data/lexicon2.js",
-      "sha256": "39d4c8d636ff416379426b9803b98ace51d3a38376de8eb16a91d253e73aa3d8",
-      "size": 201725
+      "sha256": "0d694ce413be285282be9a38b4c90deb96311225ca8c7e97a85ae630400616c3",
+      "size": 238034
     },
     {
       "path": "data/list_abk.js",
@@ -101,13 +101,13 @@
     },
     {
       "path": "data/med.js",
-      "sha256": "d3579432b86d51408cab0648a47dce5cc383d2638e0a7af8edcee604e83052d9",
-      "size": 243477
+      "sha256": "57388fc3a8c049640fd6774bf4569e90b84de9a4334bb9dc0de4ffdcb9a48e99",
+      "size": 297088
     },
     {
       "path": "data/meta.js",
-      "sha256": "d79477f396640e2d84c107375289d107fae297330c64a1d3766fb72462eb8cd7",
-      "size": 10530
+      "sha256": "f7d7e804c72a0c1b30c981c74c9654606a19b6c34551cc3cbc9ccb7a2ddff59e",
+      "size": 10897
     },
     {
       "path": "data/phrases.js",
@@ -116,13 +116,13 @@
     },
     {
       "path": "data/top.js",
-      "sha256": "079b893e4461370a69da6fe57b5ec4fb7680a02458a33e8bbb58ac222c3f7fb7",
-      "size": 444968
+      "sha256": "299d51b7873adcd42e0509b2d336eb6d11c9f1b917ed6e8875dcf71aa3133927",
+      "size": 504209
     },
     {
       "path": "data/wordaudio.js",
-      "sha256": "7d230b48122398c83afce8398db2595421ca04770ece4d791c98c5fff881aa86",
-      "size": 141746
+      "sha256": "3250850b20cf6d1370bdbf48c0a99f392a1100ad843a0b0ad1b4a413415bd6ae",
+      "size": 154525
     },
     {
       "path": "assets/icons/sprite.js",

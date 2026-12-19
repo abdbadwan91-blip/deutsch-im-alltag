@@ -1,4 +1,4 @@
-/* Liste C – Vorstellungsgespräche & Behördengespräche (50 Dialoge)
+/* Liste C – Vorstellungsgespräche & Behördengespräche
    automatisch erzeugt aus content/int_*.txt mit tools/build_content.py – bitte dort bearbeiten.
    Format: siehe data/README.md */
 DA.addDialogues([
@@ -3175,6 +3175,423 @@ DA.addDialogues([
     { q: "Warum braucht man viele Helfer?", qa: "لماذا يحتاجون إلى مساعدين كثيرين؟", o: ["Nadia hat viele Möbel aus Glas", "Nadia wohnt im dritten Stock ohne Aufzug", "Der Transporter ist sehr klein"], a: 1, e: "«im dritten Stock ohne Aufzug»." },
     { q: "Was macht Olga?", qa: "ماذا تفعل أولغا؟", o: ["Sie fährt den Transporter", "Sie besorgt die Kartons und das Essen", "Sie passt auf die Kinder auf"], a: 1, e: "هذا ما لخّصته." },
     { q: "Ergänzen Sie: „Kannst du dich … kümmern?“", qa: "أكمل", t: 1, a: ["darum"], s: "darum", e: "«sich um etwas kümmern» = يتولّى أمر شيء." }
+  ]
+},
+{
+  id: "int66", col: "int", level: 2, topic: "ausbildung",
+  title: "In der Berufsschule: Das erste Gespräch mit der Klassenlehrerin", title_ar: "في المدرسة المهنية: أول حديث مع معلّمة الصف",
+  setting_ar: "الشاب يوسف بدأ تدريبه المهني (Ausbildung) كفني ميكاترونيك، ويتحدث بعد الحصة الأولى مع معلّمة الصف في المدرسة المهنية (Berufsschule) عن الدروس والدعم اللغوي.",
+  speakers: { A: { name: "Frau Lorenz", role: "معلّمة الصف في المدرسة المهنية", g: "f" }, B: { name: "Youssef", role: "متدرّب (Azubi)", g: "m" } },
+  lines: [
+    ["B", "Guten Tag, Frau Lorenz! | Haben Sie kurz Zeit? | Ich bin Youssef und neu in der Klasse.", "نهاركِ سعيد يا سيدة لورينتس! | هل لديكِ وقت قصير؟ | أنا يوسف وجديد في الصف."],
+    ["A", "Hallo, Youssef! | Klar, komm gern kurz mit. | Wie war dein erster Tag in der Berufsschule?", "مرحباً يا يوسف! | طبعاً، تعال معي للحظة بكل سرور. | كيف كان يومك الأول في المدرسة المهنية؟"],
+    ["B", "Sehr interessant, aber die Fachsprache im Fach Technik war ziemlich schnell für mich.", "شيّق جداً، لكن اللغة التخصصية في مادة التقنية كانت سريعة نوعاً ما بالنسبة لي."],
+    ["A", "Das ist am Anfang völlig normal — selbst für Muttersprachler sind viele Fachbegriffe neu. | Du kannst im Unterricht jederzeit nachfragen.", "هذا طبيعي تماماً في البداية — حتى بالنسبة للناطقين الأصليين كثير من المصطلحات جديدة. | يمكنك أن تسأل في الدرس في أي وقت."],
+    ["B", "Gibt es an der Schule vielleicht eine kostenlose Nachhilfe oder Sprachförderung?", "هل يوجد في المدرسة ربما دروس تقوية مجانية أو دعم لغوي؟"],
+    ["A", "Ja! | Außerdem kannst du über die Agentur für Arbeit die Assistierte Ausbildung beantragen. | Da bekommst du jede Woche kostenlos Unterstützung beim Lernen.", "نعم! | وإضافة إلى ذلك يمكنك طلب «التدريب المهني المدعوم» (Assistierte Ausbildung) عبر وكالة العمل. | هناك تحصل كل أسبوع على دعم مجاني في الدراسة."],
+    ["B", "Das klingt super! | Wie funktioniert das mit dem Berichtsheft? | Muss ich das jede Woche ausfüllen?", "هذا يبدو رائعاً! | كيف يعمل موضوع دفتر التقارير (Berichtsheft)؟ | هل يجب أن أملأه كل أسبوع؟"],
+    ["A", "Ja, schreib kurz auf, was du im Betrieb und in der Schule gelernt hast, und lass es regelmäßig vom Ausbilder unterschreiben. | Es ist Pflicht für die Abschlussprüfung.", "نعم، اكتب باختصار ما تعلّمتَه في الشركة وفي المدرسة، ودع المدرّب يوقّع عليه بانتظام. | وهو إلزامي من أجل الامتحان النهائي."],
+    ["B", "Und wenn ich einmal krank bin — muss ich mich in der Schule und im Betrieb krankmelden?", "وإذا مرضتُ يوماً — هل يجب أن أبلغ عن المرض في المدرسة وفي الشركة معاً؟"],
+    ["A", "Genau, immer bei beiden rechtzeitig Bescheid geben! | Du schaffst das, Youssef.", "بالضبط، أبلغ دائماً كليهما في الوقت المناسب! | ستنجح في ذلك يا يوسف."]
+  ],
+  phrases: [
+    ["die Fachsprache war ziemlich schnell", "اللغة التخصصية كانت سريعة نوعاً ما"],
+    ["jederzeit nachfragen", "يسأل في أي وقت"],
+    ["Assistierte Ausbildung (AsA)", "التدريب المهني المدعوم (تقوية مجانية عبر وكالة العمل)"],
+    ["das Berichtsheft ausfüllen", "يملأ دفتر تقارير التدريب"],
+    ["vom Ausbilder unterschreiben lassen", "يدع المدرّب يوقّع عليه"],
+    ["bei beiden rechtzeitig Bescheid geben", "يبلغ كليهما في الوقت المناسب"]
+  ],
+  vocab: [
+    ["die Berufsschule, -n", "المدرسة المهنية (ضمن نظام Ausbildung)"],
+    ["der Muttersprachler, -", "الناطق الأصلي باللغة"],
+    ["die Nachhilfe", "دروس التقوية"],
+    ["das Berichtsheft, -e", "دفتر التقارير الأسبوعية للمتدرّب"],
+    ["der Ausbilder, -", "المدرّب المسؤول في الشركة"],
+    ["die Abschlussprüfung, -en", "الامتحان النهائي"]
+  ],
+  tip: "في نظام «Ausbildung» في ألمانيا، هناك دعم مجاني ممتاز يُسمّى «AsA flex» (Assistierte Ausbildung) عبر وكالة العمل لمساعدة المتدرّبين في المواد الدراسية واللغة الألمانية. ولا تؤجّل كتابة «Berichtsheft» لأنها شرط لدخول الامتحان النهائي.",
+  quiz: [
+    { q: "Was war am ersten Tag schwer für Youssef?", qa: "ما الذي كان صعباً على يوسف في اليوم الأول؟", o: ["Der Weg zur Schule", "Die schnelle Fachsprache im Fach Technik", "Die Pause"], a: 1, e: "اللغة التخصصية السريعة." },
+    { q: "Wofür ist das Berichtsheft Pflicht?", qa: "لماذا دفتر التقارير إلزامي؟", o: ["Für die Ferien", "Für die Abschlussprüfung", "Für die Fahrkarte"], a: 1, e: "شرط أساسي للامتحان النهائي." },
+    { q: "Wo muss sich ein Azubi krankmelden?", qa: "أين يجب على المتدرّب الإبلاغ عند المرض؟", o: ["Nur bei Freunden", "Sowohl in der Berufsschule als auch im Betrieb", "Nur am Wochenende"], a: 1, e: "في المدرسة المهنية والشركة معاً." },
+    { q: "Ergänzen Sie: „Das … ist Pflicht für die Abschlussprüfung.“", qa: "أكمل", t: 1, a: ["berichtsheft"], s: "Berichtsheft", e: "«Berichtsheft» = دفتر التقارير." }
+  ]
+},
+{
+  id: "int67", col: "int", level: 2, topic: "ausbildung",
+  title: "Praktikum im Betrieb: Aufgaben und Fragen", title_ar: "تدريب عملي (Praktikum) في شركة: المهام والأسئلة",
+  setting_ar: "الشابة ريم تبدأ تدريباً عملياً لمدة أسبوعين في مكتب شركة لوجستية لتتعرّف على المهنة قبل التقديم للتدريب المهني.",
+  speakers: { A: { name: "Herr Becker", role: "المشرف في الشركة", g: "m" }, B: { name: "Reem", role: "متدرّبة (Praktikantin)", g: "f" } },
+  lines: [
+    ["A", "Herzlich willkommen, Reem! | Schön, dass du dein Praktikum bei uns machst. | Ich zeige dir zuerst dein Büro und das Team.", "أهلاً وسهلاً بكِ يا ريم! | جميل أنكِ تقومين بتدريبكِ العملي عندنا. | سأريكِ أولاً مكتبكِ والفريق."],
+    ["B", "Guten Morgen, Herr Becker! | Vielen Dank, ich freue mich sehr darauf, den Beruf kennenzulernen.", "صباح الخير يا سيد بيكر! | شكراً جزيلاً، أنا متحمّسة جداً للتعرّف على المهنة."],
+    ["A", "In der ersten Woche schaust du vor allem einer Kollegin über die Schulter. | Wenn etwas unklar ist, frag bitte sofort.", "في الأسبوع الأول تراقبين بالدرجة الأولى عمل زميلة وتتعلمين منها. | وإذا كان هناك شيء غير واضح، اسألي فوراً من فضلكِ."],
+    ["B", "Gern! | Darf ich mir Notizen machen, damit ich die Abläufe besser behalte?", "بكل سرور! | هل يُسمح لي أن أدوّن ملاحظات حتى أحفظ خطوات العمل بشكل أفضل؟"],
+    ["A", "Ja, absolut — das zeigt großes Interesse. | Bitte achte nur darauf, keine vertraulichen Kundendaten mit nach Hause zu nehmen.", "نعم، بالتأكيد — هذا يُظهر اهتماماً كبيراً. | انتبهي فقط ألا تأخذي أيّ بيانات عملاء سرية معكِ إلى البيت."],
+    ["B", "Selbstverständlich, das beachte ich genau. | Wann sind hier die Arbeitszeiten und die Mittagspause?", "بالطبع، سأنتبه لذلك بدقة. | متى أوقات العمل واستراحة الغداء هنا؟"],
+    ["A", "Wir fangen um acht Uhr an, um zwölf Uhr ist eine Stunde Pause, und um sechzehn Uhr ist Feierabend.", "نبدأ الساعة الثامنة، والساعة الثانية عشرة هناك استراحة لمدة ساعة، والساعة الرابعة عصراً نهاية الدوام."],
+    ["B", "Wenn ich am Ende des Praktikums Fragen zur Ausbildung hier habe, an wen kann ich mich wenden?", "إذا كانت عندي في نهاية التدريب العملي أسئلة حول التدريب المهني (Ausbildung) هنا، إلى من أستطيع أن أتوجه؟"],
+    ["A", "Direkt an mich! | Am letzten Tag führen wir ein kurzes Feedback-Gespräch, und du bekommst eine Praktikumsbescheinigung.", "إليّ مباشرة! | في اليوم الأخير نجري حديث تقييم قصير، وتحصلين على شهادة تدريب عملي."],
+    ["B", "Vielen Dank, Herr Becker! | Ich bin bereit anzufangen.", "شكراً جزيلاً يا سيد بيكر! | أنا مستعدة للبدء."]
+  ],
+  phrases: [
+    ["jemandem über die Schulter schauen", "يراقب عمل شخص ليتعلّم منه"],
+    ["sich Notizen machen", "يدوّن ملاحظات"],
+    ["großes Interesse zeigen", "يُظهر اهتماماً كبيراً"],
+    ["vertrauliche Kundendaten", "بيانات عملاء سرية"],
+    ["Feierabend haben", "ينتهي دوام العمل"],
+    ["ein Feedback-Gespräch führen", "يجري حديث تقييم وملاحظات"]
+  ],
+  vocab: [
+    ["das Praktikum, Praktika", "التدريب العملي القصير"],
+    ["der Ablauf, -¨e", "سير العمل / الخطوات"],
+    ["die Notiz, -en", "الملاحظة"],
+    ["der Feierabend", "نهاية الدوام اليومي"],
+    ["die Praktikumsbescheinigung, -en", "شهادة التدريب العملي"],
+    ["sich wenden an", "يتوجه إلى (شخص/جهة)"]
+  ],
+  tip: "التدريب العملي القصير (Praktikum) في ألمانيا هو أفضل بوابة للحصول على مقعد «Ausbildung». تدوين الملاحظات، الالتزام بالمواعيد، وطرح أسئلة مهتمة، ثم طلب «Praktikumsbescheinigung» في النهاية تترك انطباعاً ممتازاً جداً.",
+  quiz: [
+    { q: "Was macht Reem in der ersten Woche vor allem?", qa: "ماذا تفعل ريم في الأسبوع الأول بالدرجة الأولى؟", o: ["Sie leitet die Firma", "Sie schaut einer Kollegin über die Schulter", "Sie bleibt zu Hause"], a: 1, e: "تراقب عمل الزميلة وتتعلم منها." },
+    { q: "Worauf muss Reem bei ihren Notizen achten?", qa: "على ماذا يجب أن تنتبه ريم عند تدوين الملاحظات؟", o: ["Nur mit rotem Stift schreiben", "Keine vertraulichen Kundendaten mit nach Hause nehmen", "Keine Fragen stellen"], a: 1, e: "حماية بيانات العملاء السرية." },
+    { q: "Was bekommt sie am letzten Tag?", qa: "ماذا تحصل في اليوم الأخير؟", o: ["Ein Auto", "Ein Feedback-Gespräch und eine Praktikumsbescheinigung", "Einen Schlüssel"], a: 1, e: "تقييم وشهادة تدريب عملي." },
+    { q: "Ergänzen Sie: „Darf ich mir … machen?“", qa: "أكمل", t: 1, a: ["notizen"], s: "Notizen", e: "«Notizen machen» = يدوّن ملاحظات." }
+  ]
+},
+{
+  id: "int68", col: "int", level: 3, topic: "ausbildung",
+  title: "Ausbildungsvertrag und Probezeit besprechen", title_ar: "مناقشة عقد التدريب المهني وفترة التجربة",
+  setting_ar: "الشاب طارق حصل على قبول لتدريب مهني (Ausbildung) في مجال الإلكترونيات، ويجلس مع مسؤولة الموارد البشرية لمناقشة بنود العقد قبل التوقيع.",
+  speakers: { A: { name: "Frau Sommer", role: "مسؤولة شؤون الموظفين", g: "f" }, B: { name: "Tariq", role: "متدرّب جديد", g: "m" } },
+  lines: [
+    ["A", "Herzlichen Glückwunsch, Tariq! | Wir möchten dich gern als Auszubildenden einstellen. | Hier ist der Entwurf deines Ausbildungsvertrags.", "مبروك يا طارق! | نرغب بكل سرور في تعيينك كمتدرّب لدينا. | هذه هي مسوّدة عقد التدريب المهني الخاص بك."],
+    ["B", "Vielen Dank, ich freue mich riesig! | Darf ich den Vertrag in Ruhe durchlesen und ein paar Fragen stellen?", "شكراً جزيلاً، أنا سعيد جداً! | هل يُسمح لي بقراءة العقد بهدوء وطرح بضعة أسئلة؟"],
+    ["A", "Natürlich, nimm dir gern Zeit. | Was möchtest du genau wissen?", "بالطبع، خذ وقتك بكل سرور. | ماذا تريد أن تعرف بالتحديد؟"],
+    ["B", "Wie lange dauert die Ausbildung insgesamt, und wie lang ist die Probezeit?", "كم تستغرق مدة التدريب المهني إجمالاً، وكم مدة فترة التجربة؟"],
+    ["A", "Die Ausbildung dauert drei Jahre. | Die Probezeit beträgt vier Monate — in dieser Zeit können beide Seiten prüfen, ob alles gut passt.", "يستغرق التدريب المهني ثلاث سنوات. | وتبلغ فترة التجربة أربعة أشهر — في هذه الفترة يستطيع الطرفان التأكد من أن كل شيء مناسب."],
+    ["B", "Wie hoch ist die Ausbildungsvergütung im ersten Jahr, und steigt sie jedes Jahr?", "كم يبلغ راتب التدريب المهني في السنة الأولى، وهل يرتفع كل سنة؟"],
+    ["A", "Ja, die Vergütung steigt mit jedem Ausbildungsjahr. | Alle genauen Beträge stehen hier unter Punkt vier.", "نعم، يرتفع الراتب مع كل سنة تدريب. | كل المبالغ الدقيقة مكتوبة هنا تحت البند الرابع."],
+    ["B", "Und wie ist die Berufsschule organisiert — an bestimmten Tagen pro Woche oder im Blockunterricht?", "وكيف تُنظَّم المدرسة المهنية — في أيام محددة أسبوعياً أم بنظام الأسابيع المتصلة (Blockunterricht)؟"],
+    ["A", "Bei uns hast du zweimal pro Woche Berufsschule und an den anderen drei Tagen arbeitest du im Betrieb.", "عندنا لديك يومان في الأسبوع مدرسة مهنية، وفي الأيام الثلاثة الأخرى تعمل في الشركة."],
+    ["B", "Muss ich Arbeitskleidung oder Werkzeug selbst kaufen?", "هل يجب أن أشتري ملابس العمل أو الأدوات بنفسي؟"],
+    ["A", "Nein, Schutzschuhe, Arbeitskleidung und Werkzeug stellen wir dir kostenlos zur Verfügung. | Nimm den Vertrag ruhig bis übermorgen mit nach Hause.", "لا، أحذية السلامة وملابس العمل والأدوات نوفّرها لك مجاناً. | خذ العقد معك إلى البيت حتى بعد غد بهدوء."],
+    ["B", "Vielen Dank, Frau Sommer! | Ich bringe ihn übermorgen unterschrieben zurück.", "شكراً جزيلاً يا سيدة زومر! | سأعيده بعد غد موقّعاً."]
+  ],
+  phrases: [
+    ["sich riesig freuen", "يفرح فرحاً كبيراً"],
+    ["den Vertrag in Ruhe durchlesen", "يقرأ العقد بهدوء"],
+    ["die Ausbildungsvergütung", "راتب المتدرّب في الـAusbildung"],
+    ["im Blockunterricht", "بنظام الأسابيع المتصلة في المدرسة المهنية"],
+    ["kostenlos zur Verfügung stellen", "يوفّره مجاناً"],
+    ["unterschrieben zurückbringen", "يعيده موقّعاً"]
+  ],
+  vocab: [
+    ["der Ausbildungsvertrag, -¨e", "عقد التدريب المهني"],
+    ["der Auszubildende, -n", "المتدرّب المهني (Azubi)"],
+    ["der Entwurf, -¨e", "المسوّدة"],
+    ["die Probezeit, -en", "فترة التجربة"],
+    ["die Vergütung, -en", "الراتب / المكافأة"],
+    ["die Arbeitskleidung", "ملابس العمل"]
+  ],
+  tip: "في ألمانيا يحق لك دائماً أخذ مسوّدة العقد (عقد عمل أو عقد تدريب) إلى البيت لقراءتها بهدوء قبل التوقيع. وتأكّد من وجود اسم المهنة، مدة التدريب، الراتب السنوي، عدد أيام الإجازة، وفترة التجربة.",
+  quiz: [
+    { q: "Wie lange dauert die Ausbildung insgesamt?", qa: "كم تستغرق مدة التدريب المهني إجمالاً؟", o: ["Ein Jahr", "Drei Jahre", "Fünf Jahre"], a: 1, e: "«Die Ausbildung dauert drei Jahre»." },
+    { q: "Wie ist die Berufsschule organisiert?", qa: "كيف تُنظَّم المدرسة المهنية في هذه الشركة؟", o: ["Nur samstags", "Zweimal pro Woche Berufsschule und drei Tage im Betrieb", "Nur online"], a: 1, e: "يومان في المدرسة وثلاثة أيام في الشركة." },
+    { q: "Wer bezahlt Arbeitskleidung und Werkzeug?", qa: "من يدفع ثمن ملابس العمل والأدوات؟", o: ["Tariq selbst", "Der Betrieb stellt sie kostenlos zur Verfügung", "Das Jobcenter"], a: 1, e: "الشركة توفّرها مجاناً." },
+    { q: "Ergänzen Sie: „Hier ist der Entwurf deines … .“", qa: "أكمل", t: 1, a: ["ausbildungsvertrags"], s: "Ausbildungsvertrags", e: "«Ausbildungsvertrag» = عقد التدريب المهني." }
+  ]
+},
+{
+  id: "int69", col: "int", level: 3, topic: "ausbildung",
+  title: "Studienberatung: Bewerbung mit ausländischem Abitur", title_ar: "الاستشارة الجامعية: التقديم بشهادة ثانوية أجنبية",
+  setting_ar: "الشابة سلمى أنهت الثانوية العامة في بلدها وتدرس الألمانية في ألمانيا، فتزور مكتب الاستشارة الجامعية لمعرفة شروط القبول في الجامعة.",
+  speakers: { A: { name: "Studienberater", role: "مستشار جامعي", g: "m" }, B: { name: "Salma", role: "طالبة راغبة بالدراسة", g: "f" } },
+  lines: [
+    ["B", "Guten Tag! | Ich habe mein Abitur im Ausland gemacht und möchte hier Informatik studieren. | Was brauche ich für die Bewerbung?", "نهارك سعيد! | أنهيتُ الثانوية في الخارج وأريد دراسة المعلوماتية هنا. | ماذا أحتاج من أجل التقديم؟"],
+    ["A", "Guten Tag, Salma! | Zuerst prüfen wir, ob dein Schulabschluss direkt zum Studium in Deutschland berechtigt oder ob du ein Studienkolleg besuchen musst.", "نهاركِ سعيد يا سلمى! | أولاً نفحص ما إذا كانت شهادتكِ المدرسية تؤهّلكِ مباشرة للدراسة في ألمانيا أم أن عليكِ حضور السنة التحضيرية (Studienkolleg)."],
+    ["B", "Wo kann ich das genau nachschauen?", "أين أستطيع التحقّق من ذلك بدقة؟"],
+    ["A", "In der Datenbank „anabin“ oder über das Portal „uni-assist“. | Über uni-assist laufen bei vielen Hochschulen die Bewerbungen mit ausländischen Zeugnissen.", "في قاعدة بيانات «anabin» أو عبر بوابة «uni-assist». | وعبر uni-assist تمرّ في كثير من الجامعات طلبات التقديم بالشهادات الأجنبية."],
+    ["B", "Und welches Deutsch-Niveau brauche ich für ein deutschsprachiges Studium?", "وما مستوى اللغة الألمانية الذي أحتاجه لدراسة باللغة الألمانية؟"],
+    ["A", "In der Regel das Niveau C1 — zum Beispiel mit TestDaF, DSH oder telc C1 Hochschule.", "في العادة مستوى C1 — مثلاً بشهادة TestDaF أو DSH أو telc C1 Hochschule."],
+    ["B", "Ich habe gerade B1 abgeschlossen. | Kann ich mich schon für einen vorbereitenden Sprachkurs an der Uni anmelden?", "لقد أنهيتُ للتوّ B1. | هل أستطيع التسجيل بالفعل في دورة لغة تحضيرية في الجامعة؟"],
+    ["A", "Ja, viele Universitäten bieten studienvorbereitende Kurse ab B1 oder B2 an. | Achte dabei unbedingt auf die Bewerbungsfristen für das Winter- und Sommersemester!", "نعم، كثير من الجامعات تقدّم دورات تحضيرية للدراسة ابتداءً من B1 أو B2. | وانتبهي جداً في ذلك إلى مواعيد انتهاء التقديم للفصل الشتوي والصيفي!"],
+    ["B", "Gibt es auch eine Beratung für Stipendien oder Studienfinanzierung?", "هل توجد أيضاً استشارة للمنح الدراسية أو تمويل الدراسة؟"],
+    ["A", "Ja, beim Studierendenwerk und beim International Office direkt hier auf dem Campus. | Ich schreibe dir die Adressen gleich auf.", "نعم، لدى مكتب شؤون الطلاب (Studierendenwerk) والمكتب الدولي هنا مباشرة في الحرم الجامعي. | سأكتب لكِ العناوين حالاً."],
+    ["B", "Vielen Dank! | Jetzt habe ich einen klaren Plan.", "شكراً جزيلاً! | الآن لديّ خطة واضحة."]
+  ],
+  phrases: [
+    ["zum Studium berechtigen", "يؤهّل للدراسة الجامعية"],
+    ["ein Studienkolleg besuchen", "يحضر السنة التحضيرية للجامعة"],
+    ["auf die Bewerbungsfristen achten", "ينتبه لمواعيد انتهاء التقديم"],
+    ["das Winter- und Sommersemester", "الفصل الشتوي والصيفي"],
+    ["einen klaren Plan haben", "لديه خطة واضحة"],
+    ["studienvorbereitende Kurse", "دورات تحضيرية للدراسة"]
+  ],
+  vocab: [
+    ["die Studienberatung", "الاستشارة الجامعية"],
+    ["das Studienkolleg, -s", "السنة التحضيرية للجامعة في ألمانيا"],
+    ["die Hochschule, -n", "الجامعة / المعهد العالي"],
+    ["die Bewerbungsfrist, -en", "آخر موعد للتقديم"],
+    ["das Semester, -", "الفصل الدراسي الجامعي"],
+    ["das Stipendium, Stipendien", "المنحة الدراسية"]
+  ],
+  tip: "بوابة «anabin» وخدمة «uni-assist» هما المرجعان الأساسيان لفحص قبول الشهادة الثانوية الأجنبية في الجامعات الألمانية. ابدأ التحضير مبكراً لأن مواعيد التقديم (Bewerbungsfristen) صارمة.",
+  quiz: [
+    { q: "Was möchte Salma studieren?", qa: "ماذا تريد سلمى أن تدرس؟", o: ["Medizin", "Informatik", "Jura"], a: 1, e: "تريد دراسة المعلوماتية." },
+    { q: "Welches Deutsch-Niveau ist in der Regel für ein deutschsprachiges Studium nötig?", qa: "ما مستوى الألمانية المطلوب عادةً للدراسة بالألمانية؟", o: ["A2", "C1", "B1"], a: 1, e: "مستوى C1 مثل TestDaF أو DSH أو telc C1 Hochschule." },
+    { q: "Worauf soll Salma unbedingt achten?", qa: "على ماذا يجب أن تنتبه سلمى جداً؟", o: ["Nur auf das Wetter", "Auf die Bewerbungsfristen für Winter- und Sommersemester", "Auf den Stundenplan"], a: 1, e: "مواعيد التقديم للفصول الدراسية." },
+    { q: "Ergänzen Sie: „Viele Bewerbungen laufen über das Portal … .“", qa: "أكمل", t: 1, a: ["uni-assist"], s: "uni-assist", e: "«uni-assist» = بوابة التقديم للشهادات الأجنبية." }
+  ]
+},
+{
+  id: "int70", col: "int", level: 3, topic: "ausbildung",
+  title: "BAföG-Beratung im Studierendenwerk", title_ar: "استشارة دعم الطلاب (BAföG) في مكتب شؤون الطلاب",
+  setting_ar: "الطالب عمر قُبل في الجامعة ويزور مكتب شؤون الطلاب (Studierendenwerk) ليستفسر عن كيفية التقديم لدعم الطلاب المالي (BAföG).",
+  speakers: { A: { name: "Beraterin", role: "مستشارة BAföG", g: "f" }, B: { name: "Omar", role: "طالب جامعي", g: "m" } },
+  lines: [
+    ["B", "Guten Tag! | Ich fange im Oktober mein Studium an und möchte BAföG beantragen. | Wie funktioniert das genau?", "نهاركِ سعيد! | سأبدأ دراستي في أكتوبر وأريد التقديم على دعم الطلاب (BAföG). | كيف يعمل ذلك بالضبط؟"],
+    ["A", "Guten Tag, Omar! | BAföG ist eine staatliche Studienfinanzierung. | Die Höhe hängt vom Einkommen deiner Eltern, deinem eigenen Vermögen und davon ab, ob du noch bei den Eltern wohnst.", "نهارك سعيد يا عمر! | الـBAföG هو تمويل حكومي للدراسة. | ويعتمد مقداره على دخل والديك، وممتلكاتك الخاصة، وما إذا كنت ما زلت تسكن عند والديك أم لا."],
+    ["B", "Muss man das ganze Geld nach dem Studium zurückzahlen?", "هل يجب إعادة كل المبلغ بعد التخرج؟"],
+    ["A", "Nein! | Im Studium besteht BAföG zur Hälfte aus einem Zuschuss, den du nicht zurückzahlen musst, und zur Hälfte aus einem zinslosen Darlehen.", "لا! | في الدراسة الجامعية يتكوّن BAföG في نصفه من منحة لا تعيدها، وفي نصفه الآخر من قرض بدون فوائد."],
+    ["B", "Oh, ohne Zinsen — das ist sehr wichtig für mich!", "أوه، بدون فوائد — هذا مهم جداً بالنسبة لي!"],
+    ["A", "Ja, genau. | Und die Rückzahlung beginnt erst einige Jahre nach dem Ende der Förderung, und es gibt eine gesetzliche Obergrenze.", "نعم، بالضبط. | ويبدأ السداد فقط بعد عدة سنوات من انتهاء الدعم، كما يوجد حدّ أقصى قانوني للمبلغ المُعاد."],
+    ["B", "Wann sollte ich den Antrag am besten stellen?", "متى ينبغي أن أقدّم الطلب من الأفضل؟"],
+    ["A", "So früh wie möglich — am besten schon vor Semesterbeginn, auch wenn noch einzelne Unterlagen fehlen. | Denn BAföG wird erst ab dem Monat der Antragstellung gezahlt.", "بأسرع وقت ممكن — والأفضل قبل بداية الفصل الدراسي، حتى لو كانت بعض الأوراق لا تزال ناقصة. | لأن BAföG يُصرف فقط ابتداءً من شهر تقديم الطلب."],
+    ["B", "Kann ich den Antrag online ausfüllen?", "هل أستطيع ملء الطلب عبر الإنترنت؟"],
+    ["A", "Ja, über „BAföG Digital“. | Wenn du Fragen zu den Formularen hast, komm einfach wieder in unsere offene Sprechstunde.", "نعم، عبر «BAföG Digital». | وإذا كانت عندك أسئلة حول الاستمارات، تعال ببساطة مرة أخرى في ساعات الاستشارة المفتوحة."],
+    ["B", "Vielen Dank! | Das war super hilfreich.", "شكراً جزيلاً! | كان ذلك مفيداً للغاية."]
+  ],
+  phrases: [
+    ["BAföG beantragen", "يقدّم طلب دعم الطلاب (BAföG)"],
+    ["zur Hälfte aus einem Zuschuss bestehen", "يتكوّن نصفه من منحة لا تُردّ"],
+    ["ein zinsloses Darlehen", "قرض بدون فوائد"],
+    ["so früh wie möglich", "بأسرع وقت ممكن"],
+    ["ab dem Monat der Antragstellung", "ابتداءً من شهر تقديم الطلب"],
+    ["die offene Sprechstunde", "ساعات الاستشارة المفتوحة (دون موعد)"]
+  ],
+  vocab: [
+    ["die Studienfinanzierung", "تمويل الدراسة الجامعية"],
+    ["das Vermögen", "الممتلكات / الثروة"],
+    ["das Darlehen, -", "القرض"],
+    ["zinslos", "بدون فوائد (ربوية)"],
+    ["die Rückzahlung, -en", "السداد / إعادة المبلغ"],
+    ["die Obergrenze, -n", "الحدّ الأقصى"]
+  ],
+  tip: "قرض «BAföG» للطلاب في ألمانيا بدون فوائد (zinslos) ونصفه منحة لا تُردّ. قدّم الطلب عبر «BAföG Digital» مبكراً (ولو كان ناقصاً لبعض الأوراق) لحفظ حقك من أول شهر دراسة.",
+  quiz: [
+    { q: "Woraus besteht BAföG im Studium?", qa: "ممّا يتكوّن دعم BAföG في الدراسة الجامعية؟", o: ["Nur aus einem Kredit mit hohen Zinsen", "Zur Hälfte aus einem Zuschuss und zur Hälfte aus einem zinslosen Darlehen", "Nur aus Büchern"], a: 1, e: "نصفه منحة ونصفه قرض بلا فوائد." },
+    { q: "Warum sollte man den Antrag so früh wie möglich stellen?", qa: "لماذا ينبغي تقديم الطلب بأسرع وقت ممكن؟", o: ["Weil das Büro schließt", "Weil BAföG erst ab dem Monat der Antragstellung gezahlt wird", "Weil es sonst teurer wird"], a: 1, e: "لأنه يُصرف ابتداءً من شهر تقديم الطلب فقط." },
+    { q: "Wo kann Omar den Antrag online ausfüllen?", qa: "أين يستطيع عمر ملء الطلب عبر الإنترنت؟", o: ["Über die Bank", "Über BAföG Digital", "Über das Bürgerbüro"], a: 1, e: "عبر بوابة «BAföG Digital»." },
+    { q: "Ergänzen Sie: „Zur Hälfte besteht BAföG aus einem zinslosen … .“", qa: "أكمل", t: 1, a: ["darlehen"], s: "Darlehen", e: "«Darlehen» = قرض." }
+  ]
+},
+{
+  id: "int71", col: "int", level: 2, topic: "ausbildung",
+  title: "Werkstudentenjob neben dem Studium", title_ar: "عمل طالب (Werkstudent) إلى جانب الدراسة",
+  setting_ar: "الطالب بلال يدرس الهندسة ويتحدث في مقابلة قصيرة مع مديرة قسم حول وظيفة طالب (Werkstudent) بجانب الدراسة.",
+  speakers: { A: { name: "Frau Brandt", role: "مديرة القسم", g: "f" }, B: { name: "Bilal", role: "طالب جامعي", g: "m" } },
+  lines: [
+    ["A", "Hallo, Bilal! | Schön, dass es mit dem Gespräch geklappt hat. | Du studierst im dritten Semester Maschinenbau, richtig?", "مرحباً يا بلال! | جميل أن المقابلة تيسّرت. | أنت تدرس الهندسة الميكانيكية في الفصل الثالث، أليس كذلك؟"],
+    ["B", "Hallo, Frau Brandt! | Ja, genau. | Ich suche eine Werkstudentenstelle, bei der ich praktische Erfahrung sammeln kann.", "مرحباً يا سيدة براندت! | نعم، بالضبط. | أبحث عن وظيفة طالب (Werkstudent) أستطيع فيها اكتساب خبرة عملية."],
+    ["A", "Wie viele Stunden pro Woche kannst du während der Vorlesungszeit arbeiten?", "كم ساعة في الأسبوع تستطيع العمل أثناء فترة المحاضرات؟"],
+    ["B", "Maximal zwanzig Stunden pro Woche, damit ich meinen Studierendenstatus behalte und genug Zeit für die Prüfungen habe.", "بحدّ أقصى عشرين ساعة في الأسبوع، حتى أحافظ على وضعي كطالب ويبقى عندي وقت كافٍ للامتحانات."],
+    ["A", "Das passt perfekt zu uns! | Wir suchen jemanden für sechzehn Stunden pro Woche, mit flexiblen Tagen rund um deinen Stundenplan.", "هذا يناسبنا تماماً! | نحن نبحث عن شخص لستّ عشرة ساعة في الأسبوع، بأيام مرنة تتوافق مع جدول محاضراتك."],
+    ["B", "Kann ich in den Semesterferien auch mehr Stunden arbeiten?", "هل أستطيع العمل ساعات أكثر في العطلة بين الفصول الدراسية؟"],
+    ["A", "Ja, in der vorlesungsfreien Zeit ist das nach Absprache möglich. | Ist auch Homeoffice an einem Tag pro Woche für dich interessant?", "نعم، في فترة العطلة بين الفصول ذلك ممكن بالتنسيق. | وهل يهمّك أيضاً العمل من المنزل يوماً واحداً في الأسبوع؟"],
+    ["B", "Sehr gern, das spart mir viel Fahrtzeit zur Uni. | Welche Aufgaben übernehme ich am Anfang?", "بكل سرور، فهذا يوفّر عليّ كثيراً من وقت المواصلات للجامعة. | ما المهام التي سأتولاها في البداية؟"],
+    ["A", "Du unterstützt unser Team bei technischen Zeichnungen, Dokumentationen und kleinen Tests. | Eine erfahrene Kollegin arbeitet dich gründlich ein.", "تدعم فريقنا في الرسومات التقنية والتوثيق وبعض الاختبارات الصغيرة. | وستدرّبك زميلة ذات خبرة بشكل متقن."],
+    ["B", "Das klingt wirklich toll! | Ab wann könnte ich anfangen?", "هذا يبدو رائعاً حقاً! | ابتداءً من متى يمكنني البدء؟"],
+    ["A", "Wenn für dich alles passt, gern schon zum Ersten des nächsten Monats.", "إذا كان كل شيء مناسباً لك، فبكل سرور ابتداءً من الأول من الشهر القادم."]
+  ],
+  phrases: [
+    ["praktische Erfahrung sammeln", "يكتسب خبرة عملية"],
+    ["während der Vorlesungszeit", "أثناء فترة المحاضرات"],
+    ["mit flexiblen Tagen", "بأيام مرنة"],
+    ["nach Absprache", "بالتنسيق / بالاتفاق"],
+    ["viel Fahrtzeit sparen", "يوفّر كثيراً من وقت المواصلات"],
+    ["jemanden gründlich einarbeiten", "يدرّب شخصاً على العمل بإتقان"]
+  ],
+  vocab: [
+    ["der Werkstudent, -en", "الطالب العامل في مجال دراسته"],
+    ["die Vorlesungszeit", "فترة المحاضرات الدراسية"],
+    ["die Semesterferien (Pl.)", "العطلة بين الفصول الدراسية"],
+    ["der Stundenplan, -¨e", "جدول المحاضرات / الحصص"],
+    ["die Fahrtzeit, -en", "وقت المواصلات / التنقّل"],
+    ["einarbeiten", "يدرّب الموظف الجديد على مهام العمل"]
+  ],
+  tip: "وظيفة «Werkstudent» من أفضل طرق كسب المال وبناء الخبرة المهنية أثناء الدراسة في ألمانيا. الحدّ المعتاد أثناء فترة المحاضرات هو 20 ساعة أسبوعياً للحفاظ على امتياز الطالب في التأمين الاجتماعي.",
+  quiz: [
+    { q: "Wie viele Stunden sucht die Firma pro Woche?", qa: "كم ساعة في الأسبوع تبحث عنها الشركة؟", o: ["Vierzig Stunden", "Sechzehn Stunden", "Fünf Stunden"], a: 1, e: "«sechzehn Stunden pro Woche»." },
+    { q: "Warum arbeitet Bilal während der Vorlesungszeit maximal zwanzig Stunden?", qa: "لماذا يعمل بلال بحدّ أقصى 20 ساعة أثناء المحاضرات؟", o: ["Weil er kein Auto hat", "Um den Studierendenstatus zu behalten und Zeit für Prüfungen zu haben", "Weil das Büro geschlossen ist"], a: 1, e: "للحفاظ على وضع الطالب والوقت للامتحانات." },
+    { q: "Wer arbeitet Bilal am Anfang ein?", qa: "من سيدرّب بلال في البداية؟", o: ["Niemand", "Eine erfahrene Kollegin", "Ein Kunde"], a: 1, e: "زميلة ذات خبرة." },
+    { q: "Ergänzen Sie: „Eine erfahrene Kollegin … dich gründlich ein.“", qa: "أكمل", t: 1, a: ["arbeitet"], s: "arbeitet", e: "«einarbeiten» = يدرّب على العمل." }
+  ]
+},
+{
+  id: "int72", col: "int", level: 2, topic: "schule",
+  title: "Elternabend in der Grundschule", title_ar: "اجتماع الأهل المسائي في المدرسة الابتدائية",
+  setting_ar: "السيد مازن يحضر اجتماع الأهل المسائي (Elternabend) في الصف الثاني الابتدائي لابنته، ويتبادل الحديث مع المعلمة حول الواجبات والرحلة واختيار ممثّل الأهل.",
+  speakers: { A: { name: "Frau Krüger", role: "معلّمة الصف", g: "f" }, B: { name: "Mazen", role: "وليّ أمر", g: "m" } },
+  lines: [
+    ["A", "Schönen guten Abend, liebe Eltern! | Danke, dass Sie so zahlreich zum Elternabend gekommen sind.", "مساء الخير أيها الأهل الأعزاء! | شكراً لحضوركم بهذا العدد الكبير إلى اجتماع الأهل."],
+    ["A", "Zuerst geht es um die Hausaufgaben: Die Kinder sollen täglich höchstens dreißig Minuten arbeiten. | Wenn Ihr Kind länger braucht, schreiben Sie mir bitte eine kurze Notiz ins Hausaufgabenheft.", "أولاً حول الواجبات المنزلية: ينبغي أن يعمل الأطفال يومياً ثلاثين دقيقة كحدّ أقصى. | وإذا احتاج طفلكم وقتاً أطول، فاكتبوا لي من فضلك ملاحظة قصيرة في دفتر الواجبات."],
+    ["B", "Entschuldigung, Frau Krüger — darf ich kurz etwas fragen? | Soll ich meiner Tochter helfen, wenn sie einen Fehler macht, oder sollen Sie den Fehler sehen?", "عفواً يا سيدة كروغر — هل أستطيع أن أسأل شيئاً سريعاً؟ | هل أساعد ابنتي عندما تخطئ، أم ينبغي أن ترَي أنتِ الخطأ؟"],
+    ["A", "Eine sehr wichtige Frage! | Bitte korrigieren Sie nicht alles perfekt, sonst merke ich im Unterricht nicht, wo das Kind noch Übung braucht.", "سؤال مهم جداً! | من فضلكم لا تصحّحوا كل شيء بشكل مثالي، وإلا فلن ألاحظ في الصف أين لا يزال الطفل يحتاج إلى تدريب."],
+    ["B", "Verstanden, das ist gut zu wissen. | Und wie läuft die Kommunikation bei wichtigen Terminen?", "مفهوم، جيد أن أعرف ذلك. | وكيف يجري التواصل عند المواعيد المهمة؟"],
+    ["A", "Alles Wichtige kommt über die Schul-App und zusätzlich als Elternbrief in der Postmappe. | Bitte schauen Sie jeden Tag kurz in die Mappe.", "كل شيء مهم يصل عبر تطبيق المدرسة، وإضافةً إلى ذلك كرسالة للأهل في ملف البريد المدرسي. | من فضلكم تفقدوا الملف يومياً باختصار."],
+    ["B", "Wird heute auch die Elternvertretung gewählt?", "هل سيتم اليوم أيضاً انتخاب ممثّلي الأهل؟"],
+    ["A", "Ja, genau! | Die Elternvertreter sind die Brücke zwischen Eltern und Schule und helfen zum Beispiel bei Schulfesten. | Möchte jemand kandidieren?", "نعم، بالضبط! | ممثّلو الأهل هم الجسر بين الأهل والمدرسة ويساعدون مثلاً في الحفلات المدرسية. | هل يرغب أحد في الترشّح؟"],
+    ["B", "Ich helfe gern bei der Organisation von Ausflügen und Festen mit!", "أساعد بكل سرور في تنظيم الرحلات والحفلات!"],
+    ["A", "Wunderbar, vielen Dank für Ihr Engagement!", "رائع، شكراً جزيلاً على مشاركتك الفاعلة!"]
+  ],
+  phrases: [
+    ["zahlreich kommen", "يحضر بعدد كبير"],
+    ["eine kurze Notiz schreiben", "يكتب ملاحظة قصيرة"],
+    ["in die Postmappe schauen", "يتفقّد ملف الرسائل المدرسية"],
+    ["die Brücke zwischen Eltern und Schule", "الجسر بين الأهل والمدرسة"],
+    ["bei der Organisation mithelfen", "يشارك في التنظيم"],
+    ["vielen Dank für Ihr Engagement", "شكراً على مشاركتك الفاعلة"]
+  ],
+  vocab: [
+    ["der Elternabend, -e", "اجتماع الأهل المسائي في المدرسة"],
+    ["das Hausaufgabenheft, -e", "دفتر الواجبات المدرسية"],
+    ["der Elternbrief, -e", "رسالة المدرسة للأهل"],
+    ["die Postmappe, -n", "ملف البريد المدرسي (في حقيبة الطفل)"],
+    ["die Elternvertretung", "ممثّلية الأهل في الصف"],
+    ["kandidieren", "يترشّح (لانتخاب)"]
+  ],
+  tip: "حضور «Elternabend» مهم جداً في ألمانيا للتعرّف على المعلمة وباقي الأهل ومتابعة وضع طفلك. وتفقُّد «Postmappe» كل يوم يمنع فوات أيّ رحلة أو موعد أو استمارة توقيع.",
+  quiz: [
+    { q: "Wie lange sollen die Kinder höchstens an den Hausaufgaben sitzen?", qa: "ما الحدّ الأقصى اليومي للواجبات المنزلية؟", o: ["Zwei Stunden", "Höchstens dreißig Minuten", "Fünf Minuten"], a: 1, e: "ثلاثون دقيقة كحدّ أقصى." },
+    { q: "Warum sollen die Eltern nicht alle Fehler perfekt korrigieren?", qa: "لماذا لا ينبغي للأهل تصحيح كل الأخطاء بشكل كامل؟", o: ["Weil es verboten ist", "Damit die Lehrerin sieht, wo das Kind noch Übung braucht", "Weil es keine Hausaufgaben gibt"], a: 1, e: "لتعرف المعلمة أين يحتاج الطفل لتدريب إضافي." },
+    { q: "Wo finden die Eltern wichtige Mitteilungen?", qa: "أين يجد الأهل الإشعارات المهمة؟", o: ["Nur in der Zeitung", "In der Schul-App und als Elternbrief in der Postmappe", "Nur am Telefon"], a: 1, e: "عبر تطبيق المدرسة وملف الرسائل." },
+    { q: "Ergänzen Sie: „Bitte schauen Sie jeden Tag kurz in die … .“", qa: "أكمل", t: 1, a: ["postmappe"], s: "Postmappe", e: "«Postmappe» = ملف الرسائل المدرسية." }
+  ]
+},
+{
+  id: "int73", col: "int", level: 2, topic: "schule",
+  title: "Kita-Gebühren und Essensgeld klären", title_ar: "الاستفسار عن رسوم الروضة ووجبات الطعام",
+  setting_ar: "السيدة هبة تتصل بمكتب رعاية الشباب في البلدية (Jugendamt) لتستفسر عن رسوم الروضة (Kita-Beiträge) وكيفية تخفيضها أو الإعفاء منها حسب الدخل.",
+  speakers: { A: { name: "Sachbearbeiterin", role: "موظفة البلدية (مكتب الشباب)", g: "f" }, B: { name: "Hiba", role: "أم", g: "f" } },
+  lines: [
+    ["A", "Jugendamt, Abteilung Kita-Beiträge, guten Tag!", "مكتب رعاية الشباب، قسم رسوم الروضة، نهاركِ سعيد!"],
+    ["B", "Guten Tag! | Mein Sohn hat ab August einen Kita-Platz bekommen, und heute kam der Brief zur Berechnung der Elternbeiträge.", "نهاركِ سعيد! | حصل ابني على مقعد في الروضة ابتداءً من أغسطس، واليوم وصلت رسالة حساب مساهمات الأهل."],
+    ["A", "Guten Tag! | Haben Sie eine Frage zum Fragebogen?", "نهاركِ سعيد! | هل لديكِ سؤال حول الاستمارة؟"],
+    ["B", "Ja: Unser Einkommen ist dieses Jahr niedriger als letztes Jahr, weil ich in Elternzeit bin. | Welches Jahr zählt denn?", "نعم: دخلنا هذا العام أقل من العام الماضي لأنني في إجازة أمومة (Elternzeit). | فأيّ عام يُحتسب إذن؟"],
+    ["A", "Wenn sich Ihr Einkommen deutlich verändert hat, können Sie das aktuelle voraussichtliche Einkommen angeben. | Legen Sie einfach aktuelle Nachweise bei.", "إذا تغيّر دخلكما بشكل واضح، يمكنكِ ذكر الدخل الحالي المتوقّع. | أرفقي فقط الإثباتات الحديثة."],
+    ["B", "Und wie ist es mit dem Essensgeld für das Mittagessen in der Kita?", "وماذا عن رسوم وجبة الغداء في الروضة؟"],
+    ["A", "Das Essensgeld wird extra an die Kita gezahlt. | Wenn Sie aber Wohngeld, Kinderzuschlag oder Leistungen vom Jobcenter bekommen, können Sie über Bildung und Teilhabe eine Befreiung beantragen.", "رسوم الطعام تُدفع بشكل منفصل للروضة. | لكن إذا كنتما تحصلان على Wohngeld أو Kinderzuschlag أو مساعدات من الجوب سنتر، يمكنكِ طلب إعفاء عبر برنامج «التعليم والمشاركة»."],
+    ["B", "Und wenn später unser zweites Kind auch in die Kita geht — zahlen wir dann doppelt?", "وإذا ذهب طفلنا الثاني لاحقاً أيضاً إلى الروضة — هل ندفع الضعف؟"],
+    ["A", "In vielen Städten gibt es eine Geschwisterermäßigung oder das zweite Kind ist sogar beitragsfrei. | Das hängt von der Satzung der Stadt ab, ich schaue gern kurz nach.", "في مدن كثيرة يوجد تخفيض للأشقاء أو يكون الطفل الثاني معفىً من الرسوم أصلاً. | هذا يعتمد على لائحة المدينة، سأتحقق لكِ سريعاً بكل سرور."],
+    ["B", "Vielen Dank für die freundliche Hilfe!", "شكراً جزيلاً على المساعدة اللطيفة!"]
+  ],
+  phrases: [
+    ["die Berechnung der Elternbeiträge", "حساب مساهمات الأهل (رسوم الروضة)"],
+    ["in Elternzeit sein", "في إجازة أمومة/أبوة"],
+    ["das voraussichtliche Einkommen angeben", "يذكر الدخل المتوقّع"],
+    ["aktuelle Nachweise beilegen", "يرفق إثباتات حديثة"],
+    ["eine Befreiung beantragen", "يقدّم طلب إعفاء"],
+    ["beitragsfrei sein", "معفى من الرسوم"]
+  ],
+  vocab: [
+    ["der Kita-Beitrag, -¨e", "رسوم الحضانة / الروضة"],
+    ["die Elternzeit", "إجازة الأمومة / الأبوة"],
+    ["das Essensgeld", "رسوم وجبات الطعام"],
+    ["die Geschwisterermäßigung", "تخفيض الأشقاء"],
+    ["beitragsfrei", "مجاني / معفى من الرسوم"],
+    ["die Satzung, -en", "اللائحة التنظيمية (للبلدية)"]
+  ],
+  tip: "رسوم الروضة في ألمانيا تختلف من مدينة وولاية لأخرى (في بعض المدن مجانية بالكامل أو في السنوات الأخيرة قبل المدرسة). وإذا انخفض دخلك هذا العام، أبلغ البلدية فوراً بالإثباتات الحديثة ليُعاد حساب الرسوم.",
+  quiz: [
+    { q: "Warum ist das Einkommen der Familie dieses Jahr niedriger?", qa: "لماذا دخل العائلة أقل هذا العام؟", o: ["Wegen eines Urlaubs", "Weil die Mutter in Elternzeit ist", "Wegen eines Umzugs"], a: 1, e: "لأن الأم في إجازة أمومة." },
+    { q: "Wer bezahlt das Essensgeld bei Wohngeld oder Kinderzuschlag oft?", qa: "كيف يمكن الإعفاء من رسوم الطعام عند وجود Wohngeld أو Kinderzuschlag؟", o: ["Niemand", "Man kann eine Befreiung über Bildung und Teilhabe beantragen", "Der Nachbar"], a: 1, e: "عبر برنامج «التعليم والمشاركة»." },
+    { q: "Was gibt es in vielen Städten für das zweite Kind in der Kita?", qa: "ماذا يوجد في كثير من المدن للطفل الثاني في الروضة؟", o: ["Doppelte Kosten", "Geschwisterermäßigung oder sogar beitragsfrei", "Kein Essen"], a: 1, e: "تخفيض للأشقاء أو إعفاء من الرسوم." },
+    { q: "Ergänzen Sie: „In vielen Städten ist das zweite Kind sogar … .“", qa: "أكمل", t: 1, a: ["beitragsfrei"], s: "beitragsfrei", e: "«beitragsfrei» = معفى من الرسوم." }
+  ]
+},
+{
+  id: "int74", col: "int", level: 3, topic: "arbeit",
+  title: "Ein Zwischenzeugnis beim Arbeitgeber anfordern", title_ar: "طلب شهادة خبرة مرحلية (Zwischenzeugnis) من صاحب العمل",
+  setting_ar: "السيد مروان يعمل في شركة منذ أربع سنوات وسيتغيّر مديره المباشر قريباً، فيطلب شهادة خبرة مرحلية (Zwischenzeugnis).",
+  speakers: { A: { name: "Herr Weber", role: "المدير المباشر", g: "m" }, B: { name: "Marwan", role: "موظف", g: "m" } },
+  lines: [
+    ["B", "Guten Tag, Herr Weber! | Haben Sie zwei Minuten Zeit für ein kurzes Anliegen?", "نهارك سعيد يا سيد فيبر! | هل لديك دقيقتان لطلب قصير؟"],
+    ["A", "Klar, Marwan, komm rein! | Worum geht es?", "طبعاً يا مروان، تفضّل بالدخول! | عمَّ يدور الأمر؟"],
+    ["B", "Wir haben ja gehört, dass Sie nächsten Monat eine neue Abteilung übernehmen. | Da wir vier Jahre sehr gut zusammengearbeitet haben, möchte ich Sie gern um ein qualifiziertes Zwischenzeugnis bitten.", "سمعنا طبعاً أنك ستتولّى الشهر القادم قسماً جديداً. | وبما أننا عملنا معاً بشكل ممتاز لأربع سنوات، أودّ أن أطلب منك شهادة خبرة مرحلية مفصّلة (qualifiziertes Zwischenzeugnis)."],
+    ["A", "Das ist eine absolut sinnvolle Bitte! | Bei einem Vorgesetztenwechsel hat man einen guten Grund für ein Zwischenzeugnis.", "هذا طلب منطقي تماماً! | عند تغيير المدير المباشر يكون لدى الشخص سبب وجيه لشهادة خبرة مرحلية."],
+    ["B", "Vielen Dank! | Ist es hilfreich, wenn ich eine kurze Liste meiner wichtigsten Aufgaben und Projekte mitschicke?", "شكراً جزيلاً! | هل يكون مفيداً أن أرسل لك قائمة قصيرة بأهم مهامي ومشاريعي؟"],
+    ["A", "Ja, sehr gern! | Dann vergesse ich nichts Wichtiges, besonders die neuen Aufgaben seit letztem Jahr.", "نعم، بكل سرور! | عندها لن أنسى شيئاً مهماً، وخصوصاً المهام الجديدة منذ العام الماضي."],
+    ["B", "Wie lange dauert es ungefähr, bis die Personalabteilung das Zeugnis fertig hat?", "كم يستغرق الأمر تقريباً حتى تجهّز إدارة الموارد البشرية الشهادة؟"],
+    ["A", "Normalerweise zwei bis drei Wochen. | Ich schreibe den Entwurf nächste Woche und leite ihn an die Personalabteilung weiter.", "عادةً أسبوعين إلى ثلاثة أسابيع. | سأكتب المسوّدة الأسبوع القادم وأحوّلها إلى قسم الموارد البشرية."],
+    ["B", "Und falls mir im Text noch etwas fehlt — darf ich das kurz ansprechen?", "وإذا لاحظتُ أن شيئاً ما ينقص في النص — هل يُسمح لي بالإشارة إليه باختصار؟"],
+    ["A", "Selbstverständlich, das Zeugnis soll deine Arbeit ja fair und vollständig widerspiegeln.", "بالطبع، فالشهادة ينبغي أن تعكس عملك بإنصاف وكمال."],
+    ["B", "Vielen Dank, Herr Weber! | Ich schicke Ihnen die Aufgabenliste heute Nachmittag per E-Mail.", "شكراً جزيلاً يا سيد فيبر! | سأرسل لك قائمة المهام بعد ظهر اليوم عبر البريد الإلكتروني."]
+  ],
+  phrases: [
+    ["ein kurzes Anliegen haben", "لديه طلب/أمر قصير"],
+    ["um ein qualifiziertes Zwischenzeugnis bitten", "يطلب شهادة خبرة مرحلية مفصّلة"],
+    ["bei einem Vorgesetztenwechsel", "عند تغيير المدير المباشر"],
+    ["an die Personalabteilung weiterleiten", "يحوّل إلى قسم الموارد البشرية"],
+    ["fair und vollständig widerspiegeln", "يعكس بإنصاف وكمال"],
+    ["die Aufgabenliste schicken", "يرسل قائمة المهام"]
+  ],
+  vocab: [
+    ["das Zwischenzeugnis, -se", "شهادة الخبرة المرحلية (أثناء العمل)"],
+    ["das Anliegen, -", "الطلب / المسألة"],
+    ["der Vorgesetztenwechsel", "تغيير المدير المباشر"],
+    ["die Abteilung, -en", "القسم في الشركة"],
+    ["die Personalabteilung, -en", "قسم الموارد البشرية (HR)"],
+    ["widerspiegeln", "يعكس / يُظهر"]
+  ],
+  tip: "شهادة الخبرة في ألمانيا (Arbeitszeugnis / Zwischenzeugnis) مهمّة جداً عند التقديم لوظائف جديدة. الفرق: «einfaches Zeugnis» يذكر المدة والمهام فقط، أما «qualifiziertes Zeugnis» فيتضمّن أيضاً تقييم الأداء والسلوك — اطلب دائماً «qualifiziertes».",
+  quiz: [
+    { q: "Warum bittet Marwan um ein Zwischenzeugnis?", qa: "لماذا يطلب مروان شهادة خبرة مرحلية؟", o: ["Weil er kündigt", "Weil sein Vorgesetzter in eine neue Abteilung wechselt", "Weil er Urlaub möchte"], a: 1, e: "لأن مديره المباشر سينتقل إلى قسم جديد." },
+    { q: "Was schickt Marwan seinem Chef als Hilfe?", qa: "ماذا يرسل مروان لمديره كمساعدة؟", o: ["Ein Foto", "Eine kurze Liste seiner wichtigsten Aufgaben und Projekte", "Seinen Mietvertrag"], a: 1, e: "قائمة بأهم مهامه ومشاريعه." },
+    { q: "Wie lange dauert es normalerweise bis zum fertigen Zeugnis?", qa: "كم يستغرق الأمر عادةً حتى تجهز الشهادة؟", o: ["Zwei Jahre", "Zwei bis drei Wochen", "Eine Stunde"], a: 1, e: "أسبوعان إلى ثلاثة أسابيع." },
+    { q: "Ergänzen Sie: „Ich möchte Sie um ein qualifiziertes … bitten.“", qa: "أكمل", t: 1, a: ["zwischenzeugnis"], s: "Zwischenzeugnis", e: "«Zwischenzeugnis» = شهادة خبرة مرحلية." }
+  ]
+},
+{
+  id: "int75", col: "int", level: 2, topic: "pruefung",
+  title: "DTZ B1 Sprechen: Gemeinsam einen Ausflug planen", title_ar: "امتحان DTZ B1 الشفهي: التخطيط المشترك لرحلة",
+  setting_ar: "في الجزء الثالث من امتحان DTZ B1 الشفهي (Gemeinsam etwas planen)، تتفق المتقدمتان سلمى وداليا على تنظيم رحلة يوم واحد لمجموعة دورة اللغة.",
+  speakers: { A: { name: "Salma", role: "متقدّمة للامتحان", g: "f" }, B: { name: "Dalia", role: "شريكة في الامتحان", g: "f" } },
+  lines: [
+    ["A", "Hallo, Dalia! | Unser Deutschkurs ist bald zu Ende, und wir sollen zusammen einen Tagesausflug für die Gruppe planen. | Hast du schon eine Idee, wohin wir fahren könnten?", "مرحباً يا داليا! | دورتنا للألمانية ستنتهي قريباً، وعلينا أن نخطّط معاً لرحلة يوم واحد للمجموعة. | هل لديكِ فكرة إلى أين يمكن أن نذهب؟"],
+    ["B", "Ja, was hältst du von einem Ausflug an den See oder in einen großen Park in der Nähe? | Dort können alle gut spazieren gehen und sich unterhalten.", "نعم، ما رأيكِ برحلة إلى البحيرة أو إلى حديقة كبيرة قريبة؟ | هناك يستطيع الجميع التنزّه جيداً وتبادل الأحاديث."],
+    ["A", "Ein Ausflug an den See klingt super! | Wann sollen wir fahren? | Am Samstag oder am Sonntag?", "رحلة إلى البحيرة تبدو رائعة! | متى نذهب؟ | يوم السبت أم يوم الأحد؟"],
+    ["B", "Mir passt der Sonntag besser, weil einige Teilnehmer samstags noch arbeiten müssen. | Wie sieht es bei dir aus?", "يوم الأحد يناسبني أكثر، لأن بعض المشاركين ما زالوا يضطرّون للعمل يوم السبت. | وكيف الوضع عندكِ؟"],
+    ["A", "Sonntag ist eine sehr gute Idee! | Sollen wir uns um zehn Uhr am Hauptbahnhof treffen und zusammen den Zug nehmen?", "الأحد فكرة ممتازة! | هل نلتقي الساعة العاشرة في المحطة الرئيسية ونأخذ القطار معاً؟"],
+    ["B", "Ja, einverstanden. | Mit dem Deutschlandticket oder einem Gruppenticket ist das auch günstig. | Und was machen wir mit dem Essen?", "نعم، موافقة. | ومع تذكرة ألمانيا أو تذكرة جماعية يكون ذلك رخيصاً أيضاً. | وماذا نفعل بالنسبة للطعام؟"],
+    ["A", "Ich schlage vor, dass jeder etwas mitbringt, zum Beispiel Salat, Obst oder Gebäck — dann machen wir ein schönes Picknick.", "أقترح أن يحضر كل شخص شيئاً معه، مثلاً سلطة أو فواكه أو معجّنات — عندها نعمل نزهة طعام جميلة."],
+    ["B", "Tolle Idee! | Und was machen wir, falls es am Sonntag regnet?", "فكرة رائعة! | وماذا نفعل في حال أمطرت يوم الأحد؟"],
+    ["A", "Wenn es regnet, können wir stattdessen gemeinsam ins Museum gehen und danach zusammen Kaffee trinken.", "إذا أمطرت، يمكننا بدلاً من ذلك الذهاب معاً إلى المتحف ثم شرب القهوة معاً."],
+    ["B", "Perfekt, dann haben wir auch einen Plan B! | Ich schreibe gleich eine Nachricht in unsere Kursgruppe, damit alle Bescheid wissen.", "ممتاز، إذن لدينا خطة بديلة أيضاً! | سأكتب حالاً رسالة في مجموعة الدورة حتى يعرف الجميع."],
+    ["A", "Super, und ich schaue die Zugverbindungen nach. | Dann ist alles geklärt!", "رائع، وأنا أتفقّد مواعيد القطارات. | إذن كل شيء مرتّب!"]
+  ],
+  phrases: [
+    ["Was hältst du von …?", "ما رأيك في …؟"],
+    ["Mir passt … besser", "يناسبني … أكثر"],
+    ["Ich schlage vor, dass …", "أقترح أن …"],
+    ["falls es regnet", "في حال أمطرت"],
+    ["stattdessen", "بدلاً من ذلك"],
+    ["Dann ist alles geklärt!", "إذن كل شيء مرتّب وواضح!"]
+  ],
+  vocab: [
+    ["der Tagesausflug, -¨e", "رحلة ليوم واحد"],
+    ["der Teilnehmer, -", "المشارك (في الدورة)"],
+    ["das Gruppenticket, -s", "التذكرة الجماعية"],
+    ["das Picknick, -s", "النزهة (مع طعام في الهواء الطلق)"],
+    ["die Zugverbindung, -en", "خط وموعد القطار"],
+    ["klären", "يوضّح / يرتّب الأمر"]
+  ],
+  tip: "في الجزء الثالث من امتحان DTZ B1 أو telc B1، لا تتحدّث وحدك طويلاً؛ تبادل الاقتراحات مع شريكك بعبارات مثل «Was hältst du von…?»، «Ich schlage vor…»، «Einverstanden!»، وتأكّد من تغطية كل النقاط: متى، أين، المواصلات، الطعام، ومن يفعل ماذا.",
+  quiz: [
+    { q: "Warum passt der Sonntag besser als der Samstag?", qa: "لماذا يناسب يوم الأحد أكثر من السبت؟", o: ["Weil es billiger ist", "Weil einige Teilnehmer samstags noch arbeiten müssen", "Weil der See samstags zu ist"], a: 1, e: "لأن بعض المشاركين يعملون يوم السبت." },
+    { q: "Was ist ihr Plan B bei Regen?", qa: "ما هي الخطة البديلة عند المطر؟", o: ["Zu Hause bleiben", "Ins Museum gehen und danach Kaffee trinken", "Nach Berlin fliegen"], a: 1, e: "الذهاب إلى المتحف ثم شرب القهوة." },
+    { q: "Was übernimmt Salma am Ende?", qa: "ماذا تتولّى سلمى في النهاية؟", o: ["Sie backt zwanzig Kuchen", "Sie schaut die Zugverbindungen nach", "Sie kauft ein Auto"], a: 1, e: "تتفقّد مواعيد القطارات." },
+    { q: "Ergänzen Sie: „Ich … vor, dass jeder etwas mitbringt.“", qa: "أكمل", t: 1, a: ["schlage"], s: "schlage", e: "«Ich schlage vor» = أقترح." }
   ]
 }
 ]);

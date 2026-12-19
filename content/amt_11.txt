@@ -1,0 +1,331 @@
+# Neue Dialoge: Jobcenter, Sozialamt, Ausländerbehörde & Finanzen (Erweiterung über 50 hinaus)
+
+=== amt51 | 3 | amt | Niederlassungserlaubnis beantragen | طلب الإقامة الدائمة (Niederlassungserlaubnis)
+@ السيد زيد يعيش ويعمل في ألمانيا منذ عدة سنوات، ويستفسر في دائرة الأجانب عن شروط وأوراق طلب الإقامة الدائمة (Niederlassungserlaubnis).
+A = Sachbearbeiterin | موظفة دائرة الأجانب | f
+B = Zaid | مقدّم الطلب | m
+B: Guten Tag! | Ich habe seit einigen Jahren eine Aufenthaltserlaubnis und möchte eine Niederlassungserlaubnis beantragen. || نهاركِ سعيد! | عندي إقامة مؤقتة منذ عدة سنوات وأريد التقديم على الإقامة الدائمة (Niederlassungserlaubnis).
+A: Guten Tag, Herr Zaid. | Gern prüfe ich mit Ihnen, welche Voraussetzungen in Ihrem Fall gelten. || نهارك سعيد يا سيد زيد. | سأراجع معك بكل سرور الشروط التي تنطبق على حالتك.
+B: Ich arbeite unbefristet in Vollzeit und habe das B1-Zertifikat sowie den Test „Leben in Deutschland“ bestanden. || أعمل بعقد غير محدد المدة بدوام كامل، ونجحتُ في شهادة B1 وكذلك في اختبار «الحياة في ألمانيا».
+A: Das sind sehr wichtige Punkte. | Außerdem schauen wir darauf, ob Ihr Lebensunterhalt gesichert ist und wie viele Monate Sie in die Rentenversicherung eingezahlt haben. || هذه نقاط مهمة جداً. | إضافةً إلى ذلك ننظر فيما إذا كان معاشك (مصدر رزقك) مؤمَّناً، وكم شهراً دفعتَ في تأمين التقاعد.
+B: Den Rentenversicherungsverlauf habe ich mir schon zuschicken lassen. | Welche Unterlagen brauche ich noch? || كشف تأمين التقاعد طلبتُ إرساله إليّ بالفعل. | ما الأوراق الأخرى التي أحتاجها؟
+A: Ihren gültigen Pass, den aktuellen Arbeitsvertrag, die letzten Gehaltsabrechnungen, den Mietvertrag und eine aktuelle Arbeitgeberbestätigung. || جواز سفرك الساري، وعقد العمل الحالي، وآخر كشوف الراتب، وعقد الإيجار، وشهادة عمل حديثة من صاحب العمل.
+B: Muss mein Mietvertrag zeigen, dass die Wohnung groß genug ist? || هل يجب أن يبيّن عقد الإيجار أن الشقة كبيرة بما يكفي؟
+A: Ja, ausreichender Wohnraum gehört ebenfalls zu den Voraussetzungen. || نعم، وجود مساحة سكن كافية يُعدّ أيضاً من ضمن الشروط.
+B: Wie lange dauert die Bearbeitung ungefähr? || كم تستغرق معالجة الطلب تقريباً؟
+A: Das hängt von der Auslastung ab. | Sobald alle Unterlagen vollständig sind, erhalten Sie schriftlich einen Termin zur Vorsprache. || هذا يعتمد على ضغط العمل. | حالما تكتمل كل الأوراق، ستحصل خطياً على موعد للحضور الشخصي.
+B: Vielen Dank für die klare Übersicht! | Ich reiche alles diese Woche ein. || شكراً جزيلاً على التوضيح الواضح! | سأقدّم كل شيء هذا الأسبوع.
+p: eine Niederlassungserlaubnis beantragen = يقدّم طلب إقامة دائمة
+p: unbefristet in Vollzeit arbeiten = يعمل بعقد دائم وبدوام كامل
+p: der Lebensunterhalt ist gesichert = مصدر الرزق مؤمَّن
+p: in die Rentenversicherung einzahlen = يدفع اشتراكات تأمين التقاعد
+p: ausreichender Wohnraum = مساحة سكن كافية
+p: alle Unterlagen einreichen = يقدّم كل الأوراق
+v: die Niederlassungserlaubnis = الإقامة الدائمة
+v: die Voraussetzung, -en = الشرط
+v: der Lebensunterhalt = تكاليف المعيشة / مصدر الرزق
+v: der Rentenversicherungsverlauf = كشف اشتراكات التأمين التقاعدي
+v: die Arbeitgeberbestätigung, -en = شهادة من صاحب العمل
+v: die Bearbeitung = المعالجة (البتّ في الطلب)
+tip: شروط «Niederlassungserlaubnis» تختلف حسب نوع إقامتك الحالي (عمل، لجوء، عائلة، بطاقة زرقاء). راجع دائماً قائمة الأوراق الرسمية على موقع دائرة الأجانب في مدينتك قبل إرسال الطلب.
+q: Was möchte Herr Zaid beantragen? || ماذا يريد السيد زيد أن يطلب؟ || Einen Führerschein ;; *Eine Niederlassungserlaubnis ;; Kindergeld || طلب الإقامة الدائمة.
+q: Welches Dokument hat er sich schon zuschicken lassen? || ما الوثيقة التي طلب إرسالها إليه بالفعل؟ || Den Mutterpass ;; *Den Rentenversicherungsverlauf ;; Ein Rezept || كشف اشتراكات تأمين التقاعد.
+q: Wann bekommt er einen Termin zur Vorsprache? || متى يحصل على موعد للحضور الشخصي؟ || Sofort ohne Unterlagen ;; *Sobald alle Unterlagen vollständig sind ;; Erst in fünf Jahren || بعد اكتمال الأوراق.
+t: Ergänzen Sie: „Ihr … muss gesichert sein.“ || أكمل || lebensunterhalt || Lebensunterhalt || «Lebensunterhalt» = تكاليف المعيشة / مصدر الرزق.
+
+=== amt52 | 3 | amt | Familiennachzug: Fragen bei der Ausländerbehörde | لمّ شمل العائلة: أسئلة في دائرة الأجانب
+@ السيدة مريم تريد لمّ شمل زوجها من الخارج، وتستفسر في دائرة الأجانب عن الخطوات الأساسية والأوراق المطلوبة.
+A = Mitarbeiter | موظف دائرة الأجانب | m
+B = Maryam | مقدّمة الاستفسار | f
+B: Guten Tag! | Ich möchte meinen Mann aus dem Ausland nach Deutschland holen. | Wo beginnt das Verfahren für den Familiennachzug? || نهارك سعيد! | أريد إحضار زوجي من الخارج إلى ألمانيا. | من أين تبدأ إجراءات لمّ الشمل؟
+A: Guten Tag, Frau Maryam. | Ihr Mann stellt den Visumantrag zuerst bei der deutschen Botschaft oder dem Konsulat im Ausland. || نهاركِ سعيد يا سيدة مريم. | زوجكِ يقدّم طلب التأشيرة أولاً في السفارة الألمانية أو القنصلية في الخارج.
+B: Und wann kommt die Ausländerbehörde hier ins Spiel? || ومتى تدخل دائرة الأجانب هنا في الإجراء؟
+A: Die Botschaft leitet den Antrag an uns weiter. | Dann melden wir uns bei Ihnen und prüfen hier Ihre Unterlagen. || السفارة تحوّل الطلب إلينا. | عندها نتواصل معكِ ونفحص أوراقكِ هنا.
+B: Welche Nachweise brauchen Sie dann von mir? || ما الإثباتات التي تحتاجونها مني عندها؟
+A: In der Regel eine beglaubigte Heiratsurkunde mit Übersetzung, Ihren Aufenthaltstitel, den Mietvertrag und Einkommensnachweise. || في العادة عقد زواج مصدّقاً مع ترجمة، وبطاقة إقامتكِ، وعقد الإيجار، وإثباتات الدخل.
+B: Muss mein Mann schon vor der Einreise Deutsch können? || هل يجب أن يعرف زوجي الألمانية قبل الدخول إلى ألمانيا؟
+A: In vielen Fällen ist ein einfaches Sprachzertifikat auf dem Niveau A1 nötig. | Es gibt aber je nach Aufenthaltstitel auch Ausnahmen. || في حالات كثيرة يلزم شهادة لغة بسيطة بمستوى A1. | لكن توجد أيضاً استثناءات حسب نوع الإقامة.
+B: Wie kann ich die Wartezeit gut nutzen? || كيف أستطيع استغلال وقت الانتظار بشكل جيد؟
+A: Sammeln Sie alle Dokumente frühzeitig und achten Sie darauf, dass Übersetzungen von vereidigten Übersetzern stammen. || اجمعي كل الوثائق مبكراً وانتبهي إلى أن تكون الترجمات من مترجمين محلّفين.
+B: Vielen Dank! | Das hilft mir sehr weiter. || شكراً جزيلاً! | هذا يساعدني كثيراً.
+p: jemanden aus dem Ausland holen = يحضر شخصاً من الخارج
+p: den Visumantrag stellen = يقدّم طلب التأشيرة
+p: den Antrag weiterleiten = يحوّل الطلب إلى الجهة الأخرى
+p: eine beglaubigte Heiratsurkunde = عقد زواج مصدّق
+p: ein vereidigter Übersetzer = مترجم محلّف
+p: die Wartezeit gut nutzen = يستغلّ وقت الانتظار جيداً
+v: der Familiennachzug = لمّ شمل العائلة
+v: die Botschaft, -en = السفارة
+v: die Heiratsurkunde, -n = عقد الزواج (شهادة الزواج)
+v: beglaubigt = مصدّق رسمياً
+v: die Ausnahme, -n = الاستثناء
+v: vereidigt = محلّف (معتمد رسمياً للترجمة)
+tip: في معاملات لمّ الشمل، راجع موقع السفارة الألمانية في بلد الزوج/الزوجة لقائمة الوثائق المحدّثة، واستشر مكتب «Migrationsberatung» مجاناً إذا لم تكن متأكداً من الاستثناءات التي تنطبق على نوع إقامتك.
+q: Wo stellt der Ehemann den Visumantrag zuerst? || أين يقدّم الزوج طلب التأشيرة أولاً؟ || Beim Jobcenter ;; *Bei der deutschen Botschaft oder dem Konsulat im Ausland ;; Im Bürgerbüro || في السفارة أو القنصلية الألمانية في الخارج.
+q: Von wem sollten die Übersetzungen stammen? || من يجب أن يقوم بالترجمات؟ || Von Freunden ;; *Von vereidigten Übersetzern ;; Mit einer App || من مترجمين محلّفين.
+q: Welches Sprachniveau ist oft für die Einreise nötig? || ما مستوى اللغة المطلوب غالباً للدخول؟ || C2 ;; *A1 (mit möglichen Ausnahmen) ;; B2 || غالباً A1 مع وجود استثناءات حسب نوع الإقامة.
+t: Ergänzen Sie: „Wo beginnt das Verfahren für den …?“ || أكمل || familiennachzug || Familiennachzug || «Familiennachzug» = لمّ شمل العائلة.
+
+=== amt53 | 2 | amt | Neuer Reisepass: Aufenthaltstitel übertragen lassen | جواز سفر جديد: نقل بطاقة الإقامة إليه
+@ السيد فادي استخرج جواز سفر جديداً، ويحجز موعداً في دائرة الأجانب لنقل بطاقة الإقامة الإلكترونية (eAT) إلى رقم الجواز الجديد.
+A = Sachbearbeiter | موظف دائرة الأجانب | m
+B = Fadi | مراجع | m
+B: Guten Tag! | Ich habe einen neuen Reisepass bekommen, weil mein alter abgelaufen ist. | Jetzt muss mein Aufenthaltstitel übertragen werden. || نهارك سعيد! | حصلتُ على جواز سفر جديد لأن جوازي القديم انتهت صلاحيته. | الآن يجب نقل بطاقة إقامتي إليه.
+A: Guten Tag, Herr Fadi. | Das ist gut, dass Sie sich gleich darum kümmern. | Haben Sie beide Pässe dabei — den alten und den neuen? || نهارك سعيد يا سيد فادي. | جيد أنك تهتمّ بذلك فوراً. | هل معك الجوازان — القديم والجديد؟
+B: Ja, beide liegen hier, zusammen mit meiner aktuellen Aufenthaltskarte. || نعم، كلاهما هنا، مع بطاقة إقامتي الحالية.
+A: Brauche ich noch ein neues biometrisches Passfoto von Ihnen? | Haben Sie eins mitgebracht? || هل أحتاج أيضاً إلى صورة شخصية بيومترية جديدة منك؟ | هل أحضرتَ واحدة؟
+B: Ja, hier ist ein aktuelles biometrisches Foto. || نعم، هذه صورة بيومترية حديثة.
+A: Sehr gut. | Ihr Aufenthaltstitel bleibt natürlich unverändert gültig, nur die Karte wird mit der neuen Passnummer neu bestellt. || جيد جداً. | إقامتك تبقى بالطبع سارية دون تغيير، فقط تُطلب البطاقة مجدداً برقم الجواز الجديد.
+B: Wie lange dauert es, bis die neue Karte da ist? || كم يستغرق الأمر حتى تصل البطاقة الجديدة؟
+A: In der Regel einige Wochen. | Sie bekommen einen Brief mit der PIN und können die Karte dann hier abholen. || في العادة عدة أسابيع. | ستتلقّى رسالة فيها الرقم السري (PIN)، ويمكنك بعدها استلام البطاقة من هنا.
+B: Darf ich in der Zwischenzeit ins Ausland reisen? || هل يُسمح لي في هذه الأثناء أن أسافر إلى الخارج؟
+A: Wenn Sie vorher reisen müssen, fragen Sie bitte nach, ob Sie den alten Pass zusammen mit der alten Karte mitnehmen können oder eine Bescheinigung brauchen. || إذا اضطررتَ للسفر قبل ذلك، اسأل من فضلك إن كان يمكنك أخذ الجواز القديم مع البطاقة القديمة أو إن كنت تحتاج إلى شهادة.
+B: Alles klar, vielen Dank! || مفهوم، شكراً جزيلاً!
+p: der Pass ist abgelaufen = انتهت صلاحية الجواز
+p: den Aufenthaltstitel übertragen lassen = ينقل بطاقة الإقامة (إلى الجواز الجديد)
+p: sich gleich darum kümmern = يهتمّ بالأمر فوراً
+p: ein biometrisches Passfoto = صورة جواز بيومترية
+p: unverändert gültig bleiben = يبقى سارياً دون تغيير
+p: in der Zwischenzeit = في هذه الأثناء
+v: der Reisepass, -¨e = جواز السفر
+v: ablaufen = تنتهي صلاحيته
+v: übertragen = ينقل (إلى وثيقة جديدة)
+v: biometrisch = بيومتري (وفق شروط صور الجواز)
+v: die Passnummer, -n = رقم جواز السفر
+v: die Zwischenzeit = الفترة الانتقالية / هذه الأثناء
+tip: عند تجديد جواز سفرك لا تتخلّص من الجواز القديم أبداً؛ أحضر الجوازين (القديم والجديد) مع بطاقة الإقامة وصورة بيومترية حديثة إلى موعد «Übertrag des Aufenthaltstitels».
+q: Warum muss Herr Fadis Aufenthaltstitel übertragen werden? || لماذا يجب نقل بطاقة إقامة السيد فادي؟ || Er hat die Wohnung gewechselt ;; *Er hat einen neuen Reisepass bekommen ;; Er hat einen neuen Job || لأن جوازه القديم انتهت صلاحيته واستخرج جديداً.
+q: Was hat Herr Fadi mitgebracht? || ماذا أحضر السيد فادي معه؟ || Nur den neuen Pass ;; *Den alten Pass, den neuen Pass, die Aufenthaltskarte und ein Foto ;; Nur die Meldebescheinigung || الجوازين والبطاقة وصورة بيومترية.
+q: Ändert sich die Gültigkeit seines Aufenthaltstitels? || هل تتغيّر صلاحية إقامته؟ || Ja, sie wird gelöscht ;; *Nein, nur die Karte wird mit der neuen Passnummer neu bestellt ;; Sie wird sofort unbefristet || تبقى سارية كما هي.
+t: Ergänzen Sie: „Mein alter Reisepass ist … .“ || أكمل || abgelaufen || abgelaufen || «abgelaufen» = منتهي الصلاحية.
+
+=== amt54 | 3 | jobcenter | Bildungsgutschein für eine Weiterbildung beantragen | طلب قسيمة تعليم (Bildungsgutschein) لدورة تأهيل
+@ السيدة دينا تبحث عن عمل في مجال المحاسبة وتطلب من مستشار الجوب سنتر قسيمة تعليم (Bildungsgutschein) لدورة تأهيل مهني.
+A = Vermittler | مستشار التوظيف في الجوب سنتر | m
+B = Dina | باحثة عن عمل | f
+B: Guten Tag, Herr Richter! | Ich habe mich auf zwanzig Stellen im Büro beworben, aber oft fehlt mir Erfahrung mit deutscher Buchhaltungssoftware. || نهارك سعيد يا سيد ريختر! | قدّمتُ على عشرين وظيفة في المكاتب، لكن غالباً تنقصني الخبرة في برامج المحاسبة الألمانية.
+A: Guten Tag, Frau Dina. | Das ist eine wichtige Beobachtung. | Haben Sie schon eine bestimmte Weiterbildung im Blick? || نهاركِ سعيد يا سيدة دينا. | هذه ملاحظة مهمة. | هل في بالكِ دورة تأهيل معيّنة بالفعل؟
+B: Ja, ich habe zwei zertifizierte Kurse gefunden, die vier Monate dauern und genau dieses Programm unterrichten. | Hier sind die Angebote. || نعم، وجدتُ دورتين معتمدتين تستمران أربعة أشهر وتدرّسان هذا البرنامج بالضبط. | هذه هي العروض.
+A: Super, dass Sie sich vorbereitet haben! | Und erhöhen diese Kenntnisse wirklich Ihre Chancen auf dem Arbeitsmarkt hier in der Region? || رائع أنكِ استعددتِ! | وهل ترفع هذه المهارات فعلاً فرصكِ في سوق العمل هنا في المنطقة؟
+B: Ja, ich habe sogar fünf aktuelle Stellenanzeigen ausgedruckt, in denen genau diese Software verlangt wird. || نعم، بل طبعتُ خمس إعلانات وظائف حديثة يُطلَب فيها هذا البرنامج بالتحديد.
+A: Das überzeugt mich. | Ich prüfe, ob wir Ihnen dafür einen Bildungsgutschein ausstellen können. || هذا يقنعني. | سأفحص ما إذا كنا نستطيع إصدار قسيمة تعليم (Bildungsgutschein) لكِ من أجل ذلك.
+B: Übernimmt der Bildungsgutschein auch die Fahrtkosten zum Kurs? || هل تغطّي قسيمة التعليم أيضاً تكاليف المواصلات إلى الدورة؟
+A: Ja, in der Regel werden die Kursgebühren und notwendige Fahrtkosten übernommen. || نعم، في العادة تُغطّى رسوم الدورة وتكاليف المواصلات الضرورية.
+B: Muss ich mich beim Bildungsträger schon anmelden, bevor ich den Gutschein habe? || هل يجب أن أسجّل لدى المعهد قبل أن أحصل على القسيمة؟
+A: Nein, unterschreiben Sie erst, wenn der Bildungsgutschein bewilligt ist — sonst müssten Sie die Kosten selbst tragen. || لا، وقّعي فقط عندما تتمّ الموافقة على قسيمة التعليم — وإلا فستضطرين لتحمّل التكاليف بنفسكِ.
+B: Gut zu wissen! | Vielen Dank für Ihre Unterstützung. || جيد أن أعرف ذلك! | شكراً جزيلاً على دعمك.
+p: eine Weiterbildung im Blick haben = في باله دورة تأهيل معيّنة
+p: Chancen auf dem Arbeitsmarkt erhöhen = يرفع الفرص في سوق العمل
+p: einen Bildungsgutschein ausstellen = يصدر قسيمة تعليم
+p: die Kosten selbst tragen = يتحمّل التكاليف بنفسه
+p: erst unterschreiben, wenn … = يوقّع فقط عندما …
+p: zertifizierte Kurse = دورات معتمدة
+v: der Bildungsgutschein, -e = قسيمة التعليم (تمويل دورة من الجوب سنتر/وكالة العمل)
+v: die Weiterbildung, -en = التأهيل المهني / التدريب المستمر
+v: die Buchhaltung = المحاسبة
+v: zertifiziert = معتمد رسمياً
+v: der Bildungsträger, - = المعهد أو الجهة التعليمية
+v: bewilligen = يوافق على (طلب/تمويل)
+tip: عندما تطلب «Bildungsgutschein» من الجوب سنتر أو وكالة العمل، أحضر معك دائماً: 1) عرض دورة من معهد معتمد (AZAV-zertifiziert)، 2) عدة إعلانات وظائف حديثة تطلب هذه المهارة. هذا يقوّي طلبك جداً.
+q: Warum möchte Frau Dina eine Weiterbildung machen? || لماذا تريد السيدة دينا عمل دورة تأهيل؟ || Aus Langeweile ;; *Weil ihr oft Erfahrung mit deutscher Buchhaltungssoftware fehlt ;; Um im Urlaub zu reisen || لتزيد فرصها في وظائف المكاتب.
+q: Was hat Frau Dina als Beweis mitgebracht? || ماذا أحضرت السيدة دينا كدليل؟ || Nichts ;; *Zwei Kursangebote und fünf aktuelle Stellenanzeigen ;; Nur ihren Pass || عروض الدورات وإعلانات الوظائف.
+q: Wann darf sie beim Bildungsträger unterschreiben? || متى يُسمح لها بالتوقيع لدى المعهد؟ || Sofort heute ;; *Erst wenn der Bildungsgutschein bewilligt ist ;; Gar nicht || فقط بعد الموافقة على القسيمة.
+t: Ergänzen Sie: „Ich prüfe, ob wir Ihnen einen … ausstellen können.“ || أكمل || bildungsgutschein || Bildungsgutschein || «Bildungsgutschein» = قسيمة تعليم.
+
+=== amt55 | 2 | sozial | Kinderzuschlag bei der Familienkasse beantragen | طلب علاوة الأطفال الإضافية (Kinderzuschlag)
+@ السيد رامي يعمل بدوام كامل لكن راتبه بالكاد يكفي لعائلته المكونة من أربعة أشخاص، فيتصل بصندوق العائلة (Familienkasse) للاستفسار عن علاوة الأطفال الإضافية (Kinderzuschlag).
+A = Beraterin | موظفة صندوق العائلة | f
+B = Rami | أب يعمل | m
+B: Guten Tag! | Ich arbeite Vollzeit und bekomme Kindergeld für meine zwei Kinder. | Aber unser Einkommen reicht am Monatsende kaum aus. || نهاركِ سعيد! | أعمل بدوام كامل وأحصل على مخصّصات الأطفال (Kindergeld) لطفليّ. | لكن دخلنا بالكاد يكفي في نهاية الشهر.
+A: Guten Tag! | Dann könnte der Kinderzuschlag für Ihre Familie infrage kommen. || نهارك سعيد! | عندها قد تكون علاوة الأطفال الإضافية (Kinderzuschlag) مناسبة لعائلتك.
+B: Was ist der Unterschied zwischen Kindergeld und Kinderzuschlag? || ما الفرق بين «Kindergeld» و«Kinderzuschlag»؟
+A: Kindergeld bekommen fast alle Familien. | Der Kinderzuschlag ist eine zusätzliche Unterstützung für Eltern, die zwar genug für sich selbst verdienen, aber nicht genug für die ganze Familie. || «Kindergeld» تحصل عليه تقريباً كل العائلات. | أما «Kinderzuschlag» فهو دعم إضافي للوالدين اللذين يكسبان ما يكفي لأنفسهما، لكن ليس ما يكفي للعائلة كلها.
+B: Muss man dafür beim Jobcenter sein? || هل يجب أن يكون الشخص مسجّلاً في الجوب سنتر من أجل ذلك؟
+A: Nein, im Gegenteil! | Der Kinderzuschlag ist genau für Familien gedacht, die kein Geld vom Jobcenter bekommen. || لا، بالعكس! | «Kinderzuschlag» مخصّص بالضبط للعائلات التي لا تحصل على مال من الجوب سنتر.
+B: Kann ich das vorher irgendwie prüfen, ob wir Anspruch haben? || هل أستطيع أن أفحص مسبقاً بأيّ طريقة ما إذا كان لنا حق فيه؟
+A: Ja, auf der Website der Familienkasse gibt es den KiZ-Lotsen. | Dort geben Sie Ihr Einkommen und Ihre Miete ein und sehen sofort eine Einschätzung. || نعم، على موقع صندوق العائلة يوجد فاحص «KiZ-Lotse». | هناك تُدخل دخلك وإيجارك وترى فوراً تقييماً أولياً.
+B: Und kann man den Antrag online stellen? || وهل يمكن تقديم الطلب عبر الإنترنت؟
+A: Ja, komplett online. | Wenn der Kinderzuschlag bewilligt wird, können Sie zusätzlich auch Leistungen für Bildung und Teilhabe beantragen, zum Beispiel fürs Mittagessen in der Schule. || نعم، بالكامل عبر الإنترنت. | وإذا تمت الموافقة على علاوة الأطفال الإضافية، يمكنك أيضاً طلب دعم «التعليم والمشاركة»، مثلاً للغداء في المدرسة.
+B: Das wusste ich gar nicht! | Vielen Dank für den wertvollen Hinweis. || لم أكن أعرف ذلك أبداً! | شكراً جزيلاً على هذه المعلومة القيّمة.
+p: am Monatsende kaum ausreichen = بالكاد يكفي في نهاية الشهر
+p: infrage kommen = يكون مناسباً / مطروحاً
+p: Anspruch auf etwas haben = له حق / استحقاق في شيء
+p: eine Einschätzung sehen = يرى تقييماً أولياً
+p: komplett online = بالكامل عبر الإنترنت
+p: ein wertvoller Hinweis = معلومة قيّمة / إشارة مفيدة
+v: der Kinderzuschlag = علاوة الأطفال الإضافية (لذوي الدخل المحدود)
+v: die Familienkasse = صندوق العائلة
+v: das Einkommen, - = الدخل
+v: der Anspruch, -¨e = الاستحقاق / الحق القانوني
+v: die Einschätzung, -en = التقييم / التقدير
+v: zusätzlich = إضافي / بالإضافة إلى ذلك
+tip: كثير من العائلات العاملة ذات الدخل المتوسط أو المحدود في ألمانيا لا تعرف عن «Kinderzuschlag» و«Wohngeld». يمكنك الجمع بينهما أحياناً، وهما بديل عن الجوب سنتر ويفتحان الباب أيضاً لدعم المدرسة والروضة (Bildung und Teilhabe).
+q: Für wen ist der Kinderzuschlag gedacht? || لمن خُصّصت علاوة الأطفال الإضافية (Kinderzuschlag)؟ || Für Studenten ohne Kinder ;; *Für arbeitende Eltern mit kleinem Einkommen ohne Jobcenter ;; Nur für Rentner || للوالدين العاملين ذوي الدخل المحدود.
+q: Wie kann Herr Rami vorher prüfen, ob er Anspruch hat? || كيف يستطيع السيد رامي الفحص مسبقاً إن كان له حق؟ || Bei der Polizei ;; *Mit dem KiZ-Lotsen auf der Website der Familienkasse ;; In der Apotheke || عبر أداة الفحص على موقع صندوق العائلة.
+q: Welchen zusätzlichen Vorteil hat der Kinderzuschlag? || ما الميزة الإضافية لعلاوة الأطفال؟ || Ein kostenloses Auto ;; *Man kann auch Bildung und Teilhabe beantragen ;; Keine Steuern mehr || إمكانية الاستفادة من دعم التعليم والمشاركة.
+t: Ergänzen Sie: „Dann könnte der … für Ihre Familie infrage kommen.“ || أكمل || kinderzuschlag || Kinderzuschlag || «Kinderzuschlag» = علاوة الأطفال الإضافية.
+
+=== amt56 | 3 | finanzen | Steuerklasse nach der Heirat wechseln | تغيير الفئة الضريبية بعد الزواج
+@ السيد أنس تزوّج حديثاً ويريد معرفة كيفية تغيير الفئة الضريبية (Steuerklasse) في مكتب الضرائب (Finanzamt).
+A = Mitarbeiterin | موظفة مكتب الضرائب | f
+B = Anas | مراجع | m
+B: Guten Tag! | Meine Frau und ich haben vor zwei Wochen geheiratet. | Jetzt wollten wir fragen, wie das mit den Steuerklassen funktioniert. || نهاركِ سعيد! | أنا وزوجتي تزوّجنا قبل أسبوعين. | والآن أردنا أن نسأل كيف يعمل موضوع الفئات الضريبية.
+A: Herzlichen Glückwunsch zur Hochzeit! | Nach der Heirat werden Sie beide automatisch in die Steuerklasse vier eingestuft. || مبروك الزواج! | بعد الزواج يتم تصنيفكما تلقائياً في الفئة الضريبية الرابعة (4/4).
+B: Ich verdiene deutlich mehr als meine Frau, weil sie gerade noch einen Deutschkurs macht. | Lohnt sich da ein Wechsel? || أنا أكسب أكثر بكثير من زوجتي، لأنها حالياً ما زالت في دورة لغة ألمانية. | هل يستحق الأمر التغيير عندها؟
+A: In so einem Fall wählen viele Ehepaare die Kombination drei und fünf: Wer mehr verdient, bekommt Steuerklasse drei, und der andere fünf. || في مثل هذه الحالة يختار كثير من الأزواج تركيبة ثلاثة وخمسة (3/5): من يكسب أكثر يحصل على الفئة الثالثة، والآخر على الخامسة.
+B: Dann bleibt uns monatlich mehr Netto übrig, richtig? || عندها يبقى لنا شهرياً صافي راتب أكبر، أليس كذلك؟
+A: Genau, monatlich haben Sie mehr Netto. | Wichtig zu wissen: Bei der Kombination drei und fünf müssen Sie im nächsten Jahr verpflichtend eine Steuererklärung abgeben. || بالضبط، شهرياً يكون لديكم صافي أكبر. | ومهم أن تعرفا: مع تركيبة ثلاثة وخمسة يجب عليكما إلزامياً تقديم إقرار ضريبي في العام التالي.
+B: Kann es sein, dass man dann etwas nachzahlen muss? || هل يمكن عندها أن يضطرّ الشخص لدفع فرق إضافي؟
+A: Das hängt vom Gesamteinkommen ab — manchmal gibt es eine Erstattung, manchmal eine Nachzahlung. | Über die Steuererklärung wird am Ende alles genau ausgeglichen. || هذا يعتمد على إجمالي الدخل — أحياناً يكون هناك استرداد، وأحياناً دفع إضافي. | وعبر الإقرار الضريبي يتم تسوية كل شيء بدقة في النهاية.
+B: Wie beantragen wir den Wechsel der Steuerklasse? || كيف نطلب تغيير الفئة الضريبية؟
+A: Ganz bequem online über ELSTER oder mit einem kurzen Formular, das Sie beide unterschreiben. || بكل راحة عبر الإنترنت من خلال ELSTER، أو باستمارة قصيرة توقّعان عليها كلاكما.
+B: Super, vielen Dank für die verständliche Erklärung! || رائع، شكراً جزيلاً على الشرح الواضح!
+p: automatisch eingestuft werden = يتم تصنيفه تلقائياً
+p: mehr Netto übrig bleiben = يبقى صافي راتب أكبر
+p: verpflichtend eine Steuererklärung abgeben = يقدّم إقراراً ضريبياً بشكل إلزامي
+p: eine Erstattung bekommen = يحصل على استرداد ضريبي
+p: etwas nachzahlen müssen = يضطرّ لدفع مبلغ إضافي
+p: den Wechsel beantragen = يطلب التغيير
+v: die Steuerklasse, -n = الفئة الضريبية
+v: das Finanzamt, -¨er = مكتب الضرائب
+v: das Netto = صافي الراتب (بعد الاستقطاعات)
+v: verpflichtend = إلزامي / إجباري
+v: die Erstattung, -en = الاسترداد (إرجاع مبلغ)
+v: die Nachzahlung, -en = الدفع الإضافي (سداد الفارق)
+tip: في ألمانيا الفئة الضريبية 3/5 تزيد صافي الراتب الشهري عندما يكون الفرق بين دخل الزوجين كبيراً، لكنها تُلزم بتقديم «Steuererklärung» سنوياً. استشر «Lohnsteuerhilfeverein» أو مستشاراً ضريبياً إذا أردت حساب الأنسب لحالتك.
+q: In welche Steuerklasse kommt ein Ehepaar nach der Heirat automatisch? || في أيّ فئة ضريبية يُصنَّف الزوجان تلقائياً بعد الزواج؟ || Eins und zwei ;; *Vier und vier ;; Drei und fünf || تلقائياً في الفئة 4/4.
+q: Was ist bei der Kombination 3 und 5 im nächsten Jahr Pflicht? || ما الإلزامي في العام التالي عند اختيار 3 و5؟ || Ein neuer Pass ;; *Eine Steuererklärung abgeben ;; Den Job wechseln || تقديم الإقرار الضريبي إلزامي.
+q: Wie kann das Paar den Wechsel beantragen? || كيف يستطيع الزوجان طلب التغيير؟ || Nur telefonisch ;; *Online über ELSTER oder mit einem unterschriebenen Formular ;; Bei der Bank || عبر ELSTER أو باستمارة موقّعة من كليهما.
+t: Ergänzen Sie: „Bei drei und fünf müssen Sie eine … abgeben.“ || أكمل || steuererklärung || Steuererklärung || «Steuererklärung» = إقرار ضريبي.
+
+=== amt57 | 2 | finanzen | Eine Mahnung erhalten: Ratenzahlung vereinbaren | استلام إنذار بالدفع: الاتفاق على التقسيط
+@ السيد هشام تلقّى إنذاراً بدفع فاتورة كهرباء متأخرة (Mahnung)، فيتصل بالشركة فوراً ليتفق على خطة تقسيط بدلاً من تجاهل الرسالة.
+A = Kundenservice | موظف خدمة العملاء | m
+B = Hisham | عميل | m
+A: Stadtwerke Kundenservice, mein Name ist Köhler, guten Tag! || خدمة عملاء شركة الكهرباء، اسمي كولر، نهارك سعيد!
+B: Guten Tag, Herr Köhler! | Ich habe eine Mahnung über 340 Euro aus der Jahresabrechnung bekommen. | Ich kann den Betrag leider nicht auf einmal bezahlen. || نهارك سعيد يا سيد كولر! | وصلني إنذار دفع بمبلغ 340 يورو من فاتورة الحساب السنوي. | لا أستطيع للأسف دفع المبلغ دفعة واحدة.
+A: Gut, dass Sie sich sofort melden! | Nennen Sie mir bitte kurz Ihre Kundennummer. || جيد أنك تتواصل فوراً! | اذكر لي رقم العميل الخاص بك سريعاً من فضلك.
+B: Meine Kundennummer ist 408219. || رقم العميل الخاص بي هو 408219.
+A: Danke, ich sehe Ihr Konto. | Grundsätzlich können wir eine Ratenzahlung vereinbaren. | Wie viel können Sie monatlich sicher zahlen? || شكراً، أرى حسابك. | من حيث المبدأ يمكننا الاتفاق على تقسيط. | كم تستطيع أن تدفع شهرياً بشكل أكيد؟
+B: Sechzig Euro im Monat schaffe ich zuverlässig — zusätzlich zu meinem normalen Abschlag. || ستون يورو في الشهر أستطيع دفعها بالتزام — بالإضافة إلى قسطي الشهري العادي.
+A: Das klingt realistisch. | Dann teilen wir die Summe in sechs Raten auf, jeweils zum Ersten des Monats. || هذا يبدو واقعياً. | إذن نقسّم المبلغ على ستة أقساط، كل قسط في الأول من الشهر.
+B: Werden dann die Mahngebühren gestoppt und es kommt kein Inkasso? || هل تتوقف عندها رسوم الإنذار ولا يتم التحويل إلى شركة تحصيل ديون (Inkasso)؟
+A: Solange Sie jede Rate pünktlich überweisen, bleibt alles ruhig und es geht nicht ans Inkasso. || طالما تحوّل كل قسط في موعده، يبقى كل شيء هادئاً ولا يُحال إلى شركة التحصيل.
+B: Können Sie mir die Vereinbarung bitte schriftlich schicken? || هل يمكنك من فضلك أن ترسل لي الاتفاق خطياً؟
+A: Sehr gern, Sie bekommen heute noch eine Bestätigung per E-Mail und per Post. || بكل سرور، ستحصل اليوم نفسه على تأكيد عبر البريد الإلكتروني وبالبريد العادي.
+p: nicht auf einmal bezahlen können = لا يستطيع الدفع دفعة واحدة
+p: eine Ratenzahlung vereinbaren = يتفق على الدفع بالتقسيط
+p: zuverlässig schaffen = يقدر عليه بالتزام وموثوقية
+p: zusätzlich zum normalen Abschlag = بالإضافة إلى القسط الشهري العادي
+p: pünktlich überweisen = يحوّل في الموعد المحدد
+p: eine Bestätigung schicken = يرسل تأكيداً
+v: die Mahnung, -en = إنذار بالدفع (تذكير بفاتورة متأخرة)
+v: die Ratenzahlung, -en = الدفع بالتقسيط
+v: die Rate, -n = القسط
+v: der Abschlag, -¨e = الدفعة الشهرية التقديرية (للكهرباء/الغاز)
+v: das Inkasso = شركة تحصيل الديون
+v: pünktlich = في الموعد المحدد
+tip: في ألمانيا لا تتجاهل رسالة «Mahnung» أبداً؛ التواصل السريع وطلب «Ratenzahlung» يجنّبك غالباً رسوم «Inkasso» الباهظة. واطلب دائماً تأكيد الاتفاق كتابياً (schriftliche Bestätigung).
+q: Warum ruft Herr Hisham bei den Stadtwerken an? || لماذا يتصل السيد هشام بشركة الكهرباء؟ || Er möchte umziehen ;; *Er hat eine Mahnung bekommen und möchte in Raten zahlen ;; Sein Internet geht nicht || لأنه لا يستطيع دفع 340 يورو دفعة واحدة.
+q: Wie viel will er monatlich zusätzlich zahlen? || كم يريد أن يدفع شهرياً بالإضافة للقسط العادي؟ || Zweihundert Euro ;; *Sechzig Euro ;; Zehn Euro || ستون يورو شهرياً.
+q: Was verhindert, dass die Sache ans Inkasso geht? || ما الذي يمنع إحالة الأمر إلى شركة التحصيل؟ || Die Briefe wegwerfen ;; *Jede Rate pünktlich überweisen ;; Nichts tun || الالتزام بدفع الأقساط في موعدها.
+t: Ergänzen Sie: „Grundsätzlich können wir eine … vereinbaren.“ || أكمل || ratenzahlung || Ratenzahlung || «Ratenzahlung» = الدفع بالتقسيط.
+
+=== amt58 | 2 | finanzen | Schufa-Auskunft für die Wohnungssuche | شهادة الشوفا (Schufa) للبحث عن سكن
+@ السيدة نور تبحث عن شقة جديدة، وتستشير موظفة في مركز استشارات المستهلك حول كيفية الحصول على شهادة «Schufa» دون دفع مبالغ غير ضرورية.
+A = Beraterin | مستشارة | f
+B = Nour | باحثة عن سكن | f
+B: Guten Tag! | Ich suche eine neue Wohnung, und fast jeder Vermieter verlangt eine Schufa-Auskunft. | Muss ich dafür unbedingt Geld bezahlen? || نهاركِ سعيد! | أبحث عن شقة جديدة، وتقريباً كل مؤجّر يطلب شهادة شوفا (Schufa). | هل يجب بالضرورة أن أدفع مالاً من أجل ذلك؟
+A: Guten Tag, Frau Nour! | Es gibt zwei verschiedene Dokumente: die kostenpflichtige Bonitätsauskunft für Vermieter und die kostenlose Datenkopie für Sie selbst. || نهاركِ سعيد يا سيدة نور! | يوجد وثيقتان مختلفتان: شهادة الملاءة المالية المدفوعة للمؤجّرين، ونسخة البيانات المجانية لنفسكِ.
+B: Was ist der Unterschied zwischen den beiden? || ما الفرق بين الاثنتين؟
+A: Auf der kostenpflichtigen Version für Vermieter stehen keine vertraulichen Kontodetails — nur ein allgemeines Ergebnis, dass keine negativen Einträge vorliegen. || في النسخة المدفوعة للمؤجّرين لا تظهر تفاصيل حساباتكِ السرية — فقط نتيجة عامة بأن لا توجد قيود سلبية.
+B: Und was steht in der kostenlosen Datenkopie? || وماذا يوجد في نسخة البيانات المجانية؟
+A: Dort stehen alle gespeicherten Daten, Verträge und Ihr Score. | Die ist eigentlich für Ihre eigene Kontrolle gedacht, damit Sie prüfen können, ob Fehler drinstehen. || هناك توجد كل البيانات المحفوظة، والعقود، وتقييمكِ (Score). | وهي مخصّصة أصلاً لمراجعتكِ الشخصية حتى تتأكدي مما إذا كانت هناك أخطاء.
+B: Kann ich auch die kostenlose Kopie zeigen, wenn ich die persönlichen Details schwärze? || هل أستطيع أيضاً أن أُريهم النسخة المجانية إذا أخفيتُ (سوّدتُ) التفاصيل الشخصية؟
+A: Manche Vermieter akzeptieren das, andere bestehen auf der speziellen Vermieter-Bescheinigung. | Fragen Sie am besten vorher kurz nach. || بعض المؤجّرين يقبلون ذلك، وآخرون يصرّون على شهادة المؤجّرين الخاصة. | الأفضل أن تسألي قبلها باختصار.
+B: Und was mache ich, wenn ein falscher negativer Eintrag in meiner Schufa steht? || وماذا أفعل إذا كان هناك قيد سلبي خاطئ في ملف الشوفا الخاص بي؟
+A: Dann können Sie schriftlich eine Korrektur verlangen und die Belege mitschicken, dass die Rechnung bezahlt wurde. || عندها يمكنكِ أن تطلبي خطياً التصحيح، وترسلي مع الطلب الإثباتات بأن الفاتورة قد دُفعت.
+B: Vielen Dank! | Jetzt blicke ich endlich durch. || شكراً جزيلاً! | الآن صرتُ أفهم الموضوع أخيراً.
+p: eine Schufa-Auskunft verlangen = يطلب شهادة شوفا
+p: negative Einträge = قيود سلبية (تأخر دفع/ديون)
+p: die kostenlose Datenkopie = نسخة البيانات المجانية
+p: persönliche Details schwärzen = يخفي (يسوّد) التفاصيل الشخصية
+p: eine Korrektur verlangen = يطلب تصحيحاً
+p: jetzt blicke ich durch = الآن فهمتُ الصورة بوضوح
+v: die Schufa-Auskunft = شهادة الشوفا (تقييم الملاءة المالية)
+v: kostenpflichtig = مدفوع الأجر (بمقابل مالي)
+v: vertraulich = سرّي / خاص
+v: der Eintrag, -¨e = القيد / التسجيل في الملف
+v: bestehen auf = يصرّ على
+v: der Beleg, -e = الإثبات / الوثيقة المؤيدة
+tip: يحق لكل شخص في ألمانيا طلب «Datenkopie nach Art. 15 DSGVO» من شوفا مجاناً لمراجعة بياناته. احذر من المواقع الإعلانية التي تبيع اشتراكات شهرية باهظة باسم شوفا؛ اطلبها دائماً من الموقع الرسمي مباشرة.
+q: Warum braucht Frau Nour eine Schufa-Auskunft? || لماذا تحتاج السيدة نور إلى شهادة شوفا؟ || Für den Arzt ;; *Für die Wohnungssuche ;; Für die Schule || لأن معظم المؤجّرين يطلبونها.
+q: Wofür ist die kostenlose Datenkopie eigentlich gedacht? || لماذا خُصّصت نسخة البيانات المجانية أصلاً؟ || Für die Polizei ;; *Für die eigene Kontrolle der gespeicherten Daten ;; Als Fahrkarte || لمراجعة بياناتك والتأكد من عدم وجود أخطاء.
+q: Was kann sie tun, wenn ein falscher Eintrag drinsteht? || ماذا تفعل إذا وُجد قيد خاطئ؟ || Nichts ;; *Schriftlich eine Korrektur verlangen mit Belegen ;; Eine neue Wohnung kaufen || طلب تصحيح خطي مع إثباتات الدفع.
+t: Ergänzen Sie: „Fast jeder Vermieter verlangt eine … .“ || أكمل || schufa-auskunft || Schufa-Auskunft || «Schufa-Auskunft» = شهادة الشوفا.
+
+=== amt59 | 2 | amt | Führungszeugnis im Bürgerbüro beantragen | طلب شهادة حسن سيرة وسلوك (Führungszeugnis)
+@ السيد حسام حصل على عرض عمل في مدرسة ويحتاج إلى شهادة حسن سيرة وسلوك موسّعة (erweitertes Führungszeugnis)، فيراجع مكتب المواطنين.
+A = Mitarbeiter | موظف مكتب المواطنين | m
+B = Hussam | مراجع | m
+B: Guten Tag! | Ich fange bald als Schulbegleiter an und brauche ein erweitertes Führungszeugnis. || نهارك سعيد! | سأبدأ قريباً العمل كمرافق مدرسي وأحتاج إلى شهادة حسن سيرة وسلوك موسّعة (erweitertes Führungszeugnis).
+A: Guten Tag! | Für ein erweitertes Führungszeugnis brauche ich zuerst das schriftliche Schreiben von Ihrem Arbeitgeber. | Haben Sie das dabei? || نهارك سعيد! | من أجل الشهادة الموسّعة أحتاج أولاً إلى الكتاب الخطي من صاحب العمل. | هل هو معك؟
+B: Ja, hier ist die Aufforderung vom Arbeitgeber, und hier ist mein Ausweis. || نعم، هذا هو الطلب الخطي من صاحب العمل، وهذه هويتي.
+A: Perfekt. | Soll das Führungszeugnis zu Ihnen nach Hause geschickt werden oder direkt an eine Behörde? || ممتاز. | هل يُرسَل «Führungszeugnis» إلى بيتك أم مباشرةً إلى دائرة رسمية؟
+B: Im Brief steht: privat an meine Wohnadresse, und ich gebe es dann dort ab. || في الرسالة مكتوب: شخصياً إلى عنوان سكني، وأنا أسلّمه هناك بعدها.
+A: Gut, dann beantragen wir das für private Zwecke. | Es fällt eine kleine Bearbeitungsgebühr an — möchten Sie mit Karte oder bar zahlen? || حسناً، إذن نطلبه لأغراض خاصة. | هناك رسم معالجة بسيط — هل تريد الدفع بالبطاقة أم نقداً؟
+B: Mit Karte, bitte. | Wie lange dauert es, bis es per Post ankommt? || بالبطاقة من فضلك. | كم يستغرق الأمر حتى يصل بالبريد؟
+A: Meistens ein bis zwei Wochen, weil es vom Bundesamt für Justiz ausgestellt wird. || غالباً أسبوع إلى أسبوعين، لأنه يُصدَر من المكتب الاتحادي للعدل.
+B: Kann ich eine Quittung für den Arbeitgeber bekommen? || هل أستطيع الحصول على إيصال لصاحب العمل؟
+A: Natürlich, hier ist Ihre Quittung und die Antragsbestätigung. | Viel Erfolg im neuen Job! || بالطبع، هذا إيصالك وتأكيد الطلب. | بالتوفيق في العمل الجديد!
+B: Vielen Dank und einen schönen Tag noch! || شكراً جزيلاً ويوم سعيد!
+p: ein erweitertes Führungszeugnis = شهادة حسن سيرة وسلوك موسّعة (للعمل مع الأطفال مثلاً)
+p: die Aufforderung vom Arbeitgeber = الطلب الخطي من صاحب العمل
+p: für private Zwecke = لأغراض خاصة (تُرسل لعنوانك)
+p: es fällt eine Gebühr an = تُفرض رسوم
+p: mit Karte oder bar zahlen = يدفع بالبطاقة أم نقداً
+p: die Antragsbestätigung = تأكيد تقديم الطلب
+v: das Führungszeugnis, -se = شهادة حسن السيرة والسلوك (السجل العدلي)
+v: der Schulbegleiter, - = المرافق المدرسي
+v: die Aufforderung, -en = الطلب الرسمي / الدعوة
+v: die Bearbeitungsgebühr, -en = رسوم المعالجة
+v: ausstellen = يُصدِر (وثيقة)
+v: bar = نقداً (كاش)
+tip: عند العمل مع الأطفال أو الشباب أو في الرعاية، يُطلب غالباً «erweitertes Führungszeugnis» ولا يمكن طلبه إلا بكتاب رسمي من جهة العمل. كما يمكن طلبه إلكترونياً إذا كانت بطاقة الهوية أو الإقامة مفعّلة فيها وظيفة Online-Ausweis.
+q: Warum braucht Herr Hussam ein erweitertes Führungszeugnis? || لماذا يحتاج السيد حسام إلى شهادة حسن سيرة وسلوك موسّعة؟ || Für den Urlaub ;; *Weil er als Schulbegleiter anfängt ;; Für eine Wohnung || لأنه سيعمل كمرافق مدرسي.
+q: Was braucht der Mitarbeiter dafür unbedingt? || ماذا يحتاج الموظف بالضرورة من أجل الشهادة الموسّعة؟ || Einen Mietvertrag ;; *Das schriftliche Schreiben vom Arbeitgeber und den Ausweis ;; Ein Foto || كتاب صاحب العمل والهوية.
+q: Wohin wird das Führungszeugnis geschickt? || إلى أين تُرسل الشهادة؟ || An die Polizei ;; *Privat an seine Wohnadresse ;; Ins Ausland || إلى عنوان سكنه الشخصي.
+t: Ergänzen Sie: „Ich brauche ein erweitertes … .“ || أكمل || führungszeugnis || Führungszeugnis || «Führungszeugnis» = شهادة حسن السيرة والسلوك.
+
+=== amt60 | 3 | beratung | Beratung zur beruflichen Anerkennung und Sprache | استشارة حول معادلة الخبرة والاندماج المهني
+@ السيد وسيم لديه خبرة طويلة كفني تكييف وتبريد في بلده ولكن دون شهادة رسمية كاملة، فيزور مكتب استشارة الاندماج المهني لمعرفة خياراته.
+A = Beraterin | مستشارة اندماج مهني | f
+B = Wassim | مراجع | m
+B: Guten Tag! | Ich habe zwölf Jahre als Klimatechniker gearbeitet, aber meine Zeugnisse sind im Krieg verloren gegangen. | Kann ich hier trotzdem in meinem Beruf arbeiten? || نهاركِ سعيد! | عملتُ اثنتي عشرة سنة كفني تكييف، لكن شهاداتي ضاعت في الحرب. | هل أستطيع رغم ذلك العمل في مهنتي هنا؟
+A: Guten Tag, Herr Wassim! | Ja, es gibt durchaus Wege, auch wenn Dokumente fehlen. || نهارك سعيد يا سيد وسيم! | نعم، توجد بالتأكيد طرق، حتى لو كانت الوثائق ناقصة.
+B: Wie funktioniert das ohne schriftliches Zeugnis? || كيف يعمل ذلك بدون شهادة مكتوبة؟
+A: Im Anerkennungsverfahren gibt es die sogenannte Qualifikationsanalyse. | Dabei zeigen Sie praktisch — zum Beispiel in einer Arbeitsprobe —, was Sie können. || في إجراء المعادلة يوجد ما يُسمّى «تحليل الكفاءة» (Qualifikationsanalyse). | وفيه تُثبت عملياً — مثلاً في اختبار عمل تطبيقي — ما تجيده.
+B: Das ist toll! | Praktisch kenne ich mich sehr gut aus, nur die Fachbegriffe auf Deutsch muss ich noch lernen. || هذا رائع! | عملياً أنا متمكّن جداً، فقط المصطلحات المهنية بالألمانية ما زلت أحتاج إلى تعلّمها.
+A: Dafür gibt es spezielle Berufssprachkurse, die gezielt auf das Handwerk vorbereiten. | Außerdem kann eine Einstiegsqualifizierung oder eine verkürzte Ausbildung sinnvoll sein. || من أجل ذلك توجد دورات لغة مهنية خاصة تُعِدّ بشكل موجّه للحِرَف. | كما يمكن أن يكون التأهيل التمهيدي أو التدريب المهني المختصر خياراً مفيداً.
+B: Kostet diese Beratung oder die Qualifikationsanalyse viel Geld? || هل تكلّف هذه الاستشارة أو تحليل الكفاءة مالاً كثيراً؟
+A: Unsere Beratung hier ist komplett kostenlos. | Und für die Kosten der Anerkennung gibt es Förderprogramme oder Unterstützung über das Jobcenter und die Agentur für Arbeit. || استشارتنا هنا مجانية بالكامل. | ولِتكاليف المعادلة توجد برامج دعم أو تمويل عبر الجوب سنتر ووكالة العمل.
+B: Was ist mein erster Schritt? || ما هي خطوتي الأولى؟
+A: Wir schreiben heute gemeinsam Ihren Lebenslauf mit allen Tätigkeiten auf, und ich gebe Ihnen einen Termin bei der zuständigen Handwerkskammer. || نكتب اليوم معاً سيرتك الذاتية بكل المهام التي قمتَ بها، وأعطيك موعداً لدى غرفة الحِرَف المختصة (Handwerkskammer).
+B: Vielen Dank! | Das gibt mir wirklich neue Hoffnung. || شكراً جزيلاً! | هذا يعطيني أملاً جديداً حقاً.
+p: im Krieg verloren gegangen = ضاعت في الحرب
+p: praktisch zeigen, was man kann = يثبت عملياً ما يجيده
+p: sich gut auskennen = متمكّن / يعرف جيداً
+p: gezielt vorbereiten = يُعِدّ بشكل موجّه
+p: die zuständige Handwerkskammer = غرفة الحِرَف المختصة
+p: das gibt mir neue Hoffnung = هذا يعطيني أملاً جديداً
+v: die Qualifikationsanalyse = تحليل الكفاءة العملية (عند نقص الشهادات)
+v: die Arbeitsprobe, -n = اختبار العمل التطبيقي
+v: der Fachbegriff, -e = المصطلح المهني / التخصّصي
+v: das Handwerk = الحِرَف اليدوية والمهنية
+v: das Förderprogramm, -e = برنامج الدعم المالي
+v: die Handwerkskammer, -n = غرفة الحِرَف (HWK)
+tip: إذا ضاعت شهاداتك الدراسية أو المهنية، فلا تستسلم: اسأل عن «Qualifikationsanalyse» وعن شبكة الاستشارات المجانية «IQ Netzwerk» في ولايتك؛ فهي تشرح لك خطوة بخطوة كيفية إثبات خبرتك العملية.
+q: Welches Problem hat Herr Wassim? || ما المشكلة التي يواجهها السيد وسيم؟ || Er hat keine Erfahrung ;; *Seine Zeugnisse sind verloren gegangen ;; Er möchte nicht arbeiten || شهاداته ضاعت رغم خبرته الطويلة.
+q: Wie kann er seine Fähigkeiten ohne Zeugnis zeigen? || كيف يستطيع إثبات مهاراته بدون شهادة؟ || Gar nicht ;; *Durch eine Qualifikationsanalyse, zum Beispiel mit einer Arbeitsprobe ;; Mit einem Foto || عبر اختبار عمل عملي (Qualifikationsanalyse).
+q: Welche Kammer ist für Handwerksberufe zuständig? || ما الجهة المختصة بالمهن الحرفية؟ || Das Standesamt ;; *Die Handwerkskammer ;; Das Finanzamt || غرفة الحِرَف (Handwerkskammer).
+t: Ergänzen Sie: „Dabei zeigen Sie praktisch in einer … , was Sie können.“ || أكمل || arbeitsprobe || Arbeitsprobe || «Arbeitsprobe» = اختبار عمل تطبيقي.
