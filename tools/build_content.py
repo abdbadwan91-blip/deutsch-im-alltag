@@ -146,14 +146,14 @@ def parse_list(path, kind):
             if '|' in it['de'] or '|' in it['ar'] or '|' in it['ab']: err(f'{where} stray pipe')
             c['items'].append(it); continue
         extra = {}
-        if kind == 'umgang':  # optionale Zusatzfelder: lit: / ex: / exar: (Redewendungen)
+        if kind in ('umgang', 'kinder'):  # optionale Zusatzfelder: lit: / ex: / exar:
             rest = []
             for x in f:
                 m = re.match(r'^(lit|ex|exar): (.+)$', x)
                 if m and rest: extra[m.group(1)] = m.group(2)
                 else: rest.append(x)
             f = rest
-        if kind in ('fahrschule', 'islam'):
+        if kind in ('fahrschule', 'islam', 'kinder'):
             if len(f) not in (2, 3): err(f'{where} fahrschule item needs DE || AR [|| note]'); continue
             it = dict(de=f[0], ar=f[1])
             if len(f) == 3 and f[2]: it['note'] = f[2]
@@ -175,7 +175,8 @@ def parse_list(path, kind):
             if it.get('o') and 'للفهم فقط' not in it['note']: it['note'] = (it['note'] + ' — ' if it['note'] not in ('', '—', 'خشنة') else '') + O
             if it['note'] == '—': it['note'] = ''
         if extra:
-            if set(extra) != {'lit', 'ex', 'exar'}: err(f'{where} lit/ex/exar must come together')
+            if kind == 'umgang' and set(extra) != {'lit', 'ex', 'exar'}: err(f'{where} lit/ex/exar must come together')
+            if kind == 'kinder' and set(extra) != {'ex', 'exar'}: err(f'{where} kinder needs ex and exar together')
             it.update(extra)
         if '|' in it['de'] or '|' in it['ar']: err(f'{where} stray pipe')
         c['items'].append(it)
@@ -183,18 +184,18 @@ def parse_list(path, kind):
 
 def main():
     allids = set(); stats = {}
-    for col in ('med', 'amt', 'int', 'top', 'isl'):
+    for col in ('med', 'amt', 'int', 'top', 'isl', 'req'):
         files = sorted(glob.glob(os.path.join(C, f'{col}_*.txt')))
         ds = [d for f in files for d in parse_dialogues(f)]
         for d in ds:
             if d['id'] in allids: err(f'duplicate id {d["id"]}')
             allids.add(d['id'])
         if ds:
-            hdr = {'med': 'Liste A – Beim Arzt', 'amt': 'Liste B – Jobcenter, Sozialamt & Beratungsstellen', 'int': 'Liste C – Vorstellungsgespräche & Behördengespräche', 'top': 'Liste D – Die gefragtesten Alltagsgespräche', 'isl': 'Liste E – Fragen zum Islam im Alltag (Sprachübung, keine Fatwa)'}[col]
+            hdr = {'med': 'Liste A – Beim Arzt', 'amt': 'Liste B – Jobcenter, Sozialamt & Beratungsstellen', 'int': 'Liste C – Vorstellungsgespräche & Behördengespräche', 'top': 'Liste D – Die gefragtesten Alltagsgespräche', 'isl': 'Liste E – Fragen zum Islam im Alltag (Sprachübung, keine Fatwa)', 'req': 'Liste F – Gewünschte Dialoge (المحادثات التي تم طلبها)'}[col]
             open(os.path.join(D, f'{col}.js'), 'w', encoding='utf-8').write(
                 f'/* {hdr}\n   automatisch erzeugt aus content/{col}_*.txt mit tools/build_content.py – bitte dort bearbeiten.\n   Format: siehe data/README.md */\nDA.addDialogues([\n' + ',\n'.join(emit_dialogue(d, col) for d in ds) + '\n]);\n')
         stats[col] = len(ds)
-    for kind in ('fahrschule', 'umgang', 'islam', 'abk'):
+    for kind in ('fahrschule', 'umgang', 'islam', 'abk', 'kinder'):
         p = os.path.join(C, f'list_{kind}.txt')
         if not os.path.exists(p): continue
         cats = parse_list(p, kind)

@@ -10,11 +10,13 @@ const PACKS = [
   { id: "int", src: "data/int.js", kind: "dlg" },
   { id: "top", src: "data/top.js", kind: "dlg" },
   { id: "isl", src: "data/isl.js", kind: "dlg" },
+  { id: "req", src: "data/req.js", kind: "dlg" },
   { id: "chunks", src: "data/chunks.js", kind: "chunks" },
   { id: "fahrschule", src: "data/list_fahrschule.js", kind: "list" },
   { id: "umgang", src: "data/list_umgang.js", kind: "list" },
   { id: "islam", src: "data/list_islam.js", kind: "list" },
   { id: "abk", src: "data/list_abk.js", kind: "list" },
+  { id: "kinder", src: "data/list_kinder.js", kind: "list" },
   { id: "lexicon2", src: "data/lexicon2.js", kind: "lex" },
   { id: "wordaudio", src: "data/wordaudio.js", kind: "wordaudio" },
 ];

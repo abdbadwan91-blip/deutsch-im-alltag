@@ -1,0 +1,98 @@
+# لوازم الروضة والمدرسة ومصطلحات الأهل (list_kinder)
+# Format: DE || AR [|| note] || ex: Beispielsatz || exar: الترجمة العربية للمثال
+
+## kita | baby | Kita-Ausstattung | لوازم الروضة | أهم الأغراض اليومية التي يحتاجها الطفل في الروضة (الحضانة) في ألمانيا.
+der Rucksack || حقيبة الظهر (الجمع: die Rucksäcke) || ex: Pack bitte den kleinen Rucksack für die Kita! || exar: حضّر من فضلك حقيبة الظهر الصغيرة للروضة!
+die Brotdose || علبة الطعام / اللانش بوكس (الجمع: die Brotdosen) || ex: In der Brotdose sind Brot, Gurke und Apfel. || exar: في علبة الطعام يوجد خبز وخيار وتفاحة.
+die Trinkflasche || قارورة الماء (الجمع: die Trinkflaschen) || ex: Bitte füll die Trinkflasche nur mit Wasser. || exar: من فضلك املأ قارورة الماء بالماء فقط.
+die Hausschuhe || أحذية البيت للروضة (جمع دائماً) || ex: Die Hausschuhe bleiben immer in der Kita. || exar: أحذية البيت تبقى دائماً في الروضة.
+die Wechselkleidung || ملابس التبديل الاحتياطية (مفرد غير معدود) || ex: Im Fach liegt immer ein Satz Wechselkleidung. || exar: في الدرج يوجد دائماً طقم ملابس تبديل.
+die Matschhose || بنطال المطر والوحل (الجمع: die Matschhosen) || ex: Bei Regen ziehen alle Kinder ihre Matschhose an. || exar: عند المطر يرتدي كل الأطفال بنطال المطر والوحل.
+die Regenjacke || معطف المطر (الجمع: die Regenjacken) || ex: Hast du die Regenjacke an den Haken gehängt? || exar: هل علّقتَ معطف المطر على العلّاقة؟
+die Gummistiefel || الحذاء المطري (المفرد: der Gummistiefel) || ex: Mit Gummistiefeln bleiben die Füße im Garten trocken. || exar: بالحذاء المطري تبقى القدمان جافتين في الحديقة.
+der Sonnenhut || قبعة الشمس (الجمع: die Sonnenhüte) || ex: Im Sommer braucht jedes Kind einen Sonnenhut. || exar: في الصيف يحتاج كل طفل إلى قبعة شمس.
+die Sonnencreme || الكريم الواقي من الشمس (الجمع: die Sonnencremes) || ex: Bitte creme dein Kind morgens mit Sonnencreme ein. || exar: من فضلك ادهن طفلك صباحاً بالواقي من الشمس.
+die Windel || الحفاضة (الجمع: die Windeln) || ex: Die Windeln sind fast leer — bring bitte neue mit. || exar: الحفاضات أوشكت على النفاد — أحضر جديدة من فضلك.
+die Feuchttücher || المناديل المبلّلة (المفرد: das Feuchttuch) || ex: Wir brauchen bitte eine Packung Feuchttücher fürs Wickeln. || exar: نحتاج من فضلك علبة مناديل مبلّلة لتغيير الحفاض.
+die Schlafdecke || بطانية النوم الصغيرة (الجمع: die Schlafdecken) || ex: Für den Mittagsschlaf bringt jedes Kind eine Schlafdecke mit. || exar: من أجل قيلولة الظهر يُحضر كل طفل بطانية نوم.
+das Kuscheltier || الدمية القماشية المحبّبة للنوم (الجمع: die Kuscheltiere) || ex: Ohne sein Kuscheltier kann er nicht einschlafen. || exar: بدون دميته القماشية لا يستطيع أن ينام.
+der Schnuller || اللّهّاية / المصّاصة (الجمع: die Schnuller) || ex: Bitte schreib den Namen auf die Schnullerbox. || exar: من فضلك اكتب الاسم على علبة اللّهّاية.
+das Lätzchen || مريلة الأكل للأطفال الصغار (الجمع: die Lätzchen) || ex: Beim Mittagessen bekommt das Baby ein Lätzchen um. || exar: عند الغداء نضع للرضيع مريلة الأكل.
+das Namensschild || بطاقة / ملصق الاسم (الجمع: die Namensschilder) || ex: Kleb bitte ein Namensschild in jede Jacke. || exar: ألصق من فضلك ملصق اسم داخل كل سترة.
+die Garderobe || ركن تعليق الملابس في الروضة (الجمع: die Garderoben) || ex: Jeder Platz an der Garderobe hat ein eigenes Symbol. || exar: كل مكان في ركن الملابس له رمز خاص بالطفل.
+der Beutel || الكيس القماشي (لملابس التبديل أو الرياضة) (الجمع: die Beutel) || ex: Die nasse Hose ist im kleinen Beutel am Haken. || exar: البنطال المبلّل موجود في الكيس الصغير على العلّاقة.
+die Taschentücher || المناديل الورقية (المفرد: das Taschentuch) || ex: Bitte pack eine Packung Taschentücher in den Rucksack. || exar: من فضلك ضع علبة مناديل ورقية في حقيبة الظهر.
+der Kinderwagen || عربة الأطفال (الجمع: die Kinderwagen) || ex: Den Kinderwagen können Sie vorne im Flur abstellen. || exar: يمكنك ركن عربة الأطفال في الأمام في الممر.
+der Kindersitz || مقعد الأمان للطفل في السيارة (الجمع: die Kindersitze) || ex: Kinder brauchen im Auto unbedingt einen passenden Kindersitz. || exar: يحتاج الأطفال في السيارة بالتأكيد إلى مقعد أمان مناسب.
+
+## schule | book-open | Schulbedarf & Schreibwaren | لوازم المدرسة والقرطاسية | كل ما يرد في قائمة لوازم المدرسة (Materialliste) بالاسم والأداة والجمع.
+der Schulranzen || حقيبة المدرسة الابتدائية (الجمع: die Schulranzen) || ex: Der Schulranzen soll leicht sein und Reflektoren haben. || exar: ينبغي أن تكون حقيبة المدرسة خفيفة وبها عاكسات ضوئية.
+die Schultüte || قمع الهدايا ليوم دخول المدرسة (الجمع: die Schultüten) || ex: Zur Einschulung freuen sich alle Kinder auf die Schultüte. || exar: في يوم دخول المدرسة يفرح كل الأطفال بقمع الهدايا.
+das Federmäppchen || المقلمة / حافظة الأقلام (الجمع: die Federmäppchen) || ex: Ist dein Federmäppchen heute komplett gepackt? || exar: هل مقلمتك اليوم مكتملة الأغراض؟
+der Bleistift || قلم الرصاص (الجمع: die Bleistifte) || ex: In der ersten Klasse schreiben wir mit einem dicken Bleistift. || exar: في الصف الأول نكتب بقلم رصاص سميك.
+der Füller || قلم الحبر المدرسي (الجمع: die Füller) || ex: Ab der zweiten oder dritten Klasse üben die Kinder mit dem Füller. || exar: ابتداءً من الصف الثاني أو الثالث يتدرّب الأطفال بقلم الحبر.
+die Tintenpatrone || خرطوشة الحبر لقلم الفُلر (الجمع: die Tintenpatronen) || ex: Bitte gib zwei Ersatz-Tintenpatronen mit. || exar: من فضلك أرسل معه خرطوشتي حبر احتياطيتين.
+der Tintenkiller || ممحاة الحبر (الجمع: die Tintenkiller) || ex: Kleine Schreibfehler mit dem Füller verbessert der Tintenkiller. || exar: أخطاء الكتابة الصغيرة بقلم الحبر تصحّحها ممحاة الحبر.
+der Radiergummi || الممحاة (الجمع: die Radiergummis) || ex: Ein weicher Radiergummi schmiert nicht auf dem Papier. || exar: الممحاة الطرية لا تلطّخ الورق.
+der Anspitzer || المبراة (الجمع: die Anspitzer) || ex: Am besten kaufst du einen Anspitzer mit kleiner Dose. || exar: من الأفضل أن تشتري مبراة مع علبة صغيرة.
+das Lineal || المسطرة (الجمع: die Lineale) || ex: Wir brauchen ein kurzes Lineal mit fünfzehn Zentimetern. || exar: نحتاج إلى مسطرة قصيرة بطول خمسة عشر سنتيمتراً.
+das Geodreieck || المثلث الهندسي للمدرسة (الجمع: die Geodreiecke) || ex: Im Matheunterricht ab Klasse vier braucht man ein Geodreieck. || exar: في حصة الرياضيات ابتداءً من الصف الرابع نحتاج مثلثاً هندسياً.
+der Zirkel || الفرجار الهندسي (الجمع: die Zirkel) || ex: Mit dem Zirkel zeichnen wir saubere Kreise. || exar: بالفرجار نرسم دوائر متقنة.
+die Schere || المقص (الجمع: die Scheren) || ex: Für Erstklässler gibt es eine abgerundete Bastelschere. || exar: لطلاب الصف الأول يوجد مقص أشغال يدوية ذو طرف دائري.
+der Klebestift || قلم الصمغ اللاصق (الجمع: die Klebestifte) || ex: Wir kleben das Arbeitsblatt mit dem Klebestift ins Heft. || exar: نلصق ورقة العمل في الدفتر بقلم الصمغ.
+die Buntstifte || أقلام التلوين الخشبية (المفرد: der Buntstift) || ex: Bitte spitz die Buntstifte am Wochenende wieder an. || exar: من فضلك ابْرِ أقلام التلوين مجدداً في عطلة نهاية الأسبوع.
+die Filzstifte || أقلام التلوين الفلوماستر (المفرد: der Filzstift) || ex: Für Plakate nehmen wir bunte Filzstifte. || exar: للوحات والملصقات نستخدم أقلام فلوماستر ملونة.
+der Textmarker || قلم التحديد الفسفوري (الجمع: die Textmarker) || ex: Markiere die wichtigsten Wörter mit dem Textmarker. || exar: حدّد أهم الكلمات بقلم التحديد.
+das Schreibheft || دفتر الكتابة / اللغة (الجمع: die Schreibhefte) || ex: Wir brauchen drei Schreibhefte in DIN A4 mit Lineatur eins. || exar: نحتاج ثلاثة دفاتر كتابة بمقاس DIN A4 وتسطير الصف الأول.
+das Rechenheft || دفتر الحساب / الرياضيات بمربعات (الجمع: die Rechenhefte) || ex: In das Rechenheft schreiben wir die Matheaufgaben. || exar: في دفتر الحساب نكتب مسائل الرياضيات.
+der Heftumschlag || غلاف الدفتر (الجمع: die Heftumschläge) || ex: Deutsch bekommt einen roten Heftumschlag und Mathe einen blauen. || exar: اللغة الألمانية تأخذ غلافاً أحمر والرياضيات غلافاً أزرق.
+der Schnellhefter || الملف البلاستيكي السريع للأوراق (الجمع: die Schnellhefter) || ex: Alle losen Arbeitsblätter gehören in den Schnellhefter. || exar: كل أوراق العمل المفردة تُوضع في الملف السريع.
+die Postmappe || ملف الرسائل المدرسية للأهل (الجمع: die Postmappen) || ex: Schau bitte jeden Tag kurz in die Postmappe. || exar: تفقّد من فضلك ملف الرسائل المدرسية كل يوم باختصار.
+das Hausaufgabenheft || دفتر تسجيل الواجبات المنزلية (الجمع: die Hausaufgabenhefte) || ex: Die Lehrerin schreibt manchmal eine kurze Notiz ins Hausaufgabenheft. || exar: تكتب المعلمة أحياناً ملاحظة قصيرة في دفتر الواجبات.
+das Schulbuch || الكتاب المدرسي (الجمع: die Schulbücher) || ex: Bitte schlag das Schulbuch mit klarer Folie ein. || exar: من فضلك غلّف الكتاب المدرسي بغلاف شفاف.
+das Arbeitsblatt || ورقة العمل المدرسية (الجمع: die Arbeitsblätter) || ex: Hast du das Arbeitsblatt für morgen schon fertig? || exar: هل أنهيتَ ورقة العمل للغد بالفعل؟
+die Materialliste || قائمة اللوازم المدرسية (الجمع: die Materiallisten) || ex: Auf der Materialliste steht alles, was wir vor Schulbeginn kaufen müssen. || exar: على قائمة اللوازم مكتوب كل ما يجب أن نشتريه قبل بداية المدرسة.
+
+## sport | sparkles | Sport, Kunst & Kleidung | الرياضة والفن والملابس | لوازم حصة الرياضة والسباحة والرسم والملابس المناسبة للفصول.
+der Turnbeutel || حقيبة ملابس الرياضة (الجمع: die Turnbeutel) || ex: Vergiss am Dienstag deinen Turnbeutel nicht! || exar: لا تنسَ يوم الثلاثاء حقيبة الرياضة الخاصة بك!
+die Hallenschuhe || حذاء الصالة الرياضية بنعل فاتح (جمع دائماً) || ex: Hallenschuhe müssen eine helle Sohle haben. || exar: أحذية الصالة يجب أن يكون لها نعل فاتح اللون.
+die Sporthose || بنطال الرياضة (الجمع: die Sporthosen) || ex: Im Turnbeutel sind T-Shirt, Sporthose und Hallenschuhe. || exar: في حقيبة الرياضة يوجد قميص وبنطال رياضة وحذاء صالة.
+die Badesachen || أغراض ولباس السباحة (جمع دائماً) || ex: Am Donnerstag ist Schwimmunterricht — pack die Badesachen ein. || exar: يوم الخميس توجد حصة سباحة — حضّر أغراض السباحة.
+die Schwimmbrille || نظارة السباحة (الجمع: die Schwimmbrille / -n) || ex: Mit einer Schwimmbrille brennen die Augen im Wasser nicht. || exar: مع نظارة السباحة لا تحرق العينان في الماء.
+das Handtuch || المنشفة (الجمع: die Handtücher) || ex: Vergiss nach dem Schwimmen dein Handtuch nicht in der Umkleide. || exar: لا تنسَ منشفتك في غرفة تبديل الملابس بعد السباحة.
+der Wasserfarbkasten || علبة الألوان المائية (الجمع: die Wasserfarbkästen) || ex: Für Kunst brauchen wir einen Wasserfarbkasten mit zwölf Farben. || exar: لحصة الرسم نحتاج علبة ألوان مائية باثني عشر لوناً.
+der Pinsel || فرشاة الرسم (الجمع: die Pinsel) || ex: Wasch den Pinsel nach dem Malen gut mit Wasser aus. || exar: اغسل فرشاة الرسم جيداً بالماء بعد التلوين.
+der Malkittel || مريول الرسم (أو قميص قديم) (الجمع: die Malkittel) || ex: Der Malkittel schützt die Kleidung vor bunten Farbflecken. || exar: مريول الرسم يحمي الملابس من بقع الألوان.
+der Zeichenblock || دفتر الرسم الكبير (الجمع: die Zeichenblöcke) || ex: Wir malen heute auf dem Zeichenblock in DIN A3. || exar: نرسم اليوم على دفتر الرسم بمقاس DIN A3.
+das Tonpapier || الورق المقوّى الملوّن للأشغال اليدوية || ex: Für das Basteln brauchen wir buntes Tonpapier. || exar: للأشغال اليدوية نحتاج ورقاً مقوّى ملوّناً.
+die Wachsmalstifte || أقلام التلوين الشمعية (المفرد: der Wachsmalstift) || ex: Mit Wachsmalstiften können schon kleine Kinder gut malen. || exar: بأقلام الشمع يستطيع حتى الأطفال الصغار التلوين جيداً.
+der Wasserbecher || كوب الماء للألوان المائية (الجمع: die Wasserbecher) || ex: Ein stabiler Wasserbecher kippt auf dem Tisch nicht so leicht um. || exar: كوب الماء الثابت لا ينقلب بسهولة على الطاولة.
+die Winterjacke || سترة الشتاء الدافئة (الجمع: die Winterjacken) || ex: Im Winter zieht mein Kind eine warme Winterjacke mit Reflektoren an. || exar: في الشتاء يرتدي طفلي سترة شتوية دافئة بعاكسات ضوئية.
+die Schneehose || بنطال الثلج والبرد (الجمع: die Schneehosen) || ex: Bei Schnee spielen die Kinder in der Schneehose draußen. || exar: عند الثلج يلعب الأطفال في الخارج ببنطال الثلج.
+die Mütze || القبعة الشتوية (الجمع: die Mützen) || ex: Setz bitte deine Mütze auf, es ist heute sehr kalt. || exar: ارتدِ قبعتك من فضلك، الجو بارد جداً اليوم.
+die Handschuhe || القفازات (المفرد: der Handschuh) || ex: Wasserdichte Handschuhe sind im Winter am besten. || exar: القفازات المقاومة للماء هي الأفضل في الشتاء.
+der Schal || الوشاح / اللفحة (الجمع: die Schals) || ex: In der Kita sind Loopschals sicherer als lange Schals. || exar: في الروضة الأوشحة الدائرية أكثر أماناً من الأوشحة الطويلة.
+der Fahrradhelm || خوذة الدراجة الهوائية (الجمع: die Fahrradhelme) || ex: Ohne Fahrradhelm darf mein Kind nicht Fahrrad fahren. || exar: بدون خوذة الدراجة لا يُسمح لطفلي بركوب الدراجة.
+die Warnweste || سترة الأمان العاكسة للضوء (الجمع: die Warnwesten) || ex: Im Herbst und Winter macht eine Warnweste Kinder im Verkehr gut sichtbar. || exar: في الخريف والشتاء تجعل سترة الأمان الأطفال واضحين جداً في المرور.
+
+## rechte | shield-alert | Wichtige Begriffe & Kinderrechte | مصطلحات الأهل وحقوق الطفل | أهم المصطلحات الإدارية والطبية والقانونية التي يجب أن يعرفها كل أب وأم في ألمانيا.
+die Schulpflicht || إلزامية التعليم المدرسي في ألمانيا || ex: In Deutschland gilt die gesetzliche Schulpflicht für alle Kinder. || exar: في ألمانيا ينطبق إلزام التعليم القانوني على جميع الأطفال.
+die Krankmeldung || الإبلاغ الصباحي عن مرض الطفل (الجمع: die Krankmeldungen) || ex: Bitte schicken Sie die Krankmeldung immer vor acht Uhr. || exar: من فضلك أرسل الإبلاغ عن المرض دائماً قبل الساعة الثامنة.
+die Entschuldigung || ورقة التبرير الخطية للغياب (الجمع: die Entschuldigungen) || ex: Nach der Krankheit bringt das Kind eine schriftliche Entschuldigung mit. || exar: بعد المرض يُحضر الطفل ورقة تبرير خطية للغياب.
+die Beurlaubung || إذن الغياب الرسمي المسبق (مثل يوم العيد) (الجمع: die Beurlaubungen) || ex: Für den Eid-Tag stellen wir frühzeitig einen Antrag auf Beurlaubung. || exar: من أجل يوم العيد نقدّم مبكراً طلب إذن غياب رسمي.
+die Abholberechtigung || تفويض استلام الطفل من الروضة (الجمع: die Abholberechtigungen) || ex: Nur Personen auf der Abholberechtigung dürfen das Kind abholen. || exar: فقط الأشخاص المسجّلون في تفويض الاستلام يحق لهم استلام الطفل.
+die Einverständniserklärung || ورقة الموافقة الخطية من الأهل (الجمع: die Einverständniserklärungen) || ex: Ohne unterschriebene Einverständniserklärung darf ein Kind nicht mit auf den Ausflug. || exar: بدون ورقة موافقة موقّعة لا يُسمح للطفل بالذهاب في الرحلة.
+die Fotoerlaubnis || إذن تصوير الطفل ونشر الصور || ex: Sie dürfen bei der Fotoerlaubnis jederzeit Nein ankreuzen. || exar: يحق لك في ورقة إذن الصور أن تختار «لا» في أي وقت.
+die gewaltfreie Erziehung || التربية الخالية من العنف (حق قانوني للطفل) || ex: Jedes Kind in Deutschland hat ein gesetzliches Recht auf gewaltfreie Erziehung. || exar: لكل طفل في ألمانيا حق قانوني في تربية خالية من العنف.
+der Impfpass || دفتر التطعيم الأصفر (الجمع: die Impfpässe) || ex: Für Kita und Schule braucht man den Impfpass mit der Masernimpfung. || exar: للروضة والمدرسة نحتاج دفتر التطعيم مع تطعيم الحصبة.
+das U-Heft || دفتر فحوصات الأطفال الدورية U1–U9 (الجمع: die U-Hefte) || ex: Nimm das gelbe U-Heft zu jeder Vorsorgeuntersuchung mit. || exar: أحضر دفتر الفحوصات الأصفر إلى كل فحص وقائي دوري.
+die Meldepflicht || واجب الإبلاغ عن الأمراض المعدية أو القمل || ex: Bei Windpocken oder Kopfläusen gilt in der Kita die Meldepflicht. || exar: عند جدري الماء أو قمل الرأس ينطبق في الروضة واجب الإبلاغ.
+die Eingewöhnung || فترة التعود التدريجي في الروضة (الجمع: die Eingewöhnungen) || ex: Die Eingewöhnung in der Kita dauert meistens zwei bis vier Wochen. || exar: تستغرق فترة التعود في الروضة غالباً أسبوعين إلى أربعة أسابيع.
+das Entwicklungsgespräch || اجتماع متابعة تطور الطفل في الروضة (الجمع: die Entwicklungsgespräche) || ex: Einmal im Jahr laden die Erzieherinnen zum Entwicklungsgespräch ein. || exar: مرةً في السنة تدعو المربيات إلى اجتماع متابعة التطور.
+der Elternabend || اجتماع الأهل المسائي للصف أو المجموعة (الجمع: die Elternabende) || ex: Beim Elternabend bekommen Eltern alle wichtigen Termine fürs Schuljahr. || exar: في اجتماع الأهل يحصل الأهل على كل المواعيد المهمة للعام الدراسي.
+der Elternsprechtag || يوم لقاء الأهل الفردي بالمعلمة (الجمع: die Elternsprechtage) || ex: Am Elternsprechtag sprechen wir fünfzehn Minuten allein über mein Kind. || exar: في يوم لقاء الأهل نتحدّث خمس عشرة دقيقة وحدنا عن طفلي.
+die OGS || الرعاية المدرسية المسائية (Offene Ganztagsschule) || ex: In der OGS essen die Kinder zu Mittag und machen ihre Hausaufgaben. || exar: في الرعاية المسائية يتناول الأطفال الغداء وينجزون واجباتهم.
+das Bildungspaket (BuT) || دعم التعليم والمشاركة (لوازم، غداء، رحلات، تقوية، نادٍ) || ex: Über das Bildungspaket bekommen Familien Unterstützung für Schulbedarf und Ausflüge. || exar: عبر دعم التعليم والمشاركة تحصل العائلات على دعم للوازم المدرسة والرحلات.
+die Schülerfahrkarte || تذكرة المواصلات المدرسية (الجمع: die Schülerfahrkarten) || ex: Bei einem langen Schulweg kann man eine Schülerfahrkarte beantragen. || exar: عند طول طريق المدرسة يمكن طلب تذكرة مواصلات للطلاب.
+die Fahrradprüfung || اختبار قيادة الدراجة في الصف الرابع (الجمع: die Fahrradprüfungen) || ex: In der vierten Klasse machen die Kinder die Fahrradprüfung mit der Polizei. || exar: في الصف الرابع يجتاز الأطفال اختبار الدراجة مع الشرطة.
+das Seepferdchen || شهادة السباحة الأولى للأطفال || ex: Viele Kinder schaffen im Schwimmunterricht stolz ihr Seepferdchen. || exar: ينجح كثير من الأطفال بفخر في شهادة السباحة الأولى خلال حصة السباحة.

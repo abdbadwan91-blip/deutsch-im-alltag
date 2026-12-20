@@ -1,0 +1,291 @@
+# المحادثات التي تم طلبها — الجزء 2: المدرسة ولوازمها وحقوق الأطفال (req10–req18)
+
+=== req10 | 1 | schule | Einschulung, Schultüte und Anmeldung für die OGS | يوم دخول المدرسة وحقيبة الهدايا والرعاية المسائية (OGS)
+@ السيدة هبة تسأل سكرتيرة المدرسة الابتدائية عن برنامج يوم دخول المدرسة (Einschulung) والتسجيل في الرعاية المسائية بعد الدوام (OGS / Hort).
+A = Sekretärin | سكرتيرة المدرسة الابتدائية | f
+B = Hiba | أم لطفل يدخل الصف الأول | f
+B: Guten Tag! | Mein Sohn kommt nach den Sommerferien in die erste Klasse. | Ich habe ein paar Fragen zur Einschulung und zur OGS. || نهاركِ سعيد! | ابني سيدخل الصف الأول بعد العطلة الصيفية. | عندي بضعة أسئلة حول يوم دخول المدرسة (Einschulung) والرعاية المسائية (OGS).
+A: Guten Tag, Frau Hiba! | Sehr gern. | Die Einschulungsfeier findet am zweiten Schultag morgens in der Turnhalle statt. || نهاركِ سعيد يا سيدة هبة! | بكل سرور. | حفل دخول المدرسة يُقام في ثاني يوم دراسي صباحاً في صالة الرياضة.
+B: Bringt man an diesem Tag schon den Schulranzen und die Schultüte mit? || هل يُحضر الطفل في ذلك اليوم حقيبة المدرسة وقمع الهدايا (Schultüte)؟
+A: Ja, genau! | Nach der kurzen Begrüßung gehen die Kinder mit ihrer Klassenlehrerin für eine halbe Stunde in ihr neues Klassenzimmer — währenddessen warten die Eltern auf dem Schulhof. || نعم، بالضبط! | بعد الترحيب القصير يذهب الأطفال مع معلّمة الصف لمدة نصف ساعة إلى صفّهم الجديد — وفي هذه الأثناء ينتظر الأهل في ساحة المدرسة.
+B: Wie schön! | Und wir möchten unseren Sohn gern für die Offene Ganztagsschule — also die OGS — anmelden, weil mein Mann und ich arbeiten. || كم هذا جميل! | ونرغب بكل سرور في تسجيل ابننا في المدرسة المسائية المفتوحة (OGS)، لأنني وزوجي نعمل.
+A: Das Anmeldeformular für die OGS bekommen Sie direkt hier. | Dort gibt es jeden Tag warmes Mittagessen, Hausaufgabenbetreuung und Spielgruppen bis sechzehn Uhr. || استمارة التسجيل للـOGS تحصلين عليها هنا مباشرة. | هناك يوجد كل يوم غداء ساخن، وإشراف على الواجبات المنزلية، ومجموعات لعب حتى الساعة الرابعة عصراً.
+B: Brauchen wir dafür Arbeitsbescheinigungen von unseren Arbeitgebern? || هل نحتاج من أجل ذلك إلى شهادات عمل من أصحاب العمل لدينا؟
+A: Ja, da die OGS-Plätze oft sehr gefragt sind, helfen aktuelle Arbeitsbescheinigungen bei der Vergabe. | Bitte geben Sie den Antrag so früh wie möglich ab. || نعم، بما أن مقاعد الـOGS مطلوبة جداً غالباً، فإن شهادات العمل الحديثة تساعد عند التوزيع. | من فضلكِ سلّمي الطلب بأسرع وقت ممكن.
+B: Und wie erfahren wir, welche Hefte und Stifte wir kaufen müssen? || وكيف نعرف ما الدفاتر والأقلام التي يجب أن نشتريها؟
+A: Beim ersten Elternabend vor den Ferien bekommen Sie die genaue Materialliste von der Klassenlehrerin. || في أول اجتماع للأهل قبل العطلة تحصلين على قائمة اللوازم الدقيقة من معلّمة الصف.
+B: Vielen Dank! | Wir freuen uns schon sehr auf den Schulstart. || شكراً جزيلاً! | نحن متحمّسون جداً لبداية المدرسة.
+p: in die erste Klasse kommen = يدخل الصف الأول الابتدائي
+p: die Einschulungsfeier findet statt = يُقام حفل دخول المدرسة
+p: die Offene Ganztagsschule (OGS) = الرعاية المدرسية المسائية بعد الدوام
+p: warmes Mittagessen und Hausaufgabenbetreuung = غداء ساخن وإشراف على الواجبات
+p: sehr gefragt sein = مطلوب جداً (عليه إقبال كبير)
+p: die genaue Materialliste = قائمة اللوازم المدرسية الدقيقة
+v: die Einschulung, -en = دخول المدرسة (أول يوم في الصف الأول)
+v: der Schulranzen, - = حقيبة المدرسة الابتدائية
+v: die Schultüte, -n = قمع الهدايا والحلويات ليوم دخول المدرسة
+v: die Hausaufgabenbetreuung = الإشراف على الواجبات المنزلية
+v: die Arbeitsbescheinigung, -en = شهادة العمل (من صاحب العمل)
+v: die Materialliste, -n = قائمة اللوازم المدرسية
+tip: في ألمانيا يُحتفل بـ«Einschulung» كفرحة كبيرة للطفل؛ تُملأ «Schultüte» بأشياء مفيدة ومبهجة (قلم جميل، علبة طعام، ساعة أطفال، حلوى بسيطة). وسجّل في «OGS» أو «Hort» مبكراً جداً لأن المقاعد محدودة!
+q: Was bietet die OGS nach dem Unterricht? || ماذا تقدّم الرعاية المسائية (OGS) بعد الدوام؟ || Nur Hausaufgaben ohne Essen ;; *Warmes Mittagessen, Hausaufgabenbetreuung und Spielgruppen bis 16 Uhr ;; Nur Sport am Sonntag || غداء ساخن وإشراف على الواجبات ولعب حتى الساعة الرابعة.
+q: Was hilft bei der Vergabe eines OGS-Platzes? || ما الذي يساعد في الحصول على مقعد في الـOGS؟ || Ein Foto ;; *Aktuelle Arbeitsbescheinigungen beider Eltern ;; Ein Fahrrad || شهادات العمل الحديثة للوالدين.
+q: Wann bekommen die Eltern die genaue Materialliste? || متى يحصل الأهل على قائمة اللوازم الدقيقة؟ || Im zweiten Schuljahr ;; *Beim ersten Elternabend vor den Ferien ;; Gar nicht || في أول اجتماع للأهل قبل العطلة.
+t: Ergänzen Sie: „Sie bekommen die genaue … von der Klassenlehrerin.“ || أكمل || materialliste || Materialliste || «Materialliste» = قائمة اللوازم المدرسية.
+
+=== req11 | 1 | schule | Schulbedarf nach der Materialliste im Schreibwarengeschäft kaufen | شراء لوازم المدرسة حسب قائمة المعلمة في المكتبة
+@ السيد فادي يذهب إلى محل القرطاسية (Schreibwarengeschäft) ومعه قائمة لوازم الصف الأول، ويساعده البائع في اختيار الدفاتر والأقلام المناسبة.
+A = Verkäufer | بائع في محل القرطاسية | m
+B = Fadi | أب يشتري لوازم المدرسة | m
+B: Guten Tag! | Ich habe hier die Materialliste für die erste Klasse meines Sohnes. | Können Sie mir helfen, alles richtig zu finden? || نهارك سعيد! | معي هنا قائمة لوازم الصف الأول لابني. | هل يمكنك مساعدتي في إيجاد كل شيء بشكل صحيح؟
+A: Guten Tag! | Sehr gern, zeigen Sie mal her! | Zuerst stehen hier drei Schreibhefte mit Lineatur eins und zwei Rechenhefte mit großen Kästchen. || نهارك سعيد! | بكل سرور، أرني القائمة! | أولاً مكتوب هنا ثلاثة دفاتر كتابة بتسطير الصف الأول (Lineatur 1) ودفترا حساب بمربعات كبيرة.
+B: Gut, dass Sie das erklären — ich wusste gar nicht, was „Lineatur eins“ bedeutet! | Brauchen wir auch Umschläge dazu? || جيد أنك تشرح ذلك — لم أكن أعرف أصلاً ماذا يعني «Lineatur 1»! | وهل نحتاج أيضاً إلى أغلفة لها؟
+A: Ja, hier steht: rote, blaue und grüne Heftumschläge in DIN A4 sowie drei Schnellhefter. || نعم، مكتوب هنا: أغلفة دفاتر حمراء وزرقاء وخضراء بمقاس DIN A4 وكذلك ثلاثة ملفات سريعة (Schnellhefter).
+B: Und was gehört alles ins Federmäppchen? || وما الذي يُوضع كله داخل المقلمة (Federmäppchen)؟
+A: Zwei dicke dreieckige Bleistifte, ein weicher Radiergummi, ein Anspitzer mit Dose, ein kurzes Lineal und zwölf gute Buntstifte. | Außerdem eine Bastelschere und ein Klebestift. || قلما رصاص سميكان مثلثا الشكل، وممحاة طرية، ومبراة مع علبة، ومسطرة قصيرة، واثنا عشر قلم تلوين جيداً. | وإضافةً إلى ذلك مقص أشغال يدوية وقلم صمغ لاصق.
+B: Und für den Kunstunterricht steht hier noch ein Wasserfarbkasten mit zwölf Farben und verschiedene Pinsel. || ومن أجل حصة الرسم مكتوب هنا أيضاً علبة ألوان مائية باثني عشر لوناً وفراشي مختلفة.
+A: Genau, und vergessen Sie nicht den Wasserbecher und ein altes Hemd als Malkittel! | Für den Sportunterricht brauchen Sie noch einen Turnbeutel und Hallenschuhe mit heller Sohle. || بالضبط، ولا تنسَ كوب الماء وقميصاً قديماً كمريول للرسم! | ومن أجل حصة الرياضة تحتاج أيضاً إلى حقيبة رياضة وحذاء صالة بنعل فاتح اللون.
+B: Warum muss die Sohle hell sein? || لماذا يجب أن يكون النعل فاتح اللون؟
+A: Weil dunkle Sohlen schwarze Streifen auf dem Hallenboden hinterlassen. | Möchten Sie eine Quittung für das Jobcenter oder Bildung und Teilhabe? || لأن النعال الداكنة تترك خطوطاً سوداء على أرضية الصالة الرياضية. | هل تريد إيصالاً للجوب سنتر أو لدعم التعليم والمشاركة؟
+B: Ja, bitte, das ist sehr praktisch! | Vielen Dank für die tolle Beratung! || نعم من فضلك، هذا عملي جداً! | شكراً جزيلاً على المساعدة الرائعة!
+p: zeigen Sie mal her = أرني من فضلك
+p: Schreibheft mit Lineatur 1 = دفتر كتابة بتسطير الصف الأول
+p: ein Anspitzer mit Dose = مبراة مع علبة (لجمع النشارة)
+p: Hallenschuhe mit heller Sohle = حذاء صالة رياضية بنعل فاتح لا يترك أثراً
+p: eine Quittung brauchen = يحتاج إلى إيصال
+p: für den Kunst- und Sportunterricht = لحصتي الرسم والرياضة
+v: das Federmäppchen, - = المقلمة (حقيبة الأقلام)
+v: der Radiergummi, -s = الممحاة
+v: der Anspitzer, - = المبراة
+v: der Schnellhefter, - = الملف البلاستيكي السريع (للأوراق)
+v: der Wasserfarbkasten, -¨ = علبة الألوان المائية
+v: die Hallenschuhe (Pl.) = أحذية الصالة الرياضية
+tip: في ألمانيا، لكل صف تسطير خاص للدفاتر (Lineatur 1 للصف الأول، 2 للثاني، إلخ). خذ «Materialliste» معك إلى محل القرطاسية واطلب المساعدة — ولاحظ أن «Hallenschuhe mit heller Sohle» (أو non-marking) شرط أساسي في كل صالات الرياضة المدرسية!
+q: Was bedeutet „Lineatur eins“? || ماذا يعني «Lineatur eins»؟ || Ein roter Stift ;; *Das spezielle Linienformat für Schreibhefte in der ersten Klasse ;; Eine Schuhgröße || تسطير خاص لدفاتر الكتابة في الصف الأول.
+q: Warum müssen Hallenschuhe eine helle Sohle haben? || لماذا يجب أن يكون لحذاء الرياضة نعل فاتح اللون؟ || Weil es moderner ist ;; *Weil dunkle Sohlen schwarze Streifen auf dem Hallenboden hinterlassen ;; Weil sie billiger sind || حتى لا تترك خطوطاً سوداء على أرضية الصالة.
+q: Was kommt in das Federmäppchen? || ماذا يُوضع داخل المقلمة؟ || Gummistiefel ;; *Bleistifte, Radiergummi, Anspitzer, Lineal und Buntstifte ;; Der Wasserbecher || الأقلام والممحاة والمبراة والمسطرة وأقلام التلوين.
+t: Ergänzen Sie: „Für den Sportunterricht braucht man Hallenschuhe mit heller … .“ || أكمل || sohle || Sohle || «Sohle» = نعل الحذاء.
+
+=== req12 | 2 | schule | Das Zeugnis verstehen: Stärken, Schwächen und Hausaufgaben | فهم الشهادة المدرسية: نقاط القوة والضعف والواجبات
+@ السيد مازن يجلس مع معلمة ابنه في الصف الثالث لفهم الشهادة المدرسية (Zeugnis) ومعرفة كيف يدعم ابنه في البيت.
+A = Klassenlehrerin | معلّمة الصف | f
+B = Mazen | أب | m
+A: Guten Tag, Herr Mazen! | Schön, dass Sie Zeit für das Zeugnisgespräch haben. || نهارك سعيد يا سيد مازن! | جميل أن لديك وقتاً لحديث الشهادة المدرسية.
+B: Guten Tag, Frau Beck! | Ich habe das Halbjahreszeugnis gelesen, aber manche Formulierungen auf Deutsch sind für mich schwer einzuschätzen. || نهاركِ سعيد يا سيدة بيك! | قرأتُ شهادة منتصف العام، لكن بعض الصياغات بالألمانية يصعب عليّ تقدير معناها بدقة.
+A: Das verstehe ich sehr gut! | In den ersten beiden Klassen gab es ja nur Textzeugnisse, jetzt ab der dritten Klasse gibt es erstmals Noten von eins bis sechs. || أتفهم ذلك جيداً! | في الصفين الأول والثاني كانت هناك شهادات وصفية فقط، والآن ابتداءً من الصف الثالث توجد لأول مرة علامات من 1 إلى 6.
+B: Eins ist die beste Note und sechs die schlechteste, richtig? | Mein Sohn hat in Mathe eine Zwei und in Deutsch eine Drei. || واحد هي أفضل علامة وستة هي الأسوأ، أليس كذلك؟ | ابني حصل في الرياضيات على 2 وفي الألمانية على 3.
+A: Genau! | In Mathe ist er wirklich stark, er rechnet sehr schnell und genau. | In Deutsch liest er schon flüssig, nur bei der Rechtschreibung und bei langen Aufsätzen braucht er noch etwas Übung. || بالضبط! | في الرياضيات هو قوي حقاً، ويحسب بسرعة ودقّة. | وفي الألمانية يقرأ بطلاقة بالفعل، فقط في الإملاء وفي موضوعات التعبير الطويلة لا يزال يحتاج إلى بعض التدريب.
+B: Wie können wir ihn zu Hause am besten unterstützen? || كيف نستطيع دعمه في البيت بأفضل شكل؟
+A: Eine feste, ruhige Zeit für die Hausaufgaben hilft enorm — am besten ohne Fernseher oder Handy nebenbei. | Und jeden Tag fünfzehn Minuten laut vorlesen stärkt den Wortschatz und die Rechtschreibung. || وجود وقت ثابت وهادئ للواجبات المنزلية يساعد بشكل هائل — ومن الأفضل دون تلفاز أو هاتف بجانبه. | والقراءة بصوت عالٍ لمدة 15 دقيقة يومياً تقوّي المفردات والإملاء.
+B: Und wie ist sein Arbeits- und Sozialverhalten im Unterricht? || وكيف سلوكه الدراسي والاجتماعي في الصف؟
+A: Sehr positiv! | Er ist hilfsbereit, arbeitet gut in Gruppen mit und meldet sich regelmäßig im Unterricht. || إيجابي جداً! | هو متعاون، ويعمل جيداً في المجموعات، ويرفع يده للمشاركة بانتظام في الصف.
+B: Das macht mich wirklich stolz! | Vielen Dank für die hilfreichen Tipps, Frau Beck. || هذا يجعلني فخوراً حقاً! | شكراً جزيلاً على النصائح المفيدة يا سيدة بيك.
+p: schwer einzuschätzen sein = يصعب تقديره بدقة
+p: flüssig lesen = يقرأ بطلاقة
+p: bei der Rechtschreibung Übung brauchen = يحتاج لتدريب في الإملاء
+p: eine feste, ruhige Zeit = وقت ثابت وهادئ
+p: sich regelmäßig im Unterricht melden = يرفع يده للمشاركة بانتظام في الصف
+p: das Arbeits- und Sozialverhalten = السلوك الدراسي والاجتماعي
+v: das Halbjahreszeugnis, -se = شهادة منتصف العام الدراسي
+v: die Note, -n = العلامة / الدرجة المدرسية (1 ممتاز – 6 راسب)
+v: die Rechtschreibung = الإملاء
+v: der Aufsatz, -¨e = موضوع التعبير (الإنشاء)
+v: der Wortschatz = الحصيلة اللغوية / المفردات
+v: sich melden = يرفع يده للمشاركة في الصف
+tip: نظام العلامات المدرسي في ألمانيا: 1 = ممتاز (sehr gut)، 2 = جيد (gut)، 3 = مرضٍ (befriedigend)، 4 = كافٍ/ناجح (ausreichend)، 5 = ضعيف (mangelhaft)، 6 = غير كافٍ/راسب (ungenügend). وفي الشهادات الوصفية الأولى، لا تتردد في سؤال المعلمة عن معنى أي عبارة غير واضحة.
+q: Welche Noten hat der Sohn im Halbjahreszeugnis? || ما العلامات التي حصل عليها الابن؟ || In Mathe 5, in Deutsch 6 ;; *In Mathe eine Zwei und in Deutsch eine Drei ;; Nur Text ohne Noten || في الرياضيات 2 وفي الألمانية 3.
+q: Wo braucht er in Deutsch noch etwas Übung? || في أي جانب يحتاج لتدريب إضافي في الألمانية؟ || Beim Zählen ;; *Bei der Rechtschreibung und bei langen Aufsätzen ;; Beim Sport || في الإملاء وموضوعات التعبير الطويلة.
+q: Was empfiehlt die Lehrerin für zu Hause? || بماذا تنصح المعلمة في البيت؟ || Drei Stunden Fernsehen ;; *Feste ruhige Hausaufgabenzeit ohne Handy und täglich 15 Minuten laut lesen ;; Gar keine Hausaufgaben || وقت ثابت للواجبات وقراءة يومية 15 دقيقة.
+t: Ergänzen Sie: „Er … sich regelmäßig im Unterricht.“ || أكمل || meldet || meldet || «sich melden» = يرفع يده للمشاركة.
+
+=== req13 | 2 | schule | Bildung und Teilhabe (BuT): Schulbedarf, Nachhilfe und Sportverein | دعم التعليم والمشاركة (BuT): لوازم المدرسة والتقوية والنادي الرياضي
+@ السيدة سمر تسأل موظفة مكتب التعليم والمشاركة (Bildung und Teilhabe) عن كل المساعدات التي يحق لأطفالها الاستفادة منها في المدرسة ووقت الفراغ.
+A = Sachbearbeiterin | موظفة دعم التعليم والمشاركة | f
+B = Samar | أم | f
+B: Guten Tag! | Wir bekommen Wohngeld und Kinderzuschlag. | Eine Freundin hat mir gesagt, dass wir damit auch Leistungen aus Bildung und Teilhabe beantragen können. || نهاركِ سعيد! | نحن نحصل على دعم الإيجار (Wohngeld) وعلاوة الأطفال (Kinderzuschlag). | أخبرتني صديقة أننا بذلك نستطيع أيضاً طلب خدمات «التعليم والمشاركة» (BuT).
+A: Guten Tag, Frau Samar! | Ja, das stimmt genau! | Wer Wohngeld, Kinderzuschlag, Leistungen vom Jobcenter oder Sozialamt bekommt, hat Anspruch auf das Bildungspaket. || نهاركِ سعيد يا سيدة سمر! | نعم، هذا صحيح تماماً! | من يحصل على Wohngeld أو Kinderzuschlag أو مساعدات الجوب سنتر أو الشؤون الاجتماعية، له حق في حزمة التعليم والمشاركة.
+B: Was genau gehört alles dazu? || ما الذي يشمله ذلك كله بالتحديد؟
+A: Zum Beispiel ein Zuschuss für den persönlichen Schulbedarf — jeweils zu Beginn des neuen Schuljahres und im zweiten Halbjahr — sowie die Kosten für Klassenfahrten und Ausflüge. || مثلاً دعم للوازم المدرسة الشخصية — في بداية العام الدراسي الجديد وفي الفصل الثاني — وكذلك تكاليف الرحلات المدرسية والنزهات.
+B: Übernimmt BuT auch das Mittagessen in der Kita und in der Schule? || وهل يغطّي BuT أيضاً وجبة الغداء في الروضة والمدرسة؟
+A: Ja, das gemeinschaftliche Mittagessen in Kita, Schule oder OGS wird komplett übernommen. || نعم، وجبة الغداء المشتركة في الروضة أو المدرسة أو الـOGS تُغطّى بالكامل.
+B: Mein großer Sohn hat gerade Schwierigkeiten in Mathe — gibt es über BuT auch kostenlose Nachhilfe? || ابني الكبير يواجه حالياً صعوبات في الرياضيات — هل يوجد عبر BuT أيضاً دروس تقوية مجانية؟
+A: Ja, die sogenannte Lernförderung! | Dafür füllt die Klassenlehrerin oder der Fachlehrer kurz eine Bestätigung aus, dass Ihr Sohn Unterstützung braucht, um das Lernziel zu erreichen. || نعم، ما يُسمّى «دعم التعلّم» (Lernförderung)! | من أجل ذلك تملأ معلمة الصف أو معلم المادة باختصار تأكيداً بأن ابنكِ يحتاج إلى دعم لتحقيق الهدف الدراسي.
+B: Und darf meine Tochter auch in einen Sportverein oder zur Musikschule gehen? || وهل تستطيع ابنتي أيضاً الذهاب إلى نادٍ رياضي أو مدرسة موسيقى؟
+A: Auf jeden Fall! | Dafür gibt es einen monatlichen Beitrag für Sport, Kultur und Freizeit. | Bringen Sie einfach Ihren aktuellen Wohngeld- oder Kinderzuschlagbescheid mit. || بكل تأكيد! | من أجل ذلك يوجد مساهمة شهرية للرياضة والثقافة ووقت الفراغ. | أحضري فقط قرار الـWohngeld أو الـKinderzuschlag الحالي معكِ.
+B: Das ist eine riesige Entlastung für unsere Familie! | Vielen Dank! || هذا تخفيف هائل عن كاهل عائلتنا! | شكراً جزيلاً!
+p: Anspruch auf das Bildungspaket haben = له حق في حزمة التعليم والمشاركة
+p: der persönliche Schulbedarf = اللوازم المدرسية الشخصية
+p: das gemeinschaftliche Mittagessen = وجبة الغداء المشتركة
+p: das Lernziel erreichen = يحقّق الهدف الدراسي (ينجح في المادة)
+p: eine riesige Entlastung = تخفيف هائل للعبء المالي
+p: den aktuellen Bescheid mitbringen = يُحضر القرار الرسمي الحالي
+v: das Bildungspaket = حزمة التعليم والمشاركة (BuT)
+v: der Schulbedarf = اللوازم المدرسية
+v: die Lernförderung = دروس التقوية / دعم التعلّم
+v: das Lernziel, -e = الهدف الدراسي
+v: der Sportverein, -e = النادي الرياضي
+v: die Entlastung = التخفيف / تخفيف العبء
+tip: دعم «Bildung und Teilhabe (BuT)» لا يقتصر على مستفيدي الجوب سنتر فقط، بل يشمل أيضاً العائلات العاملة التي تحصل على «Wohngeld» أو «Kinderzuschlag»! استفد منه في الغداء، واللوازم المدرسية، والرحلات، ودروس التقوية، واشتراك النادي الرياضي لأطفالك.
+q: Wer hat Anspruch auf Bildung und Teilhabe (BuT)? || من له حق في دعم التعليم والمشاركة؟ || Nur Millionäre ;; *Familien mit Wohngeld, Kinderzuschlag, Jobcenter- oder Sozialamt-Leistungen ;; Nur Studenten || العائلات التي تتلقى هذه المساعدات أو الإعانات.
+q: Was braucht man für kostenlose Nachhilfe (Lernförderung) über BuT? || ماذا يلزم للحصول على دروس تقوية مجانية عبر BuT؟ || Ein neues Fahrrad ;; *Eine kurze Bestätigung der Lehrerin oder des Fachlehrers ;; Einen Pass || تأكيد قصير من المعلمة أو معلم المادة.
+q: Was wird neben Schulbedarf und Ausflügen noch unterstützt? || ما الذي يُدعم أيضاً إلى جانب لوازم المدرسة والرحلات؟ || Nur Urlaubsflüge ;; *Mittagessen in Kita/Schule und Beiträge für Sportverein oder Freizeit ;; Ein Auto || الغداء المشترك واشتراك النادي الرياضي والأنشطة.
+t: Ergänzen Sie: „Für Nachhilfe gibt es die sogenannte … .“ || أكمل || lernförderung || Lernförderung || «Lernförderung» = دعم التعلّم / دروس التقوية.
+
+=== req14 | 3 | schule | Mobbing in der Schule: Offizielles Gespräch und Schutzplan | التنمّر في المدرسة: بلاغ منظّم وخطة حماية
+@ السيد خالد يتحدث مع مدير المدرسة والأخصائية الاجتماعية بعد تعرّض ابنه لتنمّر متكرر، ليطلب توثيق الأمر ووضع خطة حماية واضحة.
+A = Schulleiter | مدير المدرسة | m
+B = Khalid | أب | m
+A: Guten Tag, Herr Khalid! | Danke, dass Sie direkt einen Termin vereinbart haben. | Sie schrieben, Ihr Sohn fühle sich in der Pause nicht mehr sicher? || نهارك سعيد يا سيد خالد! | شكراً لأنك حجزتَ موعداً مباشرة. | كتبتَ أن ابنك لم يعد يشعر بالأمان في الاستراحة؟
+B: Guten Tag! | Ja, seit drei Wochen wird mein Sohn fast jeden Tag von derselben Gruppe ausgelacht, geschubst und ihm wird das Pausenbrot weggenommen. || نهارك سعيد! | نعم، منذ ثلاثة أسابيع يسخر منه تقريباً كل يوم نفس المجموعة ويدفعونه ويأخذون منه طعام استراحته.
+A: Das nehmen wir sehr ernst — Mobbing tolerieren wir an unserer Schule überhaupt nicht! | Haben Sie die Vorfälle vielleicht schon kurz aufgeschrieben? || نحن نأخذ هذا الأمر بجدّية بالغة — لا نتسامح مع التنمّر في مدرستنا أبداً! | هل دوّنتَ الوقائع باختصار ربما؟
+B: Ja, ich habe ein kleines Protokoll mit Datum, Uhrzeit und was passiert ist mitgebracht. | Mein Sohn wollte gestern Morgen schon Bauchschmerzen vortäuschen, um nicht in die Schule zu gehen. || نعم، أحضرتُ محضراً صغيراً بالتاريخ والوقت وما حدث. | ابني حاول صباح أمس التظاهر بآلام في البطن كي لا يذهب إلى المدرسة.
+A: Dieses Protokoll ist extrem hilfreich. | Wir schalten sofort unsere Schulsozialarbeiterin ein und führen getrennte Gespräche mit den beteiligten Schülern und ihren Eltern. || هذا المحضر مفيد للغاية. | سنُشرك فوراً الأخصائية الاجتماعية المدرسية وسنجري محادثات منفصلة مع الطلاب المعنيين وأهلهم.
+B: Was wird konkret getan, damit mein Sohn ab morgen in der Pause geschützt ist? || ماذا سيُفعل بشكل ملموس حتى يكون ابني محمياً في الاستراحة ابتداءً من الغد؟
+A: Die Pausenaufsicht achtet ab morgen gezielt auf die Situation, und Ihr Sohn bekommt eine feste Vertrauensperson, an die er sich jederzeit wenden kann. || مراقبة الاستراحة ستنتبه ابتداءً من الغد بشكل موجّه للوضع، وسيكون لابنك شخص ثقة محدد يمكنه اللجوء إليه في أي وقت.
+B: Können wir in zwei Wochen einen Folgetermin vereinbaren, um zu prüfen, ob es wirklich aufgehört hat? || هل يمكننا تحديد موعد متابعة بعد أسبوعين للتأكد مما إذا كان الأمر قد توقّف فعلاً؟
+A: Sehr gern! | Wir halten alles schriftlich fest und bleiben bis dahin in engem Kontakt. || بكل سرور! | سنوثّق كل شيء خطياً وسنبقى حتى ذلك الحين على تواصل وثيق.
+B: Vielen Dank für Ihre schnelle und konsequente Reaktion! || شكراً جزيلاً على استجابتك السريعة والحازمة!
+p: etwas sehr ernst nehmen = يأخذ الأمر بجدّية بالغة
+p: ein kurzes Protokoll führen = يكتب محضراً قصيراً بالتاريخ والوقائع
+p: die Schulsozialarbeiterin einschalten = يُشرك الأخصائية الاجتماعية المدرسية
+p: eine feste Vertrauensperson = شخص ثقة محدد (يلجأ إليه الطفل)
+p: einen Folgetermin vereinbaren = يحدّد موعد متابعة
+p: alles schriftlich festhalten = يوثّق كل شيء خطياً
+v: das Mobbing = التنمّر
+v: auslachen = يسخر من / يضحك على
+v: der Vorfall, -¨e = الواقعة / الحادثة
+v: das Protokoll, -e = المحضر / التوثيق المكتوب
+v: die Pausenaufsicht = الإشراف والمراقبة في الاستراحة
+v: die Vertrauensperson, -en = شخص الثقة
+tip: عند تعرّض طفلك للتنمّر في المدرسة: 1) استمع له وطمئنه أنه ليس المذنب، 2) دوّن الوقائع بالتاريخ والوقت (Mobbing-Tagebuch)، 3) اطلب موعداً رسمياً مع معلمة الصف أو المدير والأخصائية الاجتماعية، ولا تواجه الطلاب الآخرين بنفسك في ساحة المدرسة.
+q: Was hat Herr Khalid zum Gespräch mitgebracht? || ماذا أحضر السيد خالد معه إلى المقابلة؟ || Nichts ;; *Ein kurzes Protokoll mit Datum, Uhrzeit und Vorfällen ;; Ein Buch || محضراً موثقاً بالتواريخ والوقائع.
+q: Wie merkte Herr Khalid, wie stark sein Sohn leidet? || كيف لاحظ السيد خالد مدى معاناة ابنه؟ || Der Sohn hat viel gelacht ;; *Der Sohn wollte Bauchschmerzen vortäuschen, um nicht in die Schule zu gehen ;; Der Sohn bekam bessere Noten || تظاهر بألم البطن لتجنب الذهاب للمدرسة.
+q: Was vereinbaren beide für die Überprüfung? || على ماذا يتفق الطرفان للمتابعة؟ || Nichts mehr zu besprechen ;; *Einen Folgetermin in zwei Wochen und schriftliche Dokumentation ;; Die Schule sofort zu wechseln || موعد متابعة بعد أسبوعين مع توثيق خطي.
+t: Ergänzen Sie: „Ihr Sohn bekommt eine feste … , an die er sich wenden kann.“ || أكمل || vertrauensperson || Vertrauensperson || «Vertrauensperson» = شخص الثقة.
+
+=== req15 | 3 | schule | Übergang nach Klasse 4: Welche weiterführende Schule passt? | الانتقال بعد الصف الرابع: أيّ مدرسة ثانوية تناسب طفلي؟
+@ السيدة نوال تتحدث مع معلمة الصف الرابع حول التوصية المدرسية (Schulformempfehlung) للانتقال بعد المدرسة الابتدائية، والخيارات المختلفة بين المدارس الثانوية.
+A = Klassenlehrerin | معلّمة الصف الرابع | f
+B = Nawal | أم | f
+A: Guten Tag, Frau Nawal! | Heute sprechen wir über den Übergang Ihrer Tochter nach der vierten Klasse. || نهاركِ سعيد يا سيدة نوال! | اليوم نتحدّث عن انتقال ابنتكِ بعد الصف الرابع.
+B: Guten Tag, Frau Weber! | Das deutsche Schulsystem nach der Grundschule ist für uns neu. | Welche Schulformen gibt es hier überhaupt? || نهاركِ سعيد يا سيدة فيبر! | النظام المدرسي الألماني بعد الابتدائية جديد علينا. | ما أنواع المدارس الموجودة هنا أصلاً؟
+A: In Nordrhein-Westfalen gibt es vor allem das Gymnasium, die Realschule, die Gesamtschule und die Hauptschule — manche Städte haben auch Sekundarschulen. || في شمال الراين-وستفاليا توجد أساساً الـGymnasium، والـRealschule، والـGesamtschule، والـHauptschule — وبعض المدن فيها أيضاً مدارس Sekundarschule.
+B: Welche Empfehlung bekommt meine Tochter auf dem Halbjahreszeugnis? || ما التوصية التي ستحصل عليها ابنتي في شهادة منتصف العام؟
+A: Wir empfehlen für sie die Realschule oder die Gesamtschule. | Sie ist fleißig und ordentlich, braucht bei neuen Aufgaben aber manchmal etwas mehr Zeit und Erklärung. || نحن نوصي لها بالـRealschule أو الـGesamtschule. | هي مجتهدة ومنظّمة، لكنها تحتاج أحياناً عند المهام الجديدة إلى وقت وشرح إضافيين.
+B: Kann man an einer Gesamtschule oder nach der Realschule später trotzdem das Abitur machen und studieren? || وهل يمكن في الـGesamtschule أو بعد الـRealschule الحصول لاحقاً رغم ذلك على الثانوية (Abitur) والدراسة في الجامعة؟
+A: Ja, absolut! | In Deutschland gibt es viele Wege zum Abitur — eine Gesamtschule bietet alle Abschlüsse unter einem Dach, und auch nach der Realschule kann man noch in die Oberstufe wechseln. || نعم، بالتأكيد! | في ألمانيا توجد طرق كثيرة للوصول إلى الـAbitur — فالـGesamtschule تقدّم كل الشهادات تحت سقف واحد، وحتى بعد الـRealschule يمكن الانتقال إلى المرحلة الثانوية العليا (Oberstufe).
+B: Wer entscheidet am Ende — die Grundschule oder wir Eltern? || من يقرّر في النهاية — المدرسة الابتدائية أم نحن الأهل؟
+A: In NRW ist unsere Empfehlung eine Beratung, und die letzte Entscheidung liegt bei den Eltern. | Schauen Sie sich am besten gemeinsam mit Ihrer Tochter die Tage der offenen Tür an! || في ولاية NRW توصيتنا استشارية، والقرار النهائي بيد الأهل. | ومن الأفضل أن تزوروا مع ابنتكم «أيام الأبواب المفتوحة» (Tag der offenen Tür) للمدارس!
+B: Das machen wir auf jeden Fall! | Vielen Dank für die klare und ehrliche Beratung. || سنفعل ذلك بكل تأكيد! | شكراً جزيلاً على الاستشارة الواضحة والصريحة.
+p: der Übergang nach Klasse 4 = الانتقال بعد الصف الرابع
+p: alle Abschlüsse unter einem Dach = كل الشهادات المدرسية تحت سقف واحد
+p: viele Wege zum Abitur = طرق كثيرة للوصول إلى الثانوية العامة
+p: die letzte Entscheidung liegt bei den Eltern = القرار النهائي بيد الأهل
+p: den Tag der offenen Tür besuchen = يزور يوم الباب المفتوح للمدرسة
+p: in die Oberstufe wechseln = ينتقل إلى المرحلة الثانوية العليا
+v: die weiterführende Schule, -n = المدرسة الثانوية (بعد الابتدائية)
+v: die Empfehlung, -en = التوصية المدرسية
+v: die Gesamtschule, -n = المدرسة الشاملة (تجمع كل المسارات)
+v: das Gymnasium, Gymnasien = المدرسة الثانوية الأكاديمية (المؤهّلة مباشرة للجامعة)
+v: die Realschule, -n = المدرسة المتوسطة (يمكن بعدها إكمال Abitur أو Ausbildung)
+v: die Oberstufe = المرحلة الثانوية العليا (المؤهّلة للـAbitur)
+tip: في ألمانيا يختلف نظام التوصية المدرسية من ولاية لأخرى (في بعض الولايات استشارية كـNRW، وفي ولايات أخرى مرتبطة بالمعدل). المهم أن تعرف: مسار طفلك التعليمي في ألمانيا مرن، ويمكن الوصول إلى الـAbitur والجامعة عبر Gesamtschule أو Realschule أو Berufskolleg أيضاً!
+q: Welche Schulformen empfiehlt die Lehrerin für Nawals Tochter? || بأيّ مدارس توصي المعلمة لابنة نوال؟ || Keine Schule ;; *Realschule oder Gesamtschule ;; Universität direkt || الـRealschule أو الـGesamtschule.
+q: Kann man auch nach der Realschule oder an einer Gesamtschule das Abitur machen? || هل يمكن الحصول على Abitur عبر Gesamtschule أو بعد Realschule؟ || Nein, niemals ;; *Ja, es gibt in Deutschland viele Wege zum Abitur ;; Nur im Ausland || نعم، توجد عدة مسارات مرنة للوصول إلى الـAbitur.
+q: Was sollen Mutter und Tochter vor der Anmeldung besuchen? || ماذا ينبغي للأم والابنة زيارته قبل التسجيل؟ || Das Rathaus ;; *Die Tage der offenen Tür der Schulen ;; Das Krankenhaus || أيام الأبواب المفتوحة للتعرف على المدارس.
+t: Ergänzen Sie: „Eine … bietet alle Abschlüsse unter einem Dach.“ || أكمل || gesamtschule || Gesamtschule || «Gesamtschule» = المدرسة الشاملة.
+
+=== req16 | 2 | schule | Beurlaubung zum Eid, Religions- und Schwimmunterricht | طلب إذن غياب للعيد وحصص الدين والأخلاق والسباحة
+@ السيد عمر يزور إدارة المدرسة الابتدائية ليقدّم طلباً خطياً لإذن غياب ليوم العيد، ويستفسر بلباقة عن حصة الدين/الأخلاق وحصة السباحة (Seepferdchen).
+A = Schulleiterin | مديرة المدرسة | f
+B = Omar | أب | m
+B: Guten Tag, Frau Keller! | Nächsten Monat ist unser islamisches Fest — Eid al-Fitr. | Ich möchte für meine Kinder rechtzeitig eine eintägige Beurlaubung beantragen. || نهاركِ سعيد يا سيدة كيلر! | الشهر القادم هو عيدنا الإسلامي — عيد الفطر. | أريد أن أقدّم مبكراً طلب إذن غياب ليوم واحد لأطفالي.
+A: Guten Tag, Herr Omar! | Ja, für hohe religiöse Feiertage wie das Zuckerfest oder das Opferfest gewähren wir auf schriftlichen Antrag gern einen Tag Befreiung vom Unterricht. || نهارك سعيد يا سيد عمر! | نعم، للأعياد الدينية الكبرى مثل عيد الفطر أو عيد الأضحى نمنح بكل سرور يوم إعفاء من الدوام بناءً على طلب خطي.
+B: Vielen Dank! | Ich habe den kurzen schriftlichen Antrag schon vorbereitet. | Und ich weiß natürlich, dass wir nicht einfach vor den Ferien ohne Genehmigung verreisen dürfen. || شكراً جزيلاً! | لقد أعددتُ الطلب الخطي القصير بالفعل. | وأعلم بالطبع أنه لا يُسمح لنا بالسفر قبل العطلة دون موافقة رسمية.
+A: Genau, in Deutschland gilt die gesetzliche Schulpflicht — deshalb ist eine rechtzeitige schriftliche Beurlaubung so wichtig. | Haben Sie noch eine weitere Frage? || بالضبط، في ألمانيا ينطبق إلزام التعليم القانوني (Schulpflicht) — ولذلك فإن طلب الإذن الخطي مبكراً مهم جداً. | هل لديك سؤال آخر؟
+B: Ja, zwei kurze Fragen: Erstens, unsere Kinder nehmen nicht am christlichen Religionsunterricht teil. | Was besuchen sie stattdessen? || نعم، سؤالان قصيران: أولاً، أطفالنا لا يشاركون في حصة الدين المسيحي. | ماذا يحضرون بدلاً منها؟
+A: An unserer Schule bieten wir islamischen Religionsunterricht an — und alternativ gibt es das Fach Praktische Philosophie beziehungsweise Ethik. | Sie können sich einfach schriftlich anmelden. || في مدرستنا نقدّم حصة التربية الإسلامية — وكبديل توجد مادة الفلسفة العملية أو الأخلاق (Ethik). | يمكنك التسجيل خطياً ببساطة.
+B: Und zweitens: Im dritten Schuljahr beginnt der Schwimmunterricht. | Ist Schwimmen Pflicht, und darf meine Tochter Badekleidung tragen, die mehr bedeckt? || وثانياً: في الصف الثالث تبدأ حصة السباحة. | هل السباحة إلزامية، وهل يُسمح لابنتي بارتداء لباس سباحة يغطّي أكثر؟
+A: Ja, Schwimmen gehört zum regulären Sportunterricht, damit alle Kinder sicher schwimmen lernen und idealerweise das Seepferdchen schaffen. | Und selbstverständlich darf Ihre Tochter einen passenden Sport-Burkini tragen! || نعم، السباحة جزء من حصة الرياضة الرسمية، حتى يتعلّم كل الأطفال السباحة بأمان ويحصلوا بشكل مثالي على شهادة السباحة الأولى (Seepferdchen). | وبالطبع يُسمح لابنتكِ بارتداء بوركيني رياضي مناسب!
+B: Das ist eine sehr gute Lösung! | Vielen Dank für das offene Gespräch. || هذا حلّ ممتاز جداً! | شكراً جزيلاً على الحديث الصريح.
+p: eine Beurlaubung beantragen = يقدّم طلب إذن غياب رسمي
+p: auf schriftlichen Antrag = بناءً على طلب خطي
+p: es gilt die gesetzliche Schulpflicht = ينطبق إلزام التعليم القانوني
+p: das Fach Ethik / Praktische Philosophie = مادة الأخلاق / الفلسفة العملية
+p: das Seepferdchen schaffen = ينجح في شهادة السباحة الأولى للأطفال
+p: eine sehr gute Lösung = حلّ ممتاز جداً
+v: die Beurlaubung, -en = إذن الغياب الرسمي من المدرسة
+v: die Schulpflicht = إلزامية التعليم (إلزام حضور المدرسة قانونياً)
+v: die Genehmigung, -en = الموافقة الرسمية
+v: der Religionsunterricht = حصة التربية الدينية
+v: der Schwimmunterricht = حصة السباحة المدرسية
+v: das Seepferdchen = شهادة السباحة الأولى للأطفال في ألمانيا
+tip: في ألمانيا «Schulpflicht» إلزامي — لا تغيّب طفلك قبل أو بعد العطل المدرسية للسفر، وقدّم دائماً طلباً خطياً مسبقاً لإذن يوم العيد (عيد الفطر / عيد الأضحى). وتعلّم السباحة في المدرسة مهم جداً لسلامة الطفل، والبوركيني الرياضي مسموح به كحلّ عملي.
+q: Was braucht Herr Omar für die Befreiung am Eid-Tag? || ماذا يحتاج السيد عمر من أجل إذن الغياب يوم العيد؟ || Nichts ;; *Einen rechtzeitigen schriftlichen Antrag an die Schule ;; Ein ärztliches Attest || طلباً خطياً مقدّماً مسبقاً للمدرسة.
+q: Welche Alternative gibt es, wenn Kinder keinen christlichen Religionsunterricht besuchen? || ما البديل عندما لا يحضر الأطفال حصة الدين المسيحي؟ || Nach Hause gehen ;; *Islamischer Religionsunterricht oder Ethik / Praktische Philosophie ;; Zusätzliche Mathe-Stunden || التربية الإسلامية أو مادة الأخلاق/الفلسفة العملية.
+q: Welches erste Schwimmabzeichen lernen viele Grundschulkinder? || ما أول شهادة سباحة يحصل عليها كثير من أطفال الابتدائية؟ || Den Führerschein ;; *Das Seepferdchen ;; Das Abitur || شهادة السباحة الأولى للأطفال (Seepferdchen).
+t: Ergänzen Sie: „In Deutschland gilt die gesetzliche … .“ || أكمل || schulpflicht || Schulpflicht || «Schulpflicht» = إلزامية المدرسة.
+
+=== req17 | 2 | schule | Schulweg, Schülerfahrkarte, Fahrradprüfung und Eltern-App | طريق المدرسة وتذكرة الطالب واختبار الدراجة وتطبيق الأهل
+@ السيد حسام يتحدث مع معلّمة الصف الرابع حول أمان طريق المدرسة وتذكرة الباص المدرسي واختبار الدراجة الهوائية (Fahrradprüfung) والتواصل عبر تطبيق المدرسة.
+A = Lehrerin | معلّمة الصف الرابع | f
+B = Hussam | أب | m
+B: Guten Tag, Frau Neumann! | Wir sind umgezogen, und unser neuer Schulweg ist jetzt etwas länger. | Wie funktioniert das mit der Schülerfahrkarte? || نهاركِ سعيد يا سيدة نويمان! | لقد انتقلنا، وطريق المدرسة الجديد أصبح الآن أطول قليلاً. | كيف يعمل موضوع تذكرة الطالب للمواصلات (Schülerfahrkarte)؟
+A: Guten Tag, Herr Hussam! | Wenn der kürzeste sichere Fußweg zur Schule eine bestimmte Entfernung überschreitet, übernimmt die Stadt die Kosten für die Schülerfahrkarte. | Das Antragsformular bekommen Sie im Sekretariat. || نهارك سعيد يا سيد حسام! | إذا تجاوز أقصر طريق مشي آمن إلى المدرسة مسافةً معيّنة، تتحمّل المدينة تكاليف تذكرة الطالب. | استمارة الطلب تحصل عليها من سكرتارية المدرسة.
+B: Super, ich frage gleich im Sekretariat nach! | Bis dahin übe ich den neuen Schulweg mit meinem Sohn ein paar Mal gemeinsam. || رائع، سأسأل فوراً في السكرتارية! | وحتى ذلك الحين سأتدرّب مع ابني على طريق المدرسة الجديد عدة مرات معاً.
+A: Das ist vorbildlich! | Bitte achten Sie darauf, dass er an der Ampel wartet und im Dunkeln eine reflektierende Jacke oder einen Schulranzen mit Reflektoren trägt. || هذا تصرّف مثالي! | انتبه من فضلك إلى أن ينتظر عند إشارة المرور وأن يرتدي في الظلام سترة عاكسة للضوء أو حقيبة مدرسة بعاكسات.
+B: Stimmt es, dass in der vierten Klasse bald die Fahrradprüfung mit der Polizei stattfindet? || هل صحيح أنه في الصف الرابع سيُجرى قريباً اختبار الدراجة الهوائية (Fahrradprüfung) مع الشرطة؟
+A: Ja, genau! | Die Kinder lernen die wichtigsten Verkehrsregeln, das Handzeichen beim Abbiegen und fahren eine kleine Strecke im echten Verkehr. | Bitte prüfen Sie vorher, ob sein Fahrrad verkehrssicher ist — also Licht, Klingel und Bremsen — und dass er einen passenden Fahrradhelm hat. || نعم، بالضبط! | يتعلّم الأطفال أهم قواعد المرور، وإشارة اليد عند الانعطاف، ويقودون مسافة قصيرة في حركة المرور الحقيقية. | من فضلك افحص مسبقاً ما إذا كانت دراجته آمنة مرورياً — أي الأضواء والجرس والفرامل — وأن لديه خوذة دراجة مناسبة.
+B: Alles klar, das kontrolliere ich am Wochenende! | Und noch eine Frage: Bekommen wir den Termin über die Eltern-App? || مفهوم، سأتفقّد ذلك في عطلة نهاية الأسبوع! | وسؤال آخر: هل سيصلنا الموعد عبر تطبيق الأهل؟
+A: Ja, über unsere Schul-App schicken wir alle Termine, Elternbriefe und auch die digitale Krankmeldung. | Bitte schauen Sie jeden Abend kurz hinein, damit keine Frist verloren geht. || نعم، عبر تطبيق المدرسة نرسل كل المواعيد ورسائل الأهل وكذلك الإبلاغ الرقمي عن المرض. | من فضلك تفقد التطبيق كل مساء باختصار حتى لا يفوتك أي موعد نهائي.
+B: Vielen Dank, Frau Neumann! || شكراً جزيلاً يا سيدة نويمان!
+p: den neuen Schulweg gemeinsam üben = يتدرّب معه على طريق المدرسة الجديد
+p: eine Schülerfahrkarte beantragen = يطلب تذكرة مواصلات للطالب
+p: im Dunkeln Reflektoren tragen = يرتدي عاكسات ضوئية في الظلام
+p: ein verkehrssicheres Fahrrad = دراجة آمنة مرورياً (أضواء وجرس وفرامل)
+p: Handzeichen beim Abbiegen geben = يعطي إشارة باليد عند الانعطاف
+p: jeden Abend in die Schul-App schauen = يتفقّد تطبيق المدرسة كل مساء
+v: der Schulweg, -e = طريق المدرسة
+v: die Schülerfahrkarte, -n = تذكرة المواصلات للطلاب
+v: der Reflektor, -en = العاكس الضوئي (للأمان في الظلام)
+v: die Fahrradprüfung, -en = اختبار قيادة الدراجة في الصف الرابع
+v: verkehrssicher = آمن ومستوفٍ لشروط المرور
+v: der Fahrradhelm, -e = خوذة الدراجة الهوائية
+tip: في الصف الرابع الابتدائي في ألمانيا يجتاز الأطفال «Fahrradprüfung» بإشراف الشرطة؛ وتأكّد دائماً أن دراجة طفلك فيها ضوء أمامي وخلفي وجرس وفرامل سليمة وخوذة مناسبة. وتفقّد تطبيق المدرسة (مثل Sdui أو SchoolFox) يومياً لأنه بديل الإشعارات الورقية.
+q: Wann übernimmt die Stadt oft die Schülerfahrkarte? || متى تتحمّل المدينة غالباً تكلفة تذكرة الطالب؟ || Immer automatisch ;; *Wenn der sichere Fußweg eine bestimmte Entfernung überschreitet ;; Nur im Sommer || عند تجاوز المسافة المحددة للمشي الآمن.
+q: Worauf muss Herr Hussam vor der Fahrradprüfung achten? || على ماذا يجب أن ينتبه السيد حسام قبل اختبار الدراجة؟ || Neue Farbe ;; *Verkehrssicheres Fahrrad (Licht, Klingel, Bremsen) und passender Helm ;; Ein großes Schloss || أمان الدراجة مرورياً وخوذة مناسبة.
+q: Warum soll er jeden Abend in die Schul-App schauen? || لماذا ينبغي تفقّد تطبيق المدرسة كل مساء؟ || Für Spiele ;; *Für Termine, Elternbriefe und Fristen ;; Für das Wetter || لمتابعة المواعيد ورسائل الأهل والمُهَل.
+t: Ergänzen Sie: „Bitte prüfen Sie, ob das Fahrrad … ist.“ || أكمل || verkehrssicher || verkehrssicher || «verkehrssicher» = آمن ومستوفٍ لشروط المرور.
+
+=== req18 | 3 | schule | Kinderrechte, gewaltfreie Erziehung und Datenschutz in Deutschland | حقوق الطفل والتربية بلا عنف وحماية الصور في ألمانيا
+@ السيد وسيم يزور استشارة عائلية مجانية (Familienberatung) للتعرّف على حقوق الأطفال القانونية في ألمانيا، ودور مكتب الشباب (Jugendamt)، ومسألة موافقة الصور (Fotoerlaubnis).
+A = Beraterin | مستشارة أسرية | f
+B = Wassim | أب | m
+B: Guten Tag! | Wir sind noch nicht lange in Deutschland und möchten gern wissen, welche wichtigen Rechte Kinder hier haben und worauf wir als Eltern besonders achten sollten. || نهاركِ سعيد! | لم يمضِ وقت طويل على وجودنا في ألمانيا ونودّ أن نعرف ما الحقوق المهمة للأطفال هنا، وما الذي ينبغي أن ننتبه إليه كأهل بشكل خاص.
+A: Guten Tag, Herr Wassim! | Wie schön, dass Sie sich so aktiv informieren! | Das allerwichtigste Prinzip im deutschen Gesetz ist das Recht jedes Kindes auf gewaltfreie Erziehung. || نهارك سعيد يا سيد وسيم! | كم هو جميل أنك تستفسر بنشاط هكذا! | أهم مبدأ على الإطلاق في القانون الألماني هو حق كل طفل في تربية خالية من العنف (gewaltfreie Erziehung).
+B: Das heißt, körperliche Strafen — auch Ohrfeigen — und starke seelische Verletzungen sind komplett verboten? || هذا يعني أن العقوبات الجسدية — حتى الصفع — والإيذاء النفسي الشديد ممنوعة تماماً؟
+A: Ja, genau! | Kinder haben das Recht auf Schutz, Bildung, Gesundheit und darauf, ernst genommen zu werden. || نعم، بالضبط! | للأطفال الحق في الحماية، والتعليم، والصحة، وأن يُؤخذوا على محمل الجد.
+B: Viele Eltern haben manchmal Angst vor dem Wort „Jugendamt“. | Welche Aufgabe hat das Jugendamt eigentlich? || كثير من الأهل يخافون أحياناً من كلمة «Jugendamt». | ما هي مهمة مكتب الشباب أصلاً؟
+A: Das Jugendamt ist in erster Linie eine Hilfs- und Beratungsstelle für Familien — zum Beispiel bei Erziehungsfragen, Trennung, Kita-Plätzen oder Überforderung. | Nur wenn das Wohl eines Kindes ernsthaft gefährdet ist, muss es zum Schutz des Kindes eingreifen. || مكتب الشباب هو بالدرجة الأولى جهة مساعدة واستشارة للعائلات — مثلاً في أسئلة التربية، أو الانفصال، أو مقاعد الروضة، أو الإرهاق الشديد. | وفقط عندما تكون سلامة الطفل ومصلحته مهدّدة بجدّية، يجب عليه التدخّل لحماية الطفل.
+B: Das ist gut zu verstehen! | Und worauf sollten wir bei Briefen und Fotos in Kita und Schule achten? || جيد فهم ذلك! | وعلى ماذا ينبغي أن ننتبه في الرسائل والصور في الروضة والمدرسة؟
+A: Lesen Sie jedes Formular genau, bevor Sie unterschreiben — besonders die Fotoerlaubnis! | Ohne Ihre schriftliche Einwilligung dürfen Fotos Ihres Kindes nicht auf Websites oder in sozialen Medien veröffentlicht werden. || اقرأ كل استمارة بدقة قبل أن توقّع — وخصوصاً إذن الصور (Fotoerlaubnis)! | بدون موافقتك الخطية لا يُسمح بنشر صور طفلك على المواقع الإلكترونية أو في وسائل التواصل الاجتماعي.
+B: Darf man bei der Fotoerlaubnis auch „Nein“ ankreuzen? || وهل يُسمح بوضع إشارة «لا» في ورقة إذن الصور؟
+A: Ja, natürlich — das ist Ihr gutes Recht beim Datenschutz, und es hat keinerlei Nachteil für Ihr Kind! | Und wenn Sie jemals einen Brief von Schule oder Amt nicht verstehen, kommen Sie gern kostenlos zu uns. || نعم، بالطبع — هذا حقك الكامل في حماية البيانات، وليس له أي ضرر على طفلك! | وإذا لم تفهم يوماً أي رسالة من المدرسة أو الدائرة، تعال إلينا مجاناً بكل سرور.
+B: Vielen Dank für dieses wichtige und beruhigende Gespräch! || شكراً جزيلاً على هذا الحديث المهم والمطمئن!
+p: das Recht auf gewaltfreie Erziehung = الحق في تربية خالية من العنف
+p: das Wohl des Kindes = مصلحة وسلامة الطفل
+p: genau lesen, bevor man unterschreibt = يقرأ بدقة قبل أن يوقّع
+p: ohne schriftliche Einwilligung = بدون موافقة خطية
+p: „Nein“ ankreuzen dürfen = يُسمح له باختيار «لا»
+p: das hat keinerlei Nachteil = ليس لذلك أي ضرر إطلاقاً
+v: die Kinderrechte (Pl.) = حقوق الطفل
+v: gewaltfrei = خالٍ من العنف
+v: die Erziehung = التربية
+v: das Jugendamt, -¨er = مكتب رعاية الشباب والأسرة
+v: die Fotoerlaubnis = إذن التصوير ونشر الصور
+v: der Datenschutz = حماية البيانات والخصوصية
+tip: في ألمانيا، التربية الخالية من العنف (gewaltfreie Erziehung) حق قانوني ثابت للطفل. وتذكّر أيضاً: 1) لا توقّع أي ورقة مدرسية دون فهمها (اطلب المساعدة أو الترجمة)، 2) لك الحق الكامل في رفض نشر صور طفلك على الإنترنت (Fotoerlaubnis)، 3) ردّ دائماً على رسائل المدرسة ومواعيدها ولا تتجاهلها أبداً.
+q: Welches Prinzip steht im deutschen Gesetz für Kinder ganz oben? || ما المبدأ الأساسي الأهم في القانون الألماني للأطفال؟ || Nur gute Noten ;; *Das Recht auf gewaltfreie Erziehung ;; Keine Hausaufgaben || الحق في تربية خالية من العنف.
+q: Was ist in erster Linie die Aufgabe des Jugendamts? || ما هي مهمة مكتب الشباب بالدرجة الأولى؟ || Kinder bestrafen ;; *Hilfs- und Beratungsstelle für Familien (Eingriff nur bei ernsthafter Gefährdung) ;; Fahrräder prüfen || جهة مساعدة واستشارة للعائلات.
+q: Was gilt für Fotos des Kindes auf Schul-Websites? || ماذا ينطبق على صور الطفل على مواقع المدرسة؟ || Sie werden immer veröffentlicht ;; *Nur mit schriftlicher Einwilligung — „Nein“ ankreuzen ist Ihr gutes Recht ;; Man muss Geld zahlen || لا تُنشر إلا بموافقة خطية، ويحق للأهل الرفض دون أي ضرر.
+t: Ergänzen Sie: „Ohne Ihre schriftliche … dürfen keine Fotos veröffentlicht werden.“ || أكمل || einwilligung || Einwilligung || «Einwilligung» = الموافقة الخطية.

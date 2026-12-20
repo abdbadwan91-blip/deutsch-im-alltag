@@ -2176,6 +2176,347 @@ Zwecke|الأغراض (لأغراض خاصة)|pl|der Zweck
 zweites|ثانٍ (طفل ثانٍ)|num|zweite
 Zwischenzeugnis|شهادة خبرة مرحلية (أثناء العمل)|n|das Zwischenzeugnis
 zwölften|الثاني عشر (من الشهر)|num|zwölfte
+A4|مقاس الورق القياسي A4|n|DIN A4
+Abholberechtigung|تفويض استلام الطفل من الروضة|f|die Abholberechtigung
+Abschlüsse|الشهادات الدراسية|pl|der Abschluss
+absprechen|ينسّق / يتّفق مسبقاً|v|absprechen
+aktiv|بنشاط / بشكل فعّال|adj|aktiv
+allerwichtigste|الأهم على الإطلاق|adj|wichtig (Superlativ)
+Alltags-Sprachförderung|الدعم اللغوي اليومي داخل الروضة|f|die Sprachförderung
+alternativ|كبديل / بدلاً من ذلك|adv|alternativ
+altes|قديم (قميص قديم للرسم)|adj|alt
+Amt|الدائرة الرسمية / المكتب الحكومي|n|das Amt
+ankreuzen|يضع إشارة (×) في خانة الاختيار|v|ankreuzen
+Anspitzer|المبراة (لبري الأقلام)|m|der Anspitzer
+anstecken|يُعدي / يُصاب بالعدوى|v|sich anstecken
+ansteckenden|مُعدية (أمراض مُعدية)|adj|ansteckend
+Antragsformular|استمارة الطلب|n|das Antragsformular
+Arbeits|في: Arbeits- und Sozialverhalten = السلوك الدراسي والاجتماعي|n|das Arbeitsverhalten
+Arbeitsbescheinigungen|شهادات العمل (من أصحاب العمل)|pl|die Arbeitsbescheinigung
+Arbeitsblatt|ورقة العمل المدرسية|n|das Arbeitsblatt
+ärztliches|طبيّ (تقرير طبي)|adj|ärztlich
+Asthma-Spray|بخّاخ الربو|n|das Asthma-Spray
+Aufgabe|المهمة / الواجب|f|die Aufgabe
+Aufnahme|القبول / التسجيل في الروضة أو المدرسة|f|die Aufnahme
+Aufräumen|الترتيب (ترتيب الألعاب)|n|das Aufräumen
+Aufsätzen|موضوعات التعبير (الإنشاء)|pl|der Aufsatz
+Ausflüge|الرحلات القصيرة / النزهات|pl|der Ausflug
+ausgelacht|سخروا منه / ضحكوا عليه|v|auslachen (Partizip II)
+Ausnahme|الاستثناء|f|die Ausnahme
+ausnahmsweise|بشكل استثنائي (اليوم فقط)|adv|ausnahmsweise
+Ausschneiden|القصّ بالمقصّ|n|das Ausschneiden
+Austausch|التواصل وتبادل الأخبار|m|der Austausch
+backe|أخبز|v|backen
+Badekleidung|لباس السباحة|f|die Badekleidung
+Badesachen|أغراض ولباس السباحة|pl|die Badesachen
+Bärengruppe|مجموعة الدببة (اسم مجموعة أطفال في الروضة)|f|die Bärengruppe
+Bastelschere|مقصّ الأشغال اليدوية للأطفال|f|die Bastelschere
+Beck|بيك (اسم عائلة)|m|Nachname
+bedeckt|يغطّي / ساتر|v|bedecken
+Begrüßung|الترحيب / التحية|f|die Begrüßung
+beisteuern|يساهم (بطعام أو مساعدة في حفلة)|v|beisteuern
+beruhigende|مطمئن / مريح للنفس|adj|beruhigend
+beschriften|يكتب الاسم أو الملصق على الغرض|v|beschriften
+besondere|خاصّة / مميّزة|adj|besonder-
+Beurlaubung|إذن الغياب الرسمي المسبق من المدرسة|f|die Beurlaubung
+Beutel|الكيس القماشي (للملابس أو الرياضة)|m|der Beutel
+Bildungspaket|حزمة دعم التعليم والمشاركة (BuT)|n|das Bildungspaket
+Bleistift|قلم الرصاص|m|der Bleistift
+Bleistifte|أقلام الرصاص|pl|der Bleistift
+Brotdose|علبة الطعام (اللانش بوكس)|f|die Brotdose
+Buntstifte|أقلام التلوين الخشبية|pl|der Buntstift
+BuT|اختصار دعم التعليم والمشاركة (Bildung und Teilhabe)|n|Bildung und Teilhabe
+christlichen|مسيحيّ (حصة الدين المسيحي)|adj|christlich
+cremen|يدهن بالكريم (الواقي من الشمس)|v|eincremen
+Dach|السقف (تحت سقف واحد)|n|das Dach
+Datenschutz|حماية البيانات والخصوصية|m|der Datenschutz
+dauerhaft|بشكل دائم / مستمر|adv|dauerhaft
+digitale|رقميّة / إلكترونية|adj|digital
+DIN|المعيار الألماني لمقاسات الورق (مثل DIN A4)|n|DIN-Norm
+dreieckige|مثلّثة الشكل (أقلام رصاص مريحة للأطفال)|adj|dreieckig
+Dunkeln|في الظلام (im Dunkeln)|n|das Dunkel
+echten|حقيقيّ (في حركة المرور الحقيقية)|adj|echt
+eingeschult|يُقبَل / يدخل الصف الأول الابتدائي|v|einschulen (Partizip II)
+Einkaufsliste|قائمة التسوّق|f|die Einkaufsliste
+Einschulung|دخول المدرسة (أول يوم في الصف الأول)|f|die Einschulung
+Einschulungsfeier|حفل دخول المدرسة الابتدائية|f|die Einschulungsfeier
+eintägige|ليوم واحد (إذن غياب ليوم واحد)|adj|eintägig
+Eintrittsgeld|رسوم الدخول|n|das Eintrittsgeld
+Einverständniserklärung|ورقة الموافقة الخطية من الأهل|f|die Einverständniserklärung
+Einwilligung|الموافقة الخطية الرسمية|f|die Einwilligung
+einzuschätzen|لتقدير / لفهم المعنى بدقّة|v|einschätzen
+Eltern-App|تطبيق المدرسة أو الروضة للتواصل مع الأهل|f|die Eltern-App
+Elternbriefe|رسائل المدرسة أو الروضة للأهل|pl|der Elternbrief
+Empfehlungen|التوصيات / النصائح|pl|die Empfehlung
+endgültige|النهائيّ (القرار النهائي)|adj|endgültig
+engem|وثيق / قريب (في تواصل وثيق)|adj|eng
+enorm|بشكل هائل / كبير جداً|adv|enorm
+Entfernung|المسافة|f|die Entfernung
+Entlastung|التخفيف / تخفيف العبء المالي|f|die Entlastung
+entwickelt|يتطوّر / ينمو|v|sich entwickeln
+Entwicklungsgespräch|اجتماع متابعة تطور الطفل في الروضة|n|das Entwicklungsgespräch
+Erdnussallergie|حساسية الفول السوداني|f|die Erdnussallergie
+Erdnüsse|الفول السوداني|pl|die Erdnuss
+Erdnüssen|الفول السوداني (مجرور)|pl|die Erdnuss
+Ergotherapie|العلاج الوظيفي (لدعم الحركة والتركيز)|f|die Ergotherapie
+Erkrankungen|الأمراض|pl|die Erkrankung
+erstmals|لأول مرة|adv|erstmals
+Erzieherinnen|المربيات في الروضة|pl|die Erzieherin
+Erziehung|التربية|f|die Erziehung
+Erziehungsfragen|أسئلة ومسائل التربية|pl|die Erziehungsfrage
+Ethik|مادة الأخلاق (بديل لحصة الدين)|f|die Ethik
+extrem|للغاية / إلى حدّ كبير|adv|extrem
+Fachlehrer|معلّم المادة الدراسية|m|der Fachlehrer
+Fahrradhelm|خوذة الدراجة الهوائية|m|der Fahrradhelm
+Fahrradprüfung|اختبار قيادة الدراجة في الصف الرابع|f|die Fahrradprüfung
+Federmäppchen|المقلمة (حافظة الأقلام)|n|das Federmäppchen
+Feiertage|الأعياد / أيام العطل الدينية|pl|der Feiertag
+Feinmotorik|الحركات الدقيقة (إمساك القلم، القص)|f|die Feinmotorik
+Feuchttücher|المناديل المبلّلة|pl|das Feuchttuch
+Filzstifte|أقلام التلوين الفلوماستر|pl|der Filzstift
+Folgetermin|موعد المتابعة|m|der Folgetermin
+Formulierungen|الصياغات / العبارات المكتوبة|pl|die Formulierung
+Fotoerlaubnis|إذن التصوير ونشر صور الطفل|f|die Fotoerlaubnis
+Füller|قلم الحبر المدرسي|m|der Füller
+Fußweg|طريق المشي على الأقدام|m|der Fußweg
+Ganztagsschule|المدرسة ذات الدوام الكامل (المسائية)|f|die Ganztagsschule
+Garderobe|ركن تعليق الملابس في الروضة|f|die Garderobe
+Geburtstagen|أعياد الميلاد|pl|der Geburtstag
+gefährdet|مهدَّد / في خطر|adj|gefährdet
+Geflügel|الدواجن (دجاج/ديك رومي)|n|das Geflügel
+gemeinsamem|مشترك (بوفيه مشترك)|adj|gemeinsam
+gemeinsames|مشترك (فطور مشترك)|adj|gemeinsam
+gemeinschaftliche|مشتركة / جماعية (وجبة الغداء)|adj|gemeinschaftlich
+Genehmigung|الموافقة الرسمية|f|die Genehmigung
+Geodreieck|المثلث الهندسي|n|das Geodreieck
+geschubst|دَفَعَ (طفلاً آخر)|v|schubsen (Partizip II)
+Gesetz|القانون|n|das Gesetz
+gesunde|صحّية (علبة طعام صحية)|adj|gesund
+gewaltfreie|خالية من العنف (تربية)|adj|gewaltfrei
+Gleichgewicht|التوازن|n|das Gleichgewicht
+griffbereit|في متناول اليد (جاهز للاستخدام فوراً)|adj|griffbereit
+Gruppen|المجموعات|pl|die Gruppe
+Gruppenliste|قائمة المجموعة في الروضة|f|die Gruppenliste
+Gummistiefel|الحذاء المطري|pl|der Gummistiefel
+Gymnasium|المدرسة الثانوية الأكاديمية (المؤهّلة مباشرة للجامعة)|n|das Gymnasium
+Halbjahreszeugnis|شهادة منتصف العام الدراسي|n|das Halbjahreszeugnis
+Hallenboden|أرضية الصالة الرياضية|m|der Hallenboden
+Hallenschuhe|أحذية الصالة الرياضية|pl|der Hallenschuh
+Handzeichen|إشارة اليد (عند الانعطاف بالدراجة)|n|das Handzeichen
+Hauptschule|المدرسة الثانوية العملية|f|die Hauptschule
+Hausaufgabenbetreuung|الإشراف على الواجبات المنزلية|f|die Hausaufgabenbetreuung
+Hefte|الدفاتر المدرسية|pl|das Heft
+Heftumschlag|غلاف الدفتر|m|der Heftumschlag
+Heftumschläge|أغلفة الدفاتر|pl|der Heftumschlag
+hilfreichen|مفيدة (نصائح مفيدة)|adj|hilfreich
+Hilfs|في: Hilfs- und Beratungsstelle = جهة مساعدة واستشارة|f|die Hilfsstelle
+hinterlassen|يترك أثراً (خطوطاً على الأرضية)|v|hinterlassen
+Hörtest|فحص السمع|m|der Hörtest
+Hustentropfen|قطرات السعال|pl|die Hustentropfen
+idealerweise|بشكل مثالي / يُفضَّل|adv|idealerweise
+jemals|يوماً ما / على الإطلاق|adv|jemals
+jüngere|الأصغر سناً (أطفال أصغر سناً)|adj|jung (Komparativ)
+Kästchen|المربعات الصغيرة (في دفتر الحساب)|pl|das Kästchen
+keinerlei|لا ... إطلاقاً / أيّ ... على الإطلاق|pron|keinerlei
+Kinderarzt|طبيب الأطفال|m|der Kinderarzt
+kindersicher|آمن وبعيد عن متناول الأطفال|adj|kindersicher
+Kinderzuschlagbescheid|قرار استحقاق علاوة الأطفال الإضافية|m|der Bescheid
+Kita-App|تطبيق الروضة للتواصل مع الأهل|f|die Kita-App
+Kita-Ausstattung|لوازم الروضة|f|die Kita-Ausstattung
+Kita-Plätzen|مقاعد الروضة|pl|der Kita-Platz
+Klassen|الصفوف الدراسية|pl|die Klasse
+Klassenfahrten|الرحلات المدرسية|pl|die Klassenfahrt
+Klassenzimmer|غرفة الصف الدراسي|n|das Klassenzimmer
+Klebestift|قلم الصمغ اللاصق|m|der Klebestift
+kompletter|كامل (طقم ملابس كامل)|adj|komplett
+konsequente|حازمة وجادّة (استجابة حازمة)|adj|konsequent
+kontrolliere|أتفقّد / أفحص|v|kontrollieren
+Konzentration|التركيز|f|die Konzentration
+Kopfläuse|قمل الرأس|pl|die Kopflaus
+Kopfläusen|قمل الرأس (مجرور)|pl|die Kopflaus
+Kunstunterricht|حصة الرسم والفنون|m|der Kunstunterricht
+kürzeste|الأقصر (أقصر طريق مشي)|adj|kurz (Superlativ)
+lagern|يحفظ / يخزّن (الدواء بأمان)|v|lagern
+langen|طويلة (موضوعات تعبير طويلة)|adj|lang
+Lätzchen|مريلة الأكل للأطفال الصغار|n|das Lätzchen
+Laute|الأصوات اللغوية (مخارج الحروف)|pl|der Laut
+Layla|ليلى (اسم علم)|f|Vorname
+lebenswichtigen|حيويّ / ضروريّ للحياة (دواء طوارئ)|adj|lebenswichtig
+Lernförderung|دعم التعلّم / دروس التقوية|f|die Lernförderung
+Lernziel|الهدف الدراسي (النجاح في المادة)|n|das Lernziel
+Lineal|المسطرة|n|das Lineal
+Lineatur|نوع تسطير الدفتر المدرسي (حسب الصف)|f|die Lineatur
+Logopädie|علاج النطق والكلام|f|die Logopädie
+Magen-Darm-Beschwerden|مشاكل المعدة والأمعاء (إسهال/تقيؤ)|pl|die Beschwerde
+Malen|الرسم والتلوين|n|das Malen
+Malkittel|مريول الرسم (يحمي الملابس من الألوان)|m|der Malkittel
+Masernimpfung|تطعيم الحصبة|f|die Masernimpfung
+Masernimpfungen|جرعات تطعيم الحصبة|pl|die Masernimpfung
+Materialliste|قائمة اللوازم المدرسية|f|die Materialliste
+Matschhose|بنطال المطر والوحل (للّعب في الحديقة)|f|die Matschhose
+Medien|وسائل الإعلام / التواصل الاجتماعي|pl|das Medium
+meist|غالباً / في معظم الأحيان|adv|meist
+Meldepflicht|واجب الإبلاغ القانوني (عن الأمراض المعدية)|f|die Meldepflicht
+Methode|الطريقة / الأسلوب|f|die Methode
+mitbekommen|يلاحظ / ينتبه لحدوث شيء|v|mitbekommen
+Muffins|كعكات المافن الصغيرة|pl|der Muffin
+Musikschule|مدرسة الموسيقى|f|die Musikschule
+Mütze|القبعة الشتوية|f|die Mütze
+Nackenschutz|واقي الرقبة (في قبعة الشمس)|m|der Nackenschutz
+Namensschild|بطاقة / ملصق الاسم|n|das Namensschild
+Nawal|نوال (اسم علم)|f|Vorname
+Nordrhein-Westfalen|ولاية شمال الراين-وستفاليا (NRW)|n|Bundesland
+Note|العلامة / الدرجة المدرسية|f|die Note
+Notfallmedikament|دواء الطوارئ|n|das Notfallmedikament
+Notfallmedikamenten|أدوية الطوارئ|pl|das Notfallmedikament
+Notfallplan|خطة الطوارئ الطبية|m|der Notfallplan
+Oberstufe|المرحلة الثانوية العليا (المؤهّلة للـAbitur)|f|die Oberstufe
+Obstspieße|أسياخ الفواكه|pl|der Obstspieß
+OGS|الرعاية المدرسية المسائية (Offene Ganztagsschule)|f|die OGS
+OGS-Plätze|مقاعد الرعاية المسائية|pl|der OGS-Platz
+Ohrfeigen|الصفعات (الضرب على الوجه)|pl|die Ohrfeige
+passenden|مناسب (خوذة مناسبة)|adj|passend
+Pausenaufsicht|الإشراف والمراقبة في الاستراحة|f|die Pausenaufsicht
+Pinsel|فرشاة الرسم|m|der Pinsel
+Prinzip|المبدأ الأساسي|n|das Prinzip
+Produkte|المنتجات (الغذائية)|pl|das Produkt
+Pullover|الكنزة / البلوفر|m|der Pullover
+Radiergummi|الممحاة|m|der Radiergummi
+Rechenheft|دفتر الحساب / الرياضيات|n|das Rechenheft
+Rechenhefte|دفاتر الحساب / الرياضيات|pl|das Rechenheft
+rechnet|يحسب (في الرياضيات)|v|rechnen
+Rechtschreibung|الإملاء|f|die Rechtschreibung
+rechtzeitige|مبكرة / في الوقت المناسب|adj|rechtzeitig
+reflektierende|عاكسة للضوء (سترة للأمان في الظلام)|adj|reflektierend
+Reflektoren|العاكسات الضوئية|pl|der Reflektor
+Regenjacke|معطف المطر|f|die Regenjacke
+regulären|النظامي / الرسمي (حصة الرياضة الرسمية)|adj|regulär
+Religionen|الديانات|pl|die Religion
+religiöse|دينية (مناسبات/أعياد)|adj|religiös
+respektieren|يحترم|v|respektieren
+riesige|هائلة / ضخمة|adj|riesig
+Ritualen|الطقوس الدينية|pl|das Ritual
+Rückstellung|تأجيل دخول الطفل للمدرسة سنة إضافية|f|die Rückstellung
+Samar|سمر (اسم علم)|f|Vorname
+Sami|سامي (اسم علم)|m|Vorname
+sch|صوت الحرف المركّب «ش» بالألمانية|n|Laut „sch“
+Schal|الوشاح / اللفحة|m|der Schal
+schämen|يخجل / يشعر بالخجل|v|sich schämen
+Scharlach|الحمّى القرمزية (مرض معدي لدى الأطفال)|m|der Scharlach
+scheint|تشرق / تسطع (الشمس)|v|scheinen
+Schere|المقصّ|f|die Schere
+Schlafdecke|بطانية النوم الصغيرة|f|die Schlafdecke
+schlechteste|الأسوأ (العلامة الأسوأ)|adj|schlecht (Superlativ)
+Schneehose|بنطال الثلج والبرد|f|die Schneehose
+Schnellhefter|الملف البلاستيكي السريع للأوراق|m|der Schnellhefter
+Schnuller|اللّهّاية / المصّاصة|m|der Schnuller
+Schreibheft|دفتر الكتابة / اللغة|n|das Schreibheft
+Schreibhefte|دفاتر الكتابة|pl|das Schreibheft
+schrieben|كتبتم (الماضي من schreiben)|v|schreiben (Präteritum)
+schubst|يدفع (شخصاً بقوة)|v|schubsen
+Schulbuch|الكتاب المدرسي|n|das Schulbuch
+Schülerfahrkarte|تذكرة المواصلات للطلاب|f|die Schülerfahrkarte
+Schulformen|أنواع المدارس الثانوية في ألمانيا|pl|die Schulform
+Schulhof|ساحة المدرسة|m|der Schulhof
+Schuljahr|العام الدراسي / الصف الدراسي|n|das Schuljahr
+Schuljahres|العام الدراسي (مضاف إليه)|n|das Schuljahr
+Schulpflicht|إلزامية التعليم وحضور المدرسة قانونياً|f|die Schulpflicht
+Schulranzen|حقيبة المدرسة الابتدائية|m|der Schulranzen
+Schulstart|بداية العام الدراسي / المدرسة|m|der Schulstart
+Schulsystem|النظام المدرسي|n|das Schulsystem
+Schultag|اليوم الدراسي|m|der Schultag
+Schultüte|قمع الهدايا ليوم دخول المدرسة|f|die Schultüte
+Schutz|الحماية|m|der Schutz
+Schwierigkeiten|الصعوبات|pl|die Schwierigkeit
+Schwimmbrille|نظارة السباحة|f|die Schwimmbrille
+Schwimmunterricht|حصة السباحة المدرسية|m|der Schwimmunterricht
+seelische|نفسية (إيذاء نفسي)|adj|seelisch
+Seepferdchen|شهادة السباحة الأولى للأطفال في ألمانيا|n|das Seepferdchen
+Seh|في: Seh- und Hörtest = فحص النظر والسمع|m|der Sehtest
+Sekretariat|سكرتارية المدرسة|n|das Sekretariat
+Sekundarschulen|مدارس السكوندارشوله الثانوية|pl|die Sekundarschule
+sicheres|آمن / مطمئن (شعور بالأمان)|adj|sicher
+Socken|الجوارب|pl|die Socke
+Sohlen|نعال الأحذية|pl|die Sohle
+Sommerfest|حفلة الصيف (في الروضة أو المدرسة)|n|das Sommerfest
+Sommerfeste|حفلات الصيف|pl|das Sommerfest
+Sonnencreme|الكريم الواقي من الشمس|f|die Sonnencreme
+Sonnenhut|قبعة الشمس|m|der Sonnenhut
+Sozial|في: Arbeits- und Sozialverhalten = السلوك الدراسي والاجتماعي|n|das Sozialverhalten
+sozialen|اجتماعية (وسائل التواصل الاجتماعي)|adj|sozial
+Sozialverhalten|السلوك الاجتماعي (في الصف)|n|das Sozialverhalten
+Spielgruppen|مجموعات اللعب|pl|die Spielgruppe
+Spielsachen|الألعاب|pl|die Spielsachen
+Spielsituationen|مواقف اللعب بين الأطفال|pl|die Spielsituation
+Sport-Burkini|لباس سباحة رياضي محتشم (بوركيني رياضي)|m|der Sport-Burkini
+Sporthose|بنطال الرياضة|f|die Sporthose
+Sporttag|يوم الرياضة في الروضة|m|der Sporttag
+Sportunterricht|حصة الرياضة المدرسية|m|der Sportunterricht
+Sprachentwicklung|تطوّر اللغة لدى الطفل|f|die Sprachentwicklung
+Städte|المدن|pl|die Stadt
+stärkt|يقوّي / يعزّز|v|stärken
+startet|يبدأ|v|starten
+stattfindet|يُقام / يحدث|v|stattfinden
+Stift|القلم|m|der Stift
+Stifte|الأقلام|pl|der Stift
+stimme|أتفق مع (مع zu: zustimmen)|v|zustimmen
+Stofftier|الدمية القماشية|n|das Stofftier
+stolz|فخور|adj|stolz
+Stopp-Regel|قاعدة التوقّف لوضع الحدود بين الأطفال|f|die Stopp-Regel
+Strafen|العقوبات|pl|die Strafe
+Strang|في: am selben Strang ziehen = يعملان معاً في نفس الاتجاه|m|der Strang
+Streifen|خطوط / آثار سوداء على الأرضية|pl|der Streifen
+symptomfrei|خالٍ من الأعراض|adj|symptomfrei
+Taschentücher|المناديل الورقية|pl|das Taschentuch
+teilnimmt|يشارك في|v|teilnehmen
+Textmarker|قلم التحديد الفسفوري|m|der Textmarker
+Textzeugnisse|الشهادات الوصفية المكتوبة (بدون علامات رقمية)|pl|das Textzeugnis
+Tierpark|حديقة الحيوانات|m|der Tierpark
+Tintenkiller|ممحاة الحبر|m|der Tintenkiller
+Tintenpatrone|خرطوشة الحبر لقلم الفُلر|f|die Tintenpatrone
+Tonpapier|الورق المقوّى الملوّن للأشغال اليدوية|n|das Tonpapier
+Trinkflasche|قارورة الماء|f|die Trinkflasche
+Turnbeutel|حقيبة ملابس الرياضة|m|der Turnbeutel
+Turnhalle|صالة الرياضة المدرسية|f|die Turnhalle
+U-Heft|دفتر فحوصات الأطفال الدورية الأصفر (U1–U9)|n|das U-Heft
+U-Untersuchung|فحص الأطفال الوقائي الدوري|f|die U-Untersuchung
+Überforderung|الإرهاق الشديد / عدم القدرة على التحمّل|f|die Überforderung
+überschreitet|يتجاوز (مسافة معيّنة)|v|überschreiten
+Umschläge|أغلفة الدفاتر|pl|der Umschlag
+unterschriebene|موقَّعة (ورقة موافقة موقّعة)|adj|unterschrieben
+unterschriebenen|موقَّع (الورقة الموقّعة)|adj|unterschrieben
+Unterwäsche|الملابس الداخلية|f|die Unterwäsche
+verabreichen|يُعطي (دواءً لمريض أو طفل)|v|verabreichen
+Vergabe|توزيع ومنح (المقاعد)|f|die Vergabe
+Verkehrsregeln|قواعد المرور|pl|die Verkehrsregel
+verkehrssicher|آمن ومستوفٍ لشروط المرور (للدراجة)|adj|verkehrssicher
+Verletzungen|الإيذاء / الإصابات|pl|die Verletzung
+Verordnung|الوصفة / التحويل الطبي للعلاج|f|die Verordnung
+verreisen|يسافر (في إجازة)|v|verreisen
+versteht|يفهم|v|verstehen
+Vertrauensperson|شخص الثقة (الذي يلجأ إليه الطالب)|f|die Vertrauensperson
+vorbildlich|مثاليّ / يُحتذى به|adj|vorbildlich
+Vorsorgeuntersuchungen|الفحوصات الوقائية الدورية|pl|die Vorsorgeuntersuchung
+vortäuschen|يتظاهر بـ (يدّعي المرض مثلاً)|v|vortäuschen
+Vorwürfe|اللوم / العتاب|pl|der Vorwurf
+Wachsmalstifte|أقلام التلوين الشمعية|pl|der Wachsmalstift
+währenddessen|في هذه الأثناء|adv|währenddessen
+Wasserbecher|كوب الماء (للألوان المائية)|m|der Wasserbecher
+Wasserfarbkasten|علبة الألوان المائية|m|der Wasserfarbkasten
+Websites|المواقع الإلكترونية|pl|die Website
+weggenommen|أخذه منه عنوةً|v|wegnehmen (Partizip II)
+weicher|طريّ / ناعم (ممحاة طرية)|adj|weich
+Windel|الحفاضة|f|die Windel
+Windpocken|جدري الماء (مرض معدي لدى الأطفال)|pl|die Windpocken
+Wortschatz|الحصيلة اللغوية / المفردات|m|der Wortschatz
+Yara|يارا (اسم علم)|f|Vorname
+Zeichenblock|دفتر الرسم الكبير|m|der Zeichenblock
+Zeugnisgespräch|حديث الشهادة المدرسية مع المعلمة|n|das Zeugnisgespräch
+Zirkel|الفرجار الهندسي|m|der Zirkel
+zurückkommt|يعود / يرجع|v|zurückkommen
+Zusammenarbeit|التعاون|f|die Zusammenarbeit
+Zutaten|المكوّنات الغذائية|pl|die Zutat
+Zutatenliste|قائمة المكوّنات الغذائية|f|die Zutatenliste
 Schei|(بداية كلمة Scheibenkleister/Scheiße)|int|
 Cybermobbing|تنمّر إلكتروني|n|
 falsch|خطأ|adj|

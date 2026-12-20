@@ -1,12 +1,12 @@
 {
-  "contentVersion": 19,
+  "contentVersion": 20,
   "minNativeVersion": 8,
   "notes": "",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "cb61768dfdf5975b2b8a8f39f95457fb3d7956039f4844cf9337dd46d2196e89",
+      "sha256": "7b4a3bf295b8de7ba4ded24f76a92eab25fe832e696c1351b4dca82f7623ac30",
       "size": 2220
     },
     {
@@ -16,13 +16,13 @@
     },
     {
       "path": "js/core.js",
-      "sha256": "138043229de33152018749fb4e54d486bfb28a84e6527cee264ee12084cfcf42",
+      "sha256": "28ed7e8c8d3ceb399f2a6acfaeb38881495a964b7684e468a41d5798f6ebb867",
       "size": 12553
     },
     {
       "path": "js/app.js",
-      "sha256": "9432e7acfd467914bc9d6870db4f968d877e4e1ee8c7383e65873027698e4311",
-      "size": 224427
+      "sha256": "89910f617da5ae971a75548dd021ac194f604e76d4bdbe444526c170ae077be5",
+      "size": 224950
     },
     {
       "path": "data/amt.js",
@@ -31,13 +31,13 @@
     },
     {
       "path": "data/audio.js",
-      "sha256": "6c72c5e4f07631c50f9bab6b02fe868d9006ea6a00289e6a56e46a03ff4bd4e8",
-      "size": 4887
+      "sha256": "3d8dc26519c78f484dc7beace816bf8ad9b22331b422fecb4b2d58c85f5e8563",
+      "size": 5131
     },
     {
       "path": "data/catalog.js",
-      "sha256": "1170eec9be06ba2eb44fd708852cc12000cf2659839fe231e9e1ba1578329523",
-      "size": 120946
+      "sha256": "835d87527134596fbf54d7a8abb22a09b14e628db7b9b064fff25c3303e8ebf0",
+      "size": 130049
     },
     {
       "path": "data/chunks.js",
@@ -76,8 +76,8 @@
     },
     {
       "path": "data/lexicon2.js",
-      "sha256": "0d694ce413be285282be9a38b4c90deb96311225ca8c7e97a85ae630400616c3",
-      "size": 238034
+      "sha256": "7221b6b03d15c10b1c153ea087a7cf65efaa44746eda7d380180dcb55730ae61",
+      "size": 261529
     },
     {
       "path": "data/list_abk.js",
@@ -95,6 +95,11 @@
       "size": 39993
     },
     {
+      "path": "data/list_kinder.js",
+      "sha256": "76a76004cfff7c79d67e864e22661323317785ee385a026e726053421da2e02f",
+      "size": 25606
+    },
+    {
       "path": "data/list_umgang.js",
       "sha256": "8084b32557b0fcb9d71576b60e0df998106f044c191ebff1634379705841f00d",
       "size": 136771
@@ -106,13 +111,18 @@
     },
     {
       "path": "data/meta.js",
-      "sha256": "f7d7e804c72a0c1b30c981c74c9654606a19b6c34551cc3cbc9ccb7a2ddff59e",
-      "size": 10897
+      "sha256": "a588b5d71f0ed6a036a9c2f29cea85767eb981aff88f64a061832df28fcb9122",
+      "size": 11983
     },
     {
       "path": "data/phrases.js",
       "sha256": "921c4b1c3effdb777f36a9636b8e9d166da0324b7dea2daf3ef6e687a4be4146",
       "size": 3799
+    },
+    {
+      "path": "data/req.js",
+      "sha256": "73ba509adab1431c3f9223bd7ce5e052e3c2df9e9626a566ee4417a9d537a74b",
+      "size": 115969
     },
     {
       "path": "data/top.js",
@@ -121,8 +131,8 @@
     },
     {
       "path": "data/wordaudio.js",
-      "sha256": "3250850b20cf6d1370bdbf48c0a99f392a1100ad843a0b0ad1b4a413415bd6ae",
-      "size": 154525
+      "sha256": "a27d7ba9f056155061ff52e81b20496945d928f48a9ea9f8ef08887355e910e7",
+      "size": 162827
     },
     {
       "path": "assets/icons/sprite.js",

@@ -1,0 +1,289 @@
+# المحادثات التي تم طلبها — الجزء 1: الروضة وحياة الطفل اليومية (req01–req09)
+
+=== req01 | 1 | schule | Kita: Abholberechtigung und tägliche Übergabe | الروضة: المخوّلون بالاستلام والتسليم اليومي
+@ السيدة ندى تتحدث مع مربية ابنها في الروضة لتحديد الأشخاص المخوّلين باستلام الطفل، وشرح عادات الطفل اليومية في النوم والأكل.
+A = Frau Krüger | مربية في الروضة | f
+B = Nada | أم | f
+A: Guten Morgen, Frau Nada! | Wie war die Nacht bei Adam? | Hat er gut geschlafen? || صباح الخير يا سيدة ندى! | كيف كانت الليلة عند آدم؟ | هل نام جيداً؟
+B: Guten Morgen, Frau Krüger! | Ja, er hat gut geschlafen, nur heute Morgen war er etwas müde. || صباح الخير يا سيدة كروغر! | نعم، نام جيداً، فقط صباح اليوم كان متعباً قليلاً.
+A: Gut, dass Sie Bescheid sagen — dann achten wir darauf, dass er mittags in Ruhe schläft. | Wer holt ihn heute Nachmittag ab? || جيد أنكِ تخبريننا — عندها ننتبه إلى أن ينام ظهراً بهدوء. | من سيستلمه بعد ظهر اليوم؟
+B: Heute holt ihn ausnahmsweise mein Bruder ab, weil ich einen Arzttermin habe. | Muss ich dafür etwas ausfüllen? || اليوم سيستلمه أخي استثناءً لأن لديّ موعد طبيب. | هل يجب أن أملأ شيئاً من أجل ذلك؟
+A: Ja, unbedingt! | Wir dürfen Kinder nur an Personen übergeben, die schriftlich auf der Abholberechtigung stehen. || نعم، بكل تأكيد! | لا يُسمح لنا بتسليم الأطفال إلا لأشخاص مكتوبة أسماؤهم خطياً في ورقة التفويض بالاستلام (Abholberechtigung).
+B: Verstanden, das gibt mir auch ein sicheres Gefühl. | Soll mein Bruder beim ersten Mal seinen Ausweis zeigen? || مفهوم، وهذا يعطيني أيضاً شعوراً بالأمان. | هل ينبغي لأخي أن يُظهر هويته في المرة الأولى؟
+A: Genau, bitte sagen Sie ihm, dass er seinen Personalausweis mitbringt. | Und tragen Sie ihn am besten gleich in unser Formular ein. || بالضبط، أخبريه من فضلكِ أن يحضر بطاقته الشخصية. | ومن الأفضل أن تسجّليه فوراً في استمارتنا.
+B: Gern! | Noch eine kleine Sache: Adam braucht zum Einschlafen immer sein kleines Stofftier aus dem Rucksack. || بكل سرور! | وشيء صغير آخر: آدم يحتاج دائماً عند النوم إلى دميته القماشية الصغيرة من حقيبة الظهر.
+A: Danke für den Hinweis! | Bitte beschriften Sie das Stofftier und seine Kleidung kurz mit seinem Namen, damit nichts verloren geht. || شكراً على المعلومة! | من فضلكِ اكتبي اسمه باختصار على الدمية وعلى ملابسه حتى لا يضيع شيء.
+B: Das mache ich heute Abend direkt. | Bis heute Nachmittag, Frau Krüger! || سأفعل ذلك مساء اليوم فوراً. | أراكِ بعد الظهر يا سيدة كروغر!
+p: auf der Abholberechtigung stehen = يكون اسمه في تفويض الاستلام
+p: ein sicheres Gefühl geben = يعطي شعوراً بالأمان
+p: beim ersten Mal den Ausweis zeigen = يُظهر الهوية في المرة الأولى
+p: mit dem Namen beschriften = يكتب الاسم عليه
+p: damit nichts verloren geht = حتى لا يضيع شيء
+p: ausnahmsweise = بشكل استثنائي (اليوم فقط)
+v: die Abholberechtigung, -en = تفويض استلام الطفل من الروضة
+v: die Übergabe, -n = التسليم والاستلام
+v: ausnahmsweise = استثناءً
+v: das Stofftier, -e = الدمية القماشية
+v: beschriften = يكتب الاسم/الملصق عليه
+v: der Hinweis, -e = الملاحظة / الإشارة
+tip: في ألمانيا لا تسلّم الروضة الطفل لأي شخص — حتى الجدة أو العم أو صديق العائلة — إلا إذا كان اسمه مكتوباً في «Abholberechtigung» مع إبراز الهوية عند الاستلام لأول مرة. واكتب اسم طفلك على كل قطعة ملابس وعلبة طعام.
+q: Warum holt heute der Bruder das Kind ab? || لماذا يستلم الأخ الطفل اليوم؟ || Weil die Mutter im Urlaub ist ;; *Weil die Mutter einen Arzttermin hat ;; Weil der Bruder in der Kita arbeitet || لأن الأم لديها موعد عند الطبيب.
+q: Was muss der Bruder beim ersten Abholen mitbringen? || ماذا يجب أن يحضر الأخ معه عند الاستلام لأول مرة؟ || Ein Geschenk ;; *Seinen Personalausweis ;; Einen Ball || بطاقته الشخصية للتحقق من الهوية.
+q: Warum soll Frau Nada das Stofftier beschriften? || لماذا ينبغي كتابة الاسم على الدمية والملابس؟ || Weil es schöner aussieht ;; *Damit nichts verloren geht ;; Weil es Pflicht für den Arzt ist || حتى لا تضيع أغراض الطفل.
+t: Ergänzen Sie: „Wir dürfen Kinder nur an Personen übergeben, die auf der … stehen.“ || أكمل || abholberechtigung || Abholberechtigung || «Abholberechtigung» = ورقة التفويض بالاستلام.
+
+=== req02 | 1 | schule | Kita: Essen, Allergien und kein Schweinefleisch | الروضة: الطعام والحساسية وعدم أكل لحم الخنزير
+@ السيد كريم يتحدث مع مديرة الروضة قبل بدء ابنته ليلى، ليوضح أنها لا تأكل لحم الخنزير ولا الجيلاتين ولديها حساسية من الفول السوداني.
+A = Kita-Leiterin | مديرة الروضة | f
+B = Karim | أب | m
+A: Guten Tag, Herr Karim! | Bevor Layla nächste Woche startet, gehen wir noch kurz das Thema Essen durch. || نهارك سعيد يا سيد كريم! | قبل أن تبدأ ليلى الأسبوع القادم، نراجع سريعاً موضوع الطعام.
+B: Guten Tag! | Das ist uns sehr wichtig: Unsere Familie isst kein Schweinefleisch und keine Gelatine vom Schwein. || نهاركِ سعيد! | هذا مهم جداً لنا: عائلتنا لا تأكل لحم الخنزير ولا الجيلاتين المشتق من الخنزير.
+A: Kein Problem! | In unserer Kita gibt es jeden Tag eine vegetarische Alternative oder Geflügel ohne Schweinefleisch. || لا مشكلة! | في روضتنا يوجد كل يوم بديل نباتي أو دواجن بدون لحم خنزير.
+B: Das ist wunderbar. | Achten die Erzieherinnen auch bei Gummibärchen oder Kuchen auf Geburtstagen darauf? || هذا رائع. | وهل تنتبه المربيات لذلك أيضاً في حلوى الجيلي أو الكيك في أعياد الميلاد؟
+A: Ja, wir tragen das deutlich in unsere Gruppenliste ein. | Wenn Kinder Süßigkeiten mitbringen, prüfen wir immer die Zutatenliste. || نعم، نسجّل ذلك بوضوح في قائمة المجموعة. | وعندما يحضر الأطفال حلويات، نفحص دائماً قائمة المكوّنات.
+B: Außerdem hat Layla eine starke Erdnussallergie. | Sie darf gar keine Erdnüsse und keine Produkte mit Spuren von Erdnüssen essen. || وإضافة إلى ذلك لدى ليلى حساسية شديدة من الفول السوداني. | لا يُسمح لها بتناول الفول السوداني أبداً ولا منتجات فيها آثار من الفول السوداني.
+A: Danke, dass Sie das sofort sagen! | Bei einer starken Allergie brauchen wir ein ärztliches Attest und einen Notfallplan vom Kinderarzt. || شكراً لأنك تقول ذلك فوراً! | عند وجود حساسية شديدة نحتاج إلى تقرير طبي وخطة طوارئ من طبيب الأطفال.
+B: Den Notfallplan vom Kinderarzt habe ich schon dabei. | Wie läuft es mit dem Frühstück — geben wir eine Brotdose von zu Hause mit? || خطة الطوارئ من طبيب الأطفال معي بالفعل. | وكيف يجري أمر الفطور — هل نرسل علبة طعام من البيت؟
+A: Genau, bitte eine gesunde Brotdose ohne Süßigkeiten und eine Trinkflasche mit Wasser. | Obst schneiden wir jeden Vormittag frisch in der Gruppe. || بالضبط، من فضلك علبة فطور صحية بدون حلويات وقارورة ماء. | والفواكه نقطّعها طازجة كل صباح في المجموعة.
+B: Super, dann ist alles gut organisiert! | Vielen Dank! || رائع، إذن كل شيء منظّم جيداً! | شكراً جزيلاً!
+p: kein Schweinefleisch und keine Gelatine = لا لحم خنزير ولا جيلاتين
+p: eine vegetarische Alternative = بديل نباتي
+p: die Zutatenliste prüfen = يفحص قائمة المكوّنات
+p: eine starke Allergie haben = لديه حساسية شديدة
+p: ein ärztliches Attest = تقرير طبي
+p: eine gesunde Brotdose mitgeben = يرسل معه علبة فطور صحية
+v: das Schweinefleisch = لحم الخنزير
+v: die Gelatine = الجيلاتين
+v: die Zutatenliste, -n = قائمة المكوّنات
+v: die Erdnussallergie = حساسية الفول السوداني
+v: das Attest, -e = الشهادة / التقرير الطبي
+v: die Brotdose, -n = علبة الطعام (اللانش بوكس)
+tip: عند تسجيل الطفل في الروضة أو المدرسة، أبلغهم خطياً بـ«kein Schweinefleisch, keine Gelatine» وبأي حساسية طعام مع تقرير من طبيب الأطفال. وفي معظم الروضات يُمنع وضع الشوكولاتة أو العصائر السكرية في علبة الفطور (Brotdose).
+q: Was isst Laylas Familie nicht? || ماذا لا تأكل عائلة ليلى؟ || Kein Obst ;; *Kein Schweinefleisch und keine Gelatine vom Schwein ;; Kein Brot || لا لحم خنزير ولا جيلاتين منه.
+q: Was braucht die Kita bei einer starken Allergie? || ماذا تحتاج الروضة عند وجود حساسية شديدة؟ || Nur ein Foto ;; *Ein ärztliches Attest und einen Notfallplan vom Kinderarzt ;; Einen Kuchen || تقريراً طبياً وخطة طوارئ من طبيب الأطفال.
+q: Was soll in der Brotdose sein? || ماذا ينبغي أن يكون في علبة الفطور؟ || Viele Süßigkeiten ;; *Ein gesundes Frühstück ohne Süßigkeiten ;; Cola || فطور صحي بدون حلويات.
+t: Ergänzen Sie: „Wir prüfen immer die … .“ || أكمل || zutatenliste || Zutatenliste || «Zutatenliste» = قائمة المكوّنات.
+
+=== req03 | 2 | schule | Kita: Krankmeldung, Meldepflicht und Kopfläuse | الروضة: الإبلاغ عن المرض والأمراض المعدية والقمل
+@ السيدة سارة تتصل بالروضة صباحاً للإبلاغ عن مرض ابنها وتستفسر عن قواعد الأمراض المعدية (مثل القمل أو الإسهال) ومتى يُسمح له بالعودة.
+A = Erzieherin | مربية في الروضة | f
+B = Sara | أم | f
+A: Kita Sonnenschein, guten Morgen! || روضة زوننشاين، صباح الخير!
+B: Guten Morgen! | Hier ist Sara, die Mutter von Sami aus der Bärengruppe. | Sami hat seit heute Nacht Fieber und Durchfall und kann heute leider nicht kommen. || صباح الخير! | معكِ سارة، والدة سامي من مجموعة الدببة. | سامي عنده منذ الليلة الماضية حرارة وإسهال ولن يستطيع الحضور اليوم للأسف.
+A: Oh, der Arme! | Danke, dass Sie vor acht Uhr anrufen oder über die Kita-App Bescheid geben. | Gute Besserung für Sami! || أوه، مسكين! | شكراً لأنكِ تتصلين قبل الساعة الثامنة أو تبلغين عبر تطبيق الروضة. | بالشفاء العاجل لسامي!
+B: Danke schön! | Wann darf er denn wieder in die Kita kommen? || شكراً جزيلاً! | متى يُسمح له بالعودة إلى الروضة؟
+A: Bei Fieber oder Magen-Darm-Beschwerden muss ein Kind mindestens 48 Stunden symptomfrei sein, bevor es zurückkommt — damit sich keine anderen Kinder anstecken. || عند الحرارة أو مشاكل المعدة والأمعاء يجب أن يكون الطفل خالياً من الأعراض لمدة 48 ساعة على الأقل قبل أن يعود — حتى لا يُعدي الأطفال الآخرين.
+B: Brauchen wir dafür ein Attest vom Kinderarzt? || هل نحتاج من أجل ذلك إلى تقرير من طبيب الأطفال؟
+A: Bei einer normalen Erkältung nicht. | Aber bei bestimmten ansteckenden Krankheiten — zum Beispiel Windpocken, Scharlach oder Kopfläusen — gilt die Meldepflicht. || عند زكام عادي لا. | لكن في أمراض معدية معيّنة — مثل جدري الماء أو الحمّى القرمزية أو قمل الرأس — ينطبق واجب الإبلاغ (Meldepflicht).
+B: Muss ich der Kita also sofort Bescheid sagen, wenn ein Kind Kopfläuse hat? || هل يجب إذن أن أبلغ الروضة فوراً إذا أصيب الطفل بقمل الرأس؟
+A: Ja, bitte unbedingt! | Niemand muss sich dafür schämen, Kopfläuse kommen in jeder Kita mal vor. | Nach der Behandlung mit einem speziellen Mittel aus der Apotheke darf das Kind meist schnell wieder kommen. || نعم، من فضلكِ بالتأكيد! | لا أحد يجب أن يخجل من ذلك، فقمل الرأس يحدث في كل روضة أحياناً. | وبعد العلاج بمستحضر خاص من الصيدلية يُسمح للطفل غالباً بالعودة سريعاً.
+B: Das ist gut zu wissen! | Ich melde mich über die Kita-App, sobald es Sami wieder besser geht. || جيد أن أعرف ذلك! | سأتواصل عبر تطبيق الروضة حالما يتحسّن سامي.
+p: vor acht Uhr Bescheid geben = يبلغ قبل الساعة الثامنة صباحاً
+p: symptomfrei sein = يكون خالياً من الأعراض
+p: sich anstecken = يُصاب بالعدوى
+p: es gilt die Meldepflicht = ينطبق واجب الإبلاغ القانوني
+p: sich nicht dafür schämen = لا يخجل من ذلك
+p: über die Kita-App melden = يبلغ عبر تطبيق الروضة
+v: die Meldepflicht = واجب الإبلاغ (عن الأمراض المعدية)
+v: ansteckend = مُعدٍ
+v: symptomfrei = خالٍ من الأعراض
+v: die Windpocken (Pl.) = جدري الماء
+v: der Scharlach = الحمّى القرمزية
+v: die Kopfläuse (Pl.) = قمل الرأس
+tip: في ألمانيا يُطلب الإبلاغ عن غياب الطفل قبل الساعة 8 صباحاً (بالهاتف أو عبر تطبيق الروضة/المدرسة مثل Sdui أو Kita-App). وبموجب قانون الحماية من العدوى (Infektionsschutzgesetz)، يجب إبلاغ الروضة فوراً عند وجود أمراض معدية أو قمل الرأس.
+q: Wann soll man ein krankes Kind in der Kita abmelden? || متى ينبغي الإبلاغ عن غياب الطفل المريض؟ || Erst am nächsten Tag ;; *Vor acht Uhr morgens per Telefon oder Kita-App ;; Gar nicht || صباحاً قبل الساعة الثامنة.
+q: Wie lange muss Sami nach Fieber oder Durchfall symptomfrei sein? || كم يجب أن يبقى سامي خالياً من الأعراض بعد الحرارة أو الإسهال؟ || Zwei Stunden ;; *Mindestens 48 Stunden ;; Zwei Monate || 48 ساعة على الأقل لمنع العدوى.
+q: Was gilt bei Windpocken, Scharlach oder Kopfläusen? || ماذا ينطبق عند جدري الماء أو الحمّى القرمزية أو القمل؟ || Man sagt nichts ;; *Es gilt die Meldepflicht gegenüber der Kita ;; Die Kita schließt für immer || يجب إبلاغ الروضة فوراً.
+t: Ergänzen Sie: „Bei ansteckenden Krankheiten gilt die … .“ || أكمل || meldepflicht || Meldepflicht || «Meldepflicht» = واجب الإبلاغ.
+
+=== req04 | 2 | schule | Kita: Sommerfest, Ausflug und höflich Grenzen erklären | الروضة: حفلة الصيف والرحلة وتوضيح حدود الأهل بلباقة
+@ السيدة هدى تتحدث مع مربية الروضة حول حفلة الصيف وورقة الموافقة على الرحلة، وتوضح بلباقة واحترام كيف تشارك عائلتها في المناسبات.
+A = Frau Brandt | مربية في الروضة | f
+B = Huda | أم | f
+A: Hallo, Frau Huda! | Nächsten Freitag machen wir unseren Ausflug in den Tierpark. | Haben Sie die Einverständniserklärung schon unterschrieben? || مرحباً يا سيدة هدى! | يوم الجمعة القادم سنقوم برحلتنا إلى حديقة الحيوانات. | هل وقّعتِ بالفعل على ورقة الموافقة (Einverständniserklärung)؟
+B: Hallo, Frau Brandt! | Ja, hier ist der unterschriebene Zettel, und die fünf Euro Eintrittsgeld habe ich auch dabei. || مرحباً يا سيدة براندت! | نعم، هذه هي الورقة الموقّعة، ومعي أيضاً الخمسة يورو لرسوم الدخول.
+A: Perfekt, danke! | Und am Monatsende ist unser Sommerfest mit gemeinsamem Buffet. | Möchten Sie vielleicht etwas beisteuern? || ممتاز، شكراً! | وفي نهاية الشهر لدينا حفلة الصيف مع بوفيه مشترك. | هل ترغبين ربما بالمساهمة بشيء؟
+B: Sehr gern! | Ich backe gern Fladenbrot und mache einen frischen Salat — ich schreibe auch eine kleine Karte mit allen Zutaten dazu. || بكل سرور! | أخبز بكل سرور خبزاً مسطحاً وأعدّ سلطة طازجة — وسأكتب أيضاً بطاقة صغيرة بكل المكوّنات معها.
+A: Das ist eine tolle Idee, besonders wegen der Allergien! | Und nächsten Monat feiert Ihr Sohn ja seinen fünften Geburtstag — möchten Sie etwas für die Gruppe mitbringen? || هذه فكرة رائعة، خصوصاً بسبب الحساسية! | والشهر القادم يحتفل ابنكِ بعيد ميلاده الخامس — هل ترغبين بإحضار شيء للمجموعة؟
+B: Ja, gern Obstspieße oder kleine Muffins ohne Gelatine. | Darf ich noch etwas offen und freundlich ansprechen? || نعم، بكل سرور أسياخ فواكه أو كعكات صغيرة بدون جيلاتين. | هل أستطيع أن أتحدّث بصراحة ولطف عن أمر آخر؟
+A: Natürlich, immer gern! || بالطبع، دائماً بكل سرور!
+B: Wir freuen uns immer sehr über Sommerfeste, Ausflüge und gemeinsames Frühstück. | Bei religiösen Festen anderer Religionen möchten wir aber, dass unser Sohn nicht an religiösen Ritualen teilnimmt. | Können wir das vorher immer kurz absprechen? || نحن نسعد دائماً كثيراً بحفلات الصيف والرحلات والفطور المشترك. | لكن في الأعياد الدينية للديانات الأخرى نرغب ألا يشارك ابننا في الطقوس الدينية. | هل يمكننا دائماً التنسيق حول ذلك مسبقاً باختصار؟
+A: Danke, dass Sie das so offen und respektvoll sagen! | Selbstverständlich respektieren wir Ihre Wünsche und informieren Sie vor jedem Fest rechtzeitig. || شكراً لأنكِ تقولين ذلك بهذه الصراحة والاحترام! | بالطبع نحترم رغباتكم ونبلغكم قبل كل مناسبة في الوقت المناسب.
+B: Vielen Dank für Ihr Verständnis! | Das bedeutet uns viel. || شكراً جزيلاً على تفهّمكِ! | هذا يعني لنا الكثير.
+p: die Einverständniserklärung unterschreiben = يوقّع على ورقة الموافقة
+p: etwas zum Buffet beisteuern = يساهم بشيء في البوفيه المشترك
+p: eine Karte mit allen Zutaten = بطاقة فيها كل المكوّنات
+p: offen und freundlich ansprechen = يتحدّث بصراحة ولطف
+p: vorher kurz absprechen = ينسّق مسبقاً باختصار
+p: Vielen Dank für Ihr Verständnis! = شكراً جزيلاً على تفهّمك!
+v: die Einverständniserklärung, -en = ورقة الموافقة الخطية من الأهل
+v: das Eintrittsgeld = رسوم الدخول
+v: das Sommerfest, -e = حفلة الصيف
+v: beisteuern = يساهم (بطعام أو مساعدة)
+v: das Ritual, -e = الطقس الديني
+v: respektvoll = باحترام ولباقة
+tip: في الروضات الألمانية، الحديث المباشر الهادئ والمهذّب مع المربية حول مشاركة الطفل في الأنشطة والمناسبات يُستقبل عادةً بتقدير واحترام. واحرص دائماً على إرجاع «Einverständniserklärung» موقّعة قبل موعد الرحلة.
+q: Was gibt Frau Huda der Erzieherin für den Tierpark-Ausflug? || ماذا تعطي السيدة هدى للمربية من أجل رحلة حديقة الحيوانات؟ || Einen Rucksack ;; *Die unterschriebene Einverständniserklärung und fünf Euro Eintrittsgeld ;; Ein Fahrrad || ورقة الموافقة الموقّعة ورسوم الدخول.
+q: Warum schreibt sie beim Sommerfest eine Karte mit den Zutaten? || لماذا تكتب بطاقة بالمكوّنات في حفلة الصيف؟ || Für ein Spiel ;; *Wegen möglicher Allergien bei anderen Kindern ;; Weil es Pflicht ist || بسبب احتمالية وجود حساسية لدى الأطفال.
+q: Wie reagiert die Erzieherin auf den Wunsch der Eltern? || كيف تتفاعل المربية مع رغبة الأهل؟ || Sie wird böse ;; *Sie dankt für die Offenheit und respektiert den Wunsch ;; Sie sagt nichts || تشكرهم على صراحتهم وتحترم رغبتهم.
+t: Ergänzen Sie: „Haben Sie die … schon unterschrieben?“ || أكمل || einverständniserklärung || Einverständniserklärung || «Einverständniserklärung» = ورقة الموافقة.
+
+=== req05 | 2 | schule | Kita: Entwicklungsgespräch, Sprachförderung und Logopädie | الروضة: اجتماع التطور ودعم اللغة وعلاج النطق
+@ السيد طارق يحضر اجتماع التطور السنوي (Entwicklungsgespräch) لابنته في الروضة، ويناقش مع المربية تطورها اللغوي والاجتماعي وإمكانية دعم النطق.
+A = Frau Sommer | مربية مسؤولة عن المجموعة | f
+B = Tariq | أب | m
+A: Schön, dass Sie heute zum Entwicklungsgespräch gekommen sind, Herr Tariq! | Wir schauen gemeinsam, wie sich Yara entwickelt. || جميل أنك جئتَ اليوم إلى اجتماع التطور يا سيد طارق! | سننظر معاً في كيفية تطوّر يارا.
+B: Guten Tag, Frau Sommer! | Ich bin sehr gespannt — wie fühlt sie sich denn in der Gruppe? || نهاركِ سعيد يا سيدة زومر! | أنا متحمّس جداً لمعرفة ذلك — كيف تشعر في المجموعة؟
+A: Sozial ist Yara wunderbar: Sie spielt gern mit anderen Kindern, teilt Spielsachen und hilft beim Aufräumen. || اجتماعياً يارا رائعة: تحب اللعب مع الأطفال الآخرين، وتشارك الألعاب، وتساعد في الترتيب.
+B: Das freut mich sehr zu hören! | Und wie sieht es mit der deutschen Sprache aus? || يسعدني جداً سماع ذلك! | وكيف الوضع بالنسبة للغة الألمانية؟
+A: Sie versteht schon fast alles auf Deutsch. | Beim Sprechen ist sie noch etwas schüchtern, und manche Laute wie „sch“ oder „r“ fallen ihr noch schwer. || هي تفهم تقريباً كل شيء بالألمانية. | لكن عند التحدّث ما زالت خجولة قليلاً، وبعض الأصوات مثل «sch» أو «r» ما زالت صعبة عليها.
+B: Zu Hause sprechen wir Arabisch, damit sie ihre Muttersprache gut lernt. | Ist das ein Problem? || في البيت نتحدّث العربية حتى تتعلّم لغتها الأم جيداً. | هل هذا يسبّب مشكلة؟
+A: Nein, im Gegenteil! | Eine starke Muttersprache hilft beim Deutschlernen sehr. | Lesen Sie ihr gern jeden Tag auf Arabisch vor, und wir fördern ihr Deutsch hier in der Kita. || لا، بالعكس! | اللغة الأم القوية تساعد كثيراً في تعلّم الألمانية. | اقرؤوا لها يومياً بالعربية بكل سرور، ونحن ندعم ألمانيتها هنا في الروضة.
+B: Gibt es zusätzlich eine besondere Sprachförderung oder sollten wir zur Logopädie gehen? || هل يوجد بالإضافة إلى ذلك دعم لغوي خاص، أم ينبغي أن نذهب إلى علاج النطق (Logopädie)؟
+A: Yara nimmt ab nächsten Monat zweimal pro Woche an unserer kostenlosen Alltags-Sprachförderung teil. | Und wegen der Aussprache der Laute fragen Sie am besten bei der nächsten U-Untersuchung den Kinderarzt nach einer Verordnung für Logopädie. || يارا ستشارك ابتداءً من الشهر القادم مرتين أسبوعياً في دعمنا اللغوي اليومي المجاني. | وبخصوص نطق الأصوات، الأفضل أن تسأل طبيب الأطفال في الفحص الدوري القادم (U-Untersuchung) عن وصفة لعلاج النطق (Logopädie).
+B: Übernimmt die Krankenkasse die Logopädie für Kinder? || هل تغطّي شركة التأمين الصحي علاج النطق للأطفال؟
+A: Ja, mit einer ärztlichen Verordnung ist Logopädie für Kinder kostenlos. | Wir bleiben im engen Austausch! || نعم، مع وصفة طبية يكون علاج النطق للأطفال مجانياً. | سنبقى على تواصل وثيق!
+p: sich gut entwickeln = يتطوّر بشكل جيد
+p: eine starke Muttersprache hilft = اللغة الأم القوية تساعد
+p: jeden Tag vorlesen = يقرأ للطفل بصوت عالٍ يومياً
+p: an der Sprachförderung teilnehmen = يشارك في الدعم اللغوي
+p: eine Verordnung für Logopädie = وصفة طبية لعلاج النطق
+p: im engen Austausch bleiben = يبقى على تواصل وثيق
+v: das Entwicklungsgespräch, -e = اجتماع متابعة تطور الطفل في الروضة
+v: schüchtern = خجول
+v: die Muttersprache, -n = اللغة الأم
+v: die Sprachförderung = الدعم اللغوي
+v: die Logopädie = علاج النطق والكلام
+v: die Verordnung, -en = الوصفة / التحويل الطبي للعلاج
+tip: تحدّث مع طفلك في البيت بلغتك الأم بشكل سليم وواضح؛ فخبراء اللغة في ألمانيا يؤكدون أن إتقان اللغة الأم يُسهّل تعلّم الألمانية. وإذا لاحظتَ صعوبة في نطق حروف معيّنة، اطلب من طبيب الأطفال فحص الحاجة لـ«Logopädie» (مجاني للأطفال بالتأمين الصحي).
+q: Was lobt die Erzieherin an Yara? || ماذا تمدح المربية في يارا؟ || Dass sie sehr laut ist ;; *Dass sie sozial wunderbar ist, gern teilt und beim Aufräumen hilft ;; Dass sie schon liest || تطورها الاجتماعي ومساعدتها في الترتيب.
+q: Soll die Familie zu Hause aufhören, Arabisch zu sprechen? || هل يجب على العائلة التوقف عن التحدث بالعربية في البيت؟ || Ja, sofort ;; *Nein, eine starke Muttersprache hilft beim Deutschlernen ;; Nur am Wochenende || بالعكس، اللغة الأم القوية تساعد.
+q: Wer stellt eine Verordnung für Logopädie aus? || من يُصدر وصفة علاج النطق؟ || Die Kita-Leiterin ;; *Der Kinderarzt ;; Der Vermieter || طبيب الأطفال.
+t: Ergänzen Sie: „Eine starke … hilft beim Deutschlernen sehr.“ || أكمل || muttersprache || Muttersprache || «Muttersprache» = اللغة الأم.
+
+=== req06 | 2 | schule | Kita: Konflikt unter Kindern ruhig klären | الروضة: حلّ خلاف بين الأطفال بهدوء مع المربية
+@ السيد رامي لاحظ كدمة صغيرة على ذراع ابنه بعد الروضة، فيتحدث بهدوء مع المربية لفهم ما حدث ووضع حلّ مشترك.
+A = Erzieherin | مربية في الروضة | f
+B = Rami | أب | m
+B: Guten Morgen, Frau Hof! | Haben Sie zwei Minuten für ein kurzes Gespräch unter vier Augen? || صباح الخير يا سيدة هوف! | هل لديكِ دقيقتان لحديث قصير على انفراد؟
+A: Guten Morgen, Herr Rami! | Ja, natürlich — kommen Sie kurz mit ins Büro. | Worum geht es? || صباح الخير يا سيد رامي! | نعم، بالطبع — تفضّل معي سريعاً إلى المكتب. | عمَّ يدور الأمر؟
+B: Gestern Abend habe ich gesehen, dass mein Sohn einen kleinen blauen Fleck am Arm hat. | Er sagte, ein anderes Kind habe ihn beim Spielen geschubst. || مساء أمس رأيتُ أن ابني عنده كدمة زرقاء صغيرة على ذراعه. | وقال إن طفلاً آخر دفعه أثناء اللعب.
+A: Oh, das tut mir leid, das habe ich gestern wohl nicht mitbekommen. | Gut, dass Sie es direkt und ruhig ansprechen! || أوه، يؤسفني ذلك، يبدو أنني لم أنتبه له أمس. | جيد أنك تتحدّث عنه مباشرة وبهدوء!
+B: Ich weiß, dass unter kleinen Kindern mal Streit passiert. | Aber ich möchte, dass er sich hier sicher fühlt und weiß, dass er Hilfe holen darf. || أعلم أنه بين الأطفال الصغار قد يحدث شجار أحياناً. | لكنني أريد أن يشعر هنا بالأمان ويعرف أنه يحقّ له طلب المساعدة.
+A: Da stimme ich Ihnen völlig zu! | Wir beobachten die Spielsituationen ab heute genauer und üben mit allen Kindern die Stopp-Regel: „Stopp, ich will das nicht!“ || أتفق معك تماماً في ذلك! | سنراقب مواقف اللعب بدقّة أكبر ابتداءً من اليوم، ونتدرّب مع كل الأطفال على قاعدة التوقّف: «توقّف، أنا لا أريد ذلك!».
+B: Das ist eine sehr gute Methode! | Wie gehen wir damit um, wenn mein Sohn selbst einmal ein anderes Kind schubst? || هذه طريقة ممتازة جداً! | وكيف نتعامل مع الأمر إذا دفع ابني نفسه طفلاً آخر مرةً؟
+A: Dann sagen wir es Ihnen beim Abholen ehrlich und ohne Vorwürfe, damit wir am selben Strang ziehen. || عندها نخبرك عند الاستلام بصراحة ودون لوم، حتى نعمل معاً في نفس الاتجاه.
+B: Genau so stelle ich mir gute Zusammenarbeit vor. | Vielen Dank, Frau Hof! || هكذا بالضبط أتخيّل التعاون الجيد. | شكراً جزيلاً يا سيدة هوف!
+p: ein Gespräch unter vier Augen = حديث على انفراد
+p: ruhig ansprechen = يتحدّث عنه بهدوء
+p: die Stopp-Regel üben = يتدرّب على قاعدة «توقّف»
+p: ohne Vorwürfe = دون لوم أو اتهام
+p: am selben Strang ziehen = يعملان معاً في نفس الاتجاه
+p: gute Zusammenarbeit = تعاون جيد
+v: der blaue Fleck, -en = الكدمة الزرقاء
+v: schubsen = يدفع (شخصاً بقوة)
+v: die Stopp-Regel = قاعدة التوقّف (لتعليم الطفل وضع الحدود)
+v: der Vorwurf, -¨e = اللوم / العتاب
+v: beobachten = يراقب
+v: die Zusammenarbeit = التعاون
+tip: في الروضة الألمانية، لا تتوجّه مباشرة لتوبيخ طفل آخر أو أهله عند حدوث خلاف؛ تحدّث دائماً بهدوء مع المربية «unter vier Augen». وعلّم طفلك جملة الحدود المهمة في ألمانيا: «Stopp! Ich will das nicht!».
+q: Warum bittet Herr Rami um ein Gespräch? || لماذا يطلب السيد رامي حديثاً على انفراد؟ || Er möchte Urlaub machen ;; *Sein Sohn hat einen blauen Fleck und wurde beim Spielen geschubst ;; Er sucht die Brotdose || ليتفهم ما حدث بهدوء.
+q: Welche Regel übt die Kita mit den Kindern? || ما القاعدة التي تتدرّب عليها الروضة مع الأطفال؟ || Niemals spielen ;; *Die Stopp-Regel: „Stopp, ich will das nicht!“ ;; Immer weglaufen || تعليم الأطفال وضع الحدود بالكلام.
+q: Wie will die Kita reagieren, wenn Ramis Sohn einmal jemanden schubst? || كيف ستتصرف الروضة إذا دفع ابن رامي طفلاً آخر؟ || Gar nichts sagen ;; *Es ehrlich und ohne Vorwürfe beim Abholen besprechen ;; Ihn sofort rauswerfen || التحدث بصراحة وتعاون دون لوم.
+t: Ergänzen Sie: „Wir üben die …: Stopp, ich will das nicht!“ || أكمل || stopp-regel || Stopp-Regel || «Stopp-Regel» = قاعدة التوقّف.
+
+=== req07 | 1 | schule | Kita-Ausstattung packen: Was braucht mein Kind jeden Tag? | لوازم الروضة: ماذا يحتاج طفلي كل يوم؟
+@ السيدة مريم تسأل المربية في الأسبوع الأول عن كل اللوازم والملابس التي يجب إحضارها للروضة في الصيف والشتاء.
+A = Erzieherin | مربية في الروضة | f
+B = Maryam | أم جديدة في الروضة | f
+B: Guten Tag! | Ich habe eine kurze Frage zur Kita-Ausstattung. | Was muss ich jeden Tag in den Rucksack packen, und was bleibt hier im Fach? || نهاركِ سعيد! | عندي سؤال قصير حول لوازم الروضة. | ماذا يجب أن أضع كل يوم في حقيبة الظهر، وماذا يبقى هنا في الدرج/الخزانة؟
+A: Guten Tag, Frau Maryam! | Jeden Tag im Rucksack braucht Ihr Kind nur die Brotdose, die Trinkflasche und bei Bedarf ein kleines Kuscheltier. || نهاركِ سعيد يا سيدة مريم! | كل يوم في حقيبة الظهر يحتاج طفلكِ فقط إلى علبة الفطور، وقارورة الماء، وعند الحاجة دمية صغيرة.
+B: Und welche Kleidung soll dauerhaft hier in der Kita bleiben? || وما الملابس التي ينبغي أن تبقى دائماً هنا في الروضة؟
+A: Ein Paar feste Hausschuhe, ein kompletter Satz Wechselkleidung — also Unterwäsche, Socken, Hose und Pullover — und ein Turnbeutel für den Sporttag. || زوج من أحذية البيت الثابتة، وطقم كامل من ملابس التبديل — أي ملابس داخلية وجوارب وبنطال وكنزة — وحقيبة رياضة ليوم الرياضة.
+B: Und was brauchen die Kinder für draußen bei Regen? || وماذا يحتاج الأطفال للخارج عند المطر؟
+A: Ganz wichtig: Wir gehen fast bei jedem Wetter in den Garten! | Deshalb brauchen wir eine Matschhose, eine Regenjacke und Gummistiefel. || مهم جداً: نحن نخرج إلى الحديقة في كل طقس تقريباً! | ولذلك نحتاج إلى بنطال مطري مقاوم للوحل (Matschhose)، ومعطف مطر، وحذاء مطري (Gummistiefel).
+B: Und im Sommer, wenn die Sonne stark scheint? || وفي الصيف، عندما تكون الشمس قوية؟
+A: Im Sommer bitte einen Sonnenhut mit Nackenschutz und Sonnencreme — am besten cremen Sie Ihr Kind schon morgens zu Hause ein. || في الصيف من فضلكِ قبعة شمس مع واقٍ للرقبة وكريم واقٍ من الشمس — والأفضل أن تدهني طفلكِ صباحاً في البيت بالفعل.
+B: Braucht man für jüngere Kinder auch eigene Windeln und Feuchttücher? || وهل يحتاج الأطفال الأصغر سناً أيضاً إلى حفاضات ومناديل مبلّلة خاصة بهم؟
+A: Ja, genau! | Windeln, Feuchttücher und bei Bedarf eine kleine Schlafdecke bringen die Eltern mit — wir sagen immer rechtzeitig Bescheid, wenn etwas leer wird. || نعم، بالضبط! | الحفاضات والمناديل المبلّلة وعند الحاجة بطانية نوم صغيرة يحضرها الأهل معهم — ونحن نبلغكم دائماً في الوقت المناسب عندما يوشك شيء على النفاد.
+B: Vielen Dank! | Ich schreibe mir sofort eine Einkaufsliste. || شكراً جزيلاً! | سأكتب لنفسي قائمة تسوّق فوراً.
+p: im Fach bleiben = يبقى في خزانة/درج الطفل بالروضة
+p: bei jedem Wetter nach draußen gehen = يخرجون إلى الخارج في كل طقس
+p: ein kompletter Satz Wechselkleidung = طقم كامل من ملابس التبديل
+p: morgens schon eincremen = يدهنه بواقي الشمس صباحاً
+p: Bescheid sagen, wenn etwas leer wird = يبلغ عندما يوشك شيء على النفاد
+p: eine Einkaufsliste schreiben = يكتب قائمة تسوّق
+v: die Kita-Ausstattung = لوازم الروضة
+v: die Hausschuhe (Pl.) = أحذية البيت (للروضة)
+v: die Wechselkleidung = ملابس التبديل الاحتياطية
+v: die Matschhose, -n = بنطال الوحل والمطر (للملعب)
+v: die Gummistiefel (Pl.) = الحذاء المطري
+v: der Sonnenhut, -¨e = قبعة الشمس
+tip: في ألمانيا شعار الروضات هو «Es gibt kein schlechtes Wetter, nur falsche Kleidung!» (لا يوجد طقس سيئ، بل ملابس غير مناسبة فقط!). لذلك «Matschhose» و«Gummistiefel» من أهم لوازم الطفل طوال السنة.
+q: Was bleibt dauerhaft in der Kita? || ما الذي يبقى دائماً في خزانة الطفل في الروضة؟ || Nur das Frühstück ;; *Hausschuhe, Wechselkleidung, Regensachen und Turnbeutel ;; Das Fahrrad || أحذية البيت وملابس التبديل وملابس المطر وحقيبة الرياضة.
+q: Warum braucht das Kind eine Matschhose und Gummistiefel? || لماذا يحتاج الطفل إلى بنطال المطر والحذاء المطري؟ || Für den Unterricht ;; *Weil die Kinder fast bei jedem Wetter nach draußen gehen ;; Zum Schlafen || لأنهم يخرجون للحديقة في كل طقس تقريباً.
+q: Was braucht das Kind im Sommer? || ماذا يحتاج الطفل في الصيف؟ || Winterstiefel ;; *Sonnenhut und Sonnencreme ;; Einen Schal || قبعة شمس وكريم واقٍ من الشمس.
+t: Ergänzen Sie: „Für Regenwetter brauchen wir eine … und Gummistiefel.“ || أكمل || matschhose || Matschhose || «Matschhose» = بنطال المطر والوحل.
+
+=== req08 | 2 | schule | Impfpass, Masernimpfung und Medikamente in der Kita | دفتر التطعيم وتطعيم الحصبة والأدوية في الروضة
+@ السيدة ياسمين تحضر أوراق التسجيل للروضة وتسأل عن إثبات تطعيم الحصبة الإلزامي (Masernimpfung) وعن قواعد إعطاء الأدوية للطفل داخل الروضة.
+A = Kita-Leiterin | مديرة الروضة | f
+B = Yasmin | أم | f
+A: Guten Tag, Frau Yasmin! | Für die Aufnahme Ihres Sohnes brauche ich heute noch den Nachweis über die Masernimpfung. | Haben Sie den Impfpass dabei? || نهاركِ سعيد يا سيدة ياسمين! | من أجل قبول ابنكِ أحتاج اليوم أيضاً إلى إثبات تطعيم الحصبة (Masernimpfung). | هل دفتر التطعيم معكِ؟
+B: Guten Tag! | Ja, hier ist der gelbe Impfpass und auch das gelbe U-Heft von den Vorsorgeuntersuchungen. || نهاركِ سعيد! | نعم، هذا هو دفتر التطعيم الأصفر وكذلك دفتر فحوصات الأطفال الأصفر (U-Heft).
+A: Sehr gut — ich sehe beide Masernimpfungen sind eingetragen! | Ohne diesen Nachweis darf ein Kind in Deutschland gesetzlich leider keine Kita und keine Schule besuchen. || جيد جداً — أرى أن جرعتي تطعيم الحصبة مسجّلتان! | بدون هذا الإثبات لا يُسمح لطفل في ألمانيا قانونياً للأسف بدخول الروضة أو المدرسة.
+B: Gut, dass unser Kinderarzt das alles rechtzeitig gemacht hat! | Darf ich noch fragen: Mein Sohn hat leichtes Asthma und braucht manchmal ein Notfallspray. | Können die Erzieherinnen ihm das geben? || جيد أن طبيب الأطفال لدينا فعل كل ذلك في الوقت المناسب! | هل أستطيع أن أسأل أيضاً: ابني عنده ربو خفيف ويحتاج أحياناً إلى بخاخ طوارئ. | هل تستطيع المربيات إعطاءه إياه؟
+A: Grundsätzlich dürfen wir keine Medikamente einfach so verabreichen — auch keinen Fiebersaft und keine Hustentropfen. || من حيث المبدأ لا يُسمح لنا بإعطاء أي أدوية هكذا ببساطة — ولا حتى شراب حرارة أو قطرات سعال.
+B: Und wie ist es bei einem lebenswichtigen Notfallmedikament wie einem Asthma-Spray? || وكيف يكون الأمر مع دواء طوارئ حيوي مثل بخاخ الربو؟
+A: Bei chronischen Erkrankungen oder Notfallmedikamenten machen wir eine Ausnahme — aber nur mit einer genauen schriftlichen Anweisung vom Kinderarzt und Ihrer unterschriebenen Einverständniserklärung. || في الأمراض المزمنة أو أدوية الطوارئ نعمل استثناءً — ولكن فقط مع تعليمات خطية دقيقة من طبيب الأطفال وموافقتكِ الخطية الموقّعة.
+B: Verstanden! | Ich lasse das Formular nächste Woche vom Kinderarzt ausfüllen und bringe ein zweites Spray für die Kita mit. || مفهوم! | سأدع طبيب الأطفال يملأ الاستمارة الأسبوع القادم وسأحضر بخاخاً ثانياً للروضة.
+A: Perfekt! | Wir lagern es sicher, kindersicher und griffbereit für den Notfall. || ممتاز! | سنحفظه بشكل آمن وبعيداً عن متناول الأطفال وفي متناول اليد للطوارئ.
+p: der Nachweis über die Masernimpfung = إثبات تطعيم الحصبة
+p: das gelbe U-Heft = دفتر الفحوصات الدورية للأطفال (الأصفر)
+p: keine Medikamente einfach so verabreichen = لا يعطون أدوية هكذا دون تفويض
+p: eine schriftliche Anweisung vom Kinderarzt = تعليمات خطية من طبيب الأطفال
+p: kindersicher und griffbereit lagern = يُحفظ بشكل آمن عن الأطفال وفي متناول اليد
+p: gesetzlich vorgeschrieben = مطلوب قانونياً
+v: der Impfpass, -¨e = دفتر التطعيم
+v: die Masernimpfung, -en = تطعيم الحصبة
+v: das U-Heft, -e = دفتر الفحوصات الدورية للطفل (U1–U9)
+v: verabreichen = يُعطي (دواءً)
+v: die Anweisung, -en = التعليمات / الإرشادات
+v: griffbereit = في متناول اليد (جاهز فوراً)
+tip: بموجب قانون الحماية من الحصبة في ألمانيا (Masernschutzgesetz)، إثبات تطعيم الحصبة (في Impfpass) شرط قانوني لدخول الروضة والمدرسة. ولا تضع أبداً أدوية في حقيبة الطفل للروضة أو المدرسة دون تنسيق خطي مع الإدارة وتقرير من طبيب الأطفال.
+q: Welcher Nachweis ist für den Besuch von Kita und Schule gesetzlich nötig? || ما الإثبات المطلوب قانونياً لدخول الروضة والمدرسة في ألمانيا؟ || Ein Führerschein ;; *Der Nachweis über die Masernimpfung ;; Ein Mietvertrag || إثبات تطعيم الحصبة.
+q: Dürfen Erzieherinnen einfach so Fiebersaft geben? || هل يُسمح للمربيات بإعطاء شراب حرارة هكذا ببساطة؟ || Ja, immer ;; *Nein, grundsätzlich keine Medikamente ohne schriftliche Anweisung und Einverständnis ;; Nur freitags || لا يُسمح بإعطاء الأدوية دون تعليمات طبية وموافقة خطية.
+q: Was bringt Frau Yasmin für das Asthma-Spray mit? || ماذا ستحضر السيدة ياسمين من أجل بخاخ الربو؟ || Nur eine SMS ;; *Ein vom Kinderarzt ausgefülltes Formular, ihre Unterschrift und ein zweites Spray ;; Einen Kuchen || استمارة الطبيب وتوقيعها وبخاخاً ثانياً.
+t: Ergänzen Sie: „Für die Aufnahme brauche ich den Nachweis über die … .“ || أكمل || masernimpfung || Masernimpfung || «Masernimpfung» = تطعيم الحصبة.
+
+=== req09 | 2 | schule | Schuleingangsuntersuchung beim Gesundheitsamt | فحص الجاهزية المدرسية في مكتب الصحة
+@ السيدة دينا تحضر مع ابنها البالغ خمس سنوات ونصف موعد فحص الجاهزية المدرسية (Schuleingangsuntersuchung) في مكتب الصحة (Gesundheitsamt).
+A = Schulärztin | طبيبة مكتب الصحة | f
+B = Dina | أم | f
+A: Guten Tag, Frau Dina! | Schön, dass Sie mit Omar zur Schuleingangsuntersuchung gekommen sind. | Ist das gelbe U-Heft und der Impfpass dabei? || نهاركِ سعيد يا سيدة دينا! | جميل أنكِ جئتِ مع عمر إلى فحص الجاهزية المدرسية. | هل دفتر الفحوصات الأصفر ودفتر التطعيم معكما؟
+B: Guten Tag, Frau Doktor! | Ja, hier ist beides. | Omar ist ein bisschen aufgeregt — was wird heute genau gemacht? || نهاركِ سعيد يا دكتورة! | نعم، كلاهما هنا. | عمر متوتّر قليلاً — ماذا سيُفعل اليوم بالتحديد؟
+A: Keine Sorge, Omar, das ist wie ein kleines Spiel und tut überhaupt nicht weh! | Wir machen zuerst einen Seh- und Hörtest und messen Größe und Gewicht. || لا تقلق يا عمر، هذا مثل لعبة صغيرة ولا يؤلم أبداً! | سنجري أولاً فحصاً للنظر والسمع ونقيس الطول والوزن.
+B: Prüfen Sie auch, ob er schon gut Deutsch spricht und einen Stift halten kann? || وهل تفحصون أيضاً ما إذا كان يتحدّث الألمانية جيداً ويستطيع إمساك القلم؟
+A: Genau! | Wir schauen auf die Sprachentwicklung, die Feinmotorik — also Malen und Ausschneiden — sowie auf Gleichgewicht und Konzentration. || بالضبط! | ننظر في تطوّر اللغة، والحركات الدقيقة — أي الرسم والقصّ — وكذلك التوازن والتركيز.
+B: Was passiert, wenn bei einem Bereich noch etwas Übung fehlt? || وماذا يحدث إذا كان هناك مجال لا يزال يحتاج فيه إلى بعض التدريب؟
+A: Dann geben wir Ihnen und der Grundschule hilfreiche Empfehlungen — zum Beispiel Ergotherapie, Logopädie oder eine Sprachförderung vor dem Schulstart. || عندها نعطيكِ وللمدرسة الابتدائية توصيات مفيدة — مثل العلاج الوظيفي (Ergotherapie)، أو علاج النطق، أو دعم لغوي قبل بداية المدرسة.
+B: Entscheiden Sie heute, ob mein Kind eingeschult wird? || هل تقرّرين اليوم ما إذا كان طفلي سيدخل المدرسة؟
+A: Wir geben eine medizinische Einschätzung ab. | Die endgültige Entscheidung über die Einschulung oder eine mögliche Rückstellung trifft die Schulleitung im Gespräch mit Ihnen. || نحن نُصدر تقييماً طبياً. | أما القرار النهائي بشأن دخول المدرسة أو احتمال التأجيل (Rückstellung) فتتّخذه إدارة المدرسة بالتشاور معكِ.
+B: Das beruhigt mich sehr! | Vielen Dank für die freundliche Erklärung. || هذا يطمئنني كثيراً! | شكراً جزيلاً على الشرح اللطيف.
+p: ein bisschen aufgeregt sein = متوتّر قليلاً
+p: einen Seh- und Hörtest machen = يجري فحص نظر وسمع
+p: auf die Feinmotorik schauen = يفحص الحركات الدقيقة (كالرسم والقص)
+p: hilfreiche Empfehlungen geben = يعطي توصيات مفيدة
+p: eine medizinische Einschätzung = تقييم طبي
+p: die endgültige Entscheidung treffen = يتّخذ القرار النهائي
+v: die Schuleingangsuntersuchung = فحص الجاهزية المدرسية (قبل الصف الأول)
+v: das Gesundheitsamt, -¨er = مكتب الصحة الحكومي
+v: die Feinmotorik = الحركات الدقيقة (إمساك القلم، القص)
+v: das Gleichgewicht = التوازن
+v: die Ergotherapie = العلاج الوظيفي (لدعم الحركة والتركيز)
+v: die Rückstellung = تأجيل دخول المدرسة (سنة إضافية)
+tip: «Schuleingangsuntersuchung» فحص روتيني وإلزامي قبل دخول المدرسة الابتدائية في ألمانيا، وهدفه اكتشاف أي حاجة لدعم مبكر (نظارة، سمع، نطق، حركات دقيقة) وليس «امتحان رسوب»! أحضر معك دائماً «U-Heft» و«Impfpass».
+q: Was wird bei der Schuleingangsuntersuchung geprüft? || ماذا يُفحص في فحص الجاهزية المدرسية؟ || Lesen und Rechnen ;; *Sehen, Hören, Größe, Gewicht, Sprache, Feinmotorik und Konzentration ;; Schwimmen || النظر والسمع واللغة والحركات الدقيقة والتركيز.
+q: Wer trifft die endgültige Entscheidung über die Einschulung? || من يتّخذ القرار النهائي بشأن دخول المدرسة؟ || Die Apotheke ;; *Die Schulleitung im Gespräch mit den Eltern ;; Der Nachbar || إدارة المدرسة بالتشاور مع الأهل.
+q: Welche Dokumente muss Frau Dina mitbringen? || ما الوثائق التي يجب أن تحضرها السيدة دينا؟ || Den Mietvertrag ;; *Das gelbe U-Heft und den Impfpass ;; Einen Arbeitsvertrag || دفتر الفحوصات الأصفر ودفتر التطعيم.
+t: Ergänzen Sie: „Wir schauen auch auf die … — also Malen und Ausschneiden.“ || أكمل || feinmotorik || Feinmotorik || «Feinmotorik» = الحركات الدقيقة.
