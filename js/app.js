@@ -10,7 +10,47 @@
 
   // ---------- Speicher ----------
   const KEY = "deutschApp.v1";
-  const store = Object.assign({ done: {}, scores: {}, words: [], review: [], favs: [], settings: { rate: 1, showAr: false, engine: "audio", voice: "" }, stats: { last: "", streak: 0, days: {} }, last: null }, JSON.parse(localStorage.getItem(KEY) || "{}"));
+  const store = Object.assign({ done: {}, scores: {}, words: [], review: [], favs: [], settings: { rate: 1, showAr: false, engine: "audio", voice: "", dailyGoal: 2, car: { rep: 1, gap: 2500, ar: false, autoNext: false } }, stats: { last: "", streak: 0, bestStreak: 0, days: {} }, last: null }, JSON.parse(localStorage.getItem(KEY) || "{}"));
+  (function syncPersistedPrefs() {
+    if (!store.settings) store.settings = { rate: 1, showAr: false, engine: "audio", voice: "" };
+    try {
+      const sp = parseFloat(localStorage.getItem("da_speed"));
+      if (sp === 0.75 || sp === 1 || sp === 1.25) store.settings.rate = sp;
+      const dg = parseInt(localStorage.getItem("da_daily_goal"), 10);
+      if (dg === 1 || dg === 2 || dg === 3 || dg === 5) store.settings.dailyGoal = dg;
+      const carRaw = localStorage.getItem("da_car");
+      if (carRaw) store.settings.car = Object.assign({ rep: 1, gap: 2500, ar: false, autoNext: false }, JSON.parse(carRaw));
+    } catch (e) {}
+    if (!store.settings.dailyGoal) store.settings.dailyGoal = 2;
+    if (!store.settings.car) store.settings.car = { rep: 1, gap: 2500, ar: false, autoNext: false };
+  })();
+  function setSpeed(val) {
+    const n = parseFloat(val);
+    store.settings.rate = (n === 0.75 || n === 1 || n === 1.25 || n === 0.9 || n === 1.15) ? n : 1;
+    try { localStorage.setItem("da_speed", String(store.settings.rate)); } catch (e) {}
+    save();
+    applyPlaybackRate(Player.audio);
+    $$(".spd-pills button").forEach(function (b) { b.classList.toggle("on", parseFloat(b.getAttribute("data-rate")) === store.settings.rate); });
+    const sel = $("#rate"); if (sel) { sel.value = String(store.settings.rate); }
+  }
+  function applyPlaybackRate(au) {
+    if (!au) return;
+    const r = store.settings.rate || 1;
+    try { au.playbackRate = r; } catch (e) {}
+    try { au.preservesPitch = true; au.mozPreservesPitch = true; au.webkitPreservesPitch = true; } catch (e) {}
+  }
+  function speedPillsHTML() {
+    const curR = store.settings.rate || 1;
+    return '<span class="spd-pills" role="group" aria-label="سرعة الصوت">' +
+      [0.75, 1, 1.25].map(function (v) {
+        return '<button type="button" class="spd-b' + (curR === v ? ' on' : '') + '" data-rate="' + v + '">' + v + '×</button>';
+      }).join('') + '</span>';
+  }
+  function bindSpeedPills(root) {
+    $$(".spd-pills .spd-b", root || document).forEach(function (b) {
+      b.onclick = function () { setSpeed(b.getAttribute("data-rate")); };
+    });
+  }
   store.settings = Object.assign({ rate: 1, showAr: false, engine: "audio", voice: "", deviceVoice: "", hideDe: false }, store.settings);
   if (store.settings.engine === "browser" && store.settings.voice && !store.settings.deviceVoice) store.settings.deviceVoice = store.settings.voice;
   if (store.settings.engine !== "device") store.settings.engine = store.settings.engine === "browser" && store.settings.deviceVoice ? "device" : "audio";
@@ -129,35 +169,225 @@
     speakArabic(b.getAttribute("data-ar"), b);
   }, true);
 
+  const heardLines = {};
   const Player = {
     audio: new Audio(), queue: [], playing: false, d: null,
+    loopKey: null, loopTimer: null, playTimer: null,
     hasAudio(d, i) { return (DA.audio[d.id] || 0) > i; },
     lineText(d, i) { return d.lines[i][1].replace(/ \| /g, " "); },
-    playLine(d, i, onend) {
+    playLine(d, i, onend, opts) {
+      if (!(opts && opts.keepLoop)) this.stopLoop();
       this.stopSound();
       $$(".ln.playing").forEach((e) => e.classList.remove("playing"));
-      const el = $(`.ln[data-i="${i}"]`); if (el) { el.classList.add("playing"); if (this.playing) el.scrollIntoView({ block: "center", behavior: "smooth" }); }
+      const el = $(`.ln[data-i="${i}"]`); if (el) { el.classList.add("playing"); if (this.playing || (opts && opts.scroll)) el.scrollIntoView({ block: "center", behavior: "smooth" }); }
+      if (d && d.id && d.lines && d.lines.length) {
+        if (!heardLines[d.id]) heardLines[d.id] = {};
+        heardLines[d.id][i] = true;
+        if (Object.keys(heardLines[d.id]).length >= Math.ceil(d.lines.length / 2)) recordDailyProgress("listen", d.id);
+      }
       const done = () => { el && el.classList.remove("playing"); onend && onend(); };
       if ((store.settings.engine !== "device" || !Speech.voice()) && this.hasAudio(d, i)) {
-        this.audio.src = `assets/audio/${d.id}/${i}.mp3?${AUDIO_V}`; this.audio.playbackRate = store.settings.rate;
+        this.audio.src = `assets/audio/${d.id}/${i}.mp3?${AUDIO_V}`; applyPlaybackRate(this.audio);
         this.audio.onended = done; this.audio.onerror = () => { this.speakFallback(d, i, done); };
         this.audio.play().catch(() => this.speakFallback(d, i, done));
       } else this.speakFallback(d, i, done);
     },
     speakFallback(d, i, done) {
       if (Speech.speak(this.lineText(d, i), done)) return;
-      // keine gewählte Gerätestimme: irgendeine echte deutsche Gerätestimme, sonst Hinweis
       if (Speech.voices.length && Speech.speak(this.lineText(d, i), done, Speech.voices.find((v) => /de-DE/i.test(v.lang)) || Speech.voices[0])) return;
       noVoice(); done();
     },
-    playFile(src, onend) { this.stopSound(); this.audio.src = src; this.audio.playbackRate = store.settings.rate; this.audio.onended = () => onend && onend(true); this.audio.onerror = () => onend && onend(false); this.audio.play().catch(() => onend && onend(false)); },
+    playFile(src, onend) { this.stopLoop(); this.stopSound(); this.audio.src = src; applyPlaybackRate(this.audio); this.audio.onended = () => onend && onend(true); this.audio.onerror = () => onend && onend(false); this.audio.play().catch(() => onend && onend(false)); },
     playAll(d, from = 0) {
+      this.stopLoop(); CarMode.stop(true);
       this.playing = true; this.d = d; updatePlayBtn();
-      const next = (i) => { if (!this.playing || i >= d.lines.length) { this.playing = false; updatePlayBtn(); return; } this.playLine(d, i, () => setTimeout(() => next(i + 1), 350)); };
+      const next = (i) => {
+        if (!this.playing || i >= d.lines.length) {
+          const finished = this.playing && i >= d.lines.length;
+          this.playing = false; updatePlayBtn();
+          if (finished && d && d.id) recordDailyProgress("listen", d.id);
+          return;
+        }
+        this.playLine(d, i, () => { if (!this.playing) return; this.playTimer = setTimeout(() => next(i + 1), 350); });
+      };
       next(from);
     },
-    stopSound() { try { this.audio.pause(); } catch (e) {} ArSpeak.stop(true); Speech.stop(); },
-    stop() { this.playing = false; this.stopSound(); $$(".ln.playing").forEach((e) => e.classList.remove("playing")); updatePlayBtn(); },
+    toggleLoop(d, i) {
+      const k = d.id + ":" + i;
+      if (this.loopKey === k) { this.stop(); return false; }
+      CarMode.stop(true);
+      this.playing = false; updatePlayBtn();
+      this.stopLoop();
+      this.loopKey = k;
+      const el = $(`.ln[data-i="${i}"]`);
+      if (el) { el.classList.add("looping"); const lb = $(".loop", el); if (lb) { lb.classList.add("on"); lb.setAttribute("aria-pressed", "true"); } }
+      const run = () => {
+        if (this.loopKey !== k) return;
+        this.playLine(d, i, () => {
+          if (this.loopKey !== k) return;
+          this.loopTimer = setTimeout(run, 900);
+        }, { keepLoop: true });
+      };
+      run();
+      return true;
+    },
+    stopLoop() {
+      if (this.loopTimer) { clearTimeout(this.loopTimer); this.loopTimer = null; }
+      this.loopKey = null;
+      $$(".ln.looping").forEach((e) => e.classList.remove("looping"));
+      $$(".ln .loop.on").forEach((b) => { b.classList.remove("on"); b.setAttribute("aria-pressed", "false"); });
+    },
+    stopSound() { if (this.playTimer) { clearTimeout(this.playTimer); this.playTimer = null; } try { this.audio.pause(); } catch (e) {} ArSpeak.stop(true); Speech.stop(); },
+    stop() { this.playing = false; this.stopLoop(); this.stopSound(); $$(".ln.playing").forEach((e) => e.classList.remove("playing")); updatePlayBtn(); },
+  };
+
+  // ---------- Continuous Hands-Free Listening Mode (Car / Walk) ----------
+  const CarMode = {
+    active: false, paused: false, d: null, idx: 0, repDone: 0, timer: null, wakeLock: null, _autoStartId: null,
+    cfg() {
+      if (!store.settings.car) store.settings.car = { rep: 1, gap: 2500, ar: false, autoNext: false };
+      return store.settings.car;
+    },
+    saveCfg() {
+      try { localStorage.setItem("da_car", JSON.stringify(this.cfg())); } catch (e) {}
+      save();
+    },
+    acquireWake() {
+      try {
+        if (navigator.wakeLock && typeof navigator.wakeLock.request === "function") {
+          navigator.wakeLock.request("screen").then((wl) => { this.wakeLock = wl; }).catch(() => {});
+        }
+      } catch (e) {}
+    },
+    releaseWake() {
+      try { if (this.wakeLock && this.wakeLock.release) this.wakeLock.release().catch(() => {}); } catch (e) {}
+      this.wakeLock = null;
+    },
+    open(d) {
+      if (this.active && this.d && this.d.id === d.id) { this.stop(false); return; }
+      Player.stop();
+      const rb = $("#role-box"); if (rb) rb.remove();
+      this.active = true; this.paused = false; this.d = d; this.idx = 0; this.repDone = 0;
+      this.renderBar(d);
+      const btn = $("#btn-car"); if (btn) btn.classList.add("on");
+      this.acquireWake();
+      this.playCurrent();
+    },
+    renderBar(d) {
+      let bar = $("#car-bar");
+      if (!bar) {
+        bar = document.createElement("section");
+        bar.id = "car-bar";
+        bar.className = "car-bar";
+        const tb = $(".toolbar");
+        if (tb && tb.parentNode) tb.parentNode.insertBefore(bar, tb.nextSibling);
+      }
+      const c = this.cfg();
+      bar.innerHTML = `
+        <div class="car-top">
+          <div class="car-title">${ic("headphones")} <b>استماع متواصل</b> <span class="car-prog" id="car-prog">1 / ${d.lines.length}</span></div>
+          <button type="button" class="ib" id="car-exit" title="إغلاق الاستماع المتواصل">${ic("x")}</button>
+        </div>
+        <div class="car-ctrl">
+          <button type="button" class="btn car-b" id="car-prev" title="الجملة السابقة">${ic("chevron-right")} السابق</button>
+          <button type="button" class="btn primary car-b car-main" id="car-play">${ic("square")} إيقاف مؤقت</button>
+          <button type="button" class="btn car-b" id="car-next" title="الجملة التالية">التالي ${ic("chevron-left")}</button>
+        </div>
+        <div class="car-opts">
+          <label class="car-opt"><span>التكرار:</span>
+            <select id="car-rep"><option value="1" ${c.rep === 1 ? "selected" : ""}>1×</option><option value="2" ${c.rep === 2 ? "selected" : ""}>2×</option></select>
+          </label>
+          <label class="car-opt"><span>الوقفة:</span>
+            <select id="car-gap"><option value="1000" ${c.gap === 1000 ? "selected" : ""}>قصيرة (1ث)</option><option value="2500" ${c.gap === 2500 ? "selected" : ""}>متوسطة (2.5ث)</option><option value="4000" ${c.gap === 4000 ? "selected" : ""}>طويلة (4ث)</option></select>
+          </label>
+          <label class="car-chk"><input type="checkbox" id="car-ar" ${c.ar ? "checked" : ""}> قراءة الترجمة العربية</label>
+          <label class="car-chk"><input type="checkbox" id="car-auto" ${c.autoNext ? "checked" : ""}> الحوار التالي تلقائياً</label>
+        </div>`;
+      $("#car-exit", bar).onclick = () => this.stop(false);
+      $("#car-prev", bar).onclick = () => { if (!this.active) return; this.clearT(); this.idx = Math.max(0, this.idx - 1); this.repDone = 0; this.paused = false; this.playCurrent(); };
+      $("#car-next", bar).onclick = () => { if (!this.active) return; this.clearT(); this.idx = Math.min(this.d.lines.length - 1, this.idx + 1); this.repDone = 0; this.paused = false; this.playCurrent(); };
+      $("#car-play", bar).onclick = () => {
+        if (!this.active) return;
+        if (this.paused) { this.paused = false; this.acquireWake(); this.playCurrent(); }
+        else { this.paused = true; this.clearT(); Player.stopSound(); this.releaseWake(); this.paint(); }
+      };
+      $("#car-rep", bar).onchange = (e) => { this.cfg().rep = parseInt(e.target.value, 10) || 1; this.saveCfg(); };
+      $("#car-gap", bar).onchange = (e) => { this.cfg().gap = parseInt(e.target.value, 10) || 2500; this.saveCfg(); };
+      $("#car-ar", bar).onchange = (e) => { this.cfg().ar = !!e.target.checked; this.saveCfg(); };
+      $("#car-auto", bar).onchange = (e) => { this.cfg().autoNext = !!e.target.checked; this.saveCfg(); };
+      this.paint();
+    },
+    paint() {
+      const pr = $("#car-prog");
+      if (pr && this.d) pr.textContent = (Math.min(this.idx + 1, this.d.lines.length)) + " / " + this.d.lines.length;
+      const pb = $("#car-play");
+      if (pb) pb.innerHTML = this.paused ? (ic("play") + " متابعة") : (ic("square") + " إيقاف مؤقت");
+    },
+    clearT() { if (this.timer) { clearTimeout(this.timer); this.timer = null; } },
+    nextDialogueOf(d) {
+      const list = dialogs().filter((x) => (d.col ? x.col === d.col : x.topic === d.topic));
+      const pos = list.findIndex((x) => x.id === d.id);
+      return pos >= 0 && pos + 1 < list.length ? list[pos + 1] : null;
+    },
+    playCurrent() {
+      if (!this.active || this.paused || !this.d) return;
+      this.clearT();
+      if (this.idx >= this.d.lines.length) {
+        recordDailyProgress("listen", this.d.id);
+        const c = this.cfg();
+        const nxt = c.autoNext ? this.nextDialogueOf(this.d) : null;
+        if (nxt) {
+          toast("الانتقال للحوار التالي: " + nxt.title_ar);
+          this._autoStartId = nxt.id;
+          location.hash = "#/d/" + nxt.id;
+        } else {
+          toast("انتهى الحوار! أحسنت.");
+          this.paused = true; this.idx = 0; this.repDone = 0; this.releaseWake(); this.paint();
+        }
+        return;
+      }
+      this.paint();
+      const d = this.d, i = this.idx, c = this.cfg();
+      const afterDe = () => {
+        if (!this.active || this.paused) return;
+        this.repDone++;
+        if (this.repDone < (c.rep || 1)) {
+          this.timer = setTimeout(() => this.playCurrent(), 700);
+          return;
+        }
+        const goNext = () => {
+          if (!this.active || this.paused) return;
+          this.timer = setTimeout(() => { this.idx++; this.repDone = 0; this.playCurrent(); }, c.gap || 2500);
+        };
+        if (c.ar) {
+          const arTxt = (d.lines[i][2] || "").replace(/ \| /g, " ").trim();
+          const arBtn = $(`.ln[data-i="${i}"] .ar-say`);
+          if (arTxt && arBtn) {
+            let called = false;
+            const fin = () => { if (called) return; called = true; goNext(); };
+            speakArabic(arTxt, arBtn);
+            const chk = () => {
+              if (!this.active || this.paused) return;
+              if (!ArSpeak.btn) { fin(); return; }
+              this.timer = setTimeout(chk, 250);
+            };
+            this.timer = setTimeout(chk, 400);
+            return;
+          }
+        }
+        goNext();
+      };
+      Player.playLine(d, i, afterDe, { scroll: true });
+    },
+    stop(silent) {
+      this.clearT();
+      const was = this.active;
+      this.active = false; this.paused = false; this.d = null; this.idx = 0; this.repDone = 0;
+      this.releaseWake();
+      const bar = $("#car-bar"); if (bar) bar.remove();
+      const btn = $("#btn-car"); if (btn) btn.classList.remove("on");
+      if (was && !silent) Player.stop();
+    }
   };
   function updatePlayBtn() { const b = $("#btn-playall"); if (b) b.innerHTML = Player.playing ? `${ic("square")}<span class="lbl">إيقاف</span>` : `${ic("play")}<span class="lbl">استمع للحوار كاملاً</span>`; }
   let warnedVoice = false;
@@ -326,6 +556,8 @@
     else { finish(renderHome, "home"); }
   }
   window.addEventListener("hashchange", function () {
+    CarMode.stop(true);
+    Player.stop();
     scrollMem[routeKey] = window.scrollY;
     routeKey = pageKey();
     route();
@@ -488,6 +720,7 @@
     </div>
     ${requestDialogButtonHTML()}`;
     $("#q").oninput = (e) => { filter.q = e.target.value; filter.topic = ""; drawHomeSearch(); };
+    bindDailyGoalCard();
     bindRequestDialog();
     const upb = $("#upd-banner"); if (upb) upb.onclick = onUpdateTap;
     paintUpdate();
@@ -1023,6 +1256,7 @@
         store.settings.theme = b.dataset.th; save(); applyTheme(); renderMore();
       };
     });
+    bindDailyGoalCard();
     bindRequestDialog();
     const rst = $("#reset"); if (rst) rst.onclick = function () { if (confirm("هل تريد فعلاً مسح كل التقدّم؟")) { store.done = {}; store.scores = {}; store.words = []; store.review = []; store.favs = []; store.stats = { last: "", streak: 0, days: {} }; save(); toast("تم المسح."); } };
   }
@@ -1497,6 +1731,7 @@
       const prev = store.quizBest[key];
       if (!prev || pct > prev.b) { store.quizBest[key] = { b: pct, n: total, t: Date.now() }; isNew = !!prev && pct > 0; }
       noteStudy("quiz", pct);
+      recordDailyProgress("quiz", key);
       save();
     }
     best = store.quizBest && store.quizBest[key] ? store.quizBest[key].b : null;
@@ -1699,7 +1934,8 @@
         : ""}
     </section>
     <div class="toolbar" role="toolbar">
-      <select id="rate" title="سرعة القراءة"><option value="0.75">بطيء 0.75×</option><option value="0.9">0.9×</option><option value="1">عادي 1×</option><option value="1.15">1.15×</option></select>
+      ${speedPillsHTML()}
+      <select id="rate" class="sr-sel" title="سرعة القراءة"><option value="0.75">بطيء 0.75×</option><option value="0.9">0.9×</option><option value="1">عادي 1×</option><option value="1.15">1.15×</option><option value="1.25">سريع 1.25×</option></select>
       <button class="btn sm ${selMode ? "on" : ""}" id="btn-sel" title="انقر على كلمة البداية ثم كلمة النهاية">${ic("text-select")}<span class="lbl">تحديد عبارة</span></button>
       <button class="btn sm" id="btn-print">${ic("printer")}<span class="lbl">طباعة</span></button>
       <button class="btn sm" id="btn-voice" title="إعدادات الصوت">${ic("settings")}</button>
@@ -1731,8 +1967,9 @@
       $$("#lbody .w").forEach((w) => w.addEventListener("click", onWordClick));
       return n;
     };
+    bindSpeedPills(view);
     const r = $("#rate"); r.value = String(store.settings.rate); if (!r.value) r.value = "1";
-    r.onchange = () => { store.settings.rate = parseFloat(r.value); save(); Player.audio.playbackRate = store.settings.rate; };
+    r.onchange = () => { setSpeed(r.value); };
     $("#btn-sel").onclick = () => { selMode = !selMode; anchor = null; $$(".w.anchor").forEach((e) => e.classList.remove("anchor")); $("#btn-sel").classList.toggle("on", selMode); toast(selMode ? "وضع تحديد العبارة: انقر على أول كلمة ثم على آخر كلمة." : "تم إيقاف وضع تحديد العبارة."); };
     $("#btn-voice").onclick = openVoiceDialog;
     $("#btn-print").onclick = () => openListPrint(id, st);
@@ -1811,13 +2048,15 @@
     </section>
     <div class="toolbar" role="toolbar">
       <button class="btn sm primary" id="btn-playall"></button>
+      <button class="btn sm" id="btn-car" title="استماع متواصل للسيارة والمشي">${ic("headphones")}<span class="lbl">استماع متواصل</span></button>
+      <button class="btn sm" id="btn-role" title="تمثيل الدور التفاعلي">${ic("mic")}<span class="lbl">تمثيل الدور</span></button>
+      ${speedPillsHTML()}
       <button class="btn sm ${store.settings.showAr ? "on" : ""}" id="btn-ar">${ic(store.settings.showAr ? "eye-off" : "eye")}<span class="lbl">${store.settings.showAr ? "إخفاء الترجمة" : "الترجمة الكاملة"}</span></button>
       <button class="btn sm ${store.settings.hideDe ? "on" : ""}" id="btn-hidede" title="خبّي الألماني">${ic(store.settings.hideDe ? "eye" : "eye-off")}<span class="lbl">خبّي الألماني</span></button>
-      <button class="btn sm" id="btn-role">${ic("mic")}<span class="lbl">احكي الدور</span></button>
       <span class="toolbar-extras" id="tb-extras">
-        <select id="rate" title="سرعة القراءة"><option value="0.75">بطيء 0.75×</option><option value="0.9">0.9×</option><option value="1">عادي 1×</option><option value="1.15">1.15×</option></select>
+        <select id="rate" class="sr-sel" title="سرعة القراءة"><option value="0.75">بطيء 0.75×</option><option value="0.9">0.9×</option><option value="1">عادي 1×</option><option value="1.15">1.15×</option><option value="1.25">سريع 1.25×</option></select>
         <button class="btn sm ${selMode ? "on" : ""}" id="btn-sel" title="انقر على كلمة البداية ثم كلمة النهاية">${ic("text-select")}<span class="lbl">تحديد عبارة</span></button>
-        <button class="btn sm" id="btn-print">${ic("printer")}<span class="lbl">طباعة</span></button>
+        <button class="btn sm" id="btn-print">${ic("printer")}<span class="lbl">طباعة / PDF</span></button>
         <button class="btn sm" id="btn-voice" title="إعدادات الصوت">${ic("settings")}</button>
       </span>
       <button class="btn sm toolbar-more" id="btn-tools" title="المزيد" aria-expanded="false">${ic("list-filter")}</button>
@@ -1835,8 +2074,10 @@
     // toolbar
     updatePlayBtn();
     $("#btn-playall").onclick = () => (Player.playing ? Player.stop() : Player.playAll(d));
+    const carBtn = $("#btn-car"); if (carBtn) carBtn.onclick = () => CarMode.open(d);
+    bindSpeedPills(view);
     const r = $("#rate"); r.value = String(store.settings.rate); if (!r.value) r.value = "1";
-    r.onchange = () => { store.settings.rate = parseFloat(r.value); save(); Player.audio.playbackRate = store.settings.rate; };
+    r.onchange = () => { setSpeed(r.value); };
     $("#btn-ar").onclick = () => { store.settings.showAr = !store.settings.showAr; save(); $$(".ar").forEach((e) => e.classList.toggle("hidden", !store.settings.showAr)); const b = $("#btn-ar"); b.classList.toggle("on", store.settings.showAr); b.innerHTML = `${ic(store.settings.showAr ? "eye-off" : "eye")}<span class="lbl">${store.settings.showAr ? "إخفاء الترجمة" : "الترجمة الكاملة"}</span>`; };
     $("#btn-sel").onclick = () => { selMode = !selMode; anchor = null; $$(".w.anchor").forEach((e) => e.classList.remove("anchor")); $("#btn-sel").classList.toggle("on", selMode); toast(selMode ? "وضع تحديد العبارة: انقر على أول كلمة ثم على آخر كلمة في الجملة." : "تم إيقاف وضع تحديد العبارة."); };
     $("#btn-print").onclick = () => openPrintDialog(d);
@@ -1846,13 +2087,20 @@
     $$("[data-save-v]").forEach((b) => (b.onclick = () => { const [g, a] = b.dataset.saveV.split("|"); toggleSave({ de: g, ar: a }); b.innerHTML = ic(isSaved(g) ? "bookmark-check" : "bookmark"); }));
     $$(".ln").forEach((el) => {
       const i = +el.dataset.i;
-      $(".play", el).onclick = (e) => { e.stopPropagation(); Player.playing = false; Player.playLine(d, i); };
+      $(".play", el).onclick = (e) => { e.stopPropagation(); CarMode.stop(true); Player.playing = false; updatePlayBtn(); Player.playLine(d, i); };
+      const lp = $(".loop", el);
+      if (lp) lp.onclick = (e) => { e.stopPropagation(); Player.toggleLoop(d, i); };
       $(".tr", el).onclick = (e) => { e.stopPropagation(); $(".ar", el).classList.toggle("hidden"); };
       bindStar(el, d, i);
     });
     $$("#sec-dlg .w").forEach((w) => w.addEventListener("click", onWordClick));
     bindDialoguePractice(d);
     renderQuiz(d);
+    buildPrint(d, { ar: true, ph: true, q: false, k: false });
+    if (CarMode._autoStartId && CarMode._autoStartId === d.id) {
+      CarMode._autoStartId = null;
+      setTimeout(() => CarMode.open(d), 250);
+    }
   }
   function artColor(g) {
     const m = g.match(/^(der|die|das)\s+(.*)$/);
@@ -1867,6 +2115,7 @@
       <div class="bub">
         <div class="who"><b>${esc(s.name)}</b><span>${esc(s.role)}</span><span class="tools">
           <button class="ib play" title="استمع لهذه الجملة">${ic("volume-2")}</button>
+          <button class="ib loop" title="تكرار هذه الجملة" aria-pressed="false">${ic("repeat")}</button>
           <button class="ib shd" title="قلّد هذه الجملة">${ic("headphones")}</button>
           <button class="ib tr" title="أظهر/أخفِ الترجمة">${ic("languages")}</button>${starBtn(d.id, i)}</span></div>
         ${off ? `<div class="offnote">${ic("triangle-alert")} عبارة عدائية يقولها المعتدي — للفهم فقط، لا تُستخدم</div>` : ""}
@@ -2476,7 +2725,12 @@
     document.body.appendChild(m);
     m.onclick = (e) => { if (e.target === m) m.remove(); };
     $("#pr-cancel", m).onclick = () => m.remove();
-    $("#pr-go", m).onclick = () => { const o = { ar: $("#pr-ar", m).checked, ph: $("#pr-ph", m).checked, q: $("#pr-q", m).checked, k: $("#pr-k", m).checked }; m.remove(); buildPrint(d, o); setTimeout(() => window.print(), 60); };
+    $("#pr-go", m).onclick = () => {
+      const o = { ar: $("#pr-ar", m).checked, ph: $("#pr-ph", m).checked, q: $("#pr-q", m).checked, k: $("#pr-k", m).checked };
+      m.remove();
+      buildPrint(d, o);
+      triggerPrint(d.title + " – Sprich einfach");
+    };
   }
   function buildPrint(d, o) {
     const L = DA.levels.find((l) => l.id === d.level), T = DA.topics[d.topic];
@@ -2494,7 +2748,24 @@
       ${o.q ? `<h2>Aufgaben – الأسئلة</h2>${d.quiz.map((q, i) => `<div class="pq"><div class="g"><b>${i + 1}.</b> ${esc(q.q)}</div><div>${esc(q.qa || "")}</div>${q.t ? `<div class="line"></div>` : `<div class="${/[\u0600-\u06FF]/.test(q.o.join("")) ? "" : "g"}">${q.o.map((x, k) => `☐ ${letters[k]}) ${esc(x)}`).join("&nbsp;&nbsp;&nbsp; ")}</div>`}</div>`).join("")}` : ""}
       ${o.k ? `<h2>Lösungen – مفتاح الإجابات</h2><table>${d.quiz.map((q, i) => `<tr><td>${i + 1}</td><td class="g">${q.t ? esc(q.s) : letters[q.a] + ") " + esc(q.o[q.a])}</td></tr>`).join("")}</table>` : ""}`;
   }
-  window.addEventListener("afterprint", () => {});
+  let _prevPrintTitle = null;
+  function triggerPrint(docTitle) {
+    _prevPrintTitle = document.title;
+    if (docTitle) document.title = docTitle;
+    setTimeout(function () {
+      if (window.AndroidApp && typeof window.AndroidApp.printPage === "function") {
+        try { window.AndroidApp.printPage(docTitle || document.title); } catch (e) { window.print(); }
+      } else {
+        window.print();
+      }
+      setTimeout(function () {
+        if (_prevPrintTitle != null) { document.title = _prevPrintTitle; _prevPrintTitle = null; }
+      }, 400);
+    }, 60);
+  }
+  window.addEventListener("afterprint", function () {
+    if (_prevPrintTitle != null) { document.title = _prevPrintTitle; _prevPrintTitle = null; }
+  });
 
   // ---------- Stimmen-Einstellungen ----------
   function openVoiceDialog() {
@@ -2548,10 +2819,40 @@
   function touchStreak() {
     ensureStats();
     const k = todayKey();
-    if (store.stats.last === k) return;
-    const y = shiftDay(k, -1);
-    store.stats.streak = store.stats.last === y ? (store.stats.streak || 0) + 1 : 1;
-    store.stats.last = k;
+    if (store.stats.last !== k) {
+      const y = shiftDay(k, -1);
+      store.stats.streak = store.stats.last === y ? (store.stats.streak || 0) + 1 : 1;
+      store.stats.last = k;
+    }
+    if ((store.stats.streak || 0) > (store.stats.bestStreak || 0)) store.stats.bestStreak = store.stats.streak;
+  }
+  function getDailyGoal() {
+    const g = store.settings && store.settings.dailyGoal;
+    return (g === 1 || g === 2 || g === 3 || g === 5) ? g : 2;
+  }
+  function setDailyGoal(n) {
+    const v = parseInt(n, 10);
+    store.settings.dailyGoal = (v === 1 || v === 2 || v === 3 || v === 5) ? v : 2;
+    try { localStorage.setItem("da_daily_goal", String(store.settings.dailyGoal)); } catch (e) {}
+    save();
+  }
+  function todayGoalCount() {
+    const t = todayStats();
+    return (t.items && t.items.length) ? t.items.length : 0;
+  }
+  function recordDailyProgress(kind, refId) {
+    ensureStats();
+    touchStreak();
+    const k = todayKey();
+    if (!store.stats.days[k]) store.stats.days[k] = { min: 0, cards: 0, quiz: 0, quizSum: 0, items: [] };
+    const day = store.stats.days[k];
+    if (!Array.isArray(day.items)) day.items = [];
+    const key = (kind === "listen" || kind === "roleplay" ? "dlg" : kind) + ":" + String(refId || "item");
+    if (day.items.indexOf(key) === -1) {
+      day.items.push(key);
+      if (day.items.length === getDailyGoal()) toast("🎉 حقّقت هدف اليوم! أحسنت!");
+      save();
+    }
   }
   function noteStudy(kind, n) {
     ensureStats();
@@ -2615,12 +2916,48 @@
   }
   function renderStatsCard() {
     const s = statsSummary();
-    return `<a class="stats-card" href="#/stats" id="pk-stats">
+    const goal = getDailyGoal();
+    const doneToday = todayGoalCount();
+    const pct = Math.min(100, Math.round((doneToday / goal) * 100));
+    const best = Math.max(store.stats && store.stats.bestStreak ? store.stats.bestStreak : 0, s.streak || 0);
+    const reached = doneToday >= goal;
+    return `<div class="goal-wrap" id="daily-goal-card">
+      <div class="goal-top">
+        <div class="goal-head">
+          <span class="goal-fire">${ic("flame")} <b>${s.streak}</b> ${s.streak === 1 ? "يوم متتالي" : "أيام متتالية"}</span>
+          <span class="goal-best">أفضل سلسلة: ${best} ${best === 1 ? "يوم" : "أيام"}</span>
+        </div>
+        <button type="button" class="btn sm goal-edit-btn" id="goal-edit" title="تغيير الهدف اليومي">${ic("settings")} الهدف: ${goal}</button>
+      </div>
+      <div class="goal-row">
+        <span class="goal-lbl"><b>${doneToday} / ${goal}</b> محادثات اليوم</span>
+        ${reached ? '<span class="goal-done">🎉 حقّقت هدف اليوم!</span>' : ''}
+      </div>
+      <div class="bar goal-bar"><i style="width:${pct}%"></i></div>
+      <div class="goal-picker hidden" id="goal-picker">
+        <span>اختر هدفك اليومي:</span>
+        ${[1, 2, 3, 5].map(function (n) { return '<button type="button" class="gp-b' + (goal === n ? ' on' : '') + '" data-goal="' + n + '">' + n + ' يومياً</button>'; }).join('')}
+      </div>
+    </div>
+    <a class="stats-card" href="#/stats" id="pk-stats">
       <span class="st"><b>${s.streak}</b><small>أيام متتالية</small></span>
       <span class="st"><b>${s.min || s.cards}</b><small>${s.min ? "دقيقة اليوم" : "بطاقات اليوم"}</small></span>
       <span class="st"><b>${s.learned}</b><small>كلمات محفوظة</small></span>
       <span class="st-go">${ic("chevron-left")}</span>
     </a>`;
+  }
+  function bindDailyGoalCard() {
+    const eb = $("#goal-edit"), pk = $("#goal-picker");
+    if (eb && pk) {
+      eb.onclick = function () { pk.classList.toggle("hidden"); };
+      $$(".gp-b", pk).forEach(function (b) {
+        b.onclick = function () {
+          setDailyGoal(b.getAttribute("data-goal"));
+          renderHome();
+          toast("تم تحديث الهدف اليومي إلى " + getDailyGoal() + " يومياً.");
+        };
+      });
+    }
   }
   function renderStats() {
     document.title = "إحصاءاتي – Sprich einfach";
@@ -2863,99 +3200,149 @@
   function expectedLine(d, i) { return d.lines[i][1].replace(/ \| /g, " "); }
 
   function openRolePlay(d) {
+    CarMode.stop(true);
     Player.stop();
     let host = $("#role-box");
     if (!host) {
       host = document.createElement("div");
       host.id = "role-box";
-      host.className = "practice";
+      host.className = "practice role-studio";
       const tb = $(".toolbar");
       if (tb && tb.parentNode) tb.parentNode.insertBefore(host, tb.nextSibling);
       else $("#sec-dlg").parentNode.insertBefore(host, $("#sec-dlg"));
     }
     const keys = Object.keys(d.speakers);
-    host.innerHTML = "<h3>" + ic("mic") + " احكي الدور</h3><p class=\"tsub\">اختر شخصيتك. نُشغّل جمل الآخرين من التسجيلات، وعند دورك تقول جملتك (يمكن إخفاء الألماني). نقارن الكلمات إن توفّر التعرّف على الكلام، وإلا تستمع لتسجيلك.</p><div class=\"spk-pick\" id=\"role-spks\"></div><div id=\"role-body\"></div>";
+    const defRole = keys.indexOf("B") >= 0 ? "B" : keys[0];
+    host.innerHTML =
+      '<div class="rp-head">' +
+        '<h3>' + ic("mic") + ' تمثيل الدور التفاعلي</h3>' +
+        '<button type="button" class="ib" id="role-x" title="إغلاق">' + ic("x") + '</button>' +
+      '</div>' +
+      '<p class="tsub">اختر دورك في الحوار. نُشغّل دور الطرف الآخر تلقائياً، وعند دورك نُخفي الألماني ونعرض المعنى العربي لتجرّب قوله بنفسك.</p>' +
+      '<div class="spk-pick" id="role-spks"></div>' +
+      '<div id="role-body"></div>';
+    $("#role-x", host).onclick = function () { Player.stop(); host.remove(); };
     const wrap = $("#role-spks", host);
     keys.forEach(function (k) {
-      const s = d.speakers[k];
+      const sp = d.speakers[k];
       const b = document.createElement("button");
-      b.className = "btn sm";
-      b.innerHTML = "<span class=\"av\" style=\"background:" + (SPK_COLORS[k] || "#2563eb") + ";width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-size:12px\">" + esc(s.name.charAt(0)) + "</span> " + esc(s.name);
-      b.onclick = function () { startRole(d, k, host); };
+      b.type = "button";
+      b.className = "btn sm" + (k === defRole ? " primary" : "");
+      b.setAttribute("data-role", k);
+      b.innerHTML = '<span class="av" style="background:' + (SPK_COLORS[k] || "#2563eb") + ';width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-size:12px">' + esc(sp.name.charAt(0)) + '</span> ' + esc(sp.name) + (k === defRole ? ' <small>(مقترح)</small>' : '');
+      b.onclick = function () {
+        $$(".btn", wrap).forEach(function (x) { x.classList.remove("primary"); });
+        b.classList.add("primary");
+        runRole(d, k, host);
+      };
       wrap.appendChild(b);
     });
-  }
-  function startRole(d, me, host) {
-    askMicThen(function () { runRole(d, me, host); });
+    runRole(d, defRole, host);
   }
   function runRole(d, me, host) {
     let i = 0;
+    let active = true;
     const body = $("#role-body", host) || host;
-    function showScore(res, text, fallback) {
-      const exp = expectedLine(d, i);
-      let html = "<div class=\"role-line\"><div class=\"who\">دورك</div>";
-      if (res) html += "<div class=\"exp\" lang=\"de\">" + marksHTML(res) + "</div><div class=\"role-score\">" + res.pct + "%</div>";
-      else html += "<p class=\"de\" lang=\"de\">" + esc(exp) + "</p><p class=\"tsub\">" + (fallback || "استمع لتسجيلك وقارنه بالجملة.") + "</p>";
-      if (text) html += "<div class=\"tsub\" lang=\"de\">سمعت: " + esc(text) + "</div>";
-      html += "<div class=\"srs\"><button type=\"button\" class=\"btn sm\" id=\"role-again\">" + ic("rotate-ccw") + " أعد</button><button type=\"button\" class=\"btn sm primary\" id=\"role-next\">" + ic("chevron-left") + " التالي</button></div></div>";
-      body.innerHTML = html;
-      noteStudy("card", 1); save();
-      $("#role-again").onclick = function () { doMyTurn(); };
-      $("#role-next").onclick = function () { i++; step(); };
+    const keys = Object.keys(d.speakers);
+    const otherRole = keys.find(function (k) { return k !== me; }) || me;
+
+    function progHTML() {
+      const curN = Math.min(i + 1, d.lines.length);
+      const pct = Math.round((curN / d.lines.length) * 100);
+      return '<div class="rp-prog"><span>السطر ' + curN + ' / ' + d.lines.length + '</span><div class="bar"><i style="width:' + pct + '%"></i></div></div>';
     }
+
     function doMyTurn() {
+      if (!active || !document.body.contains(host)) return;
+      const line = d.lines[i];
       const exp = expectedLine(d, i);
-      const hidden = hideDeOn();
-      body.innerHTML = "<div class=\"role-line\"><div class=\"who\">دورك — قل الجملة</div>" +
-        (hidden ? "<p class=\"ar\">" + esc(d.lines[i][2].replace(/ \| /g, " ")) + "</p><p class=\"tap-hint\">الألماني مخفي. بعد المحاولة يمكنك إظهاره.</p><button type=\"button\" class=\"btn sm\" id=\"role-show\">أظهر الألماني</button>" : "<p class=\"de\" lang=\"de\">" + esc(exp) + "</p>") +
-        "<div id=\"role-live\" class=\"tsub\"></div>" +
-        "<div class=\"srs\"><button type=\"button\" class=\"btn primary\" id=\"role-mic\">" + ic("mic") + " ابدأ</button></div></div>";
-      const show = $("#role-show"); if (show) show.onclick = function () { const p = document.createElement("p"); p.className = "de"; p.lang = "de"; p.textContent = exp; show.parentNode.insertBefore(p, show); show.remove(); };
-      $("#role-mic").onclick = function () {
-        const btn = $("#role-mic");
-        if (canRecognize()) {
-          btn.disabled = true; btn.innerHTML = "<span class=\"rec-dot\"></span>نسمعك…";
-          startListen(function (kind, text) {
-            if (kind === "partial") { const l = $("#role-live"); if (l) l.textContent = text || ""; return; }
-            if (kind === "result") showScore(matchWords(exp, text || ""), text || "");
-            else {
-              toast("لم نتمكّن من التعرّف. سنسجّل صوتك لتسمعه.");
-              fallbackRec();
-            }
-          });
-        } else fallbackRec();
+      const ar = (line[2] || "").replace(/ \| /g, " ");
+      const sp = d.speakers[line[0]];
+      $$(".ln.playing").forEach(function (e) { e.classList.remove("playing"); });
+      const row = $('.ln[data-i="' + i + '"]');
+      if (row) row.classList.add("playing");
+      body.innerHTML = progHTML() +
+        '<div class="role-line rp-mine">' +
+          '<div class="who">دورك (' + esc(sp.name) + ') — حاول تقولها بالألماني:</div>' +
+          '<p class="rp-cue">' + arSayBtn(ar) + esc(ar) + '</p>' +
+          '<p class="de rp-hidden hidden" id="role-de" lang="de" dir="ltr">' + esc(exp) + '</p>' +
+          '<div class="rp-acts">' +
+            '<button type="button" class="btn sm" id="role-show">' + ic("eye") + ' أظهر الجملة</button>' +
+            '<button type="button" class="btn sm" id="role-listen">' + ic("volume-2") + ' اسمع النطق</button>' +
+            '<button type="button" class="btn sm" id="role-shadow">' + ic("headphones") + ' قلّد</button>' +
+            '<button type="button" class="btn sm primary" id="role-next">التالي ' + ic("chevron-left") + '</button>' +
+          '</div>' +
+        '</div>';
+      $("#role-show", body).onclick = function () {
+        const deEl = $("#role-de", body);
+        if (deEl) deEl.classList.remove("hidden");
+        this.classList.add("on");
       };
-      function fallbackRec() {
-        body.innerHTML = "<div class=\"role-line\"><div class=\"who\">سجّل جملتك ثم استمع</div><p class=\"de\" lang=\"de\">" + esc(exp) + "</p><div class=\"srs\"><button type=\"button\" class=\"btn primary\" id=\"role-rec\">" + ic("mic") + " سجّل</button></div></div>";
-        let recOn = false;
-        $("#role-rec").onclick = function () {
-          if (!recOn) {
-            recOn = true; this.innerHTML = "<span class=\"rec-dot\"></span>إيقاف";
-            startRecord(function (st) { if (st === "error") { recOn = false; toast("تعذّر التسجيل."); } });
-          } else {
-            recOn = false;
-            const b = this; b.disabled = true;
-            stopRecord(function () {
-              playRecording(function () { showScore(null, "", "هذا تسجيلّك. قارنه بالجملة الأصلية."); });
-            });
-          }
-        };
-      }
+      $("#role-listen", body).onclick = function () {
+        const deEl = $("#role-de", body);
+        if (deEl) deEl.classList.remove("hidden");
+        Player.playLine(d, i);
+      };
+      $("#role-shadow", body).onclick = function () {
+        openShadow(d, i);
+      };
+      $("#role-next", body).onclick = function () {
+        noteStudy("card", 1); save();
+        i++;
+        step();
+      };
     }
+
     function step() {
+      if (!active || !document.body.contains(host)) return;
       Player.stop();
       if (i >= d.lines.length) {
-        body.innerHTML = "<p>أحسنت، انتهى الحوار.</p><button type=\"button\" class=\"btn\" id=\"role-close\">إغلاق</button>";
-        $("#role-close").onclick = function () { host.innerHTML = ""; };
+        recordDailyProgress("roleplay", d.id);
+        body.innerHTML =
+          '<div class="role-line rp-done">' +
+            '<div class="rp-done-ico">' + ic("trophy") + '</div>' +
+            '<h4>أحسنت! أنهيت تمثيل الحوار</h4>' +
+            '<p class="tsub">تدرّبت على دور <b>' + esc(d.speakers[me].name) + '</b> بنجاح وتم احتسابه في هدفك اليومي.</p>' +
+            '<div class="rp-acts">' +
+              (otherRole !== me ? '<button type="button" class="btn primary sm" id="role-swap">' + ic("repeat") + ' اعكس الأدوار وأعد</button>' : '') +
+              '<button type="button" class="btn sm" id="role-close">خروج</button>' +
+            '</div>' +
+          '</div>';
+        const sw = $("#role-swap", body);
+        if (sw) sw.onclick = function () {
+          $$("#role-spks .btn", host).forEach(function (b) { b.classList.toggle("primary", b.getAttribute("data-role") === otherRole); });
+          runRole(d, otherRole, host);
+        };
+        $("#role-close", body).onclick = function () { active = false; Player.stop(); host.remove(); };
         return;
       }
       const line = d.lines[i];
       const off = line[3] && line[3].off;
       const mine = line[0] === me && !off;
       if (!mine) {
-        body.innerHTML = "<div class=\"role-line\"><div class=\"who\">" + esc(d.speakers[line[0]].name) + "</div><p class=\"de\" lang=\"de\">" + esc(expectedLine(d, i)) + "</p><p class=\"tsub\">استمع…</p></div>";
-        Player.playLine(d, i, function () { setTimeout(function () { i++; step(); }, 400); });
-      } else doMyTurn();
+        const sp = d.speakers[line[0]];
+        const ar = (line[2] || "").replace(/ \| /g, " ");
+        body.innerHTML = progHTML() +
+          '<div class="role-line rp-partner">' +
+            '<div class="who">' + esc(sp.name) + ' · ' + esc(sp.role) + ' (استمع…)</div>' +
+            '<p class="de" lang="de" dir="ltr">' + esc(expectedLine(d, i)) + '</p>' +
+            '<p class="ar-sm">' + esc(ar) + '</p>' +
+            '<div class="rp-acts">' +
+              '<button type="button" class="btn sm" id="role-replay">' + ic("volume-2") + ' أعد الاستماع</button>' +
+              '<button type="button" class="btn sm primary" id="role-skip">التالي ' + ic("chevron-left") + '</button>' +
+            '</div>' +
+          '</div>';
+        let moved = false;
+        const advance = function () {
+          if (moved || !active || !document.body.contains(host)) return;
+          moved = true; i++; step();
+        };
+        $("#role-replay", body).onclick = function () { Player.playLine(d, i); };
+        $("#role-skip", body).onclick = advance;
+        Player.playLine(d, i, function () { setTimeout(advance, 450); }, { scroll: true });
+      } else {
+        doMyTurn();
+      }
     }
     step();
   }

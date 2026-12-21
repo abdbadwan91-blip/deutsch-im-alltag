@@ -1,28 +1,28 @@
 {
-  "contentVersion": 20,
+  "contentVersion": 21,
   "minNativeVersion": 8,
   "notes": "",
   "base": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/",
   "files": [
     {
       "path": "index.html",
-      "sha256": "7b4a3bf295b8de7ba4ded24f76a92eab25fe832e696c1351b4dca82f7623ac30",
+      "sha256": "07cb04040f035a242907334eff67218cb5a638fcffc92c046839eb777b3d898f",
       "size": 2220
     },
     {
       "path": "css/app.css",
-      "sha256": "c97dedc236f6a2dbd6377229d2329ac991e99ceb8179b179a9bf60f5583cb1ff",
-      "size": 64228
+      "sha256": "46af10131b696632918f3a96d16a097ea092886055e4a2d1e8f27130be43dcc0",
+      "size": 71271
     },
     {
       "path": "js/core.js",
-      "sha256": "28ed7e8c8d3ceb399f2a6acfaeb38881495a964b7684e468a41d5798f6ebb867",
+      "sha256": "dc6a7ae775074d7b0ac76be76ff286beb5872848e1b374369fe9b22fbfd326dd",
       "size": 12553
     },
     {
       "path": "js/app.js",
-      "sha256": "89910f617da5ae971a75548dd021ac194f604e76d4bdbe444526c170ae077be5",
-      "size": 224950
+      "sha256": "844b6a255fcb1555746ca3bf00a9e8e7ecfad3d1f01c35892761a7a59839324d",
+      "size": 242573
     },
     {
       "path": "data/amt.js",
