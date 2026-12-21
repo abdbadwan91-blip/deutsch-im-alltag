@@ -29,7 +29,13 @@ public class MainActivity extends Activity {
     @SuppressLint("SetJavaScriptEnabled")
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
-        Window w = getWindow(); w.setStatusBarColor(0xFF0F2A5F); w.setNavigationBarColor(0xFFFFFFFF);
+        boolean dark = (getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
+                == android.content.res.Configuration.UI_MODE_NIGHT_YES;
+        final int topBg = dark ? 0xFF0B1A38 : 0xFF0F2A5F;
+        final int botBg = dark ? 0xFF0F172A : 0xFFFFFFFF;
+        Window w = getWindow();
+        w.setStatusBarColor(topBg);
+        w.setNavigationBarColor(botBg);
         web = new WebView(this);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true); s.setDomStorageEnabled(true); s.setMediaPlaybackRequiresUserGesture(false);
@@ -68,9 +74,67 @@ public class MainActivity extends Activity {
                 });
             }
         });
-        setContentView(web);
+        android.widget.LinearLayout root = new android.widget.LinearLayout(this);
+        root.setOrientation(android.widget.LinearLayout.VERTICAL);
+        root.setBackgroundColor(topBg);
+        final View topSpacer = new View(this);
+        topSpacer.setBackgroundColor(topBg);
+        final View bottomSpacer = new View(this);
+        bottomSpacer.setBackgroundColor(botBg);
+        root.addView(topSpacer, new android.widget.LinearLayout.LayoutParams(
+                android.view.ViewGroup.LayoutParams.MATCH_PARENT, 0));
+        root.addView(web, new android.widget.LinearLayout.LayoutParams(
+                android.view.ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
+        root.addView(bottomSpacer, new android.widget.LinearLayout.LayoutParams(
+                android.view.ViewGroup.LayoutParams.MATCH_PARENT, 0));
+        root.setOnApplyWindowInsetsListener((v, insets) -> {
+            int l, t, r, bot;
+            if (android.os.Build.VERSION.SDK_INT >= 30) {
+                android.graphics.Insets bars = insets.getInsets(
+                        android.view.WindowInsets.Type.systemBars() | android.view.WindowInsets.Type.displayCutout());
+                android.graphics.Insets ime = insets.getInsets(android.view.WindowInsets.Type.ime());
+                l = bars.left; t = bars.top; r = bars.right; bot = Math.max(bars.bottom, ime.bottom);
+            } else {
+                l = insets.getSystemWindowInsetLeft();
+                t = insets.getSystemWindowInsetTop();
+                r = insets.getSystemWindowInsetRight();
+                bot = insets.getSystemWindowInsetBottom();
+            }
+            v.setPadding(l, 0, r, 0);
+            android.view.ViewGroup.LayoutParams tp = topSpacer.getLayoutParams();
+            if (tp.height != t) { tp.height = t; topSpacer.setLayoutParams(tp); }
+            android.view.ViewGroup.LayoutParams bp = bottomSpacer.getLayoutParams();
+            if (bp.height != bot) { bp.height = bot; bottomSpacer.setLayoutParams(bp); }
+            return android.os.Build.VERSION.SDK_INT >= 30
+                    ? android.view.WindowInsets.CONSUMED
+                    : insets.consumeSystemWindowInsets();
+        });
+        setContentView(root);
+        applySystemBarAppearance(w, dark);
+        root.requestApplyInsets();
         String hash = getIntent().getStringExtra("hash");
         if (b != null) web.restoreState(b); else web.loadUrl(ORIGIN + "index.html" + (hash != null ? hash : ""));
+    }
+
+
+    private static void applySystemBarAppearance(Window w, boolean dark) {
+        if (android.os.Build.VERSION.SDK_INT >= 30) {
+            android.view.WindowInsetsController ctrl = w.getInsetsController();
+            if (ctrl != null) {
+                // Status bar sits over dark navy header -> always light (white) icons
+                ctrl.setSystemBarsAppearance(0, android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS);
+                // Navigation bar matches bottom tab bar -> dark icons in light mode, light icons in dark mode
+                ctrl.setSystemBarsAppearance(
+                        dark ? 0 : android.view.WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS,
+                        android.view.WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS);
+            }
+        } else {
+            int flags = w.getDecorView().getSystemUiVisibility();
+            flags &= ~View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
+            if (dark) flags &= ~View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+            else flags |= View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+            w.getDecorView().setSystemUiVisibility(flags);
+        }
     }
 
     private PermissionRequest pendingWebPerm;
@@ -294,6 +358,18 @@ public class MainActivity extends Activity {
         }
         @JavascriptInterface public void refreshWidget() {
             runOnUiThread(() -> { try { DayWidget.refreshAll(MainActivity.this, false); } catch (Exception ignored) {} });
+        }
+        @JavascriptInterface public void printPage(final String title) {
+            runOnUiThread(() -> {
+                try {
+                    android.print.PrintManager pm = (android.print.PrintManager) getSystemService(PRINT_SERVICE);
+                    if (pm == null || web == null) return;
+                    String raw = title == null ? "" : title.replaceAll("[\\r\\n\\t]+", " ").trim();
+                    String job = raw.isEmpty() ? "Sprich einfach" : raw;
+                    android.print.PrintDocumentAdapter adapter = web.createPrintDocumentAdapter(job);
+                    pm.print(job, adapter, new android.print.PrintAttributes.Builder().build());
+                } catch (Exception ignored) {}
+            });
         }
     }
 }

@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9.1",
+  "versionCode": 12,
+  "versionName": "1.10.0",
   "apkUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/app/deutsch-im-alltag.apk",
-  "sha256": "bc330e3936151cf525457bf10b6e2ae561f0954a983094ba60ed07b8ce41ab51",
-  "size": 2677082,
-  "notes": "تحسين السحب على شاشة القفل (أخف وأسرع من وسط الشاشة)، ظهور بطاقة الدراسة فوراً عند إضاءة الشاشة، وإضافة زر قراءة الترجمة بالعربي على شاشة القفل وداخل التطبيق",
-  "contentVersion": 18,
+  "sha256": "c3a87cc11d79a2da530320b5dcd28018687cca9a747b4a9f148283a488468b13",
+  "size": 2914794,
+  "notes": "إصلاح تداخل شريط الحالة والتنقل على أندرويد 15 وسامسونج، إضافة الطباعة وحفظ PDF من داخل التطبيق، سرعة الصوت وتكرار الجملة، وضع الاستماع المتواصل، تمثيل الدور التفاعلي، الهدف اليومي وسلسلة الأيام، وحوارات ومواضيع جديدة (335 حواراً). بياناتك تبقى كما هي.",
+  "contentVersion": 21,
   "contentUrl": "https://abdbadwan91-blip.github.io/deutsch-im-alltag/content/manifest.json"
 }
